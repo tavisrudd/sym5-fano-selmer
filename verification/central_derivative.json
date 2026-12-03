@@ -1,0 +1,43 @@
+{
+  "absolute_error_upper_millionths": {
+    "1": [
+      1,
+      1,
+      14
+    ],
+    "3": [
+      1,
+      1,
+      1
+    ]
+  },
+  "central": {
+    "denominator": 1000000,
+    "lower": -8,
+    "upper": 8
+  },
+  "coefficient_cutoff": 320000,
+  "completed_quadratic_coefficient": {
+    "denominator": 1000000,
+    "lower": 40146790,
+    "upper": 40146793
+  },
+  "conductor": 659664896,
+  "half_width_steps": 210,
+  "second_derivative": {
+    "denominator": 1000000,
+    "lower": 40146611,
+    "upper": 40146971
+  },
+  "sign": 1,
+  "step": "1/7",
+  "symmetric_cube": {
+    "central": {
+      "denominator": 1000000,
+      "lower": 3729377,
+      "upper": 3729380
+    },
+    "conductor": 340736,
+    "cutoff": 18000
+  }
+}

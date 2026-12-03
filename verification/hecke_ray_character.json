@@ -1,0 +1,66 @@
+{
+  "finite_conductor_norm": 200704,
+  "infinite_conductor": [
+    1,
+    0
+  ],
+  "ray_group_invariants": [
+    6,
+    6,
+    2,
+    2
+  ],
+  "gauss_sum_terms": 82944,
+  "root_number_times_7_in_zeta84_ascending": [
+    0,
+    -1,
+    0,
+    -4,
+    0,
+    -5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    1,
+    0,
+    -4,
+    0,
+    3,
+    0,
+    3,
+    0,
+    2,
+    0,
+    -2
+  ],
+  "frobenius_classes_checked": 48,
+  "rational_primes_checked": 47,
+  "finite_euler_product_errors": [
+    {
+      "absolute_conductor": 4685095001818857472,
+      "cutoff_prime_inclusive": 400000000,
+      "number_of_rational_primes": 21336326,
+      "contour": 7,
+      "gamma_parameter": 10,
+      "absolute_weight_integral": "7848090412646400/86822723",
+      "prime_tail_sum_upper_in_units_1e_minus_58": 22446,
+      "prime_tail_sum_by_prime_counts_upper_in_units_1e_minus_58": 21441,
+      "L_error_upper_in_trillionths": 3853
+    },
+    {
+      "absolute_conductor": 4685095001818857472,
+      "cutoff_prime_inclusive": 400000000,
+      "number_of_rational_primes": 21336326,
+      "contour": 7,
+      "gamma_parameter": 11,
+      "absolute_weight_integral": "45524312064000/392863",
+      "prime_tail_sum_upper_in_units_1e_minus_58": 22446,
+      "prime_tail_sum_by_prime_counts_upper_in_units_1e_minus_58": 21441,
+      "L_error_upper_in_trillionths": 4939
+    }
+  ]
+}

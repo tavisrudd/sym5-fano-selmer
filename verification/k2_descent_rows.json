@@ -1,0 +1,1172 @@
+{
+ "curve": [
+  0,
+  -1,
+  0,
+  -77,
+  289
+ ],
+ "graph_prime_rows": {
+  "101": {
+   "N_p": 84,
+   "c3": [
+    1,
+    0
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    34,
+    41
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     1,
+     1,
+     6,
+     1,
+     6,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    4,
+    0
+   ],
+   "p_mod_7": 3,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    4,
+    0
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 6
+  },
+  "103": {
+   "N_p": 112,
+   "c3": [
+    0,
+    0
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    0,
+    17
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    0,
+    0
+   ],
+   "p_mod_7": 5,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    0,
+    0
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 4
+  },
+  "131": {
+   "N_p": 126,
+   "c3": [
+    4,
+    6
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    6,
+    20
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     6,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     0
+    ],
+    [
+     0,
+     6,
+     6,
+     1,
+     6,
+     1,
+     1,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    6,
+    2
+   ],
+   "p_mod_7": 5,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    2,
+    3
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 1
+  },
+  "139": {
+   "N_p": 154,
+   "c3": [
+    6,
+    6
+   ],
+   "f": 2,
+   "frobenius_fixed_monomials_b": [
+    1,
+    3,
+    5
+   ],
+   "generator": [
+    31,
+    34
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     6,
+     0,
+     6
+    ],
+    [
+     0,
+     1,
+     0,
+     6,
+     0,
+     4
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     5,
+     2,
+     3,
+     4,
+     5,
+     2,
+     6
+    ],
+    [
+     0,
+     4,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    4,
+    4
+   ],
+   "p_mod_7": 6,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    3,
+    3
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 3
+  },
+  "19": {
+   "N_p": 28,
+   "c3": [
+    6,
+    0
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    7,
+    5
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     6,
+     6,
+     1,
+     6,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    2,
+    0
+   ],
+   "p_mod_7": 5,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    3,
+    0
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 1
+  },
+  "23": {
+   "N_p": 21,
+   "c3": [
+    3,
+    5
+   ],
+   "f": 3,
+   "frobenius_fixed_monomials_b": [
+    0,
+    3
+   ],
+   "generator": [
+    0,
+    6
+   ],
+   "kernel_coefficients": [
+    [
+     3,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     5,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     3,
+     6,
+     6,
+     0,
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     4,
+     0,
+     4,
+     4,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    5,
+    6
+   ],
+   "p_mod_7": 2,
+   "power_basis_route": false,
+   "power_basis_route_skipped": "p divides a power-basis denominator of the units or conjugation maps",
+   "rescaled_basis_c3": [
+    5,
+    6
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 3
+  },
+  "283": {
+   "N_p": 280,
+   "c3": [
+    1,
+    3
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    58,
+    15
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     1,
+     1,
+     6,
+     1,
+     6,
+     6,
+     0
+    ],
+    [
+     0,
+     3,
+     3,
+     4,
+     3,
+     4,
+     4,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    4,
+    5
+   ],
+   "p_mod_7": 3,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    4,
+    5
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 6
+  },
+  "313": {
+   "N_p": 315,
+   "c3": [
+    6,
+    1
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    33,
+    36
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     6,
+     6,
+     1,
+     6,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     6,
+     1,
+     6,
+     6,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    5,
+    2
+   ],
+   "p_mod_7": 5,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    3,
+    4
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 6
+  },
+  "349": {
+   "N_p": 336,
+   "c3": [
+    3,
+    6
+   ],
+   "f": 2,
+   "frobenius_fixed_monomials_b": [
+    1,
+    3,
+    5
+   ],
+   "generator": [
+    102,
+    117
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     1,
+     0,
+     3,
+     0,
+     1
+    ],
+    [
+     0,
+     3,
+     0,
+     6,
+     0,
+     6
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     5,
+     2,
+     5,
+     2,
+     5,
+     2,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     5,
+     2,
+     6,
+     6,
+     6
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    5,
+    3
+   ],
+   "p_mod_7": 6,
+   "power_basis_route": false,
+   "power_basis_route_skipped": "p divides a power-basis denominator of the units or conjugation maps",
+   "rescaled_basis_c3": [
+    5,
+    3
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 4
+  },
+  "383": {
+   "N_p": 357,
+   "c3": [
+    1,
+    0
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    69,
+    40
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     1,
+     1,
+     6,
+     1,
+     6,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    3,
+    0
+   ],
+   "p_mod_7": 5,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    4,
+    0
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 4
+  },
+  "41": {
+   "excluded": "p divides a tower-coordinate denominator"
+  },
+  "59": {
+   "N_p": 63,
+   "c3": [
+    0,
+    4
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    1,
+    25
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     4,
+     3,
+     4,
+     3,
+     3,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    0,
+    5
+   ],
+   "p_mod_7": 3,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    0,
+    2
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 1
+  },
+  "647": {
+   "N_p": 651,
+   "c3": [
+    3,
+    5
+   ],
+   "f": 6,
+   "frobenius_fixed_monomials_b": [
+    3
+   ],
+   "generator": [
+    192,
+    135
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     5,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     3,
+     3,
+     4,
+     3,
+     4,
+     4,
+     0
+    ],
+    [
+     0,
+     5,
+     5,
+     2,
+     5,
+     2,
+     2,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    2,
+    1
+   ],
+   "p_mod_7": 3,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    5,
+    6
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 1
+  },
+  "653": {
+   "N_p": 651,
+   "c3": [
+    5,
+    5
+   ],
+   "f": 3,
+   "frobenius_fixed_monomials_b": [
+    0,
+    3
+   ],
+   "generator": [
+    42,
+    103
+   ],
+   "kernel_coefficients": [
+    [
+     1,
+     0,
+     0,
+     5,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     5,
+     0,
+     0
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     3,
+     0
+    ],
+    [
+     4,
+     2,
+     2,
+     6,
+     2,
+     6,
+     6,
+     0
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    2,
+    2
+   ],
+   "p_mod_7": 2,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    6,
+    6
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 2
+  },
+  "97": {
+   "N_p": 105,
+   "c3": [
+    4,
+    5
+   ],
+   "f": 2,
+   "frobenius_fixed_monomials_b": [
+    1,
+    3,
+    5
+   ],
+   "generator": [
+    10,
+    15
+   ],
+   "kernel_coefficients": [
+    [
+     0,
+     4,
+     0,
+     4,
+     0,
+     4
+    ],
+    [
+     0,
+     4,
+     0,
+     5,
+     0,
+     5
+    ]
+   ],
+   "kernel_line_logs": [
+    [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     0,
+     5,
+     4,
+     3,
+     2,
+     0,
+     5
+    ]
+   ],
+   "norm_support_ok": true,
+   "nu": [
+    5,
+    1
+   ],
+   "p_mod_7": 6,
+   "power_basis_route": true,
+   "rescaled_basis_c3": [
+    2,
+    6
+   ],
+   "rescaling_invariant": true,
+   "unit_root_factor_u": 3
+  }
+ },
+ "kernel_unit_exponents": [
+  [
+   1,
+   0,
+   6,
+   1
+  ],
+  [
+   0,
+   1,
+   3,
+   0
+  ]
+ ],
+ "moment_row_65731": [
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   4
+  ]
+ ],
+ "ordinary_row": [
+  0,
+  2,
+  4,
+  4
+ ],
+ "split_prime_checks": {
+  "65731": {
+   "kernel_line_logs": [
+    [
+     2,
+     4,
+     1,
+     0,
+     2,
+     5,
+     0,
+     3
+    ],
+    [
+     2,
+     5,
+     4,
+     4,
+     1,
+     3,
+     2,
+     0
+    ]
+   ],
+   "kernel_moments": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "unit_moments": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ]
+   ]
+  },
+  "67033": {
+   "kernel_line_logs": [
+    [
+     4,
+     4,
+     1,
+     1,
+     6,
+     4,
+     1,
+     4
+    ],
+    [
+     5,
+     5,
+     5,
+     3,
+     4,
+     2,
+     4,
+     3
+    ]
+   ],
+   "kernel_moments": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "unit_moments": [
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  "88607": {
+   "kernel_line_logs": [
+    [
+     4,
+     2,
+     5,
+     5,
+     6,
+     1,
+     5,
+     5
+    ],
+    [
+     6,
+     6,
+     3,
+     6,
+     5,
+     6,
+     3,
+     0
+    ]
+   ],
+   "kernel_moments": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "unit_moments": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ]
+   ]
+  }
+ }
+}

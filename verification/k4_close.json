@@ -1,0 +1,3890 @@
+{
+ "additivity_checks_rerun": [
+  {
+   "agree": true,
+   "axis_fibres": [
+    9,
+    10,
+    5,
+    6,
+    6
+   ],
+   "closed": true,
+   "fibre": [
+    2,
+    "T"
+   ],
+   "graph": [
+    0,
+    1
+   ],
+   "graphs_i_plus_minus_i": [
+    9,
+    10,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "agree": true,
+   "axis_fibres": [
+    0,
+    12,
+    12,
+    12,
+    10
+   ],
+   "closed": true,
+   "fibre": [
+    4,
+    "2T"
+   ],
+   "graph": [
+    2,
+    0
+   ],
+   "graphs_i_plus_minus_i": [
+    0,
+    12,
+    12,
+    12,
+    10
+   ]
+  },
+  {
+   "agree": true,
+   "axis_fibres": [
+    11,
+    12,
+    10,
+    12,
+    11
+   ],
+   "closed": true,
+   "fibre": [
+    2,
+    "2T"
+   ],
+   "graph": [
+    1,
+    3
+   ],
+   "graphs_i_plus_minus_i": [
+    11,
+    12,
+    10,
+    12,
+    11
+   ]
+  },
+  {
+   "agree": true,
+   "axis_fibres": [
+    5,
+    5,
+    5,
+    9,
+    9
+   ],
+   "closed": true,
+   "fibre": [
+    0,
+    "T"
+   ],
+   "graph": [
+    4,
+    3
+   ],
+   "graphs_i_plus_minus_i": [
+    5,
+    5,
+    5,
+    9,
+    9
+   ]
+  }
+ ],
+ "agrees_with_prediction": true,
+ "alternating_sum_log_mod_ell": 4,
+ "direct_value_log_mod_ell": 5,
+ "factor_2_36_over_120_mod_ell": 11,
+ "fibre_panel_rerun": [
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     1,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 12,
+   "nonreduced_genuine_points": [],
+   "pair": "two star fibres",
+   "points": 12,
+   "pushforward_logs": [
+    11,
+    9,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     2,
+     3,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 16,
+   "nonreduced_genuine_points": [],
+   "pair": "disjoint edge fibres (calibration pair)",
+   "points": 16,
+   "pushforward_logs": [
+    6,
+    0,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     1,
+     2,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 12,
+   "nonreduced_genuine_points": [],
+   "pair": "edge fibres sharing a label",
+   "points": 12,
+   "pushforward_logs": [
+    3,
+    5,
+    9,
+    0,
+    0
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     2,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 16,
+   "nonreduced_genuine_points": [],
+   "pair": "edge and star fibre, disjoint",
+   "points": 16,
+   "pushforward_logs": [
+    9,
+    3,
+    12,
+    4,
+    1
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 12,
+   "nonreduced_genuine_points": [],
+   "pair": "edge and star fibre, sharing a label",
+   "points": 12,
+   "pushforward_logs": [
+    9,
+    11,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "i",
+     0,
+     1
+    ],
+    [
+     "E",
+     2,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 24,
+   "nonreduced_genuine_points": [],
+   "pair": "graph of i and a star fibre",
+   "points": 24,
+   "pushforward_logs": [
+    10,
+    2,
+    9,
+    0,
+    4
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "-i",
+     0,
+     1
+    ],
+    [
+     "E",
+     2,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 24,
+   "nonreduced_genuine_points": [],
+   "pair": "graph of -i and a star fibre",
+   "points": 24,
+   "pushforward_logs": [
+    12,
+    8,
+    9,
+    6,
+    2
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "i",
+     0,
+     1
+    ],
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   "closed": false,
+   "pair": "graph of i and its own source fibre"
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "i",
+     0,
+     1
+    ],
+    [
+     "E",
+     2,
+     3,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "intersection_number": 32,
+   "nonreduced_genuine_points": [],
+   "pair": "graph of i and a disjoint edge fibre",
+   "points": 32,
+   "pushforward_logs": [
+    9,
+    7,
+    12,
+    1,
+    9
+   ]
+  }
+ ],
+ "orderings": [
+  [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    1,
+    2,
+    4,
+    3
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    0,
+    1,
+    3,
+    2,
+    4
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    0,
+    1,
+    3,
+    4,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    1,
+    4,
+    2,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    1,
+    4,
+    3,
+    2
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    0,
+    2,
+    1,
+    3,
+    4
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    0,
+    2,
+    1,
+    4,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    2,
+    3,
+    1,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    2,
+    3,
+    4,
+    1
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    0,
+    2,
+    4,
+    1,
+    3
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    0,
+    2,
+    4,
+    3,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    3,
+    1,
+    2,
+    4
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    0,
+    3,
+    1,
+    4,
+    2
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    0,
+    3,
+    2,
+    1,
+    4
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    0,
+    3,
+    2,
+    4,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    3,
+    4,
+    1,
+    2
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    0,
+    3,
+    4,
+    2,
+    1
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    0,
+    4,
+    1,
+    2,
+    3
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    0,
+    4,
+    1,
+    3,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    0,
+    4,
+    2,
+    1,
+    3
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    0,
+    4,
+    2,
+    3,
+    1
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    0,
+    4,
+    3,
+    1,
+    2
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    0,
+    4,
+    3,
+    2,
+    1
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    1,
+    0,
+    2,
+    3,
+    4
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    1,
+    0,
+    2,
+    4,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    0,
+    3,
+    2,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    0,
+    3,
+    4,
+    2
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    1,
+    0,
+    4,
+    2,
+    3
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    1,
+    0,
+    4,
+    3,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    2,
+    0,
+    3,
+    4
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    1,
+    2,
+    0,
+    4,
+    3
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    1,
+    2,
+    3,
+    0,
+    4
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    1,
+    2,
+    3,
+    4,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    2,
+    4,
+    0,
+    3
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    1,
+    2,
+    4,
+    3,
+    0
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    1,
+    3,
+    0,
+    2,
+    4
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    1,
+    3,
+    0,
+    4,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    3,
+    2,
+    0,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    3,
+    2,
+    4,
+    0
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    1,
+    3,
+    4,
+    0,
+    2
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    1,
+    3,
+    4,
+    2,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    4,
+    0,
+    2,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    1,
+    4,
+    0,
+    3,
+    2
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    1,
+    4,
+    2,
+    0,
+    3
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    1,
+    4,
+    2,
+    3,
+    0
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    1,
+    4,
+    3,
+    0,
+    2
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    1,
+    4,
+    3,
+    2,
+    0
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    2,
+    0,
+    1,
+    3,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    0,
+    1,
+    4,
+    3
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    2,
+    0,
+    3,
+    1,
+    4
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    2,
+    0,
+    3,
+    4,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    0,
+    4,
+    1,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    0,
+    4,
+    3,
+    1
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    2,
+    1,
+    0,
+    3,
+    4
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    2,
+    1,
+    0,
+    4,
+    3
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    2,
+    1,
+    3,
+    0,
+    4
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    2,
+    1,
+    3,
+    4,
+    0
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    2,
+    1,
+    4,
+    0,
+    3
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    2,
+    1,
+    4,
+    3,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    3,
+    0,
+    4,
+    1
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    2,
+    3,
+    1,
+    4,
+    0
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    2,
+    4,
+    0,
+    1,
+    3
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    2,
+    4,
+    0,
+    3,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    2,
+    4,
+    1,
+    3,
+    0
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    0,
+    1,
+    2,
+    4
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    3,
+    0,
+    1,
+    4,
+    2
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    3,
+    0,
+    2,
+    1,
+    4
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    3,
+    0,
+    2,
+    4,
+    1
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    3,
+    0,
+    4,
+    1,
+    2
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    1,
+    0,
+    2,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    1,
+    0,
+    4,
+    2
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    3,
+    1,
+    2,
+    0,
+    4
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    3,
+    1,
+    2,
+    4,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    1,
+    4,
+    0,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    1,
+    4,
+    2,
+    0
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    3,
+    2,
+    0,
+    1,
+    4
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    3,
+    2,
+    0,
+    4,
+    1
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    3,
+    2,
+    1,
+    0,
+    4
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    2,
+    1,
+    4,
+    0
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    3,
+    2,
+    4,
+    0,
+    1
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    3,
+    2,
+    4,
+    1,
+    0
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    4,
+    0,
+    2,
+    1
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    3,
+    4,
+    1,
+    2,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    3,
+    4,
+    2,
+    1,
+    0
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    4,
+    0,
+    1,
+    2,
+    3
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    4,
+    0,
+    1,
+    3,
+    2
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    4,
+    0,
+    2,
+    1,
+    3
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    4,
+    0,
+    2,
+    3,
+    1
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    4,
+    0,
+    3,
+    1,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    0,
+    3,
+    2,
+    1
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    4,
+    1,
+    0,
+    2,
+    3
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    4,
+    1,
+    0,
+    3,
+    2
+   ],
+   1,
+   8
+  ],
+  [
+   [
+    4,
+    1,
+    2,
+    0,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    1,
+    2,
+    3,
+    0
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    4,
+    1,
+    3,
+    0,
+    2
+   ],
+   -1,
+   4
+  ],
+  [
+   [
+    4,
+    1,
+    3,
+    2,
+    0
+   ],
+   1,
+   12
+  ],
+  [
+   [
+    4,
+    2,
+    0,
+    1,
+    3
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    2,
+    0,
+    3,
+    1
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    4,
+    2,
+    1,
+    0,
+    3
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    4,
+    2,
+    1,
+    3,
+    0
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    2,
+    3,
+    0,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    4,
+    3,
+    0,
+    1,
+    2
+   ],
+   -1,
+   8
+  ],
+  [
+   [
+    4,
+    3,
+    0,
+    2,
+    1
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    3,
+    1,
+    0,
+    2
+   ],
+   1,
+   10
+  ],
+  [
+   [
+    4,
+    3,
+    1,
+    2,
+    0
+   ],
+   -1,
+   3
+  ],
+  [
+   [
+    4,
+    3,
+    2,
+    0,
+    1
+   ],
+   -1,
+   9
+  ],
+  [
+   [
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   1,
+   10
+  ]
+ ],
+ "prediction_shadow_log_mod_ell": 5,
+ "representatives": [
+  [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 6,
+     "2": 1,
+     "40": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 4,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "5cf08b37145d83ef0e8c",
+      "new_closed_points": 2,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        17
+       ],
+       [
+        1,
+        2,
+        1
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        21
+       ],
+       [
+        3,
+        1,
+        4
+       ],
+       [
+        6,
+        1,
+        5
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        2
+       ],
+       [
+        10,
+        1,
+        1
+       ],
+       [
+        12,
+        1,
+        3
+       ],
+       [
+        13,
+        1,
+        2
+       ],
+       [
+        14,
+        1,
+        2
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        19,
+        1,
+        1
+       ],
+       [
+        22,
+        1,
+        1
+       ],
+       [
+        39,
+        1,
+        1
+       ],
+       [
+        40,
+        1,
+        1
+       ],
+       [
+        42,
+        1,
+        2
+       ],
+       [
+        55,
+        1,
+        1
+       ],
+       [
+        67,
+        1,
+        1
+       ],
+       [
+        84,
+        1,
+        1
+       ],
+       [
+        123,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       0,
+       1,
+       0,
+       39,
+       50,
+       0,
+       0,
+       1,
+       60,
+       29
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1
+      ]
+     },
+     {
+      "edges_cross_checked": 15,
+      "edges_used": 15,
+      "line": [
+       1,
+       0,
+       20,
+       26,
+       57,
+       0,
+       1,
+       29,
+       39,
+       24
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       43,
+       53,
+       25,
+       0,
+       1,
+       60,
+       49,
+       12
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 15,
+      "edges_used": 15,
+      "line": [
+       1,
+       0,
+       58,
+       7,
+       12,
+       0,
+       1,
+       26,
+       9,
+       42
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       60,
+       17,
+       0,
+       0,
+       1,
+       17,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       60,
+       43,
+       0,
+       0,
+       1,
+       43,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 2,
+    "trace_logs": [
+     4,
+     6,
+     1,
+     8,
+     10
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 8,
+     "2": 2,
+     "4": 2,
+     "6": 1,
+     "7": 2,
+     "8": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 3,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "d5d0fa0af8662cd1c1a9",
+      "new_closed_points": 8,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        15
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        26
+       ],
+       [
+        2,
+        3,
+        2
+       ],
+       [
+        3,
+        1,
+        4
+       ],
+       [
+        4,
+        1,
+        4
+       ],
+       [
+        6,
+        1,
+        3
+       ],
+       [
+        8,
+        1,
+        2
+       ],
+       [
+        9,
+        1,
+        8
+       ],
+       [
+        11,
+        1,
+        4
+       ],
+       [
+        12,
+        1,
+        2
+       ],
+       [
+        14,
+        1,
+        3
+       ],
+       [
+        24,
+        1,
+        3
+       ],
+       [
+        30,
+        1,
+        2
+       ],
+       [
+        51,
+        1,
+        2
+       ],
+       [
+        70,
+        1,
+        1
+       ],
+       [
+        71,
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 13,
+      "edges_used": 13,
+      "line": [
+       1,
+       0,
+       1,
+       42,
+       19,
+       0,
+       1,
+       0,
+       0,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       6,
+       3,
+       51,
+       0,
+       1,
+       34,
+       32,
+       55
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       18,
+       0,
+       60,
+       0,
+       1,
+       18,
+       0,
+       43
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       21,
+       60,
+       40,
+       0,
+       1,
+       60,
+       21,
+       40
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1
+      ]
+     },
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       25,
+       60,
+       36,
+       0,
+       1,
+       54,
+       31,
+       36
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       2,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       29,
+       5,
+       26,
+       0,
+       1,
+       38,
+       35,
+       48
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       43,
+       53,
+       25,
+       0,
+       1,
+       60,
+       49,
+       12
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       44,
+       0,
+       60,
+       0,
+       1,
+       44,
+       0,
+       17
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       4
+      ]
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 2,
+    "trace_logs": [
+     11,
+     10,
+     11,
+     9,
+     10
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 5,
+     "43": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 4,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "4691465d13c9ed2d4337",
+      "new_closed_points": 1,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        17
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        1,
+        3,
+        1
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        21
+       ],
+       [
+        3,
+        1,
+        6
+       ],
+       [
+        6,
+        1,
+        6
+       ],
+       [
+        7,
+        1,
+        2
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        2
+       ],
+       [
+        10,
+        1,
+        3
+       ],
+       [
+        12,
+        1,
+        2
+       ],
+       [
+        13,
+        1,
+        1
+       ],
+       [
+        14,
+        1,
+        2
+       ],
+       [
+        15,
+        1,
+        1
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        19,
+        1,
+        1
+       ],
+       [
+        21,
+        1,
+        1
+       ],
+       [
+        27,
+        1,
+        1
+       ],
+       [
+        34,
+        1,
+        1
+       ],
+       [
+        59,
+        1,
+        1
+       ],
+       [
+        66,
+        1,
+        1
+       ],
+       [
+        269,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       0,
+       39,
+       22,
+       0,
+       0,
+       1,
+       60,
+       32
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1
+      ]
+     },
+     {
+      "edges_cross_checked": 13,
+      "edges_used": 13,
+      "line": [
+       1,
+       0,
+       1,
+       42,
+       19,
+       0,
+       1,
+       0,
+       0,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 15,
+      "edges_used": 15,
+      "line": [
+       1,
+       0,
+       40,
+       19,
+       21,
+       0,
+       1,
+       36,
+       7,
+       7
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       60,
+       17,
+       0,
+       0,
+       1,
+       17,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       60,
+       43,
+       0,
+       0,
+       1,
+       43,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 1,
+    "trace_logs": [
+     9,
+     7,
+     5,
+     12,
+     3
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 5,
+     "2": 1,
+     "5": 1,
+     "8": 1,
+     "9": 1,
+     "19": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 2,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "21dc0f91f671b5de6269",
+      "new_closed_points": 5,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        13
+       ],
+       [
+        1,
+        2,
+        1
+       ],
+       [
+        1,
+        3,
+        1
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        23
+       ],
+       [
+        2,
+        3,
+        1
+       ],
+       [
+        3,
+        1,
+        5
+       ],
+       [
+        4,
+        1,
+        4
+       ],
+       [
+        5,
+        1,
+        3
+       ],
+       [
+        6,
+        1,
+        4
+       ],
+       [
+        8,
+        1,
+        2
+       ],
+       [
+        9,
+        1,
+        3
+       ],
+       [
+        10,
+        1,
+        1
+       ],
+       [
+        11,
+        1,
+        2
+       ],
+       [
+        12,
+        1,
+        1
+       ],
+       [
+        14,
+        1,
+        2
+       ],
+       [
+        15,
+        1,
+        1
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        24,
+        1,
+        1
+       ],
+       [
+        26,
+        1,
+        1
+       ],
+       [
+        27,
+        1,
+        2
+       ],
+       [
+        40,
+        1,
+        1
+       ],
+       [
+        44,
+        1,
+        1
+       ],
+       [
+        54,
+        1,
+        1
+       ],
+       [
+        76,
+        1,
+        1
+       ],
+       [
+        84,
+        1,
+        1
+       ],
+       [
+        89,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       18,
+       43,
+       0,
+       1,
+       0,
+       18,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       44,
+       17,
+       0,
+       1,
+       0,
+       44,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       21,
+       60,
+       40,
+       0,
+       1,
+       60,
+       21,
+       40
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1
+      ]
+     },
+     {
+      "edges_cross_checked": 15,
+      "edges_used": 15,
+      "line": [
+       1,
+       0,
+       33,
+       50,
+       16,
+       0,
+       1,
+       14,
+       7,
+       52
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       60,
+       25,
+       0,
+       0,
+       1,
+       31,
+       54,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       3,
+       4
+      ]
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 1,
+    "trace_logs": [
+     5,
+     1,
+     10,
+     1,
+     8
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 8,
+     "2": 3,
+     "4": 2,
+     "6": 2,
+     "7": 2
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 2,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "7ac532b23c451b3dd6e7",
+      "new_closed_points": 9,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        16
+       ],
+       [
+        1,
+        2,
+        1
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        20
+       ],
+       [
+        3,
+        1,
+        6
+       ],
+       [
+        4,
+        1,
+        5
+       ],
+       [
+        6,
+        1,
+        6
+       ],
+       [
+        7,
+        1,
+        2
+       ],
+       [
+        9,
+        1,
+        3
+       ],
+       [
+        11,
+        1,
+        2
+       ],
+       [
+        12,
+        1,
+        1
+       ],
+       [
+        14,
+        1,
+        4
+       ],
+       [
+        16,
+        1,
+        2
+       ],
+       [
+        42,
+        1,
+        2
+       ],
+       [
+        66,
+        1,
+        2
+       ],
+       [
+        136,
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       0,
+       1,
+       0,
+       39,
+       50,
+       0,
+       0,
+       1,
+       60,
+       29
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1
+      ]
+     },
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       0,
+       0,
+       60,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       2
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       18,
+       43,
+       0,
+       1,
+       0,
+       18,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       44,
+       17,
+       0,
+       1,
+       0,
+       44,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       4,
+       18,
+       34,
+       0,
+       1,
+       13,
+       27,
+       7
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       29,
+       5,
+       26,
+       0,
+       1,
+       38,
+       35,
+       48
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       50,
+       48,
+       37,
+       0,
+       1,
+       54,
+       24,
+       2
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       60,
+       25,
+       0,
+       0,
+       1,
+       31,
+       54,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       3,
+       4
+      ]
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 2,
+    "trace_logs": [
+     3,
+     11,
+     8,
+     11,
+     3
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 4,
+     "2": 3,
+     "4": 5,
+     "6": 1,
+     "12": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 4,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "b70a04629ae13023f23b",
+      "new_closed_points": 10,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        23
+       ],
+       [
+        1,
+        2,
+        1
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        20
+       ],
+       [
+        3,
+        1,
+        6
+       ],
+       [
+        4,
+        1,
+        3
+       ],
+       [
+        5,
+        1,
+        2
+       ],
+       [
+        6,
+        1,
+        3
+       ],
+       [
+        9,
+        1,
+        2
+       ],
+       [
+        10,
+        1,
+        2
+       ],
+       [
+        12,
+        1,
+        2
+       ],
+       [
+        14,
+        1,
+        1
+       ],
+       [
+        15,
+        1,
+        2
+       ],
+       [
+        19,
+        1,
+        2
+       ],
+       [
+        42,
+        1,
+        2
+       ],
+       [
+        60,
+        1,
+        1
+       ],
+       [
+        78,
+        1,
+        2
+       ],
+       [
+        188,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       7,
+       9,
+       44,
+       0,
+       1,
+       9,
+       7,
+       44
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       60,
+       17,
+       0,
+       0,
+       1,
+       17,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       60,
+       43,
+       0,
+       0,
+       1,
+       43,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "edges_cross_checked": 13,
+      "edges_used": 13,
+      "line": [
+       1,
+       1,
+       0,
+       19,
+       42,
+       0,
+       0,
+       1,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 1,
+    "trace_logs": [
+     6,
+     6,
+     9,
+     9,
+     12
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 3,
+     "2": 1,
+     "3": 1,
+     "4": 2,
+     "5": 1,
+     "8": 1,
+     "9": 1,
+     "10": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 2,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "ce1816b38cf2fa79382f",
+      "new_closed_points": 9,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        19
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        1,
+        3,
+        1
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        17
+       ],
+       [
+        3,
+        1,
+        5
+       ],
+       [
+        4,
+        1,
+        3
+       ],
+       [
+        5,
+        1,
+        2
+       ],
+       [
+        6,
+        1,
+        4
+       ],
+       [
+        7,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        10,
+        1,
+        1
+       ],
+       [
+        12,
+        1,
+        1
+       ],
+       [
+        13,
+        1,
+        1
+       ],
+       [
+        14,
+        1,
+        1
+       ],
+       [
+        15,
+        1,
+        2
+       ],
+       [
+        22,
+        1,
+        1
+       ],
+       [
+        24,
+        1,
+        1
+       ],
+       [
+        25,
+        1,
+        1
+       ],
+       [
+        27,
+        1,
+        1
+       ],
+       [
+        41,
+        1,
+        1
+       ],
+       [
+        50,
+        1,
+        1
+       ],
+       [
+        52,
+        1,
+        1
+       ],
+       [
+        74,
+        1,
+        1
+       ],
+       [
+        81,
+        1,
+        1
+       ],
+       [
+        154,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       18,
+       43,
+       0,
+       1,
+       0,
+       18,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       44,
+       17,
+       0,
+       1,
+       0,
+       44,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "error": "AssertionError",
+      "line": [
+       1,
+       0,
+       39,
+       42,
+       58,
+       0,
+       1,
+       26,
+       52,
+       14
+      ],
+      "local_multiplicity": null
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 0,
+    "trace_logs": [
+     5,
+     12,
+     4,
+     1,
+     5
+    ]
+   }
+  ],
+  [
+   [
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 10,
+     "2": 5,
+     "3": 2,
+     "4": 1,
+     "6": 1,
+     "12": 1
+    },
+    "count": 48,
+    "expected": 48,
+    "leftover": 2,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "54a8e5087a0032651824",
+      "new_closed_points": 12,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        15
+       ],
+       [
+        1,
+        2,
+        1
+       ],
+       [
+        1,
+        3,
+        2
+       ],
+       [
+        1,
+        4,
+        2
+       ],
+       [
+        2,
+        1,
+        18
+       ],
+       [
+        3,
+        1,
+        8
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        4
+       ],
+       [
+        6,
+        1,
+        6
+       ],
+       [
+        8,
+        1,
+        2
+       ],
+       [
+        9,
+        1,
+        3
+       ],
+       [
+        10,
+        1,
+        2
+       ],
+       [
+        12,
+        1,
+        1
+       ],
+       [
+        13,
+        1,
+        2
+       ],
+       [
+        14,
+        1,
+        2
+       ],
+       [
+        15,
+        1,
+        2
+       ],
+       [
+        19,
+        1,
+        2
+       ],
+       [
+        23,
+        1,
+        2
+       ],
+       [
+        24,
+        1,
+        2
+       ],
+       [
+        51,
+        1,
+        2
+       ],
+       [
+        230,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "rational_points": [
+     {
+      "edges_cross_checked": 12,
+      "edges_used": 12,
+      "line": [
+       1,
+       0,
+       0,
+       0,
+       60,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       2
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       18,
+       43,
+       0,
+       1,
+       0,
+       18,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 10,
+      "edges_used": 10,
+      "line": [
+       1,
+       0,
+       0,
+       44,
+       17,
+       0,
+       1,
+       0,
+       44,
+       60
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": [
+       0,
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       4,
+       18,
+       34,
+       0,
+       1,
+       13,
+       27,
+       7
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       29,
+       5,
+       26,
+       0,
+       1,
+       38,
+       35,
+       48
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "error": "AssertionError",
+      "line": [
+       1,
+       0,
+       39,
+       42,
+       58,
+       0,
+       1,
+       26,
+       52,
+       14
+      ],
+      "local_multiplicity": null
+     },
+     {
+      "error": "AssertionError",
+      "line": [
+       1,
+       0,
+       44,
+       34,
+       16,
+       0,
+       1,
+       52,
+       46,
+       52
+      ],
+      "local_multiplicity": null
+     },
+     {
+      "edges_cross_checked": 14,
+      "edges_used": 14,
+      "line": [
+       1,
+       0,
+       50,
+       48,
+       37,
+       0,
+       1,
+       54,
+       24,
+       2
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 13,
+      "edges_used": 13,
+      "line": [
+       1,
+       0,
+       60,
+       16,
+       16,
+       0,
+       1,
+       60,
+       0,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     },
+     {
+      "edges_cross_checked": 13,
+      "edges_used": 13,
+      "line": [
+       1,
+       1,
+       0,
+       19,
+       42,
+       0,
+       0,
+       1,
+       60,
+       0
+      ],
+      "local_multiplicity": 1,
+      "vanishing_star_maps": []
+     }
+    ],
+    "rational_simple_solver_points_with_local_one": 2,
+    "trace_logs": [
+     9,
+     7,
+     8,
+     7,
+     9
+    ]
+   }
+  ]
+ ]
+}

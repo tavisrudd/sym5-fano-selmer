@@ -1,0 +1,293 @@
+{
+  "determinant_mod_7": 4,
+  "ell": 7,
+  "first_half_trace": [
+    30,
+    3
+  ],
+  "graph_coefficients": [
+    0,
+    2,
+    2,
+    5,
+    3
+  ],
+  "graph_cup_rank": 3,
+  "markings": [
+    {
+      "classes": [
+        {
+          "chord_checks": 5295,
+          "closed_points": {
+            "1": 107,
+            "2": 5188
+          },
+          "count": 10483,
+          "logs": [
+            35,
+            35,
+            42,
+            42,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 1882,
+          "closed_points": {
+            "5": 1882
+          },
+          "count": 9410,
+          "logs": [
+            68,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 1882,
+          "closed_points": {
+            "5": 1882
+          },
+          "count": 9410,
+          "logs": [
+            32,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 2892,
+          "closed_points": {
+            "3": 2892
+          },
+          "count": 8676,
+          "logs": [
+            36,
+            36,
+            36,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "generator": [
+        10,
+        34
+      ],
+      "quotient_point": [
+        30,
+        3
+      ],
+      "raw_mod_7": [
+        0,
+        0,
+        5,
+        4,
+        1
+      ],
+      "root_log_mod_7": 5,
+      "root_point": [
+        87,
+        90
+      ],
+      "s": 38
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 5295,
+          "closed_points": {
+            "1": 107,
+            "2": 5188
+          },
+          "count": 10483,
+          "logs": [
+            7,
+            7,
+            42,
+            42,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 1882,
+          "closed_points": {
+            "5": 1882
+          },
+          "count": 9410,
+          "logs": [
+            73,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 1882,
+          "closed_points": {
+            "5": 1882
+          },
+          "count": 9410,
+          "logs": [
+            37,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 2892,
+          "closed_points": {
+            "3": 2892
+          },
+          "count": 8676,
+          "logs": [
+            36,
+            36,
+            36,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "generator": [
+        10,
+        34
+      ],
+      "quotient_point": [
+        30,
+        3
+      ],
+      "raw_mod_7": [
+        0,
+        0,
+        3,
+        2,
+        1
+      ],
+      "root_log_mod_7": 5,
+      "root_point": [
+        87,
+        90
+      ],
+      "s": -38
+    }
+  ],
+  "minimal_model": [
+    0,
+    -1,
+    0,
+    -77,
+    289
+  ],
+  "minimal_model_nonzero_entries": [
+    {
+      "column": "B",
+      "generator": [
+        0,
+        6
+      ],
+      "log_mod_7": 1,
+      "p": 23,
+      "point": [
+        0,
+        6
+      ]
+    },
+    {
+      "column": "A",
+      "generator": [
+        10,
+        15
+      ],
+      "log_mod_7": 3,
+      "p": 97,
+      "point": [
+        60,
+        2
+      ]
+    }
+  ],
+  "p": 97,
+  "quotient": [
+    29,
+    75
+  ],
+  "row_at_23": [
+    null,
+    [
+      15,
+      6
+    ]
+  ]
+}

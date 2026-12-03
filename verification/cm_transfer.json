@@ -1,0 +1,53 @@
+[
+  {
+    "conductor": 1878498864,
+    "cutoff": 400000,
+    "denominator": 1000,
+    "elliptic_sign": 1,
+    "lower": 945,
+    "model": [
+      0,
+      0,
+      0,
+      -696,
+      7108
+    ],
+    "symmetric_fifth_sign": 1,
+    "twist": 3,
+    "upper": 947
+  },
+  {
+    "conductor": 7256313856,
+    "cutoff": 800000,
+    "denominator": 1000,
+    "elliptic_sign": -1,
+    "lower": 5389,
+    "model": [
+      0,
+      -1,
+      0,
+      -9357,
+      -347279
+    ],
+    "symmetric_fifth_sign": 1,
+    "twist": -11,
+    "upper": 5392
+  },
+  {
+    "conductor": 20663487504,
+    "cutoff": 1400000,
+    "denominator": 1000,
+    "elliptic_sign": 1,
+    "lower": 383,
+    "model": [
+      0,
+      0,
+      0,
+      -84216,
+      -9460748
+    ],
+    "symmetric_fifth_sign": 1,
+    "twist": -33,
+    "upper": 386
+  }
+]

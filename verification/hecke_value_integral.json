@@ -1,0 +1,79 @@
+{
+  "quadratures": [
+    {
+      "gamma_parameter": 10,
+      "mesh_denominator": 12,
+      "finite_squared_in_trillionths": [
+        859331523172,
+        859331523173
+      ],
+      "unconditional_squared_in_trillionths": [
+        859331516026,
+        859331530319
+      ],
+      "mesh_error_upper_in_quadrillionths": 1184,
+      "node_tail_upper_in_quadrillionths": 1,
+      "log_error_upper_in_units_1e_minus_27": 5,
+      "strip_integral_J2_upper": 74751274,
+      "strip_integral_J4_upper": 657890067955328251669,
+      "omitted_prime_powers_log_error_upper_in_units_1e_minus_30": 82,
+      "taylor_binning_log_error_upper_in_units_1e_minus_30": 4745,
+      "finite_real_part_in_trillionths": [
+        926538265088,
+        926538265089
+      ],
+      "finite_imaginary_part_in_trillionths": [
+        -29297892406,
+        -29297892405
+      ],
+      "unconditional_real_part_in_trillionths": [
+        926538261234,
+        926538268943
+      ],
+      "unconditional_imaginary_part_in_trillionths": [
+        -29297896260,
+        -29297888551
+      ]
+    },
+    {
+      "gamma_parameter": 11,
+      "mesh_denominator": 13,
+      "finite_squared_in_trillionths": [
+        859331523172,
+        859331523173
+      ],
+      "unconditional_squared_in_trillionths": [
+        859331514015,
+        859331532330
+      ],
+      "mesh_error_upper_in_quadrillionths": 3,
+      "node_tail_upper_in_quadrillionths": 1,
+      "log_error_upper_in_units_1e_minus_27": 5,
+      "strip_integral_J2_upper": 77545474,
+      "strip_integral_J4_upper": 828870243883743424115,
+      "omitted_prime_powers_log_error_upper_in_units_1e_minus_30": 82,
+      "taylor_binning_log_error_upper_in_units_1e_minus_30": 4745,
+      "finite_real_part_in_trillionths": [
+        926538265088,
+        926538265089
+      ],
+      "finite_imaginary_part_in_trillionths": [
+        -29297892406,
+        -29297892405
+      ],
+      "unconditional_real_part_in_trillionths": [
+        926538260149,
+        926538270028
+      ],
+      "unconditional_imaginary_part_in_trillionths": [
+        -29297897345,
+        -29297887466
+      ]
+    }
+  ],
+  "isolated_normalized_rational": 1,
+  "exact_Y_denominator": 6028141824,
+  "independent_small_product_prime_bound": 197,
+  "prime_stream_sha256": "8d050c149263e58b3dfb6e44182a3172384cb6ac23b7ead138bd2a3790c32d38",
+  "moment_table_sha256": "de9e10c9741fd5ef719bebbc4a7e3280de62bcc5e7679195bc6d8be0861b61b9"
+}

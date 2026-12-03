@@ -1,0 +1,109 @@
+{
+  "chord_coordinates_checked": 5,
+  "classes": [
+    {
+      "chord_checks": 287,
+      "closed_points": {
+        "1": 19,
+        "2": 268
+      },
+      "count": 555,
+      "logs": [
+        3,
+        3,
+        3,
+        3,
+        0
+      ],
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4
+      ]
+    },
+    {
+      "chord_checks": 106,
+      "closed_points": {
+        "5": 106
+      },
+      "count": 530,
+      "logs": [
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        5,
+        3
+      ]
+    },
+    {
+      "chord_checks": 106,
+      "closed_points": {
+        "5": 106
+      },
+      "count": 530,
+      "logs": [
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        4,
+        5,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "chord_checks": 198,
+      "closed_points": {
+        "1": 3,
+        "3": 195
+      },
+      "count": 588,
+      "logs": [
+        20,
+        20,
+        20,
+        0,
+        0
+      ],
+      "permutation": [
+        1,
+        2,
+        0,
+        5,
+        3,
+        4
+      ]
+    }
+  ],
+  "enumerator": "k1",
+  "generator": [
+    0,
+    9
+  ],
+  "order": 21,
+  "p": 23,
+  "parameter": 9,
+  "root_a4_a6": [
+    21,
+    12
+  ],
+  "s": 3,
+  "source": "w"
+}

@@ -1,0 +1,562 @@
+{
+  "curve": "176c2",
+  "ell": 7,
+  "matrix_A_B_mod_7": {
+    "23": [
+      0,
+      1
+    ],
+    "653": [
+      5,
+      2
+    ],
+    "97": [
+      3,
+      0
+    ]
+  },
+  "minimal_model": [
+    0,
+    -1,
+    0,
+    -77,
+    289
+  ],
+  "minors": [
+    {
+      "determinant_mod_7": 4,
+      "primes": [
+        23,
+        97
+      ]
+    },
+    {
+      "determinant_mod_7": 2,
+      "primes": [
+        23,
+        653
+      ]
+    },
+    {
+      "determinant_mod_7": 6,
+      "primes": [
+        97,
+        653
+      ]
+    }
+  ],
+  "prime_scan": {
+    "bound_exclusive": 1500,
+    "eligible": [
+      {
+        "graph_recovered": true,
+        "order": 21,
+        "p": 23,
+        "p_mod_7": 2
+      },
+      {
+        "graph_recovered": false,
+        "order": 63,
+        "p": 59,
+        "p_mod_7": 3
+      },
+      {
+        "graph_recovered": true,
+        "order": 105,
+        "p": 97,
+        "p_mod_7": 6
+      },
+      {
+        "graph_recovered": false,
+        "order": 112,
+        "p": 103,
+        "p_mod_7": 5
+      },
+      {
+        "graph_recovered": false,
+        "order": 315,
+        "p": 313,
+        "p_mod_7": 5
+      },
+      {
+        "graph_recovered": false,
+        "order": 357,
+        "p": 383,
+        "p_mod_7": 5
+      },
+      {
+        "graph_recovered": false,
+        "order": 651,
+        "p": 647,
+        "p_mod_7": 3
+      },
+      {
+        "graph_recovered": true,
+        "order": 651,
+        "p": 653,
+        "p_mod_7": 2
+      },
+      {
+        "graph_recovered": true,
+        "order": 1120,
+        "p": 1087,
+        "p_mod_7": 2
+      },
+      {
+        "graph_recovered": false,
+        "order": 1113,
+        "p": 1153,
+        "p_mod_7": 5
+      },
+      {
+        "graph_recovered": false,
+        "order": 1281,
+        "p": 1277,
+        "p_mod_7": 3
+      },
+      {
+        "graph_recovered": true,
+        "order": 1449,
+        "p": 1409,
+        "p_mod_7": 2
+      },
+      {
+        "graph_recovered": true,
+        "order": 1449,
+        "p": 1453,
+        "p_mod_7": 4
+      }
+    ]
+  },
+  "rank_mod_7": 2,
+  "rows": [
+    {
+      "A": {
+        "log_mod_7": 0,
+        "point": null
+      },
+      "B": {
+        "log_mod_7": 1,
+        "point": [
+          0,
+          6
+        ]
+      },
+      "fixed_symmetric_power_indices": [
+        2,
+        5
+      ],
+      "graph_cup_rank": 2,
+      "markings": [
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            555,
+            530,
+            530,
+            588
+          ],
+          "pencil_quotient_point": null,
+          "raw_mod_7": [
+            3,
+            4,
+            5,
+            4,
+            4
+          ],
+          "root_log_mod_7": 0,
+          "root_point": null,
+          "s": 9,
+          "source": "z"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            555,
+            530,
+            530,
+            588
+          ],
+          "pencil_quotient_point": null,
+          "raw_mod_7": [
+            1,
+            4,
+            3,
+            2,
+            4
+          ],
+          "root_log_mod_7": 0,
+          "root_point": null,
+          "s": -9,
+          "source": "z"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            555,
+            530,
+            530,
+            588
+          ],
+          "pencil_quotient_point": [
+            15,
+            6
+          ],
+          "raw_mod_7": [
+            3,
+            3,
+            5,
+            5,
+            6
+          ],
+          "root_log_mod_7": 4,
+          "root_point": [
+            10,
+            7
+          ],
+          "s": 3,
+          "source": "w"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            555,
+            530,
+            530,
+            588
+          ],
+          "pencil_quotient_point": [
+            15,
+            6
+          ],
+          "raw_mod_7": [
+            0,
+            3,
+            2,
+            2,
+            6
+          ],
+          "root_log_mod_7": 4,
+          "root_point": [
+            10,
+            7
+          ],
+          "s": -3,
+          "source": "w"
+        }
+      ],
+      "minimal_generator": [
+        0,
+        6
+      ],
+      "order_176c2": 21,
+      "p": 23,
+      "p_mod_7": 2,
+      "raw_to_unit_graph": [
+        5,
+        5,
+        2,
+        0,
+        1
+      ],
+      "reciprocal_scale_3u_over_z": 19,
+      "w": 9,
+      "z": 12
+    },
+    {
+      "A": {
+        "log_mod_7": 3,
+        "point": [
+          60,
+          2
+        ]
+      },
+      "B": {
+        "log_mod_7": 0,
+        "point": null
+      },
+      "fixed_symmetric_power_indices": [
+        0,
+        2,
+        4
+      ],
+      "graph_cup_rank": 3,
+      "markings": [
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "batched",
+          "fixed_line_counts": [
+            10483,
+            9410,
+            9410,
+            8676
+          ],
+          "pencil_quotient_point": [
+            30,
+            3
+          ],
+          "raw_mod_7": [
+            0,
+            0,
+            5,
+            4,
+            1
+          ],
+          "root_log_mod_7": 5,
+          "root_point": [
+            87,
+            90
+          ],
+          "s": 38,
+          "source": "z"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "batched",
+          "fixed_line_counts": [
+            10483,
+            9410,
+            9410,
+            8676
+          ],
+          "pencil_quotient_point": [
+            30,
+            3
+          ],
+          "raw_mod_7": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "root_log_mod_7": 5,
+          "root_point": [
+            87,
+            90
+          ],
+          "s": -38,
+          "source": "z"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "batched",
+          "fixed_line_counts": [
+            10483,
+            9410,
+            9410,
+            8676
+          ],
+          "pencil_quotient_point": null,
+          "raw_mod_7": [
+            0,
+            0,
+            5,
+            1,
+            2
+          ],
+          "root_log_mod_7": 0,
+          "root_point": null,
+          "s": 39,
+          "source": "w"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "batched",
+          "fixed_line_counts": [
+            10483,
+            9410,
+            9410,
+            8676
+          ],
+          "pencil_quotient_point": null,
+          "raw_mod_7": [
+            0,
+            0,
+            6,
+            2,
+            2
+          ],
+          "root_log_mod_7": 0,
+          "root_point": null,
+          "s": -39,
+          "source": "w"
+        }
+      ],
+      "minimal_generator": [
+        10,
+        15
+      ],
+      "order_176c2": 105,
+      "p": 97,
+      "p_mod_7": 6,
+      "raw_to_unit_graph": [
+        0,
+        2,
+        2,
+        5,
+        3
+      ],
+      "reciprocal_scale_3u_over_z": 51,
+      "w": 66,
+      "z": 86
+    },
+    {
+      "A": {
+        "log_mod_7": 5,
+        "point": [
+          262,
+          644
+        ]
+      },
+      "B": {
+        "log_mod_7": 2,
+        "point": [
+          262,
+          9
+        ]
+      },
+      "fixed_symmetric_power_indices": [
+        2,
+        5
+      ],
+      "graph_cup_rank": 2,
+      "markings": [
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            427695,
+            426410,
+            426410,
+            427728
+          ],
+          "pencil_quotient_point": [
+            530,
+            307
+          ],
+          "raw_mod_7": [
+            6,
+            0,
+            0,
+            5,
+            6
+          ],
+          "root_log_mod_7": 1,
+          "root_point": [
+            24,
+            72
+          ],
+          "s": 51,
+          "source": "z"
+        },
+        {
+          "chord_coordinates_checked": 0,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            427695,
+            426410,
+            426410,
+            427728
+          ],
+          "pencil_quotient_point": [
+            530,
+            307
+          ],
+          "raw_mod_7": [
+            1,
+            0,
+            2,
+            0,
+            6
+          ],
+          "root_log_mod_7": 1,
+          "root_point": [
+            24,
+            72
+          ],
+          "s": -51,
+          "source": "z"
+        },
+        {
+          "chord_coordinates_checked": 5,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            427695,
+            426410,
+            426410,
+            427728
+          ],
+          "pencil_quotient_point": [
+            530,
+            346
+          ],
+          "raw_mod_7": [
+            6,
+            0,
+            1,
+            4,
+            5
+          ],
+          "root_log_mod_7": 2,
+          "root_point": [
+            59,
+            521
+          ],
+          "s": 231,
+          "source": "w"
+        },
+        {
+          "chord_coordinates_checked": 0,
+          "enumerator": "k1",
+          "fixed_line_counts": [
+            427695,
+            426410,
+            426410,
+            427728
+          ],
+          "pencil_quotient_point": [
+            530,
+            346
+          ],
+          "raw_mod_7": [
+            1,
+            0,
+            3,
+            6,
+            5
+          ],
+          "root_log_mod_7": 2,
+          "root_point": [
+            59,
+            521
+          ],
+          "s": -231,
+          "source": "w"
+        }
+      ],
+      "minimal_generator": [
+        42,
+        103
+      ],
+      "order_176c2": 651,
+      "p": 653,
+      "p_mod_7": 2,
+      "raw_to_unit_graph": [
+        5,
+        5,
+        2,
+        0,
+        1
+      ],
+      "reciprocal_scale_3u_over_z": 473,
+      "w": 468,
+      "z": 642
+    }
+  ],
+  "u": 7
+}

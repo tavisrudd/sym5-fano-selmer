@@ -1,0 +1,259 @@
+\section{Introduction}\label{sec:introduction}
+
+
+Let \(E\) be the elliptic curve
+\[
+ E\colon y^2=x^3-x^2-77x+289
+\]
+over \(\Q\).  It has conductor \(176=2^4\cdot11\), discriminant
+\(-2^8\cdot11^3\), Cremona label 176c2, and no complex multiplication,
+since \(j(E)=-199794688/1331\) is not an integer.  Write \(T_7(E)\) for
+its seven-adic Tate module, with the Galois action on torsion points,
+and put
+\[
+ T=\Sym^5T_7(E)(-2),\qquad V=T\otimes_{\Z_7}\Q_7 .
+\]
+Then \(V\) is the symmetric-fifth summand of
+\(H^5_{\mathrm{et}}(E^5_{\overline{\Q}},\Q_7(3))\); it is isomorphic to
+its Tate dual \(V^\vee(1)\), and the centre of the functional equation of
+\(L(\Sym^5E,s)\) is \(s=3\).  Let \(\Sigma=\{2,7,11,\infty\}\) and let
+\(G_{\Q,\Sigma}\) be the Galois group of the maximal extension of \(\Q\)
+unramified outside \(\Sigma\).  The \emph{integral Selmer lattice} is
+\[
+ \Sel(T)=\ker\!\Big(H^1(G_{\Q,\Sigma},T)\longrightarrow
+   H^1(G_{\Q,\Sigma},V)/H^1_f(\Q,V)\Big),
+\]
+the inverse image of the Bloch--Kato group \(H^1_f(\Q,V)\).  It depends
+on the lattice \(T\) and not only on \(V\).
+
+A smooth cubic threefold \(X\) has a surface \(S\) of lines, its Fano
+surface, and the Albanese variety of \(S\) is the intermediate Jacobian
+of \(X\).  For the cubics of the icosahedral pencil of
+Section~\ref{sec:fano-cycles} this abelian fivefold is isogenous to the
+fifth power of an elliptic curve, through five explicit maps
+\(S\to R\) defined by incidence of lines.  The image of \(S\) in \(R^5\),
+minus its image under inversion, projected to the symmetric fifth power
+of \(H^1(R)\), is a homologically trivial cycle of codimension three.
+Two members of the pencil, with parameters \(z=-11\) and
+\(w=729/z=-729/11\), have elliptic curves isogenous and isomorphic to
+\(E\) respectively, and give two such cycles \(A\) and \(B\) on \(E^5\),
+defined over \(\Q\) with coefficients in the localization \(\ZZ\) of
+\(\Z\) at seven (Definition~\ref{def:cycles-AB}).
+
+\begin{theorem}[Selmer basis; computer-assisted]\label{thm:selmer-basis}
+The seven-adic \'etale Abel--Jacobi classes \(\cl(A)\) and \(\cl(B)\) of
+the two Fano cycles form a \(\Z_7\)-basis of the integral Selmer lattice
+\(\Sel(T)\).  In particular
+\[
+ \dim_{\Q_7}H^1_f(\Q,V)=2 .
+\]
+The proof assumes no Riemann hypothesis.  It depends on the certified
+computations of Table~\ref{tab:computations}.
+\end{theorem}
+
+The two inequalities are proved by different means.
+
+\emph{Lower bound.}  At a prime \(p\) of good reduction, intersect the
+reduction of a cycle on \(E^5\) with the graph of Frobenius on the first
+two factors and on the next two, and push the result to the fifth
+factor.  The seven-primary part of the resulting point of \(E(\F_p)\) is
+a linear functional \(\lambda_p\) of the Abel--Jacobi class
+(Theorem~\ref{thm:graph-functional}).  We do not intersect directly.
+The class of the diagonal of \(S\times S\), cut down by an idempotent of
+the group algebra of \(A_5\), is determined in the cohomology of the
+variety over \(\F_p\), and not only over \(\overline{\F}_p\), by the
+representation theory of \(A_5\); pulling it back along the graphs of
+\(hF\), for \(h\in A_5\) and \(F\) the Frobenius, turns cup products into
+sums over the lines fixed by \(hF\).  The values of
+\((\lambda_p(A),\lambda_p(B))\) at \(p=23,97,653\) are
+\((0,1)\), \((3,0)\), \((5,2)\) modulo seven, and every two of these
+rows are independent (Proposition~\ref{prop:independence}).
+
+\emph{Upper bound.}  Because \(5=7-2\), the residual representation
+\(T/7T\) is the kernel of a moment map on the representation induced
+from a character of the stabilizer of a line in \(E[7]\)
+(Proposition~\ref{prop:induced}).  Shapiro's lemma and Kummer theory
+then place the reduction of \(\Sel(T)\) inside one eigenspace of
+\(M^\times/M^{\times7}\), for a field \(M\) of degree \(48\) that is
+cyclic of degree six over the octic field \(K\) of the line.  That
+eigenspace is four unit directions and one eigenspace of the
+seven-torsion of the class group of \(M\).  The local condition at seven
+and the vanishing of the moment give two independent equations on the
+units (Proposition~\ref{prop:unit-kernel}).  The class-group eigenspace
+vanishes: a relative class-number formula writes a normalized form of
+\(|L_K(1,\psi)|^2\), for a Hecke character \(\psi\) of \(K\) of order
+six, as a rational number whose denominator is at most
+\(22{,}776{,}299\), and a certified enclosure of the \(L\)-value of
+width \(1.4\cdot10^{-8}\) leaves one such rational
+(Propositions~\ref{prop:class-number} and~\ref{prop:hecke-value}).
+
+\begin{theorem}[Analytic order; computer-assisted]\label{thm:analytic-order}
+The \(L\)-function \(L(\Sym^5E,s)\) is entire, its completed form is
+invariant under \(s\mapsto6-s\), and
+\[
+ 40.146611<L''(\Sym^5E,3)<40.146971 .
+\]
+Hence the order of vanishing of \(L(\Sym^5E,s)\) at \(s=3\) is zero or
+two.
+\end{theorem}
+
+We do not prove that the central value vanishes.
+Remark~\ref{rem:conditional-order} names the hypotheses under which the
+order would be exactly two, and so equal to the dimension in
+Theorem~\ref{thm:selmer-basis}.
+
+\subsection*{What is proved in the text and what is computed}
+
+Both theorems are computer-assisted.  Table~\ref{tab:computations}
+separates, for each step, the argument given in the text from the exact
+or certified computation it uses.  Section~\ref{sec:computational-checks}
+describes every computation, its toolchain and size, and four controls
+that reach the decisive numbers by a second route.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}p{0.05\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.43\textwidth}@{}}
+\toprule
+Step & Proved in the text & Computed\\
+\midrule
+1 & The cycles \(A\), \(B\); integrality at seven of every projector
+    (Section~\ref{sec:fano-cycles})
+  & Identities between the elliptic models; smoothness of the marked
+    cubics at \(23\), \(97\), \(653\)\\
+2 & The graph functional and its evaluation by fixed lines
+    (Theorem~\ref{thm:graph-functional})
+  & Fixed-line sums at three primes; a linear system over \(\F_7\);
+    the degree-\(16\) calibration\\
+3 & Local conditions; the induced module; four unit directions
+    (Sections~\ref{subsec:local}--\ref{subsec:kummer})
+  & Four units of \(M\); the two rows at \(7\) and \(65731\)\\
+4 & Class-number identity; packing bound
+    (Section~\ref{subsec:class-group})
+  & Unit index \(290709\); index bound \(22{,}776{,}299\)\\
+5 & Contour formula and error bounds for \(L_K(1,\psi)\)
+  & Enclosure of \(|L_K(1,\psi)|^2\) from \(21{,}336{,}326\) rational
+    primes\\
+6 & Local factors, conductor and sign of \(L(\Sym^5E,s)\); contour
+    formula and error bounds for \(L''(\Sym^5E,3)\)
+    (Section~\ref{sec:analytic})
+  & Conductor exponents at \(2\) of \(E\) and of its twist by
+    \(\Q(i)\); enclosure from \(320000\) Dirichlet coefficients\\
+\bottomrule
+\end{tabular}
+\caption{The steps of the two theorems.  Steps 1 to 5 prove
+Theorem~\ref{thm:selmer-basis}; step 6 proves
+Theorem~\ref{thm:analytic-order}.}
+\label{tab:computations}
+\end{table}
+
+\subsection*{Related work}
+
+The pencil of cubic threefolds is the one studied by Hartlieb, who shows
+that its intermediate Jacobians are isogenous to fifth powers of
+elliptic curves \cite[Proposition~5.7 and Remark~5.8]{Hartlieb}.  The
+difference of the Fano surface and its image under inversion in the
+intermediate Jacobian is the \emph{Fano cycle} of Collino, Naranjo and
+Pirola, who prove that the primitive part of its normal function over
+the moduli of cubic threefolds is not torsion, so that for a general
+cubic the two surfaces are not algebraically equivalent
+\cite[Theorem~1.1]{CNP}; Fassina proves that this normal function has
+maximal rank \cite[Theorem~1.1]{Fassina}.  The cycles \(A\) and \(B\) are
+images of Fano cycles of two arithmetic members of the pencil, projected
+to the symmetric fifth power.
+
+The closest arithmetic precedent is the work of Buhler, Schoen and Top on
+the symmetric cube \cite{BuhlerSchoenTop}.  They build one-cycles on
+\(E^3\) from curves of genus three, show that their \(\ell\)-adic
+Abel--Jacobi classes have infinite order by reducing modulo a prime and
+pairing with a correspondence to an elliptic curve over the finite
+field, use isogenies to produce a second cycle, and obtain a Griffiths
+group of rank at least two for infinitely many curves, which they compare
+with numerically computed orders of vanishing of
+\(L(\Sym^3E,s)\) \cite[\S0, \S3 and \S6]{BuhlerSchoenTop}.  Our lower
+bound follows the same route, with the graphs of Frobenius as the
+correspondences.  Schoen studies the cycle class map for homologically
+trivial cycles over finite fields through the Hochschild--Serre spectral
+sequence \cite{SchoenFiniteField}, and Ellenberg, Logan and Srinivasan
+certify that Ceresa classes are non-torsion by pairing the reduction of
+the Ceresa cycle with the graph of Frobenius at many primes
+\cite{EllenbergLoganSrinivasan}.  Shnidman and Sweeting prove that the
+Griffiths group of \(E^3\) has positive rank for a density-one set of
+curves in a one-parameter family, via modified diagonal cycles
+\cite{GrossSchoen,ShnidmanSweeting}.
+
+On the Selmer side, Liu, Tian, Xiao, Zhang and Zhu prove vanishing of
+Bloch--Kato Selmer groups of Rankin--Selberg motives in analytic rank
+zero, and rank one when the class of a diagonal cycle is nonzero
+\cite{LTXZZ}.  For symmetric powers of elliptic curves, Peng proves, in
+analytic rank zero, vanishing for all but finitely many \(\ell\) of the
+Selmer groups of odd symmetric powers of a modular non-CM elliptic curve
+over a totally real field other than \(\Q\), after base change to a CM
+quadratic extension \cite[Theorem~A]{Peng};
+Loeffler and Zerbes treat the symmetric cube of a level-one form in
+analytic rank zero \cite{LoefflerZerbesSym3}; and Mundy constructs, under
+consequences of Arthur's conjectures, a nonzero Selmer class for the
+symmetric cube when the \(L\)-function vanishes to odd order
+\cite{Mundy}.  Dainobu relates Bloch--Kato groups of \(\Sym^jV_p(E)\),
+\(j\le p-2\), to class groups of the \(p\)-division field
+\cite[Theorem~1.1]{Dainobu}; our upper bound also passes through a class
+group, of a subfield of \(\Q(E[7])\), for \(j=p-2\).  Martin and Watkins
+computed central orders of symmetric power \(L\)-functions of non-CM
+curves numerically and found double zeros for the symmetric fifth power
+\cite[Tables~6 and~7]{MartinWatkins}.  Within a literature search
+recorded on 3 December 2026 that did not cover MathSciNet, we did not
+find an earlier basis of a Bloch--Kato Selmer group of rank greater than
+one of a symmetric power of an elliptic curve given by algebraic cycles,
+nor an earlier use of Fano surfaces of cubic threefolds to produce
+cycles on powers of an elliptic curve.
+
+\subsection*{Notation}
+
+The symbols below keep these meanings throughout, apart from local uses
+declared where they occur: a subscripted \(\Delta\) is a diagonal, and
+in Section~\ref{sec:analytic} the letters \(K\), \(\chi\), \(\eta\),
+\(\theta\), \(\Pi\) and \(F\) denote a local field, local characters, an
+automorphic representation and a biquadratic field.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.72\textwidth}@{}}
+\toprule
+Symbol & Meaning\\
+\midrule
+\(E\); \(T\), \(V\) & the curve 176c2; \(\Sym^5T_7(E)(-2)\) and
+  \(T\otimes\Q_7\)\\
+\(\Sigma\), \(\Sel(T)\) & \(\{2,7,11,\infty\}\); the integral Selmer
+  lattice\\
+\(X_s\), \(S_s\) & the cubic threefold with marked parameter \(s\); its
+  Fano surface\\
+\(z=s^2\); \(R_z\), \(E_z\) & pencil parameter; root curve and quotient
+  curve (Section~\ref{subsec:curves})\\
+\(W\) & the five-dimensional sum-zero representation of \(A_5\) on six
+  letters\\
+\(f_{ij}\) & edge map \(S_s\to R_z\) for labels \(i\ne j\) in
+  \(\{0,\dots,5\}\)\\
+\(\pi_1\), \(\Pi\) & degree-one projector of an elliptic curve; the
+  symmetric-fifth projector\\
+\(A\), \(B\) & the two Fano cycles on \(E^5\)\\
+\(F\) & the \(p\)-power Frobenius endomorphism, on any variety over
+  \(\F_p\)\\
+\(\lambda_p\) & graph functional at \(p\)
+  (Definition~\ref{def:graph-functional})\\
+\(\varepsilon\), \(\eta\), \(\chi\), \(\theta\) & characters modulo
+  seven (Section~\ref{subsec:residual})\\
+\(K\subset M_2,M_3\subset M\) & the octic line field and its extensions
+  of degree \(2\), \(3\), \(6\)\\
+\(\Delta=\langle\sigma\rangle\) & \(\Gal(M/K)\), cyclic of order six\\
+\(\psi\), \(\mathcal H\) & Hecke character of \(K\) of order six;
+  \(\mathcal H=|L_K(1,\psi)|^2\)\\
+\(\mathcal C\supset\mathcal G'\supset\mathcal G\) & relative units of
+  \(M\) and two explicit subgroups\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Cohomology of a variety or of a field is \'etale or Galois cohomology,
+continuous when the coefficients are \(\Z_7\) or \(\Q_7\).  A bar
+denotes base change to an algebraic closure.  Frobenius elements of
+Galois groups are arithmetic.

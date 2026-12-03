@@ -1,0 +1,154 @@
+{
+  "curve": [
+    0,
+    -1,
+    0,
+    -77,
+    289
+  ],
+  "conductor": 176,
+  "traces_3_7_11": [
+    -1,
+    -2,
+    1
+  ],
+  "evaluation_and_moment_ranks": [
+    6,
+    2
+  ],
+  "fields": {
+    "kummer_local_e_f_at_7": [
+      [
+        2,
+        3
+      ],
+      [
+        21,
+        2
+      ]
+    ],
+    "octic_coefficients_ascending": [
+      -313,
+      496,
+      56,
+      -154,
+      -63,
+      70,
+      -14,
+      -2,
+      1
+    ],
+    "octic_discriminant": -23343306569968,
+    "octic_signature": [
+      2,
+      3
+    ],
+    "octic_local_e_f": {
+      "2": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "7": [
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "11": [
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "kernel_factor_degrees": [
+      3,
+      21
+    ],
+    "absolute_degree": 48,
+    "absolute_signature": [
+      6,
+      21
+    ]
+  },
+  "moment_quotient": {
+    "minus_seven_twist": [
+      0,
+      1,
+      0,
+      -3789,
+      -91561
+    ],
+    "conductor": 8624,
+    "rank_bounds": [
+      0,
+      0
+    ],
+    "L_ratio_sage": "12",
+    "tamagawa_product": 12,
+    "torsion_order": 1,
+    "real_components": 1
+  },
+  "faithful_unit_multiplicity": 4,
+  "split_primes": [
+    {
+      "p": 65731,
+      "trace": -320,
+      "torsion_basis_xy": [
+        [
+          351,
+          29077
+        ],
+        [
+          513,
+          30543
+        ]
+      ],
+      "pairing": 50842
+    },
+    {
+      "p": 67033,
+      "trace": 2,
+      "torsion_basis_xy": [
+        [
+          1959,
+          9458
+        ],
+        [
+          3001,
+          15308
+        ]
+      ],
+      "pairing": 54585
+    },
+    {
+      "p": 88607,
+      "trace": -474,
+      "torsion_basis_xy": [
+        [
+          200,
+          19598
+        ],
+        [
+          557,
+          16577
+        ]
+      ],
+      "pairing": 33109
+    }
+  ]
+}

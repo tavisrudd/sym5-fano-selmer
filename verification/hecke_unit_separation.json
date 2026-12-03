@@ -1,0 +1,25 @@
+{
+  "independent_small_shell_count": 31,
+  "trace_body_volume_lower_bound": "145541563595939920671/2000000000000000",
+  "candidate_L_squared_floor_in_quadrillionths": 859331523172514,
+  "minkowski_square_bound": 707,
+  "relaxed_vectors_including_zero": 41368797,
+  "residue_survivors": [
+    -1,
+    1
+  ],
+  "relative_log_separation": "log(7)",
+  "remaining_index_upper_bound": 22776299,
+  "candidate_Y_radius_reciprocal": 137298760597829376,
+  "enumeration_evidence": {
+    "gram_scale": 1048576,
+    "gershgorin_shift": 25,
+    "gram_rounding_error_max_upper_in_millionths": 498101,
+    "integral_form_sha256": "1eaf23714955b1f215954c564edddca3de30903fe2f5a8cda4d20b2238603a0b",
+    "lll_transform_sha256": "75e72ac8a6c56f7442d99bb328e9f3c5e05bfaf628c507c2cd2a635c79d2d943",
+    "enumeration_input_sha256": "d77a69e4c44ab8cf06df3796da9eebd152528be6df9f7cd5c4d60af2eda85b6c",
+    "volume_mesh": "1/100",
+    "volume_radius_limit": 3,
+    "cosh_rounding_unit": "1e-8"
+  }
+}

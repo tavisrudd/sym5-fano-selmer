@@ -1,0 +1,972 @@
+{
+  "applications": {
+    "176c2_at_23_in_pencil_quotient": [
+      null,
+      [
+        15,
+        6
+      ]
+    ],
+    "fixed_twist_example": {
+      "d": -19,
+      "modulus": 4495,
+      "reciprocal_z": 81,
+      "u": 3,
+      "z": 9
+    }
+  },
+  "tests": [
+    {
+      "classes": [
+        {
+          "chord_checks": 283,
+          "closed_points": {
+            "1": 11,
+            "2": 272
+          },
+          "count": 555,
+          "logs": [
+            3,
+            3,
+            18,
+            18,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 196,
+          "closed_points": {
+            "3": 196
+          },
+          "count": 588,
+          "logs": [
+            18,
+            18,
+            18,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 7,
+      "family_to_short_divisor": 12,
+      "generator": [
+        0,
+        2
+      ],
+      "order": 21,
+      "p": 23,
+      "primary_shadow": null,
+      "raw_mod_ell": [
+        3,
+        4,
+        5,
+        4,
+        4
+      ],
+      "s": 9,
+      "shadow_log_mod_ell": 0,
+      "short_a4_a6": [
+        12,
+        4
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 283,
+          "closed_points": {
+            "1": 11,
+            "2": 272
+          },
+          "count": 555,
+          "logs": [
+            15,
+            15,
+            18,
+            18,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 196,
+          "closed_points": {
+            "3": 196
+          },
+          "count": 588,
+          "logs": [
+            18,
+            18,
+            18,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 7,
+      "family_to_short_divisor": 12,
+      "generator": [
+        0,
+        2
+      ],
+      "order": 21,
+      "p": 23,
+      "primary_shadow": null,
+      "raw_mod_ell": [
+        1,
+        4,
+        3,
+        2,
+        4
+      ],
+      "s": -9,
+      "shadow_log_mod_ell": 0,
+      "short_a4_a6": [
+        12,
+        4
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 629,
+          "closed_points": {
+            "1": 39,
+            "2": 594
+          },
+          "count": 1227,
+          "logs": [
+            26,
+            26,
+            22,
+            22,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 192,
+          "closed_points": {
+            "1": 2,
+            "5": 192
+          },
+          "count": 962,
+          "logs": [
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 192,
+          "closed_points": {
+            "1": 2,
+            "5": 192
+          },
+          "count": 962,
+          "logs": [
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 266,
+          "closed_points": {
+            "1": 1,
+            "3": 265
+          },
+          "count": 796,
+          "logs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 37,
+      "family_to_short_divisor": 12,
+      "generator": [
+        0,
+        5
+      ],
+      "order": 37,
+      "p": 31,
+      "primary_shadow": [
+        12,
+        14
+      ],
+      "raw_mod_ell": [
+        26,
+        22,
+        26,
+        11,
+        0
+      ],
+      "s": 9,
+      "shadow_log_mod_ell": 30,
+      "short_a4_a6": [
+        2,
+        25
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 629,
+          "closed_points": {
+            "1": 39,
+            "2": 594
+          },
+          "count": 1227,
+          "logs": [
+            33,
+            33,
+            22,
+            22,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 192,
+          "closed_points": {
+            "1": 2,
+            "5": 192
+          },
+          "count": 962,
+          "logs": [
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 192,
+          "closed_points": {
+            "1": 2,
+            "5": 192
+          },
+          "count": 962,
+          "logs": [
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 266,
+          "closed_points": {
+            "1": 1,
+            "3": 265
+          },
+          "count": 796,
+          "logs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 37,
+      "family_to_short_divisor": 12,
+      "generator": [
+        0,
+        5
+      ],
+      "order": 37,
+      "p": 31,
+      "primary_shadow": [
+        12,
+        14
+      ],
+      "raw_mod_ell": [
+        33,
+        22,
+        26,
+        11,
+        0
+      ],
+      "s": -9,
+      "shadow_log_mod_ell": 30,
+      "short_a4_a6": [
+        2,
+        25
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 547,
+          "closed_points": {
+            "1": 43,
+            "2": 508
+          },
+          "count": 1059,
+          "logs": [
+            18,
+            18,
+            18,
+            18,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 168,
+          "closed_points": {
+            "1": 2,
+            "5": 168
+          },
+          "count": 842,
+          "logs": [
+            32,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 168,
+          "closed_points": {
+            "1": 2,
+            "5": 168
+          },
+          "count": 842,
+          "logs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 246,
+          "closed_points": {
+            "1": 3,
+            "3": 243
+          },
+          "count": 732,
+          "logs": [
+            31,
+            31,
+            31,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 11,
+      "family_to_short_divisor": -12,
+      "generator": [
+        0,
+        3
+      ],
+      "order": 33,
+      "p": 29,
+      "primary_shadow": [
+        18,
+        16
+      ],
+      "raw_mod_ell": [
+        7,
+        7,
+        10,
+        0,
+        9
+      ],
+      "s": 3,
+      "shadow_log_mod_ell": 6,
+      "short_a4_a6": [
+        20,
+        9
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 547,
+          "closed_points": {
+            "1": 43,
+            "2": 508
+          },
+          "count": 1059,
+          "logs": [
+            0,
+            0,
+            18,
+            18,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 168,
+          "closed_points": {
+            "1": 2,
+            "5": 168
+          },
+          "count": 842,
+          "logs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 168,
+          "closed_points": {
+            "1": 2,
+            "5": 168
+          },
+          "count": 842,
+          "logs": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 246,
+          "closed_points": {
+            "1": 3,
+            "3": 243
+          },
+          "count": 732,
+          "logs": [
+            31,
+            31,
+            31,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 11,
+      "family_to_short_divisor": -12,
+      "generator": [
+        0,
+        3
+      ],
+      "order": 33,
+      "p": 29,
+      "primary_shadow": [
+        18,
+        16
+      ],
+      "raw_mod_ell": [
+        0,
+        7,
+        0,
+        1,
+        9
+      ],
+      "s": -3,
+      "shadow_log_mod_ell": 6,
+      "short_a4_a6": [
+        20,
+        9
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 287,
+          "closed_points": {
+            "1": 19,
+            "2": 268
+          },
+          "count": 555,
+          "logs": [
+            18,
+            18,
+            18,
+            18,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 198,
+          "closed_points": {
+            "1": 3,
+            "3": 195
+          },
+          "count": 588,
+          "logs": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 7,
+      "family_to_short_divisor": -12,
+      "generator": [
+        0,
+        3
+      ],
+      "order": 21,
+      "p": 23,
+      "primary_shadow": [
+        17,
+        13
+      ],
+      "raw_mod_ell": [
+        4,
+        4,
+        2,
+        2,
+        1
+      ],
+      "s": 3,
+      "shadow_log_mod_ell": 3,
+      "short_a4_a6": [
+        14,
+        9
+      ]
+    },
+    {
+      "classes": [
+        {
+          "chord_checks": 287,
+          "closed_points": {
+            "1": 19,
+            "2": 268
+          },
+          "count": 555,
+          "logs": [
+            0,
+            0,
+            18,
+            18,
+            0
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "chord_checks": 106,
+          "closed_points": {
+            "5": 106
+          },
+          "count": 530,
+          "logs": [
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "chord_checks": 198,
+          "closed_points": {
+            "1": 3,
+            "3": 195
+          },
+          "count": 588,
+          "logs": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "ell": 7,
+      "family_to_short_divisor": -12,
+      "generator": [
+        0,
+        3
+      ],
+      "order": 21,
+      "p": 23,
+      "primary_shadow": [
+        17,
+        13
+      ],
+      "raw_mod_ell": [
+        0,
+        4,
+        5,
+        5,
+        1
+      ],
+      "s": -3,
+      "shadow_log_mod_ell": 3,
+      "short_a4_a6": [
+        14,
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+\section{The analytic order}\label{sec:analytic}
+
+We prove Theorem~\ref{thm:analytic-order}.  The statement that the
+order is exactly two is not proved here; it appears once, in
+Remark~\ref{rem:conditional-order}, with its hypotheses.
+
+Let \(L(s)=L(\Sym^5E,s)\) be the \(L\)-function of the symmetric fifth
+power of \(H^1(E)\), in the arithmetic normalization, with Dirichlet
+coefficients \(a_n\).  Lemma~\ref{lem:sym5-local} computes its Euler
+factors, conductor and sign at \(2\), \(11\) and \(\infty\) from the
+local representations of \(E\); Lemma~\ref{lem:sym5-analytic} derives
+its continuation and functional equation from the automorphy of the
+symmetric fifth power.
+
+\subsection{Local factors}\label{subsec:sym5-local}
+
+For a place \(v\) of \(\Q\) let \(\sigma_v\) be the
+Frobenius-semisimple Weil--Deligne representation of \(\Q_v\) on
+\(H^1(E)\), twisted by \(|\cdot|^{1/2}\) so that its determinant is
+trivial; at \(v=\infty\) it is the representation of the Weil group
+\(W_{\mathbf R}\) defined by the Hodge decomposition \cite[(4.4)]{Tate}.  Put
+\(V_v=\Sym^5\sigma_v\), so that \(L(s)\) is the product of the Euler
+factors \(L(V_v,s-\tfrac52)\).  Euler factors, conductor exponents
+\(a(V_v)\) and local constants are those of \cite[(3.1)--(3.4),
+(4.1.6)]{Tate}, for the additive character \(\psi_p\) trivial on
+\(\Z_p\) and not on \(p^{-1}\Z_p\), and \(\psi_\infty(x)=e^{2\pi ix}\).
+The root number \(w_v\) is the local constant of
+\(V_v\otimes|\cdot|^{1/2}\) for the self-dual measure.  For a unitary
+\(V\), \cite[(3.4.4) with \(a=-1\), and (3.4.7)]{Tate} give
+\begin{equation}\label{eq:dual-root}
+ w(V)\,w(V^\vee)=\det V(-1).
+\end{equation}
+Since \(\sigma_v\) has dimension two and trivial determinant,
+\(\sigma_v\cong\sigma_v^\vee\) and \(V_v\cong V_v^\vee\).
+
+\begin{lemma}[Local factors]\label{lem:sym5-local}
+\begin{enumerate}
+\item At \(11\) the Euler factor of \(L\) is \((1-11^{-s})^{-1}\),
+  \(a(V_{11})=5\) and \(w_{11}=-1\).
+\item Let \(\chi\) be the quadratic character of \(\Q_2^\times\) attached
+  to \(\Q_2(i)\), and \(\nu\) the unramified character with
+  \(\nu(2)=i\).  Then
+  \[
+   V_2\cong\sigma_2\oplus\sigma_2\oplus\chi\nu\oplus\chi\nu^{-1}.
+  \]
+  The Euler factor at \(2\) is \(1\), \(a(V_2)=12\) and \(w_2=-1\).
+\item At \(\infty\) the Euler factor of \(L\) is
+  \(\Gamma_\C(s)\Gamma_\C(s-1)\Gamma_\C(s-2)\), with
+  \(\Gamma_\C(s)=2(2\pi)^{-s}\Gamma(s)\), and \(w_\infty=+1\).
+\end{enumerate}
+Hence \(L\) has conductor \(N_5=2^{12}\cdot11^5=659664896\) and sign
+\(w_\infty w_2w_{11}=+1\).
+\end{lemma}
+
+Only part (2) needs an idea.  At \(2\) the curve \(E\) is the twist
+by \(\Q_2(i)\) of a curve with tame reduction, on which inertia acts
+through a group of order three; the symmetric fifth power of the tame
+representation contains it twice, and the rest is a pair of
+characters.
+
+\begin{proof}
+(1) The reduction at \(11\) is split multiplicative and the
+\(j\)-invariant is not integral at \(11\), so the monodromy operator
+\(N\) of \(\sigma_{11}\) is nonzero \cite[(4.3)]{Tate}, the
+semisimple part is unramified, and Frobenius acts on \(\ker N\) as on
+the inertia invariants of \(H^1(E)\), by \(a_{11}=1\) before the
+twist.  On \(\Sym^5\) the operator \(N\) is a single Jordan block, so
+\(\ker N\) is the line \((\ker N)^{\otimes5}\), with Frobenius
+eigenvalue \(1\) before the twist; this gives the Euler factor.
+By \cite[(4.1.6)]{Tate}, \(a(V_{11})=0+6-1=5\), and the local constant
+is that of an unramified representation, which is \(1\) by
+\cite[(3.2.6.1)]{Tate}, times \(\det(-\Phi\mid V_{11}/\ker N)\).  The
+five eigenvalues of \(\Phi\) on \(V_{11}/\ker N\) are positive powers of
+\(11\), so \(w_{11}=(-1)^5\).
+
+(2) Let \(E'\colon y^2=x^3+x^2-77x-289\) be the twist of \(E\) by
+\(\Q(i)\), and \(\sigma'\) its representation at \(2\), normalized as
+above, so that \(\sigma_2=\chi\otimes\sigma'\).  Tate's algorithm gives
+conductor \(176\) for \(E\) and \(44\) for \(E'\), so \(a(\sigma_2)=4\)
+and \(a(\sigma')=2\).  The \(2\)-adic valuation of \(j\) is \(13\), so
+the reduction of \(E'\) is potentially good, \(N=0\), and, being
+additive, it has \(\sigma'^{I}=0\).  The conductor exponent
+\(2=\dim\sigma'+\mathrm{Sw}(\sigma')\) forces the Swan conductor to
+vanish: wild inertia acts trivially.  Hence \(\sigma'|_I=\xi\oplus
+\xi^{-1}\) for a nontrivial character \(\xi\) of tame inertia.
+Conjugation by a Frobenius raises tame characters to the power \(2\)
+\cite[(4.2)]{Tate},
+so \(\{\xi^2,\xi^{-2}\}=\{\xi,\xi^{-1}\}\); as \(\xi\ne1\), \(\xi\) has
+order three and Frobenius exchanges the two eigenlines.  Therefore
+\(\sigma'=\Ind\theta\), induced from the unramified quadratic extension
+\(K=\Q_2(\zeta_3)\), with \(\theta|_{\mathcal O_K^\times}\) of order
+three.  Comparing determinants, \(\theta|_{\Q_2^\times}\) is the
+character \(\eta\) of \(K/\Q_2\), so \(\theta\cdot\theta^c=\eta\circ
+N_{K/\Q_2}=1\) for the nontrivial automorphism \(c\).  Then
+\(\theta(2)=\eta(2)=-1\), so \(\theta^3\) is the unramified character
+\(\nu\circ N_{K/\Q_2}\) and \(\theta^6=1\).
+
+The restriction of \(\Sym^5\sigma'\) to the Weil group of \(K\) is
+\(\bigoplus_{k=0}^5\theta^{5-k}(\theta^c)^k=\bigoplus_k\theta^{5-2k}\),
+and a Frobenius exchanges the terms \(k\) and \(5-k\).  Hence
+\[
+ \Sym^5\sigma'\cong\Ind\theta^5\oplus\Ind\theta^3\oplus\Ind\theta
+ \cong\sigma'\oplus\sigma'\oplus(\nu\oplus\nu^{-1}),
+\]
+because \(\theta^5=\theta^{-1}=\theta^c\) and
+\(\Ind(\nu\circ N_{K/\Q_2})=\nu\oplus\nu\eta=\nu\oplus\nu^{-1}\).
+Twisting by \(\chi^5=\chi\) gives the decomposition of \(V_2\).
+
+No summand has inertia invariants, so the Euler factor is \(1\).  The
+conductor of \(\Q_2(i)/\Q_2\) is \(4\), so
+\(a(\chi\nu^{\pm1})=2\) and \(a(V_2)=4+4+2+2=12\).  By additivity of
+the local constant and \eqref{eq:dual-root},
+\[
+ w_2=w(\sigma_2)^2\,w(\chi\nu)\,w\big((\chi\nu)^{-1}\big)
+ =\det\sigma_2(-1)\cdot\chi\nu(-1)=\chi(-1)=-1,
+\]
+since \(-1\) is not a sum of two squares in \(\Q_2\), hence not a norm
+from \(\Q_2(i)\).
+
+(3) The group \(\C^\times\subset W_{\mathbf R}\) acts on \(H^{p,q}\) by
+\(z^{-p}\bar z^{-q}\) \cite[(4.4)]{Tate}, and \(\Sym^5H^1(E)\) has the
+types \((5-q,q)\), \(0\le q\le5\).  Before the twist, therefore,
+\(V_\infty\) is the sum over \(q=0,1,2\) of the representations
+\(\Ind_{\C^\times}^{W_{\mathbf R}}(z^{-(5-q)}\bar z^{-q})\).  Writing
+\(z^{-p}\bar z^{-q}=z^{-(p-q)}(z\bar z)^{-q}\), the Euler factor of each
+is \(\Gamma_\C(s-q)\) by \cite[(3.2.1)]{Tate} and inductivity.  By
+inductivity in degree zero \cite[(3.4.8)]{Tate}, \(\varepsilon(\sgn)=i\)
+and \(\varepsilon(z^{-N})=i^N\) \cite[(3.2.4), (3.2.5)]{Tate}, the
+local constant of \(\Ind(z^{-p}\bar z^{-q})\) is \(i^{p-q+1}\); it does
+not depend on the twist \cite[(3.4.5)]{Tate}.  So
+\(w_\infty=i^6\,i^4\,i^2=1\).
+\end{proof}
+
+The conductor exponents at \(2\) of \(E\) and of \(E'\) are the only
+inputs that are computed.  Two checks of the lemma are recorded in
+Section~\ref{sec:computational-checks}.
+
+\subsection{Continuation and functional equation}
+
+\begin{lemma}\label{lem:sym5-analytic}
+The function
+\(\Lambda(s)=N_5^{s/2}\,\Gamma_\C(s)\Gamma_\C(s-1)\Gamma_\C(s-2)\,L(s)\)
+extends to an entire function, bounded in every vertical strip of
+finite width, and \(\Lambda(s)=\Lambda(6-s)\).
+\end{lemma}
+
+The proof applies four external results, with these hypotheses.  (a)
+\cite[Theorem~A]{NewtonThorne}: for a regular algebraic cuspidal
+automorphic representation \(\pi\) of \(\GL_2(\mathbf A_\Q)\) without
+complex multiplication, \(\Sym^n\pi\) exists as a cuspidal automorphic
+representation of \(\GL_{n+1}(\mathbf A_\Q)\) for every \(n\ge1\),
+including when \(\pi\) is supercuspidal at some prime, as \(\pi_E\) is at
+\(2\).  (b) \cite[Th\'eor\`eme~(A) and Corollaire~0.8]{Carayol}:
+local--global compatibility at every prime \(p\ne\ell\) for the
+\(\ell\)-adic representation attached to a cuspidal holomorphic newform
+of weight at least two.  (c) \cite[Th\'eor\`eme~1.3]{Henniart}: the
+local Langlands correspondence for \(\GL_n\) over a \(p\)-adic field
+preserves \(L\)- and \(\varepsilon\)-factors of pairs and commutes with
+contragredients.  (d) \cite[Theorem~9.1]{Cogdell}: for a cuspidal
+automorphic representation \(\Pi\) of \(\GL_n(\mathbf A)\), \(n\ge2\), and a unitary
+character \(\chi\) of \(\GL_1(\mathbf A)\), the completed
+\(L(s,\Pi\times\chi)\) is entire, bounded in vertical strips of finite
+width, and satisfies the functional equation with
+\(\varepsilon(s,\Pi\times\chi)\).
+
+\begin{proof}
+The curve \(E\) is modular \cite{BCDT}, as used in
+\cite[Corollary~B]{NewtonThorne}: there is a cuspidal automorphic
+representation \(\pi\) of \(\GL_2(\mathbf A_\Q)\) of weight two,
+without complex multiplication, whose component at each prime \(p\)
+corresponds under the local Langlands correspondence to the
+\(\ell\)-adic representation of \(E\) restricted to the Weil group of
+\(\Q_p\), for \(\ell\ne p\) \cite[Th\'eor\`eme~(A) and
+Corollaire~0.8]{Carayol}; the normalization is the one recalled in
+\cite[\S1]{NewtonThorne}.  By \cite[Theorem~A]{NewtonThorne}, the
+symmetric fifth power of \(\pi\) is a cuspidal automorphic
+representation \(\Pi\) of \(\GL_6(\mathbf A_\Q)\), characterized by the
+requirement that at every place \(v\) the Langlands parameter of
+\(\Pi_v\) is the symmetric fifth power of that of \(\pi_v\)
+\cite[\S1]{NewtonThorne}.  Its central character is trivial, so \(\Pi\)
+is unitary, and the parameter of \(\Pi_v\) is \(V_v\).
+
+At a prime \(p\), the local Langlands correspondence preserves the
+\(L\)- and \(\varepsilon\)-factors of pairs and commutes with
+contragredients \cite[Th\'eor\`eme~1.3]{Henniart}.  Pairing with the
+trivial character of \(\GL_1\), the Rankin--Selberg factors
+\(L(s,\Pi_p\times1)\) and \(\varepsilon(s,\Pi_p\times1,\psi_p)\) of
+Jacquet, Piatetski-Shapiro and Shalika are those of \(V_p\).  At
+\(\infty\) these factors are defined through the Langlands parameter
+\cite[Lecture~8, \S3]{Cogdell}, so they are those of \(V_\infty\).
+By \cite[Theorem~9.1]{Cogdell}, applied to \(\Pi\) and the trivial
+character, the product \(L(s,\Pi\times1)\) of these factors over all
+places is entire, bounded in vertical strips of finite width, and
+equal to \(\varepsilon(s,\Pi\times1)L(1-s,\tilde\Pi\times1)\).
+Boundedness for these ranks rests on the theorem of Gelbart and
+Shahidi \cite{GelbartShahidi}, as Cogdell notes; for the standard
+\(L\)-function it also follows from the zeta integrals of Godement and
+Jacquet \cite[Theorem~9.1]{GoldfeldJacquet}.
+
+Since \(V_v\cong V_v^\vee\) at every place,
+\(L(s,\tilde\Pi\times1)=L(s,\Pi\times1)\).  By
+Lemma~\ref{lem:sym5-local}, \(\varepsilon(s,\Pi\times1)
+=N_5^{1/2-s}\), the product of the local root numbers being \(+1\).
+Since \(L(s,\Pi\times1)=\Gamma_\C(s+\tfrac52)\Gamma_\C(s+\tfrac32)
+\Gamma_\C(s+\tfrac12)L(s+\tfrac52)\), the substitution
+\(s\mapsto s-\tfrac52\) gives the lemma.
+\end{proof}
+
+\subsection{The central derivative}
+
+Put
+\[
+ \Phi(z)=G(z)\,L(3+z),\qquad
+ G(z)=Q^z\,\Gamma(1+z)\Gamma(2+z)\Gamma(3+z),\qquad
+ Q=\frac{\sqrt{N_5}}{(2\pi)^3}.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm:analytic-order}]
+\emph{Analytic continuation.}  The function \(\Phi(z)\) is a positive
+constant multiple of \(\Lambda(3+z)\).  By
+Lemma~\ref{lem:sym5-analytic} it is entire, satisfies
+\(\Phi(-z)=\Phi(z)\), and is bounded in vertical strips of finite
+width.
+
+\emph{Taylor coefficients.}  For odd \(k\ge1\), the residue theorem on
+the strip \(|\Re z|\le2\) and the evenness of \(\Phi\) give
+\begin{equation}\label{eq:taylor}
+ [z^{k-1}]\,\Phi=\frac1\pi\int_{-\infty}^{\infty}
+ \frac{\Phi(2+it)}{(2+it)^k}\,dt ,
+\end{equation}
+since \(\Phi\) is bounded on the strip and \(k\ge1\), so that the
+horizontal segments contribute nothing in the limit, and the integrals
+over the lines \(\Re z=2\) and \(\Re z=-2\) are opposite.  On
+\(\Re z=2\) the Dirichlet series converges absolutely.
+We use \eqref{eq:taylor} for \(k=1\) and \(k=3\).
+
+\emph{Error bounds.}  The local roots satisfy the Weil bound at good
+primes, and by Lemma~\ref{lem:sym5-local} the only bad Euler factor
+other than \(1\) is \((1-11^{-s})^{-1}\), so \(|a_n|\le d_6(n)\,n^{5/2}\) with
+\(d_6\) the sixfold divisor function.  For \(c>0\) and
+\(0<\vartheta<\pi/2\), rotating the integrals defining the Gamma
+factors gives
+\[
+ \Big|\frac{G(c+it)}{(c+it)^k}\Big|\le
+ B(c,k,\vartheta)\,e^{-3\vartheta|t|},\qquad
+ B(c,k,\vartheta)=\frac{Q^c\,\Gamma(c+1)\Gamma(c+2)\Gamma(c+3)}
+ {c^k(\cos\vartheta)^{3c+6}} .
+\]
+The enclosure uses the first \(m=320000\) coefficients and three
+bounds.
+\begin{enumerate}
+\item For the omitted terms the line is moved to \(c=14\), where the
+  tail of the Dirichlet series is at most \(m^{1-c}\zeta(3/2)^6\le
+  m^{1-c}3^6\); with \(\vartheta=\pi/20\) the error is at most
+  \(2B(c,k,\vartheta)\,m^{1-c}3^6/(3\pi\vartheta)\).
+\item On \(\Re z=2\) the integral of the Dirichlet polynomial is
+  replaced by the sum over the grid \(t=jh\), \(h=1/7\).  With
+  \(\vartheta=\pi/6\) and
+  \(D(c)=B(c,k,\vartheta)(1+1/(c-\tfrac12))^6\), the integrand of
+  \eqref{eq:taylor} with the Dirichlet polynomial in place of \(L\) is
+  at most \(D(c)e^{-3\vartheta|t|}/\pi\) on \(\Re z=c\), because
+  \(\sum_nd_6(n)n^{-1/2-c}=\zeta(c+\tfrac12)^6\le(1+1/(c-\tfrac12))^6\).
+  Lemma~\ref{lem:trapezoid}, with \(x_0=2\), \(a=1\) and
+  \(J_\pm\le2D(2\pm1)/(3\pi\vartheta)\), bounds the error by
+  \(2(D(1)+D(3))/(3\pi\vartheta(e^{2\pi/h}-1))\).
+\item The grid is truncated at \(|j|\le210\); the omitted terms
+  contribute at most
+  \(2hD(2)e^{-3\vartheta h\cdot211}/(\pi(1-e^{-3\vartheta h}))\).
+\end{enumerate}
+The finite sum is evaluated in ball arithmetic of \(96\) bits.
+
+\emph{Conclusion.}  Here \(G(0)=2\), and \(\Phi'(0)=0\) by evenness.
+With \(\beta=(\log G)'(0)=\log Q+\tfrac52-3\gamma\), where \(\gamma\) is
+Euler's constant, and \(\beta'=(\log G)''(0)=\pi^2/2-9/4\), expanding
+\(\Phi=G\cdot L(3+z)\) and eliminating \(L'(3)\) gives
+\[
+ L''(3)=[z^2]\,\Phi+(\beta^2-\beta')\,L(3),\qquad L(3)=\tfrac12\,\Phi(0).
+\]
+Numerically \(Q=103.543319\ldots\), \(\beta=5.408343\ldots\) and
+\(\beta^2-\beta'=26.565373\ldots\).  The certificate
+\texttt{central\_derivative} evaluates the two finite sums in balls,
+widens them by the three bounds, and obtains
+Table~\ref{tab:central-budget}.  It computes \(L''(3)\) from the
+unrounded balls and records the interval
+\[
+ |L(3)|<0.000008,\qquad 40.146611<L''(3)<40.146971 .
+\]
+From the rounded entries of the table alone one obtains the wider
+interval \(40.146577<L''(3)<40.147006\), which suffices.  Since \(\Phi\)
+is even, \(L\) vanishes to even order at \(s=3\), and \(L''(3)\ne0\)
+excludes order four or more.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & \(k=1\): \(\Phi(0)\) & \(k=3\): \([z^2]\Phi\)\\
+\midrule
+(1) coefficients \(n>320000\) & \(\le1.4\cdot10^{-5}\) & \(\le10^{-6}\)\\
+(2) discretization, \(h=1/7\) & \(\le10^{-6}\) & \(\le10^{-6}\)\\
+(3) grid \(|j|>210\) & \(\le10^{-6}\) & \(\le10^{-6}\)\\
+rounding (\(96\)-bit balls) & inside the ball & inside the ball\\
+enclosure & \(|\Phi(0)|<1.6\cdot10^{-5}\) & \([40.146790,\,40.146793]\)\\
+\bottomrule
+\end{tabular}
+\caption{Error budget of the central derivative.  The bounds (1)--(3)
+are recorded rounded up to multiples of \(10^{-6}\); the tail (1)
+dominates at \(k=1\).  The enclosure
+of \(\Phi(0)=2L(3)\) is that of \(L(3)\), rounded outward.}
+\label{tab:central-budget}
+\end{table}
+
+\begin{remark}[Exact order two is conditional]\label{rem:conditional-order}
+We do not know whether \(L(\Sym^5E,3)=0\).  The following conditional
+argument is not part of the proofs of this paper and has not been
+checked by a specialist.  Let \(F=\Q(\sqrt3,\sqrt{-11})\) and
+\(F^+=\Q(\sqrt3)\).  By Artin formalism \(L_F(\Sym^5E,s)\) is the
+product of \(L(s)\) and the \(L\)-functions of the symmetric fifth
+powers of the quadratic twists of \(E\) by \(3\), \(-11\) and \(-33\).
+The argument has four unproved inputs: the three assumptions below and
+the following computation, which is not among the computations of this
+paper and is not in its supplement.
+\begin{enumerate}
+\item[(0)] \emph{A class modulo \(29\).}  A graph-functional computation
+  with coefficients modulo \(29\) gives a nonzero class of the cycle
+  \(A\) in the \(29\)-adic Selmer group over \(F\).
+\end{enumerate}
+Assume (0) and the following.
+\begin{enumerate}
+\item \emph{Localized comparison.}  For the unitary groups of rank six
+  and seven over \(F^+\) attached to \(F\), with signature
+  \((N-1,1)\) at one real place and \((N,0)\) at the other, and at the
+  levels used, the Galois representation on each Hecke multiplicity
+  space of the middle cohomology of the Shimura variety, localized at
+  the residual system of \(\Sym^5E\) modulo \(29\), is the one
+  predicted in \cite[Hypothesis~3.2.3]{Peng}.  That hypothesis is
+  deferred to a sequel in \cite{Peng} for these ranks; its proposed
+  proof uses the endoscopic classification for inner forms of unitary
+  groups \cite{KMSW} and \cite{LTXZZ}, \cite{YangZhu}.
+\item \emph{Reciprocity.}  The reciprocity law in the proof of
+  \cite[Theorem~5.1.8]{Peng} applies to the resulting integral
+  boundary class.
+\item \emph{Partial Frobenius.}  The theorem of
+  \cite[Section~2, Theorem~2.0.1]{Lee} applies to the Shimura datum,
+  level and normalization used in (1).
+\end{enumerate}
+Then \(L_F(\Sym^5E,3)=0\).  The certificate \texttt{cm\_transfer}
+bounds the three twisted central values away from zero,
+\[
+ 0.945<L_3<0.947,\qquad 5.389<L_{-11}<5.392,\qquad 0.383<L_{-33}<0.386,
+\]
+so that \(L(\Sym^5E,3)=0\), and by Theorem~\ref{thm:analytic-order} the
+order of vanishing would be exactly two, equal to the dimension in
+Theorem~\ref{thm:selmer-basis}.  The works \cite{Peng}, \cite{Lee},
+\cite{YangZhu}, \cite{KMSW} and \cite{LTXZZ} are cited in the preprint
+versions named in the bibliography; we have not verified their
+publication status, and \cite{Peng} is used through its proof.
+\end{remark}

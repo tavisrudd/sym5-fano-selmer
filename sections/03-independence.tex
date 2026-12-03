@@ -1,0 +1,808 @@
+\section{Independence at three primes}\label{sec:independence}
+
+This section proves the lower bound: the classes \(\cl(A)\) and
+\(\cl(B)\) are independent modulo seven.  The tool is a linear
+functional \(\lambda_p\) on Abel--Jacobi classes, defined at a good
+prime \(p\) by intersection with two graphs of Frobenius.
+Theorem~\ref{thm:graph-functional} says that \(\lambda_p\) is a
+functional of the global class and computes it, for a Fano cycle, from
+the lines fixed by the maps \(hF\) with \(h\in A_5\).  Its proof
+occupies Section~\ref{subsec:graph-proof}.  On a first reading one may
+retain the statement and formula~\eqref{eq:detector}, and pass to the
+three measured rows in Section~\ref{subsec:rows}.
+
+\subsection{The graph functional}\label{subsec:graph-statement}
+
+Throughout this section \(p\) is a prime not in \(\{2,3,5,7,11\}\) and
+\(\kk\) is the coefficient field.  For a variety over \(\F_p\) we write
+\(F\) for its \(p\)-power Frobenius endomorphism.  An elliptic curve
+\(R\) over \(\F_p\) is \emph{eligible} if
+\begin{equation}\label{eq:eligible}
+ \#R(\F_p)=7m\ \text{ with }7\nmid m,\qquad p\not\equiv1\pmod7 .
+\end{equation}
+Then \(R(\F_p)[7]\) is cyclic of order seven, \(F\) acts on
+\(R[7](\overline{\F}_p)\) with the two distinct eigenvalues \(1\) and
+\(p\), and for a generator \(G\) of \(R(\F_p)[7]\) we write
+\(\log_G\colon R(\F_p)\to\kk\) for the projection to the seven-primary
+part followed by the discrete logarithm.
+
+\begin{definition}[Graph functional]\label{def:graph-functional}
+Let \(R\) be eligible, let \(\Gamma_F\subset R\times R\) be the graph
+\(\{(P,F(P))\}\), and let \(\Gamma^{12}\), \(\Gamma^{34}\) be its
+pullbacks to \(R^5\) along the projections to the factors \((1,2)\) and
+\((3,4)\).  For a cycle \(Y\) of codimension three on \(R^5\) with
+coefficients in \(\ZZ\), the product
+\(Y\cdot\Gamma^{12}\cdot\Gamma^{34}\) is a zero-cycle class on \(R^5\).
+Push it forward to the fifth factor, add its points in the group
+\(R(\F_p)\otimes\ZZ=R(\F_p)[7]\), and call the result
+\[
+ \lambda_p(Y)\in R(\F_p)[7].
+\]
+\end{definition}
+
+To state the evaluation we need the following data, all over \(\kk\).
+
+\emph{The formal space.}  Let \(\mathbf V=W_x\oplus W_y\), where \(W_x\)
+and \(W_y\) are copies of \(W_\Z\otimes\kk\) with bases
+\(x_i\), \(y_i\) corresponding to \(e_i-e_5\) for \(0\le i\le4\).  The
+group \(A_5\) acts on both copies through \(W\).  Let \(\omega\) be the
+alternating form on \(\mathbf V\) with
+\(\omega(x_i,y_j)=\delta_{ij}+1\) and
+\(\omega(x_i,x_j)=\omega(y_i,y_j)=0\); the matrix
+\((\delta_{ij}+1)\) is the Gram matrix of the \(e_i-e_5\).  Let
+\(I_0\) be the symmetric form on \(\bigwedge^2\mathbf V\)
+\begin{equation}\label{eq:I0}
+ I_0(a\wedge b,c\wedge d)=\omega(a,b)\omega(c,d)-\omega(a,c)\omega(b,d)
+   +\omega(a,d)\omega(b,c).
+\end{equation}
+For \(g\in A_5\) let \(\tau_g\) be the endomorphism
+\(\bigwedge^2\big(g^{-1}|_{W_x}\oplus p\,g^{-1}|_{W_y}\big)\) of
+\(\bigwedge^2\mathbf V\).
+
+\emph{The idempotent.}  Let \(e_1\) and \(e_W\) be the central
+idempotents of \(\kk[A_5]\) for the trivial representation and for
+\(W\), and
+\begin{equation}\label{eq:c}
+ c=1-e_1-e_W=\sum_{h\in A_5}c_h\,h,\qquad
+ c_h=[h=1]-\frac{1+5(\#\mathrm{Fix}(h)-1)}{60},
+\end{equation}
+where \(\mathrm{Fix}(h)\) is the set of fixed points of \(h\) on
+\(\mathcal P\).  The coefficients lie in \(\Z[1/60]\).
+
+\emph{Invariant functionals.}  Let \(\mathcal L\) be the space of
+\(A_5\)-invariant linear forms on
+\(\bigwedge^3W_x\otimes\bigwedge^2W_y\), extended by zero to the other
+summands of \(\bigwedge^5\mathbf V\).  For \(\ell\in\mathcal L\),
+\(g\in A_5\) and \(0\le i\le4\) put
+\begin{equation}\label{eq:system}
+ m_{g,i}(\ell)=\sum_{\alpha,\beta}(I_0^{-1})_{\alpha\beta}\;
+   \ell\big(x_i\wedge\xi_\alpha\wedge\tau_g(c\,\xi_\beta)\big),
+ \qquad
+ \mathsf D(\ell)=\sum_{I\sqcup J=\{0,\dots,4\}}\sgn(I,J)\,\ell(x_I\wedge y_J),
+\end{equation}
+where \(\xi_\alpha\) runs over a basis of \(\bigwedge^2\mathbf V\), the
+inverse is that of the Gram matrix of \(I_0\) in this basis, \(I\) runs
+over the three-element subsets with complement \(J\), \(x_I\) and
+\(y_J\) are the wedge products in increasing order, and \(\sgn(I,J)\)
+is the sign of the shuffle.  The form \(I_0\) is nondegenerate modulo
+seven by Step~3 below.
+
+\begin{theorem}[The graph functional; evaluation by fixed lines]
+\label{thm:graph-functional}
+\leavevmode
+\begin{enumerate}
+\item \emph{A functional of the class.}  Let \(E'\) be an elliptic curve
+  over \(\Q\) with good reduction at \(p\) whose reduction is eligible,
+  and \(T'=\Sym^5T_7(E')(-2)\).  There is a homomorphism
+  \[
+   \Lambda_p\colon H^1(\Q,T')\longrightarrow E'(\F_p)[7],
+  \]
+  which factors through \(H^1(\Q,T')\otimes\kk\), such that
+  \(\Lambda_p(\cl(Y))=\lambda_p(\overline Y)\) for every cycle \(Y\) of
+  codimension three on \(E'^5\) over \(\Q\) with coefficients in
+  \(\ZZ\) and \(\Pi Y=Y\), where \(\overline Y\) is the reduction of
+  \(Y\) at \(p\).
+\item \emph{Transport.}  If \(\phi\colon R\to R'\) is an isogeny of
+  eligible curves over \(\F_p\) of degree prime to seven, then
+  \(\lambda_p\big((\phi^{\times5})_*Y\big)=(\deg\phi)^2\,\phi(\lambda_p(Y))\).
+\item \emph{Evaluation.}  Let \(s\) be an element of a number field,
+  integral at a place \(v\) above \(p\) with residue field \(\F_p\),
+  and let \(\mathcal O_v\) be the local ring of \(v\).  Suppose that the
+  reduction of \(X_s\) at \(v\) is smooth, the reductions of \(D\) and
+  of \(R_z\) are nonsingular, and the reduction of \(R_z\) is eligible.
+  Write \(S\) for the Fano surface of the
+  reduction and \(\overline Z_s\) for the reduction of \(Z_s\).  For \(h\in A_5\) and \(0\le i\le4\) put
+  \begin{equation}\label{eq:fixed-sums}
+   \sigma_{h,i}=\sum_{L\in S(\overline{\F}_p),\ hF(L)=L}f_{i5}(L)
+     \ \in R_z(\F_p),\qquad
+   b_{g,i}=\sum_{h\in A_5}c_h\,\log_G\sigma_{hg,i}.
+  \end{equation}
+  If \(\kappa=(\kappa_{g,i})\) is a vector over \(\kk\) with
+  \(\sum_{g,i}\kappa_{g,i}\,m_{g,i}=\tfrac{(p-1)^2}{10}\,\mathsf D\) on
+  \(\mathcal L\), then
+  \begin{equation}\label{eq:detector}
+   \log_G\lambda_p(\overline Z_s)=8\sum_{g,i}\kappa_{g,i}\,b_{g,i}.
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+The factor \(8\) in \eqref{eq:detector} is the product of the scale
+\(4\) of the cup form on \(H^2\) of the Fano surface and the factor
+\(2\) from subtracting the inverse surface.
+
+\subsection{Proof of Theorem~\ref{thm:graph-functional}}
+\label{subsec:graph-proof}
+
+The proof has seven steps.  Steps~1 to~3 transfer the geometry of the
+Fano surface to characteristic \(p\) with coefficients in \(\Z_7\) and
+\(\kk\).  Step~4 is the point at which a count over \(\F_p\) can
+determine a class in the cohomology of the variety over \(\F_p\): the
+ambiguity is a group \(H^1(\F_p,-)\) that the representation theory of
+\(A_5\) annihilates.  Steps~5 and~6 compute the two sides, and Step~7
+proves parts~(1) and~(2).
+
+Throughout, \(k=\F_p\), \(R\) is the reduction of \(R_z\) and \(S\) the
+Fano surface of the reduction of \(X_s\), as in part~(3).  For a smooth
+projective variety \(Y\) of dimension \(n\) over \(k\) we use the
+Hochschild--Serre sequences
+\[
+ 0\to H^1\big(k,H^{j-1}(\overline Y,\kk(r))\big)\to H^j(Y,\kk(r))\to
+ H^j(\overline Y,\kk(r))^{G_k}\to0
+\]
+and the trace
+\(\int_Y\colon H^{2n+1}(Y,\kk(n))\to H^1(k,\kk)=\kk\), where the last
+identification evaluates at the arithmetic Frobenius.
+
+\paragraph{Step 1: integral models and N\'eron specialization.}
+Let \(\mathcal X\) be the cubic \(X_s\) over \(\mathcal O_v\); it is
+smooth by hypothesis.  Its Fano scheme \(\mathcal S\) is smooth and
+projective over \(\mathcal O_v\) \cite[(4.2)]{AltmanKleiman}, and \(R_z\)
+extends to an abelian scheme \(\mathcal R\).  An abelian scheme over a discrete valuation
+ring is the N\'eron model of its generic fibre
+\cite[\S1.2]{BLR}, so each edge map of the generic fibre extends
+uniquely to a morphism \(f_{ij}\colon\mathcal S\to\mathcal R\).  On the
+special fibre this extension agrees with the map defined by the
+incidence recipe of Definition~\ref{def:edge-maps} applied to the
+reduced cubic: the recipe is given by the same formulas on an open
+subscheme of \(\mathcal S\) that meets the special fibre
+(Lemma~\ref{lem:smoothness}), and \(\mathcal R\) is separated.  We use
+the same letters \(f_{ij}\) for the maps on \(S\).
+
+The relations of Proposition~\ref{prop:edge-maps} specialize.  The
+action of \(A_5\) extends to \(\mathcal S\), so
+\(f_{g(i)g(j)}\circ g=f_{ij}\) and \(f_{ji}=-f_{ij}\) hold on \(S\).
+The map \(f_{ij}+f_{jk}+f_{ki}\) is constant on the generic fibre,
+hence on \(\mathcal S\), and its value on \(S\) is a point of
+\(R(\F_p)[2]\).  Thus
+\begin{equation}\label{eq:triangle}
+ f_{ij}=f_{i5}-f_{j5}+t_{ij}\qquad\text{on }S,\qquad
+ t_{ij}\in R(\F_p)[2].
+\end{equation}
+The constants \(t_{ij}\) are invisible to everything that follows:
+\(\log_G\) vanishes on points of order prime to seven, and in
+cohomology a translation by \(t_{ij}\) changes the classes \(x\) and
+\(y\) of Step~3 by the constant classes \(\log_G(t_{ij})=0\) in
+\(H^1(k,\kk)\) and \(0\) in \(H^1(k,\kk(1))=0\).  In particular
+\(i\mapsto\log_G\sigma_{h,i}\) in \eqref{eq:fixed-sums} is the value at
+\(e_i-e_5\) of a homomorphism \(W_\Z\to\kk\) sending \(e_i-e_j\) to
+\(\log_G\sum_{hF(L)=L}f_{ij}(L)\).  (At the primes used below
+\(\#R(\F_p)\) is odd and \(t_{ij}=0\).)  Smooth and proper base
+change identifies \(H^*(\overline S,\Z_7)\) with the cohomology of the
+geometric generic fibre, compatibly with cup products, traces, the
+action of \(A_5\) and the maps \(f_{ij}^*\).
+
+\paragraph{Step 2: integrality of the operators.}
+The correspondence \(\pi_1\) has integral coefficients.  The projector
+\(\Pi\) has coefficients in \(\Z[1/120]\)
+(Proposition~\ref{prop:sym5-projector}), the idempotent \(c\) has
+coefficients in \(\Z[1/60]\) by \eqref{eq:c}, and averaging over
+\(A_5\) has denominator \(60\).  All are defined over \(\ZZ\) and act
+on cohomology with coefficients in \(\Z_7\) and \(\kk\).  In
+particular, taking \(A_5\)-invariants is an exact functor on
+\(\kk[A_5]\)-modules and commutes with Galois cohomology.
+
+\paragraph{Step 3: the cohomology of \(S\) and the scale four.}
+We first fix classes on \(R\).  Let \(x\in H^1(R,\kk)\) be the class of
+the torsor obtained from the Lang isogeny \(1-F\colon R\to R\), whose
+group is \(R(\F_p)\), by pushing out along \(\log_G\), with the sign for
+which the restriction of \(x\) to a point \(Q\in R(\F_p)\) is
+\(\log_G(Q)\in H^1(k,\kk)\).  Then \(x\) restricts to zero at the
+origin, it is additive (\(\mu^*x=\mathrm{pr}_1^*x+\mathrm{pr}_2^*x\) for
+the group law \(\mu\)), and \(F^*x=x\).  Its geometric class
+\(\overline x\) spans the eigenspace of \(F^*\) on
+\(H^1(\overline R,\kk)\) with eigenvalue \(1\).  Let \(\overline y\)
+span the eigenspace with eigenvalue \(p\), normalized by
+\(\int_{\overline R}\overline x\,\overline y=1\).  As an element of
+\(H^1(\overline R,\kk(1))\) it is Galois invariant, and it lifts
+uniquely to \(y\in H^1(R,\kk(1))\) because
+\(H^1(k,\kk(1))=0\) for \(p\not\equiv1\).  Then \(F^*y=p\,y\), and
+\(y\) is additive and odd under \([-1]\).  Put
+\[
+ x_i=f_{i5}^*x\in H^1(S,\kk),\qquad y_i=f_{i5}^*y\in H^1(S,\kk(1)),
+ \qquad 0\le i\le4 .
+\]
+By \eqref{eq:triangle}, additivity and the vanishing of the constant
+classes of the \(t_{ij}\),
+\(g^*x_i=x_{g^{-1}(i)}-x_{g^{-1}(5)}\) with \(x_5=0\), and the same for
+\(y\).  Thus the \(x_i\) and the \(y_i\) span images of \(W_x\) and
+\(W_y\) under \(A_5\)-equivariant maps, on which \(F^*\) acts by \(1\)
+and by \(p\).
+
+\begin{lemma}[Calibration; computer-assisted]\label{lem:calibration}
+Let \(k'\) be a field of characteristic zero and \(s\in k'\) with
+\(X_s\) smooth and \(D\), \(R_z\) nonsingular.  The zero-cycle
+\(f_{45}^*[0]\cdot f_{23}^*[0]\) on \(S_s\) has degree \(16\).  In
+particular \(f_{45}\) is not constant.
+\end{lemma}
+
+\begin{proof}
+The curve \(D\colon r^2=f(u^2)\) has the two commuting involutions
+\((u,r)\mapsto(-u,r)\) and \((u,r)\mapsto(-u,-r)\), with elliptic
+quotients \(\rho\colon D\to R_z\) and \(\rho'\colon D\to R'\).  The
+pullbacks \(\rho^*,\rho'^*\) map \(R_z\times R'\) to the Jacobian
+\(J(D)\) and the norms give \(N=(\rho_*,\rho'_*)\colon J(D)\to
+R_z\times R'\).  The composites \(\rho_*\rho^*\) and
+\(\rho'_*\rho'^*\) are multiplication by two, and the cross composites
+vanish because the image of \(\rho'^*\) is anti-invariant under the
+first involution.  So \(N\circ(\rho^*+\rho'^*)=[2]\), of degree \(16\).
+The two factors are dual to each other with respect to the principal
+polarizations, hence have the same degree, and \(\deg N=4\).
+
+The map \(L\mapsto D_1(L)+D_2(L)\) from \(S_s\) to the symmetric square
+\(D^{(2)}\) has degree four.  Indeed two general lines \(M_1,M_2\) of
+\(D\) are skew and span a hyperplane whose section of \(X_s\) is a
+smooth cubic surface.  A line \(L\) with \(\{D_1(L),D_2(L)\}=\{M_1,M_2\}\)
+is a common transversal of \(M_1\) and \(M_2\) on that surface.  Two
+skew lines on a smooth cubic surface have five common transversals,
+which are mutually disjoint.  One of them is \(\ell_0\), which meets
+every line of \(D\).  The other four do not meet \(\ell_0\), and they
+are the preimages.  Since \(D^{(2)}\to J(D)\) is birational, the map
+\((f_{45},f')\colon S_s\to R_z\times R'\), where
+\(f'=\rho'(D_1)+\rho'(D_2)\), has degree \(4\cdot4=16\).
+
+The map \(f'\) is odd under \(\iota\) and even under \(\kappa\).  As in
+the proof of Proposition~\ref{prop:edge-maps}, the image of \(f'^*\) on
+\(H^1\) is \((e_2-e_3)\otimes U_\ell\), the image of \(f_{23}^*\).  At
+the member \(s=3\), where \(R_9\) is the curve \(y^2=x^3-9x+9\) without
+complex multiplication, we show that \(f'=-f_{23}\) after an
+isomorphism \(R'\cong R_9\); then the degree computed above is the
+degree of \(f_{45}^*[0]\cdot f_{23}^*[0]\).
+
+\emph{The two maps are proportional.}  Fix an isomorphism of \(R'\) with
+\(R_9\), and write \(S=S_3\).  Then \(f'\) and \(f_{23}\) are maps
+\(S\to R_9\), so
+\(f'=\alpha'\circ a+c'\) and \(f_{23}=\alpha\circ a+c\) for the Albanese
+map \(a\), points \(c,c'\) and homomorphisms
+\(\alpha,\alpha'\colon\Alb(S)\to R_9\).  A homomorphism is determined
+by its pullback on \(H^1\), and by \eqref{eq:W-isotypic} and
+Proposition~\ref{prop:edge-maps}(2) the pullbacks are maps
+\(H^1(R_9)\to W\otimes U\) of Hodge structures.  Since
+\(\operatorname{End}(R_9)=\Z\), such a map has the form
+\(\xi\mapsto w\otimes\upsilon(\xi)\) for a unique \(w\in W_\Q\), and its
+image is \(w\otimes U\).  The images of \(f'^*\) and \(f_{23}^*\) are
+both \((e_2-e_3)\otimes U\), so \(b\alpha'=a_0\alpha\) for coprime
+integers \(a_0,b\) with \(b\ne0\).
+
+\emph{The witness.}  In the coordinates of the certificate the curve
+\(D\) at \(s=3\) is \(r^2=f_9(1-u^2)\) with \(f_9(x)=x^3-9x+9\), so that
+\(\rho(u,r)=(1-u^2,r)\) lands in \(R_9\colon y^2=f_9(x)\).  The quotient by
+\((u,r)\mapsto(-u,-r)\) is \(R'\colon Y^2=X^3+6X^2+3X-1\), with
+\(X=u^{-2}\), \(Y=ru^{-3}\), and \((X,Y)\mapsto(X+2,Y)\) is an
+isomorphism \(R'\to R_9\).  Let \(L_0\) be the line spanned by
+\(e_2-e_3\) and \(e_4-e_5\) in the six coordinates, and let
+\(L_1=g_1L_0\), \(L_2=g_2L_0\) with \(g_1=021435\) and \(g_2=031524\) in
+one-line notation; both lines are defined over \(\Q\), and
+\(L_1=\langle e_1-e_4,e_3-e_5\rangle\),
+\(L_2=\langle e_1-e_5,e_2-e_4\rangle\).  With \(P=(15,-57)=2\cdot(-3,3)\),
+the certificate \texttt{frobenius-intersection} finds
+\[
+ f'(L_1)=P,\quad f_{23}(L_1)=-P,\qquad f'(L_2)=-P,\quad f_{23}(L_2)=P .
+\]
+Taking differences, \(b\cdot2P=a_0\cdot(-2P)\), and \(x(2P)=1491/361\) is
+not integral, so \(P\) has infinite order by the Nagell--Lutz theorem.
+Hence \(a_0=-b\), so \(\alpha'=-\alpha\), and evaluating at \(L_1\)
+gives \(c'=-c\).  Thus \(f'=-f_{23}\) exactly, and \((f_{45},f')\) is
+\((f_{45},f_{23})\) followed by \(1\times[-1]\), which fixes the divisor
+\([0]\).  Hence the degree of \(f_{45}^*[0]\cdot f_{23}^*[0]\) is \(16\)
+at \(s=3\).
+
+\emph{All members.}  Let \(U\subset\mathbf A^1_\Q\) be the open
+subscheme of parameters \(s\) with \(X_s\) smooth, \(f\) separable with
+nonzero constant term (so that \(D\) is nonsingular) and
+\(z(z+27)(z-5)\ne0\); it is the complement of finitely many closed
+points and contains \(s=3\).  Over \(U\) the Fano scheme
+\(\mathcal S_U\) is smooth and projective \cite[(4.2)]{AltmanKleiman}
+and the curves \(R_z\) form an abelian scheme \(\mathcal R_U\).  As in
+Step~1 below, the N\'eron mapping property at every point of \(U\)
+\cite[\S1.2]{BLR} extends \(f_{45}\) and \(f_{23}\) from the generic
+fibre to morphisms \(\mathcal S_U\to\mathcal R_U\) that restrict on
+each fibre to the edge maps of that member.  Put
+\(\mathcal L_1=f_{45}^*\mathcal O(0)\) and
+\(\mathcal L_2=f_{23}^*\mathcal O(0)\), line bundles on
+\(\mathcal S_U\), hence flat over \(U\).  On each fibre the degree of
+\(f_{45}^*[0]\cdot f_{23}^*[0]\) is
+\(\chi(\mathcal O)-\chi(\mathcal L_1^{-1})-\chi(\mathcal L_2^{-1})
++\chi(\mathcal L_1^{-1}\otimes\mathcal L_2^{-1})\)
+\cite[V, Exercise~1.1]{Hartshorne}, and each Euler characteristic is
+constant on the integral scheme \(U\) \cite[III, Theorem~9.9]{Hartshorne}.
+So the degree is \(16\) at every point of \(U\).  A member over a
+field \(k'\) of characteristic zero is the base change of the fibre at
+the image of \(s\) in \(U\), and intersection numbers do not change
+under extension of the base field.
+\end{proof}
+
+\begin{lemma}[Cohomology of the Fano surface modulo seven]
+\label{lem:fano-cohomology}
+\begin{enumerate}
+\item \(H^1(\overline S,\kk)\) has the basis
+  \(\overline x_0,\dots,\overline x_4,\overline y_0,\dots,\overline y_4\).
+\item The cup product induces an isomorphism
+  \(\bigwedge^2H^1(\overline S,\kk)\to H^2(\overline S,\kk)\).
+\item For \(a,b,c,d\) among the \(\overline x_i,\overline y_i\),
+  \(\int_{\overline S}abcd=4\,I_0(a\wedge b,c\wedge d)\), with \(I_0\)
+  as in \eqref{eq:I0}.
+\end{enumerate}
+In particular \(I_0\) is nondegenerate over \(\kk\).
+\end{lemma}
+
+\begin{proof}
+By Step~1 it suffices to prove the corresponding statements with
+\(\Z_7\)-coefficients on a geometric fibre in characteristic zero, for
+lifts of \(\overline x\), \(\overline y\) to a basis of
+\(H^1(\overline R_z,\Z_7)\) with \(\int xy=1\).
+
+Over \(\C\), the Albanese map embeds the Fano surface in its Albanese
+variety \(J\), a principally polarized abelian fivefold, with class
+\(\theta^3/3!\) \cite[Proposition~13.1]{ClemensGriffiths}.  Let \(\mathcal E\) be the
+alternating form on \(H^1(J)=H^1(S)\) dual to the polarization.
+Then for classes of degree one
+\[
+ \int_Sabcd=\int_Jabcd\,\frac{\theta^3}{3!}
+ =\mathcal E(a,b)\mathcal E(c,d)-\mathcal E(a,c)\mathcal E(b,d)
+  +\mathcal E(a,d)\mathcal E(b,c).
+\]
+The form \(\mathcal E\) is invariant under \(A_5\).  On
+\(H^1=W\otimes U_7\) the invariant alternating forms are the products
+of an invariant symmetric form on \(W\) and an alternating form on
+\(U_7\), because \((\bigwedge^2W)^{A_5}=0\); and the invariant symmetric
+forms on \(W\) are the multiples of the dot product.  With
+Proposition~\ref{prop:edge-maps}(2) this gives
+\(\mathcal E(x_i,y_j)=\gamma(\delta_{ij}+1)\) and
+\(\mathcal E(x_i,x_j)=\mathcal E(y_i,y_j)=0\) for a scalar \(\gamma\).
+Hence \(\int_Sabcd=\gamma^2I_0\).  By \eqref{eq:triangle} the class of
+\(f_{23}^*[0]\) is \((x_2-x_3)(y_2-y_3)\), that of \(f_{45}^*[0]\) is
+\(x_4y_4\), and \eqref{eq:I0} gives
+\(I_0\big(x_4\wedge y_4,(x_2-x_3)\wedge(y_2-y_3)\big)=4\).
+Lemma~\ref{lem:calibration} gives \(16=4\gamma^2\), so \(\gamma^2=4\).
+This proves (3).
+
+The determinant of \(\mathcal E\) on the span of the \(x_i,y_i\) is
+\(\det\big(\gamma(\delta_{ij}+1)\big)^2=(6\gamma^5)^2\), a unit at
+seven, and \(\mathcal E\) is unimodular on \(H^1(S,\Z_7)\).  So the
+\(x_i,y_i\) form a \(\Z_7\)-basis, which gives (1).  For (2): the group
+\(H_1(S,\Z)\) is torsion-free \cite{Collino}, as recalled in
+\cite[\S3]{BeauvillePi1}, and the image of
+\(\bigwedge^2H^1(S,\Z)\) in \(H^2(S,\Z)\) has index two
+\cite[\S3, Proposition~2 and Remark~4]{BeauvillePi1}.  Hence
+\(H^2(S,\Z_7)\) and \(H^3(S,\Z_7)\) are torsion-free,
+\(H^2(\overline S,\kk)=H^2(\overline S,\Z_7)\otimes\kk\), and (2)
+follows.  The cup form on \(H^2(\overline S,\kk)\) is perfect by
+Poincar\'e duality, so \(4I_0\) is nondegenerate.
+\end{proof}
+
+\paragraph{Step 4: the arithmetic diagonal.}
+Let \(Q=4I_0\) be the Gram matrix of the cup form in the basis
+\(\xi_\alpha\) of \(H^2(\overline S,\kk)=\bigwedge^2\mathbf V\), and
+use the same letters \(\xi_\alpha\) for the exterior products of the
+classes \(x_i,y_i\) on \(S\) over \(k\); these lie in
+\(H^2(S,\kk(r))\), where \(r\) is the number of factors \(y\).  Since
+\(\omega\) pairs \(W_x\) only with \(W_y\), an entry
+\(Q_{\alpha\beta}\) is nonzero only if \(\xi_\alpha\) and \(\xi_\beta\)
+together contain two factors \(y\), and the same holds for \(Q^{-1}\).
+Define
+\[
+ \delta=(1\times c)^*[\Delta_S],\qquad
+ \delta'=\sum_{\alpha,\beta}(Q^{-1})_{\alpha\beta}\,
+   \mathrm{pr}_1^*\xi_\alpha\cup\mathrm{pr}_2^*(c^*\xi_\beta),
+\]
+both in \(H^4(S\times S,\kk(2))\), where \(c^*=\sum_hc_h\,h^*\).
+
+\begin{lemma}[Arithmetic diagonal]\label{lem:arithmetic-diagonal}
+\(\delta=\delta'\) in \(H^4(S\times S,\kk(2))\).
+\end{lemma}
+
+\begin{proof}
+\emph{Geometric classes.}  The K\"unneth component of
+\([\Delta_{\overline S}]\) in
+\(H^j(\overline S)\otimes H^{4-j}(\overline S)\) is annihilated by
+\(1\otimes c^*\) for \(j\ne2\): the groups \(H^0\) and \(H^4\) are
+trivial representations, and \(H^1\) and \(H^3\cong(H^1)^\vee(-2)\) are
+sums of copies of \(W\) by Lemma~\ref{lem:fano-cohomology}(1), while
+\(c\) annihilates the trivial representation and \(W\).  In bidegree
+\((2,2)\) the diagonal is the inverse of the cup form, so the images of
+\(\delta\) and \(\delta'\) in \(H^4(\overline S\times\overline S,\kk(2))\)
+agree.
+
+\emph{The ambiguity.}  By Hochschild--Serre,
+\(\delta-\delta'\) lies in
+\(H^1\big(k,H^3(\overline S\times\overline S,\kk(2))\big)\).  The
+sequence is equivariant for \(A_5\times A_5\), and both classes are
+fixed by the idempotent \(1\times c\) and by the diagonal copy of
+\(A_5\).  Therefore
+\[
+ \delta-\delta'\in H^1\Big(k,\big((1\otimes c)H^3(\overline S\times
+ \overline S,\kk(2))\big)^{A_5}\Big),
+\]
+where we used Step~2 to pass the invariants inside.  Now
+\((1\otimes c)H^3(\overline S\times\overline S)
+=H^1(\overline S)\otimes cH^2(\overline S)\), since \(c\) annihilates
+\(H^0\), \(H^1\) and \(H^3\) of the second factor.  The first factor is
+a sum of copies of the self-dual representation \(W\), and
+\(cH^2(\overline S)\) contains no copy of \(W\).  By Schur's lemma the
+diagonal invariants vanish.
+\end{proof}
+
+A statement about geometric classes alone would leave the term in
+\(H^1(k,H^3)\) undetermined.  It is the absence of \(W\) from
+\(cH^2\) and its presence as the only constituent of \(H^1\) that
+removes it.
+
+\paragraph{Step 5: twisted Frobenius and fixed lines.}
+For \(g\in A_5\) pull the identity of
+Lemma~\ref{lem:arithmetic-diagonal} back along
+\((1,gF)\colon S\to S\times S\), cup with \(x_i\), and apply
+\(\int_S\).
+
+\emph{Left side.}  Since \((1\times h)\circ(1,gF)=(1,hgF)\),
+\[
+ (1,gF)^*\delta=\sum_hc_h\,(1,hgF)^*[\Delta_S]
+ =\sum_hc_h\,\big[\mathrm{Fix}(hgF)\big].
+\]
+The differential of \(F\) is zero, so the graph of \(hgF\) meets the
+diagonal transversally and \(\mathrm{Fix}(hgF)\) is a reduced
+zero-dimensional scheme; each fixed line counts once.  Since
+\((hgF)^n=(hg)^nF^n\), its geometric points are defined over the
+extension of \(k\) of degree the order of \(hg\).  For a closed point
+\(P\) of \(S\), \(\int_Sx_i\cup[P]\) is the corestriction of the
+restriction of \(x\) to \(f_{i5}(P)\), which is \(\log_G\) of the sum
+of the conjugates of \(f_{i5}(P)\), because \(x\) is additive.  Hence
+\[
+ \int_Sx_i\cup(1,gF)^*\delta=\sum_hc_h\log_G\sigma_{hg,i}=b_{g,i}.
+\]
+
+\emph{Right side.}  The maps \(f_{i5}\) are defined over \(k\), so
+\(F^*x_i=x_i\) and \(F^*y_i=p\,y_i\).  With the formula for \(g^*\) in
+Step~3, \((gF)^*=F^*g^*\) acts on the exterior products
+\(\xi_\beta\) by \(\tau_g\).  Let \(\ell_S\) be the linear form on
+\(\bigwedge^5\mathbf V\) given by
+\(v_1\wedge\dots\wedge v_5\mapsto\int_Sv_1\cdots v_5\) on
+\(\bigwedge^3W_x\otimes\bigwedge^2W_y\) and by zero on the other
+summands.  It is invariant under \(A_5\), so \(\ell_S\in\mathcal L\).
+Every term of \(x_i\cup(1,gF)^*\delta'\) contains exactly two factors
+\(y\), and \(Q^{-1}=\tfrac14I_0^{-1}\).  Comparing with
+\eqref{eq:system},
+\[
+ \int_Sx_i\cup(1,gF)^*\delta'=\tfrac14\,m_{g,i}(\ell_S).
+\]
+Therefore
+\begin{equation}\label{eq:fixed-line-system}
+ m_{g,i}(\ell_S)=4\,b_{g,i}\qquad\text{for all }g\in A_5,\ 0\le i\le4 .
+\end{equation}
+
+\paragraph{Step 6: the graph class.}
+We compute \(\lambda_p(\overline Z_s)\) in terms of \(\ell_S\).  The
+class of the origin of \(R\) in \(H^2(R,\kk(1))\) is \(x\cup y\): the
+two have the same geometric class, their difference lies in
+\(H^1(k,H^1(\overline R,\kk(1)))\), on which \([-1]^*\) acts by \(-1\),
+and both are fixed by \([-1]^*\).  The graph \(\Gamma_F\) is the
+pullback of the origin under \((P_a,P_b)\mapsto F(P_a)-P_b\), so its
+class is \((x_a-x_b)(p\,y_a-y_b)\), where the indices denote pullback
+from the factors.  Its component of K\"unneth type \((1,1)\) is
+\[
+ (\pi_1\otimes\pi_1)[\Gamma_F]=-x_a\,y_b+p\,y_a\,x_b .
+\]
+For a zero-cycle \(\zeta\) on \(R\) one has
+\(\int_R[\zeta]\cup x=\log_G(\text{sum of }\zeta)\).  Hence, for a cycle
+\(Y\) on \(R^5\),
+\begin{equation}\label{eq:lambda-cup}
+ \log_G\lambda_p(Y)=\int_{R^5}[Y]\cup\vartheta,\qquad
+ \vartheta=[\Gamma^{12}]\cup[\Gamma^{34}]\cup\mathrm{pr}_5^*x .
+\end{equation}
+If \(Y=\Pi Y_0\), the projection formula and
+\(\Pi={}^t\Pi\) give \(\int[Y]\cup\vartheta=\int[Y_0]\cup\Pi\vartheta\),
+and
+\[
+ \pi_1^{\otimes5}\vartheta=(-x_1y_2+p\,y_1x_2)(-x_3y_4+p\,y_3x_4)\,x_5 .
+\]
+Take \(Y_0=f^\flat_*[S]\).  Then \(\int[Y_0]\cup\Pi\vartheta
+=\int_S(f^\flat)^*\Pi\vartheta\).  Pulling back along the unbased star
+\(f\) replaces the classes of the \(a\)-th factor by
+\(x_{a-1},y_{a-1}\).  The four monomials of
+\(\pi_1^{\otimes5}\vartheta\), reordered with the factors \(x\) first,
+are
+\[
+ -x_1x_3x_5\,y_2y_4,\quad -p\,x_1x_4x_5\,y_2y_3,\quad
+ -p\,x_2x_3x_5\,y_1y_4,\quad -p^2\,x_2x_4x_5\,y_1y_3,
+\]
+and the corresponding shuffles have signs \(-1,+1,+1,-1\).  The signed
+average over \(\mathfrak S_5\) sends a monomial \(x_Iy_J\) to
+\(\sgn(I,J)\) times \(\tfrac{3!\,2!}{5!}\) times the full alternating
+sum.  Therefore
+\[
+ \int_Sf^*\Pi\vartheta=\frac{1-2p+p^2}{10}\,\mathsf D(\ell_S)
+ =\frac{(p-1)^2}{10}\,\mathsf D(\ell_S).
+\]
+
+\emph{The base point.}  Replacing \(f\) by \(f^\flat\) leaves the
+\(y_i\) unchanged, since \(H^1(k,\kk(1))=0\), and replaces \(x_i\) by
+\(x_i-\epsilon_i\) with constant classes
+\(\epsilon_i\in H^1(k,\kk)\).  A product of two constant classes is
+zero because \(k\) has cohomological dimension one.  A term with one
+constant class is \(\epsilon_i\) times an alternating sum of the
+geometric numbers
+\(\int_{\overline S}x_ax_by_cy_d=4I_0(x_a\wedge x_b,y_c\wedge y_d)\)
+over four distinct indices, and
+\(I_0(x_a\wedge x_b,y_c\wedge y_d)
+=-\omega(x_a,y_c)\omega(x_b,y_d)+\omega(x_a,y_d)\omega(x_b,y_c)=0\)
+when the indices are distinct, because then all four values of
+\(\omega\) are \(1\).  So the based and unbased stars give the same
+value.
+
+\emph{The inverse surface.}  \([-1]^*\) acts on \(\Pi\vartheta\) by
+\((-1)^5\), so \([-1]_*f^\flat_*[S]\) contributes the negative.  In
+total
+\begin{equation}\label{eq:lambda-D}
+ \log_G\lambda_p(\overline Z_s)=2\cdot\frac{(p-1)^2}{10}\,
+ \mathsf D(\ell_S).
+\end{equation}
+Here we used that the reduction of the cycle \(Z_s\) is the cycle
+defined by the same formula on the special fibre, since proper
+pushforward and the correspondences \(\Pi\) and \([-1]\) commute with
+specialization.  If
+\(\sum\kappa_{g,i}m_{g,i}=\tfrac{(p-1)^2}{10}\mathsf D\) on
+\(\mathcal L\), then \eqref{eq:fixed-line-system} and
+\eqref{eq:lambda-D} give
+\(\log_G\lambda_p(\overline Z_s)=2\sum\kappa_{g,i}m_{g,i}(\ell_S)
+=8\sum\kappa_{g,i}b_{g,i}\).  This proves part~(3).
+
+\paragraph{Step 7: a functional of the global class; transport.}
+Let \(E'\), \(T'\) and \(Y\) be as in part~(1), let \(\mathcal E'\) be
+the abelian scheme over \(\Z_{(p)}\) with generic fibre \(E'\), and let
+\(\mathcal Y\) be the closure of \(Y\) in \(\mathcal E'^5\).  The
+correspondence \(\Pi\) extends to \(\mathcal E'^5\).  The cycle class of
+\(\mathcal Y\) in \(H^6(\mathcal E'^5\otimes\Z_p,\Z_7(3))\) restricts to
+the class of \(Y\) on the generic fibre and to the class of
+\(\overline Y\) on the special fibre, and by proper base change the
+second restriction is an isomorphism; compare
+\cite[Proposition~3.1]{BuhlerSchoenTop}.  Applying \(\Pi\) and
+Proposition~\ref{prop:sym5-projector}(2) on both fibres, the
+restriction of \(\cl(Y)\) to \(\Q_p\) is the inflation of
+\(\cl(\overline Y)\in H^1(\F_p,T')\).  Inflation
+\(H^1(\F_p,T')\to H^1(\Q_p,T')\) is injective.  Every class in
+\(H^1(\Q,T')\) is unramified at \(p\)
+(Proposition~\ref{prop:local-conditions}(1) and its proof), so we may
+define
+\[
+ \Lambda_p(a)=\int_{E'^5_{\F_p}}\big(a|_{\F_p}\bmod7\big)\cup\Pi\vartheta
+ \ \in\kk,
+\]
+identified with a point of \(E'(\F_p)[7]\) through \(G\).  It is
+linear, and \(\Lambda_p(\cl(Y))=\log_G\lambda_p(\overline Y)\) by
+\eqref{eq:lambda-cup}.  This proves part~(1).
+
+For part~(2), choose the classes \(x,y\) on \(R\) and \(x',y'\) on
+\(R'\).  Then \(\phi^*x'=\alpha x\) and \(\phi^*y'=\beta y\) with
+\(\alpha\beta=\deg\phi\), so
+\((\phi\times\phi)^*(\pi_1\otimes\pi_1)[\Gamma_F]=
+\deg\phi\cdot(\pi_1\otimes\pi_1)[\Gamma_F]\), and the pushforward
+\(\phi_*\) on the fifth factor sends the sum of a zero-cycle to its
+image under \(\phi\).  The projection formula gives the claim.
+\qed
+
+\begin{remark}[Which functional is measured]\label{rem:why-graphs}
+On \(T/7T\) the arithmetic Frobenius at \(p\) has eigenvalues
+\(p^{i-2}\), \(0\le i\le5\), on the monomials \(e_1^{5-i}e_2^{i}\) in
+eigenvectors \(e_1,e_2\) of \(E[7]\) with eigenvalues \(1,p\).  The
+group \(H^1(\F_p,T/7T)\) is the space of coinvariants, spanned by the
+monomials with \(p^{i-2}\equiv1\): the indices \(i=2,5\) for
+\(p\equiv2\) and \(i=0,2,4\) for \(p\equiv6\) modulo seven.  Each graph
+contracts one factor \(e_1\) against one factor \(e_2\), so
+\(\Lambda_p\) is \((p-1)^2/10\) times a unit times the coordinate
+\(i=2\).  The other unramified coordinates are not measured.
+\end{remark}
+
+\subsection{The three rows}\label{subsec:rows}
+
+We apply Theorem~\ref{thm:graph-functional} to the four marked members
+\(\pm s_0\), \(\pm r_0\) of Section~\ref{subsec:two-cycles} at the
+primes \(23\), \(97\) and \(653\), in which \(-11\) is a square.  The
+order of \(E(\F_p)\) is \(21\), \(105\), \(651\) respectively; each is
+divisible by seven exactly once, and \(p\equiv2,6,2\) modulo
+seven.
+
+\begin{lemma}[Smoothness; computer-assisted]\label{lem:smoothness}
+For \(p\in\{23,97,653\}\) and each of the residues
+\begin{align*}
+ s&\equiv\pm9,& r&\equiv\pm3&&\pmod{23},\\
+ s&\equiv\pm38,& r&\equiv\pm39&&\pmod{97},\\
+ s&\equiv\pm51,& r&\equiv\pm231&&\pmod{653}
+\end{align*}
+of the square roots of \(z=-11\) and \(w=729/z\), the reduced cubic is
+smooth, the reductions of \(D\) and of the root curve are nonsingular,
+and the incidence recipe for the edge maps is defined on a nonempty
+open subset of the Fano surface, where it agrees with an independent
+evaluation of the chord through the two incidence points.
+\end{lemma}
+
+\begin{lemma}[Detector rows; computer-assisted]\label{lem:detector}
+For \(p\equiv2\) and for \(p\equiv6\) modulo seven, the form
+\(\tfrac{(p-1)^2}{10}\mathsf D\) lies in the span of the forms
+\(m_{g,i}\) on \(\mathcal L\).  The forms \(m_{g,i}\) span a space of
+dimension \(2\) for \(p\equiv2\) and \(3=\dim\mathcal L\) for
+\(p\equiv6\).  Let \(h_2,h_5,h_5',h_3\in A_5\) be the permutations of
+the labels \(0,\dots,5\) with one-line notation
+\(013254\), \(024153\), \(045231\), \(120534\), of orders
+\(2,5,5,3\).  Invariance under centralizers gives
+\(\log_G\sigma_{h,\cdot}\) the shapes
+\[
+ (r_1,r_1,r_2,r_2,0),\quad(r_3,0,0,0,0),\quad(r_4,0,0,0,0),\quad
+ (r_5,r_5,r_5,0,0)
+\]
+for these four elements, and \(\sigma_1=0\).  In terms of the
+\emph{raw logarithms} \(\mathbf r=(r_1,\dots,r_5)\), formula
+\eqref{eq:detector} reads
+\[
+ \log_G\lambda_p(\overline Z_s)=8\,\mathbf h_p\cdot\mathbf r,\qquad
+ \mathbf h_p=\begin{cases}(5,5,2,0,1)&p\equiv2\pmod7,\\
+                         (0,2,2,5,3)&p\equiv6\pmod7.\end{cases}
+\]
+For \(p\equiv2\) the raw logarithms of every member satisfy
+\(r_1+3r_2+3r_3+3r_4=0\).
+\end{lemma}
+
+Both lemmas are finite exact computations; their certificates are
+\texttt{detector\_rows}, \texttt{rational\_pair\_97} and the control K1
+of Section~\ref{sec:computational-checks}.  The system
+\eqref{eq:system} depends on \(p\) only through \(p\bmod7\).  For
+\(p\equiv3,5\) the form \(\mathsf D\) is not in the span, and the
+method gives no value; this is why \(59\), where \(E(\F_{59})\) has
+order \(63\), is not used.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rcrcc@{}}
+\toprule
+\(p\) & source & marking & \(\mathbf r\bmod7\) &
+  \(8\,\mathbf h_p\cdot\mathbf r\)\\
+\midrule
+23 & \(z\) & \(9\) & \((3,4,5,4,4)\) & 0\\
+23 & \(z\) & \(-9\) & \((1,4,3,2,4)\) & 0\\
+23 & \(w\) & \(3\) & \((3,3,5,5,6)\) & 4\\
+23 & \(w\) & \(-3\) & \((0,3,2,2,6)\) & 4\\
+97 & \(z\) & \(38\) & \((0,0,5,4,1)\) & 5\\
+97 & \(z\) & \(-38\) & \((0,0,3,2,1)\) & 5\\
+97 & \(w\) & \(39\) & \((0,0,5,1,2)\) & 0\\
+97 & \(w\) & \(-39\) & \((0,0,6,2,2)\) & 0\\
+653 & \(z\) & \(51\) & \((6,0,0,5,6)\) & 1\\
+653 & \(z\) & \(-51\) & \((1,0,2,0,6)\) & 1\\
+653 & \(w\) & \(231\) & \((6,0,1,4,5)\) & 2\\
+653 & \(w\) & \(-231\) & \((1,0,3,6,5)\) & 2\\
+\bottomrule
+\end{tabular}
+\caption{Raw logarithms of the fixed-line sums on the root curves, and
+the resulting logarithm of \(\lambda_p(\overline Z_s)\).  The two
+markings of each source agree in the last column.}
+\label{tab:raw}
+\end{table}
+
+\begin{proposition}[The three rows; computer-assisted]
+\label{prop:independence}
+Let \(G_{23}=(0,6)\), \(G_{97}=(10,15)\), \(G_{653}=(42,103)\) be the
+lexicographically first affine points of order seven of \(E\) over
+\(\F_p\).  Then
+\[
+\begin{array}{c|cc|c}
+ p&\Lambda_p(\cl A)&\Lambda_p(\cl B)&\text{logarithms}\\\hline
+ 23&O&(0,6)&(0,1)\\
+ 97&(60,2)&O&(3,0)\\
+ 653&(262,644)&(262,9)&(5,2)
+\end{array}
+\]
+The three minors of this matrix are \(4\), \(2\), \(6\) modulo seven,
+for the pairs of rows \((23,97)\), \((23,653)\), \((97,653)\).
+\end{proposition}
+
+\begin{proof}
+By Theorem~\ref{thm:graph-functional}(1) and
+Definition~\ref{def:cycles-AB}, \(\Lambda_p(\cl A)\) is \(\lambda_p\)
+of the reduction of \(A\).  At these primes \(-11\) is a square, so
+\(p\) splits in \(k_0\), and the reduction of \(D_z\) is half the sum
+of the reductions of \(Z_{s_0}\) at the two places above \(p\), which
+are the cycles \(\overline Z_s\) for the two residues \(s\); similarly
+for \(D_w\).  By Lemmas~\ref{lem:smoothness} and~\ref{lem:detector} and
+Theorem~\ref{thm:graph-functional}(3), the values of
+\(\log\lambda_p(\overline Z_s)\) on the root curves are those of
+Table~\ref{tab:raw}, computed from the enumerated fixed lines.  The two
+markings agree, so the half-sum has the same value.  By
+Theorem~\ref{thm:graph-functional}(2) the point for \(A\) is
+\(9\,\kappa_0\phi_z\) of the root point and the point for \(B\) is
+\(\kappa_0\kappa_w\) of the root point.  Table~\ref{tab:transport}
+carries out these transports.  On each root curve let \(G_R\) be the
+lexicographically first point of full order \(n=\#R(\F_p)\), and \(T_1\)
+the point of \(R(\F_p)[7]\) with \(\log_{G_R}\) equal to \(1\), that is,
+\(T_1=eG_R\) with \(e\equiv1\pmod7\) and \(e\equiv0\pmod{n/7}\).  The
+root point is \(\ell_RT_1\), with \(\ell_R\) the last column of
+Table~\ref{tab:raw}; its image is \(\ell_R\,\tau(T_1)\), where \(\tau\)
+is \(\kappa_0\phi_z\) or \(\kappa_0\kappa_w\), and
+\(\log_{G_p}\) of the image is \(9\mu\ell_R\) or \(\mu\ell_R\) with
+\(\mu=\log_{G_p}\tau(T_1)\).
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rclccccc@{}}
+\toprule
+\(p\) & source & root curve mod \(p\) & \(G_R\) & \(T_1\) &
+  \(\tau(T_1)\) & \(\mu\) & \(\ell_R\mapsto\log\)\\
+\midrule
+23  & \(z\) & \(y^2=x^3+18x+13\)   & \((0,6)\)   & \((16,2)\)   & \((5,2)\)    & 4 & \(0\mapsto0\)\\
+23  & \(w\) & \(y^2=x^3+21x+12\)   & \((0,9)\)   & \((5,14)\)   & \((4,12)\)   & 2 & \(4\mapsto1\)\\
+97  & \(z\) & \(y^2=x^3+96x+69\)   & \((10,34)\) & \((54,57)\)  & \((10,15)\)  & 1 & \(5\mapsto3\)\\
+97  & \(w\) & \(y^2=x^3+84x+70\)   & \((11,26)\) & \((79,1)\)   & \((81,51)\)  & 2 & \(0\mapsto0\)\\
+653 & \(z\) & \(y^2=x^3+574x+439\) & \((1,19)\)  & \((24,72)\)  & \((42,550)\) & 6 & \(1\mapsto5\)\\
+653 & \(w\) & \(y^2=x^3+272x+386\) & \((0,87)\)  & \((417,13)\) & \((42,103)\) & 1 & \(2\mapsto2\)\\
+\bottomrule
+\end{tabular}
+\caption{Transport of the graph functional from the root curves to
+\(E\).  For the source \(z\) the map \(\tau=\kappa_0\phi_z\) has degree
+three and the value is \(9\mu\ell_R\bmod7\); for \(w\) the map
+\(\tau=\kappa_0\kappa_w\) is an isomorphism and the value is
+\(\mu\ell_R\).  Here \(\mu=\log_{G_p}\tau(T_1)\) with \(G_p\) as in
+Proposition~\ref{prop:independence}, and \(n=21,105,651\).  The images
+use the reductions of \(\phi_z\), \(\kappa_0\) and of \(c=-21/11\).}
+\label{tab:transport}
+\end{table}
+
+\begin{corollary}[Independence modulo seven]\label{cor:independence}
+The images of \(\cl(A)\) and \(\cl(B)\) in \(H^1(\Q,T)\otimes\kk\) are
+linearly independent.
+\end{corollary}
+
+\begin{proof}
+A relation \(a\,\cl(A)+b\,\cl(B)\in7H^1(\Q,T)\) with \(a,b\in\Z_7\)
+gives \(a\Lambda_p(\cl A)+b\Lambda_p(\cl B)=0\) for each \(p\).  Two
+rows with nonzero minor force \(a\equiv b\equiv0\) modulo seven.
+\end{proof}
+
+\begin{remark}[The two zeros]\label{rem:zeros}
+A different choice of \(G_p\) multiplies a row by a unit, so only the
+rank of the matrix has a meaning.  The entries of \(A\) at \(23\) and
+of \(B\) at \(97\) are zero.  The minor of the rows \((97,653)\) does
+not involve the first, and the minor of the rows \((23,653)\) does not
+involve the second; writing \(a\) and \(b\) for these two entries, all
+three minors vanish only for \((a,b)=(6,4)\).  Independence therefore
+does not depend on either zero alone.  We know no structural reason for
+the two zeros, nor for the relation
+\(\Lambda_{653}(\cl B)=-\Lambda_{653}(\cl A)\); see
+Problem~\ref{prob:zeros}.
+\end{remark}
+
+\begin{remark}[Choice of primes]\label{rem:prime-choice}
+A prime \(p\) gives a complete row by this method when \(-11\) is a
+square modulo \(p\), the curve \(E\) is eligible at \(p\), the residue of \(p\) modulo seven is one for which
+\(\mathsf D\) lies in the span of the forms \(m_{g,i}\), and the four
+marked cubics are smooth.  Lemma~\ref{lem:detector} establishes the span
+condition for the residues \(2\) and \(6\).  The residue \(4\) has the
+same fixed-index set as the residue \(2\) (Remark~\ref{rem:why-graphs}),
+since \(2\) and \(4\) both have order three modulo seven; the prime scan
+recorded in the certificate of control K1 runs the detector computation
+at every prime below \(1500\) at which \(-11\) is a square and \(E\) is
+eligible, and finds the span condition exactly at the residues \(2\),
+\(4\), \(6\).  Below \(1500\) the conditions other than smoothness hold
+exactly for \(p=23,97,653,1087,1409,1453\); at \(1087\) the group
+\(E(\F_{1087})\) has even order \(1120\), which
+Theorem~\ref{thm:graph-functional}(3) allows.  Smoothness of the marked
+cubics has been checked only at \(23\), \(97\) and \(653\).
+\end{remark}

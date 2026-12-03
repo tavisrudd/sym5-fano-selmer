@@ -1,0 +1,18 @@
+E: conductor 176, kodaira(2) -1, kodaira(11) 7, v2(Dmin) 8, v2(j) 13
+E' = E (x) chi_-4: a-invariants [0, 1, 0, -77, -289], conductor 44, kodaira(2) -4, v2(Dmin) 8
+local root numbers of E: w2 -1, w11 -1, global -1
+Sym^1: conductor 2^4 * 11^1 (predicted 2^4 * 11^1), sign -1
+Sym^2: conductor 2^2 * 11^2 (predicted 2^2 * 11^2), sign 1
+Sym^3: conductor 2^8 * 11^3 (predicted 2^8 * 11^3), sign 1
+Sym^4: conductor 2^4 * 11^4 (predicted 2^4 * 11^4), sign 1
+Sym^5: conductor 2^12 * 11^5 (predicted 2^12 * 11^5), sign 1
+Sym^6: conductor 2^4 * 11^6 (predicted 2^4 * 11^6), sign 1
+Sym^7: conductor 2^16 * 11^7 (predicted 2^16 * 11^7), sign -1
+Sym^8: conductor 2^6 * 11^8 (predicted 2^6 * 11^8), sign 1
+predicted exponents agree for n = 1..8: 1
+Sym^1: A=1 B=0, predicted w2 -1 w11 -1 winf -1 sign -1; lfunsympow sign -1
+Sym^3: A=1 B=1, predicted w2 1 w11 -1 winf -1 sign 1; lfunsympow sign 1
+Sym^5: A=2 B=1, predicted w2 -1 w11 -1 winf 1 sign 1; lfunsympow sign 1
+Sym^7: A=3 B=1, predicted w2 1 w11 -1 winf 1 sign -1; lfunsympow sign -1
+Sym^9: A=3 B=2, predicted w2 -1 w11 -1 winf -1 sign -1; lfunsympow sign -1
+predicted signs agree for odd n = 1..9: 1

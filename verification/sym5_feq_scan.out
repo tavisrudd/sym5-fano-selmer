@@ -1,0 +1,14 @@
+2^10 11^5 sign  1 : feq defect 2^-4
+2^10 11^5 sign -1 : feq defect 2^0
+2^11 11^5 sign  1 : feq defect 2^-4
+2^11 11^5 sign -1 : feq defect 2^0
+2^12 11^5 sign  1 : feq defect 2^-58
+2^12 11^5 sign -1 : feq defect 2^1
+2^13 11^5 sign  1 : feq defect 2^-4
+2^13 11^5 sign -1 : feq defect 2^1
+2^12 11^4 sign  1 : feq defect 2^-3
+2^12 11^4 sign -1 : feq defect 2^0
+2^11 11^4 sign  1 : feq defect 2^-3
+2^11 11^4 sign -1 : feq defect 2^0
+best: 2^12 11^5 sign 1 (defect 2^-58); runner-up defect 2^-4
+first 20000 coefficients equal those of lfunsympow(E,5): 1

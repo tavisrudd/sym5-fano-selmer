@@ -1,0 +1,35 @@
+{
+  "analytic_parameters": [
+    {
+      "conductor": 944784,
+      "root_number": -1,
+      "twist": 1
+    },
+    {
+      "conductor": 44448195634704,
+      "root_number": 1,
+      "twist": -19
+    }
+  ],
+  "coefficients": [
+    -68229,
+    6852141
+  ],
+  "local_tests": [
+    {
+      "coefficient_prime": 7,
+      "determinant_at_five_mod_ell": 1,
+      "order": 21,
+      "prime": 23
+    },
+    {
+      "coefficient_prime": 37,
+      "determinant_at_five_mod_ell": 25,
+      "order": 37,
+      "prime": 31
+    }
+  ],
+  "s": 9,
+  "t": "3/4",
+  "twist": -19
+}

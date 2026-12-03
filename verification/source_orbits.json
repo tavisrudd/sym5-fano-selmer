@@ -1,0 +1,141 @@
+{
+  "marking": {
+    "determinant_sign": -1,
+    "edge_sign": -1,
+    "nonempty_incidence_charts_char_and_s": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        23,
+        9
+      ],
+      [
+        31,
+        9
+      ]
+    ],
+    "permutation": [
+      3,
+      2,
+      0,
+      1,
+      4,
+      5
+    ],
+    "projected_sign": 1,
+    "y_on_test_lines_at_s_9": [
+      [
+        900288,
+        -900288
+      ],
+      [
+        -900288,
+        900288
+      ]
+    ]
+  },
+  "orbits": {
+    "6912": {
+      "degree_two_neighbour": {
+        "quotient": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": -1813607
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": -15926686960519245330291
+          }
+        ],
+        "root": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": -323
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": 20898814459641
+          }
+        ]
+      },
+      "direct": {
+        "quotient": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": 1,
+            "z": 81
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": -5709747
+          }
+        ],
+        "root": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": -19,
+            "z": 9
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": -4047
+          }
+        ]
+      }
+    },
+    "790272": {
+      "degree_two_neighbour": {
+        "quotient": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": -323
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": 71712331573792496945320900801
+          }
+        ],
+        "root": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": -1813607
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": 71314433626861
+          }
+        ]
+      },
+      "direct": {
+        "quotient": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": -19,
+            "z": 9
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": 202259617
+          }
+        ],
+        "root": [
+          {
+            "degree_over_base": 1,
+            "rational_norm_square_class": 1,
+            "z": 81
+          },
+          {
+            "degree_over_base": 3,
+            "rational_norm_square_class": 107597
+          }
+        ]
+      }
+    }
+  }
+}

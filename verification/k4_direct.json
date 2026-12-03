@@ -1,0 +1,2673 @@
+{
+ "additivity_checks": [
+  {
+   "closed": false,
+   "fibre": [
+    2,
+    "T"
+   ],
+   "graph": [
+    0,
+    1
+   ]
+  },
+  {
+   "closed": false,
+   "fibre": [
+    4,
+    "2T"
+   ],
+   "graph": [
+    2,
+    0
+   ]
+  },
+  {
+   "agree": true,
+   "axis_fibres": [
+    11,
+    12,
+    10,
+    12,
+    11
+   ],
+   "closed": true,
+   "fibre": [
+    2,
+    "2T"
+   ],
+   "graph": [
+    1,
+    3
+   ],
+   "graphs_i_plus_minus_i": [
+    11,
+    12,
+    10,
+    12,
+    11
+   ]
+  },
+  {
+   "closed": false,
+   "fibre": [
+    0,
+    "T"
+   ],
+   "graph": [
+    4,
+    3
+   ]
+  }
+ ],
+ "chart_divisor": 12,
+ "curve_a4_a6": [
+  16,
+  0
+ ],
+ "curve_order": 52,
+ "ell": 13,
+ "ell_generator": [
+  3,
+  21
+ ],
+ "fibre_points": {
+  "2T": [
+   56,
+   51
+  ],
+  "T": [
+   10,
+   1
+  ]
+ },
+ "frobenius_decomposition": "F = 5 + 6 i, i(x,y) = (-x, iota*y)",
+ "frobenius_trace": 10,
+ "iota": 50,
+ "marking_s": 2,
+ "obstruction": {
+  "intersection_numbers": {
+   "Gamma_F(01).Gamma_F(23) at p=61": 41168,
+   "Gamma_i(01).Gamma_i(23)": 48
+  },
+  "rational_lines_with_four_vanishing_star_maps": [
+   {
+    "line": [
+     0,
+     1,
+     0,
+     17,
+     60,
+     0,
+     0,
+     1,
+     60,
+     17
+    ],
+    "log": 2,
+    "nonzero_star": 0,
+    "value": [
+     39,
+     38
+    ]
+   },
+   {
+    "line": [
+     0,
+     1,
+     0,
+     43,
+     60,
+     0,
+     0,
+     1,
+     60,
+     43
+    ],
+    "log": 1,
+    "nonzero_star": 0,
+    "value": [
+     3,
+     21
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     0,
+     17,
+     44,
+     0,
+     0,
+     1,
+     60,
+     44
+    ],
+    "log": 2,
+    "nonzero_star": 1,
+    "value": [
+     39,
+     38
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     0,
+     18,
+     43,
+     0,
+     1,
+     0,
+     18,
+     60
+    ],
+    "log": 1,
+    "nonzero_star": 2,
+    "value": [
+     3,
+     21
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     0,
+     43,
+     18,
+     0,
+     0,
+     1,
+     60,
+     18
+    ],
+    "log": 1,
+    "nonzero_star": 1,
+    "value": [
+     3,
+     21
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     0,
+     44,
+     17,
+     0,
+     1,
+     0,
+     44,
+     60
+    ],
+    "log": 2,
+    "nonzero_star": 2,
+    "value": [
+     39,
+     38
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     18,
+     0,
+     60,
+     0,
+     1,
+     18,
+     0,
+     43
+    ],
+    "log": 1,
+    "nonzero_star": 3,
+    "value": [
+     3,
+     21
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     44,
+     0,
+     60,
+     0,
+     1,
+     44,
+     0,
+     17
+    ],
+    "log": 2,
+    "nonzero_star": 3,
+    "value": [
+     39,
+     38
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     60,
+     17,
+     0,
+     0,
+     1,
+     17,
+     60,
+     0
+    ],
+    "log": 1,
+    "nonzero_star": 4,
+    "value": [
+     3,
+     21
+    ]
+   },
+   {
+    "line": [
+     1,
+     0,
+     60,
+     43,
+     0,
+     0,
+     1,
+     43,
+     60,
+     0
+    ],
+    "log": 2,
+    "nonzero_star": 4,
+    "value": [
+     39,
+     38
+    ]
+   }
+  ]
+ },
+ "panel": [
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     1,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "1": 1,
+    "11": 1
+   },
+   "intersection_number": 12,
+   "pair": "two star fibres",
+   "points": 12,
+   "pushforward_logs": [
+    11,
+    9,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     2,
+     3,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "2": 1,
+    "6": 1,
+    "8": 1
+   },
+   "intersection_number": 16,
+   "pair": "disjoint edge fibres (calibration pair)",
+   "points": 16,
+   "pushforward_logs": [
+    6,
+    0,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     1,
+     2,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": false,
+   "intersection_number": 12,
+   "pair": "edge fibres sharing a label",
+   "points": 13
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     2,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   },
+   "intersection_number": 16,
+   "pair": "edge and star fibre, disjoint",
+   "points": 16,
+   "pushforward_logs": [
+    9,
+    3,
+    12,
+    4,
+    1
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "E",
+     0,
+     1,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "1": 1,
+    "11": 1
+   },
+   "intersection_number": 12,
+   "pair": "edge and star fibre, sharing a label",
+   "points": 12,
+   "pushforward_logs": [
+    9,
+    11,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "i",
+     0,
+     1
+    ],
+    [
+     "E",
+     2,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "6": 1,
+    "18": 1
+   },
+   "intersection_number": 24,
+   "pair": "graph of i and a star fibre",
+   "points": 24,
+   "pushforward_logs": [
+    10,
+    2,
+    9,
+    0,
+    4
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "-i",
+     0,
+     1
+    ],
+    [
+     "E",
+     2,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "2": 2,
+    "10": 2
+   },
+   "intersection_number": 24,
+   "pair": "graph of -i and a star fibre",
+   "points": 24,
+   "pushforward_logs": [
+    12,
+    8,
+    9,
+    6,
+    2
+   ]
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "i",
+     0,
+     1
+    ],
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   "closed": false,
+   "intersection_number": 12,
+   "pair": "graph of i and its own source fibre",
+   "points": null
+  },
+  {
+   "atoms": [
+    [
+     "G",
+     "i",
+     0,
+     1
+    ],
+    [
+     "E",
+     2,
+     3,
+     1,
+     "2T"
+    ]
+   ],
+   "closed": true,
+   "closed_point_degrees": {
+    "1": 1,
+    "2": 1,
+    "5": 1,
+    "8": 1,
+    "16": 1
+   },
+   "intersection_number": 32,
+   "pair": "graph of i and a disjoint edge fibre",
+   "points": 32,
+   "pushforward_logs": [
+    9,
+    7,
+    12,
+    1,
+    9
+   ]
+  }
+ ],
+ "pencil_t": 6,
+ "prediction": {
+  "detector_row": {
+   "cup_rank": 2,
+   "ell": 13,
+   "fixed_symmetric_power_indices": [
+    2,
+    5
+   ],
+   "p": 61,
+   "raw_relations": [
+    [
+     1,
+     6,
+     6,
+     6,
+     0
+    ]
+   ],
+   "raw_to_unit_graph": [
+    3,
+    3,
+    10,
+    0,
+    9
+   ]
+  },
+  "fixed_classes": [
+   {
+    "closed_points": {
+     "1": 47,
+     "2": 1580
+    },
+    "count": 3207,
+    "logs": [
+     9,
+     9,
+     6,
+     6,
+     0
+    ],
+    "permutation": [
+     0,
+     1,
+     3,
+     2,
+     5,
+     4
+    ]
+   },
+   {
+    "closed_points": {
+     "1": 2,
+     "5": 744
+    },
+    "count": 3722,
+    "logs": [
+     7,
+     0,
+     0,
+     0,
+     0
+    ],
+    "permutation": [
+     0,
+     2,
+     4,
+     1,
+     5,
+     3
+    ]
+   },
+   {
+    "closed_points": {
+     "1": 2,
+     "5": 744
+    },
+    "count": 3722,
+    "logs": [
+     5,
+     0,
+     0,
+     0,
+     0
+    ],
+    "permutation": [
+     0,
+     4,
+     5,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "closed_points": {
+     "1": 1,
+     "3": 1460
+    },
+    "count": 4381,
+    "logs": [
+     3,
+     3,
+     3,
+     0,
+     0
+    ],
+    "permutation": [
+     1,
+     2,
+     0,
+     5,
+     3,
+     4
+    ]
+   }
+  ],
+  "raw_mod_ell": [
+   9,
+   6,
+   7,
+   5,
+   3
+  ],
+  "shadow_log_mod_ell": 5
+ },
+ "prime": 61,
+ "solved_systems": [
+  [
+   [
+    [
+     "E",
+     0,
+     1,
+     -1,
+     "T"
+    ],
+    [
+     "E",
+     0,
+     3,
+     1,
+     "2T"
+    ]
+   ],
+   {
+    "closed": false,
+    "closed_point_degrees": {
+     "11": 1
+    },
+    "count": 13,
+    "expected": 12,
+    "nonreduced_genuine_points": [
+     {
+      "degree": 1,
+      "pass": 0,
+      "solver_length": 2,
+      "transverse_on_S": null
+     }
+    ],
+    "passes": [
+     {
+      "key": "11e05cecc82b1ed61122",
+      "new_closed_points": 2,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        2
+       ],
+       [
+        2,
+        1,
+        4
+       ],
+       [
+        3,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     6,
+     6,
+     1,
+     6,
+     1
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     1,
+     -1,
+     "T"
+    ],
+    [
+     "E",
+     1,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 1,
+     "11": 1
+    },
+    "count": 12,
+    "expected": 12,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "a5b333d51c67d46f0e71",
+      "new_closed_points": 2,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        2
+       ],
+       [
+        2,
+        1,
+        4
+       ],
+       [
+        3,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     11,
+     9,
+     8,
+     8,
+     8
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     1,
+     -1,
+     "T"
+    ],
+    [
+     "E",
+     2,
+     3,
+     -1,
+     "2T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "2": 1,
+     "6": 1,
+     "8": 1
+    },
+    "count": 16,
+    "expected": 16,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "305934f96d605b0e8490",
+      "new_closed_points": 3,
+      "pass": 0,
+      "rejected_degree_multiplicity": []
+     }
+    ],
+    "trace_logs": [
+     0,
+     6,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     1,
+     -1,
+     "T"
+    ],
+    [
+     "E",
+     3,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "2": 2,
+     "3": 1,
+     "4": 1,
+     "5": 1
+    },
+    "count": 16,
+    "expected": 16,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "7d003cd993524f64d7ed",
+      "new_closed_points": 5,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        2
+       ],
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        4,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     3,
+     9,
+     4,
+     12,
+     1
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     3,
+     -1,
+     "2T"
+    ],
+    [
+     "E",
+     4,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 1,
+     "5": 1,
+     "10": 1
+    },
+    "count": 16,
+    "expected": 16,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "c91477aab8d8175a0323",
+      "new_closed_points": 3,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     10,
+     1,
+     11,
+     9,
+     6
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     3,
+     -1,
+     "2T"
+    ],
+    [
+     "G",
+     "i",
+     4,
+     2
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 1,
+     "2": 1,
+     "5": 1,
+     "8": 1,
+     "16": 1
+    },
+    "count": 32,
+    "expected": 32,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "7a521ea2374b697983e1",
+      "new_closed_points": 5,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        10
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        8
+       ],
+       [
+        3,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        1
+       ],
+       [
+        5,
+        1,
+        2
+       ],
+       [
+        6,
+        1,
+        1
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        17,
+        1,
+        1
+       ],
+       [
+        33,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     1,
+     9,
+     7,
+     12,
+     9
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "E",
+     1,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   {
+    "closed": false,
+    "closed_point_degrees": {
+     "5": 1
+    },
+    "count": 13,
+    "expected": 12,
+    "nonreduced_genuine_points": [
+     {
+      "degree": 1,
+      "pass": 0,
+      "solver_length": 2,
+      "transverse_on_S": null
+     },
+     {
+      "degree": 1,
+      "pass": 0,
+      "solver_length": 2,
+      "transverse_on_S": null
+     },
+     {
+      "degree": 1,
+      "pass": 1,
+      "solver_length": 2,
+      "transverse_on_S": null
+     },
+     {
+      "degree": 1,
+      "pass": 1,
+      "solver_length": 2,
+      "transverse_on_S": false
+     }
+    ],
+    "passes": [
+     {
+      "key": "0e8923677bea6a2fc131",
+      "new_closed_points": 3,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        2
+       ],
+       [
+        2,
+        1,
+        3
+       ],
+       [
+        4,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "66e311765a17d0242542",
+      "new_closed_points": 2,
+      "pass": 1,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        3
+       ],
+       [
+        2,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     0,
+     0,
+     4,
+     12,
+     8
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "E",
+     1,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 1,
+     "11": 1
+    },
+    "count": 12,
+    "expected": 12,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "62e7d860563a4ceb5363",
+      "new_closed_points": 2,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        2,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     11,
+     8,
+     8,
+     8
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "E",
+     3,
+     5,
+     1,
+     "2T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 4,
+     "2": 2,
+     "4": 1
+    },
+    "count": 12,
+    "expected": 12,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "f3c85099d4abf28981ef",
+      "new_closed_points": 6,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "9442af68de540dc7c8f3",
+      "new_closed_points": 1,
+      "pass": 1,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        1
+       ],
+       [
+        5,
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     9,
+     9,
+     9,
+     9
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "E",
+     3,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "6": 1
+    },
+    "count": 12,
+    "expected": 12,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "0d6dfe143d52d87b288f",
+      "new_closed_points": 4,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        3
+       ],
+       [
+        2,
+        1,
+        3
+       ],
+       [
+        3,
+        1,
+        1
+       ],
+       [
+        4,
+        1,
+        1
+       ],
+       [
+        5,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     1,
+     1,
+     11,
+     1
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "G",
+     "-i",
+     1,
+     3
+    ]
+   ],
+   {
+    "closed": false,
+    "closed_point_degrees": {
+     "5": 1,
+     "6": 1,
+     "12": 1
+    },
+    "count": 25,
+    "expected": 24,
+    "nonreduced_genuine_points": [
+     {
+      "degree": 1,
+      "pass": 0,
+      "solver_length": 2,
+      "transverse_on_S": null
+     }
+    ],
+    "passes": [
+     {
+      "key": "ccc9a9cbbaf7dbe6329a",
+      "new_closed_points": 4,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        5
+       ],
+       [
+        3,
+        1,
+        2
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        2
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        14,
+        1,
+        1
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        49,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     10,
+     9,
+     11,
+     11
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "G",
+     "-i",
+     3,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 3,
+     "2": 2,
+     "3": 2,
+     "5": 1,
+     "6": 1
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "37b80f51cd63940c50a1",
+      "new_closed_points": 8,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        6
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        3
+       ],
+       [
+        4,
+        1,
+        4
+       ],
+       [
+        5,
+        1,
+        2
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        2
+       ],
+       [
+        11,
+        1,
+        1
+       ],
+       [
+        42,
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "key": "928cb8431aaa73a05f1c",
+      "new_closed_points": 1,
+      "pass": 1,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        5
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        2
+       ],
+       [
+        3,
+        1,
+        1
+       ],
+       [
+        4,
+        1,
+        4
+       ],
+       [
+        5,
+        1,
+        2
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        11,
+        1,
+        1
+       ],
+       [
+        42,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     5,
+     12,
+     12,
+     2,
+     10
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "G",
+     "i",
+     1,
+     3
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "2": 1,
+     "3": 1,
+     "4": 1,
+     "7": 1,
+     "8": 1
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "a559a24421eeb1465efb",
+      "new_closed_points": 5,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        6
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        9
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        1
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        12,
+        1,
+        1
+       ],
+       [
+        19,
+        1,
+        1
+       ],
+       [
+        44,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     5,
+     6,
+     7,
+     9,
+     3
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "G",
+     "i",
+     3,
+     2
+    ]
+   ],
+   {
+    "closed": false,
+    "closed_point_degrees": {
+     "1": 2,
+     "4": 2,
+     "6": 1,
+     "7": 1
+    },
+    "count": 25,
+    "expected": 24,
+    "nonreduced_genuine_points": [
+     {
+      "degree": 1,
+      "pass": 0,
+      "solver_length": 2,
+      "transverse_on_S": null
+     }
+    ],
+    "passes": [
+     {
+      "key": "7b8d25759f37972ac6ec",
+      "new_closed_points": 7,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        5
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        5
+       ],
+       [
+        3,
+        1,
+        1
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        2
+       ],
+       [
+        13,
+        1,
+        1
+       ],
+       [
+        14,
+        1,
+        1
+       ],
+       [
+        21,
+        1,
+        1
+       ],
+       [
+        43,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     9,
+     10,
+     11,
+     11
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "2T"
+    ],
+    [
+     "G",
+     "i",
+     3,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "1": 3,
+     "2": 2,
+     "3": 2,
+     "5": 1,
+     "6": 1
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "7278800b1dbab2367e3d",
+      "new_closed_points": 9,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        6
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        3
+       ],
+       [
+        4,
+        1,
+        4
+       ],
+       [
+        5,
+        1,
+        2
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        2
+       ],
+       [
+        11,
+        1,
+        1
+       ],
+       [
+        42,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     5,
+     12,
+     12,
+     10,
+     2
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     1,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "2": 4,
+     "4": 1
+    },
+    "count": 12,
+    "expected": 12,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "e7e6c3ca98c7c784c6b6",
+      "new_closed_points": 4,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "675f977b9e0e1b6c3964",
+      "new_closed_points": 1,
+      "pass": 1,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        6,
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     11,
+     11,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "E",
+     3,
+     5,
+     1,
+     "T"
+    ]
+   ],
+   {
+    "closed": false,
+    "closed_point_degrees": {
+     "2": 2,
+     "6": 1
+    },
+    "count": 10,
+    "expected": 12,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "00beabee16aa41858d64",
+      "new_closed_points": 3,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "ab91188ef3218f5ddb35",
+      "new_closed_points": 0,
+      "pass": 1,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        3
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "key": "d1a4d474c5f80bc29220",
+      "new_closed_points": 0,
+      "pass": 2,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        5
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "ed4d849819a3be5d19a0",
+      "new_closed_points": 0,
+      "pass": 3,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        5
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "ea0d66b587cdd3118369",
+      "new_closed_points": 0,
+      "pass": 4,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        5
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "key": "d99fbd83bc46cb483519",
+      "new_closed_points": 0,
+      "pass": 5,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     7,
+     6,
+     1,
+     7,
+     1
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "G",
+     "-i",
+     1,
+     3
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "2": 2,
+     "10": 2
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "60dbbc93e157ffbb523b",
+      "new_closed_points": 4,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        4
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        6
+       ],
+       [
+        3,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        3
+       ],
+       [
+        14,
+        1,
+        1
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        59,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     12,
+     2,
+     8,
+     6
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "G",
+     "-i",
+     3,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "5": 1,
+     "7": 1,
+     "12": 1
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "c37cc2a45b0104a6e938",
+      "new_closed_points": 3,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        6
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        12
+       ],
+       [
+        3,
+        1,
+        5
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        11,
+        1,
+        1
+       ],
+       [
+        13,
+        1,
+        1
+       ],
+       [
+        43,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     9,
+     9,
+     8,
+     1
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "G",
+     "i",
+     0,
+     1
+    ]
+   ],
+   {
+    "closed": false,
+    "count": null,
+    "error": "positive-dimensional system",
+    "expected": 12
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "G",
+     "i",
+     1,
+     3
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "6": 1,
+     "18": 1
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "98d834e24865e41e4242",
+      "new_closed_points": 2,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        6
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        12
+       ],
+       [
+        3,
+        1,
+        1
+       ],
+       [
+        6,
+        1,
+        2
+       ],
+       [
+        8,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        10,
+        1,
+        1
+       ],
+       [
+        12,
+        1,
+        1
+       ],
+       [
+        16,
+        1,
+        1
+       ],
+       [
+        17,
+        1,
+        1
+       ],
+       [
+        19,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     10,
+     4,
+     2,
+     0
+    ]
+   }
+  ],
+  [
+   [
+    [
+     "E",
+     0,
+     5,
+     1,
+     "T"
+    ],
+    [
+     "G",
+     "i",
+     3,
+     4
+    ]
+   ],
+   {
+    "closed": true,
+    "closed_point_degrees": {
+     "5": 1,
+     "7": 1,
+     "12": 1
+    },
+    "count": 24,
+    "expected": 24,
+    "nonreduced_genuine_points": [],
+    "passes": [
+     {
+      "key": "93f34a06fb60f5affd0b",
+      "new_closed_points": 3,
+      "pass": 0,
+      "rejected_degree_multiplicity": [
+       [
+        1,
+        1,
+        6
+       ],
+       [
+        1,
+        2,
+        2
+       ],
+       [
+        2,
+        1,
+        12
+       ],
+       [
+        3,
+        1,
+        5
+       ],
+       [
+        4,
+        1,
+        2
+       ],
+       [
+        5,
+        1,
+        1
+       ],
+       [
+        9,
+        1,
+        1
+       ],
+       [
+        11,
+        1,
+        1
+       ],
+       [
+        13,
+        1,
+        1
+       ],
+       [
+        43,
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "trace_logs": [
+     9,
+     9,
+     9,
+     1,
+     8
+    ]
+   }
+  ]
+ ],
+ "symmetry_check": {
+  "rational_lines": 1927,
+  "recomputed_orbit_members": [
+   {
+    "conds": [
+     [
+      "E",
+      1,
+      4,
+      -1,
+      "2T"
+     ],
+     [
+      "E",
+      2,
+      5,
+      1,
+      "T"
+     ]
+    ],
+    "count": 16,
+    "representative": [
+     [
+      "E",
+      0,
+      3,
+      -1,
+      "2T"
+     ],
+     [
+      "E",
+      4,
+      5,
+      1,
+      "T"
+     ]
+    ],
+    "trace_logs": [
+     11,
+     10,
+     6,
+     1,
+     9
+    ]
+   }
+  ]
+ }
+}
