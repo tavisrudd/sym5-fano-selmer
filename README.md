@@ -1,5 +1,7 @@
 # Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for the Symmetric Fifth Power of an Elliptic Curve
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24802771-blue.svg)](https://doi.org/10.5281/zenodo.24802771)
+
 Tavis Rudd — December 2026.
 
 ## Read the paper
@@ -121,7 +123,8 @@ fails on LaTeX warnings.
 ## Citation
 
 Tavis Rudd, *Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for
-the Symmetric Fifth Power of an Elliptic Curve*, December 2026. The repository
+the Symmetric Fifth Power of an Elliptic Curve*, December 2026, DOI
+[10.5281/zenodo.24802771](https://doi.org/10.5281/zenodo.24802771). The repository
 is `tavisrudd/sym5-fano-selmer` on GitHub.
 
 ## License
