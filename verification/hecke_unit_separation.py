@@ -38,7 +38,12 @@ def split_evaluations(marked, basis, transform):
     roots = ring(marked.field.defining_polynomial()).roots(multiplicities=False)
     assert len(roots) == 48
     sigma3 = ring(marked.conjugates[3].polynomial())
-    pairs = [(x, sigma3(x)) for x in sorted(roots, key=int) if int(x) < int(sigma3(x))]
+    # sigma^3 is an automorphism of M: it maps the generator to a root of the defining
+    # polynomial, and modulo PRIME it permutes the roots as a fixed-point-free involution.
+    assert marked.field.defining_polynomial()(marked.conjugates[3]) == 0
+    assert sorted(sigma3(x) for x in roots) == sorted(roots)
+    assert all(sigma3(sigma3(x)) == x != sigma3(x) for x in roots)
+    pairs =[(x, sigma3(x)) for x in sorted(roots, key=int) if int(x) < int(sigma3(x))]
     assert len(pairs) == 24
     points = [x for pair in pairs[:2] for x in pair]
     residues = Matrix(field, [[ring(f)(x) for f in basis] for x in points])

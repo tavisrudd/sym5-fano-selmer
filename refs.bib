@@ -1,19 +1,21 @@
 % Bibliographic fields are filled only from a consulted source: the first
-% page or title page of the cached file, the arXiv API, or Crossref
-% metadata, as recorded per entry in literature-audit.md (3 December
-% 2026).  A field that could not be checked is omitted, and an
-% entry or locator that could not be checked carries a note beginning
-% "UNVERIFIED".  Read depth for every entry is in literature-audit.md.
+% page or title page of the cached file, the arXiv API, Crossref metadata,
+% or a named reference list, as recorded per entry in the literature audit.
+% A field that could not be checked is omitted.  Notes on the version read
+% and on read depth are kept in these comments and in the literature audit,
+% not in the printed bibliography.
 
 @misc{EllipticIntegralHodge,
   author = {Rudd, Tavis},
-  title = {The integral {H}odge conjecture in codimension two and three
-    on products of elliptic curves},
+  title = {The Integral {H}odge Conjecture in Codimension at Most Four for
+    Products of Elliptic Curves},
   year = {2026},
-  note = {Companion manuscript in preparation;
-    papers/elliptic-integral-hodge in the source repository}
+  howpublished = {Zenodo, \url{https://doi.org/10.5281/zenodo.24770027}},
+  note = {Version v0.4.0},
+  doi = {10.5281/zenodo.24770027}
 }
 
+% Hartlieb: Read as arXiv:2304.03214v2
 @article{Hartlieb,
   author = {Hartlieb, Moritz},
   title = {Special subvarieties in the locus of intermediate {J}acobians
@@ -23,8 +25,7 @@
   number = {3},
   year = {2025},
   pages = {Paper No. 52},
-  doi = {10.1007/s00209-025-03745-3},
-  note = {Read as arXiv:2304.03214v2}
+  doi = {10.1007/s00209-025-03745-3}
 }
 
 @misc{Fassina,
@@ -34,6 +35,7 @@
   note = {arXiv:2611.12276v1}
 }
 
+% CNP: Read as arXiv:1109.1456v3
 @article{CNP,
   author = {Collino, Alberto and Naranjo, Juan Carlos and Pirola, Gian
     Pietro},
@@ -43,8 +45,7 @@
   number = {3},
   year = {2012},
   pages = {346--366},
-  doi = {10.1016/j.matpur.2012.01.006},
-  note = {Read as arXiv:1109.1456v3}
+  doi = {10.1016/j.matpur.2012.01.006}
 }
 
 @article{ClemensGriffiths,
@@ -69,6 +70,9 @@
   doi = {10.1007/978-3-319-05404-9_2}
 }
 
+% Collino: Parts I (pp. 209-218, DOI 10.1007/BFb0093589) and II (pp. 219-220,
+% DOI 10.1007/BFb0093590) per Crossref; the text is not consulted and the
+% statement used is cited through Beauville, On the second lower quotient, Section 3.
 @incollection{Collino,
   author = {Collino, Alberto},
   title = {The fundamental group of the {F}ano surface {I}, {II}},
@@ -77,10 +81,7 @@
   volume = {947},
   publisher = {Springer},
   year = {1982},
-  pages = {209--220},
-  note = {Bibliographic data from the reference list of
-    Beauville, On the second lower quotient.  UNVERIFIED: not consulted; the statement used
-    is taken from Beauville, On the second lower quotient, Section 3}
+  pages = {209--220}
 }
 
 @article{AltmanKleiman,
@@ -146,7 +147,7 @@
   author = {Loeffler, David and Zerbes, Sarah Livia},
   title = {On the {B}loch--{K}ato conjecture for the symmetric cube},
   year = {2020},
-  note = {arXiv:2005.04786v2.  Publication data not checked}
+  note = {arXiv:2005.04786v2}
 }
 
 @misc{Mundy,
@@ -154,14 +155,14 @@
   title = {Eisenstein series for {$G_2$} and the symmetric cube
     {B}loch--{K}ato conjecture},
   year = {2022},
-  note = {arXiv:2202.03585v2.  Publication data not checked}
+  note = {arXiv:2202.03585v2}
 }
 
 @misc{MartinWatkins,
   author = {Martin, Phil and Watkins, Mark},
   title = {Symmetric powers of elliptic curve {$L$}-functions},
   year = {2006},
-  note = {arXiv:math/0604095v2.  Publication data not checked}
+  note = {arXiv:math/0604095v2}
 }
 
 @misc{Dainobu,
@@ -170,7 +171,7 @@
     {T}ate--{S}hafarevich groups for symmetric powers of elliptic
     curves},
   year = {2022},
-  note = {arXiv:2204.07759v1.  Publication data not checked}
+  note = {arXiv:2204.07759v1}
 }
 
 @misc{Peng,
@@ -178,17 +179,17 @@
   title = {On the {B}eilinson--{B}loch--{K}ato conjecture for polarized
     motives},
   year = {2025},
-  note = {arXiv:2509.18615v1; preprint}
+  note = {arXiv:2509.18615v1}
 }
 
+% Lee: read in the undated author-page file; not compared with arXiv.
 @misc{Lee,
   author = {Lee, Si Ying},
   title = {Semisimplicity of \'etale cohomology of certain {S}himura
     varieties},
   year = {2022},
-  note = {arXiv:2206.07283.  Read in the version at
-    \url{https://siyinglee.github.io/files/semi.pdf}, which carries no
-    date; that it agrees with an arXiv version was not checked}
+  note = {arXiv:2206.07283; theorem numbers refer to the version at
+    \url{https://siyinglee.github.io/files/semi.pdf}}
 }
 
 @misc{YangZhu,
@@ -196,9 +197,10 @@
   title = {On the generic part of the cohomology of {S}himura varieties
     of abelian type},
   year = {2025},
-  note = {arXiv:2505.04329v2; preprint}
+  note = {arXiv:2505.04329v2}
 }
 
+% LTXZZ: Read as arXiv:1912.11942v3
 @article{LTXZZ,
   author = {Liu, Yifeng and Tian, Yichao and Xiao, Liang and Zhang, Wei
     and Zhu, Xinwen},
@@ -209,8 +211,7 @@
   number = {1},
   year = {2022},
   pages = {107--375},
-  doi = {10.1007/s00222-021-01088-4},
-  note = {Read as arXiv:1912.11942v3}
+  doi = {10.1007/s00222-021-01088-4}
 }
 
 @misc{KMSW,
@@ -219,9 +220,10 @@
   title = {Endoscopic classification of representations: inner forms of
     unitary groups},
   year = {2014},
-  note = {arXiv:1409.3731v3.  Publication status not checked}
+  note = {arXiv:1409.3731v3}
 }
 
+% NewtonThorne: Read as arXiv:2009.07180v2
 @article{NewtonThorne,
   author = {Newton, James and Thorne, Jack A.},
   title = {Symmetric power functoriality for holomorphic modular forms,
@@ -230,10 +232,11 @@
   volume = {134},
   year = {2021},
   pages = {117--152},
-  doi = {10.1007/s10240-021-00126-4},
-  note = {Read as arXiv:2009.07180v2}
+  doi = {10.1007/s10240-021-00126-4}
 }
 
+% BCDT: data from the reference list of Newton-Thorne II, DOI from Crossref;
+% cited through Newton-Thorne II, not consulted.
 @article{BCDT,
   author = {Breuil, Christophe and Conrad, Brian and Diamond, Fred and
     Taylor, Richard},
@@ -244,7 +247,7 @@
   number = {4},
   year = {2001},
   pages = {843--939},
-  note = {Data from the reference list of Newton--Thorne II; not consulted}
+  doi = {10.1090/S0894-0347-01-00370-8}
 }
 
 @article{Carayol,
@@ -289,8 +292,7 @@
   year = {2021},
   pages = {215--274},
   doi = {10.1017/9781108591218.019},
-  note = {Read in the authors' posted version; theorem numbers are
-    those of that version}
+  note = {Theorem numbers refer to the authors' posted version}
 }
 
 @misc{Cogdell,
@@ -326,9 +328,7 @@
   title = {N{\'e}ron Models},
   publisher = {Springer},
   year = {1990},
-  doi = {10.1007/978-3-642-51438-8},
-  note = {UNVERIFIED: the locator \S1.2 could not be checked against
-    the book}
+  doi = {10.1007/978-3-642-51438-8}
 }
 
 @article{Jannsen,
@@ -342,6 +342,8 @@
   doi = {10.1007/BF01456052}
 }
 
+% BlochKato: data from the reference list of Dainobu (arXiv:2204.07759); not
+% consulted; the dimension formula is cited in the form of Dainobu, Prop. 5.2.
 @incollection{BlochKato,
   author = {Bloch, Spencer and Kato, Kazuya},
   title = {{$L$}-functions and {T}amagawa numbers of motives},
@@ -350,10 +352,7 @@
   volume = {86},
   publisher = {Birkh\"auser},
   year = {1990},
-  pages = {333--400},
-  note = {UNVERIFIED: the location in this paper of the dimension formula
-    for \(H^1_f\); the paper could not be accessed.  Bibliographic data
-    from the reference list of Dainobu (arXiv:2204.07759)}
+  pages = {333--400}
 }
 
 @article{TrefethenWeideman,
@@ -370,13 +369,13 @@
 @misc{PARI,
   author = {{The PARI Group}},
   title = {{PARI/GP}, version 2.17.3},
-  note = {Version as recorded in the certificate reports}
+  note = {Version used for the computations}
 }
 
 @misc{Sage,
   author = {{The Sage Developers}},
   title = {{SageMath}, version 10.9},
-  note = {Version as recorded in the certificate reports}
+  note = {Version used for the computations}
 }
 
 @misc{Dusart,
@@ -395,12 +394,9 @@
     H.~Rademacher, Math.\ Z.\ 72 (1959/60), 192--204}
 }
 
-@book{Hartshorne,
-  author = {Hartshorne, Robin},
-  title = {Algebraic geometry},
-  series = {Graduate Texts in Mathematics},
-  volume = {52},
-  publisher = {Springer},
-  address = {New York},
-  year = {1977}
+@misc{Stacks,
+  author = {{Stacks project authors}},
+  title = {The {S}tacks project},
+  howpublished = {\url{https://stacks.math.columbia.edu}},
+  year = {2026}
 }

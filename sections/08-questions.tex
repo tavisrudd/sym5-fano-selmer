@@ -10,8 +10,44 @@ Prove that \(L(\Sym^5E,3)=0\).  The order of vanishing at \(s=3\) is
 then two, the dimension of \(H^1_f(\Q,V)\).
 \end{problem}
 
-Remark~\ref{rem:conditional-order} records one conditional route.  The
-enclosure \(|L(\Sym^5E,3)|<8\cdot10^{-6}\) would also suffice together
+\begin{remark}[A possible route]\label{rem:conditional-order}
+Let \(F=\Q(\sqrt3,\sqrt{-11})\), a CM field with totally real subfield
+\(F^+=\Q(\sqrt3)\).  By Artin formalism \(L_F(\Sym^5E,s)\) is the
+product of \(L(\Sym^5E,s)\) and the \(L\)-functions of the symmetric
+fifth powers of the quadratic twists of \(E\) by \(3\), \(-11\) and
+\(-33\).  The certificate \texttt{cm\_transfer} encloses the central
+values of the three twisted factors,
+\[
+ 0.945<L_3<0.947,\qquad 5.389<L_{-11}<5.392,\qquad 0.383<L_{-33}<0.386,
+\]
+so \(L(\Sym^5E,3)=0\) is equivalent to \(L_F(\Sym^5E,3)=0\).  For a
+modular elliptic curve over a totally real field \(F^+\ne\Q\) without
+complex multiplication over \(F\), Peng proves that if the central
+value of the symmetric \((2r-1)\)-st power over \(F\) is nonzero, then
+its Bloch--Kato Selmer group over \(F\) vanishes for all but finitely
+many coefficient primes \(\ell\) \cite[Theorem~A]{Peng}.  Applied with
+\(r=3\), a nonzero class over \(F\) at one admissible prime would give
+\(L_F(\Sym^5E,3)=0\); the class of \(A\) is the natural candidate.
+The route needs four inputs that this paper does not supply:
+\begin{enumerate}
+\item[(a)] a computation, at an explicit prime \(\ell\) satisfying the
+  conditions of \cite[Theorem~5.1.8]{Peng}, showing that the restriction
+  of \(\cl_\ell(A)\) to \(F\) is nonzero;
+\item[(b)] \cite[Hypothesis~3.2.3]{Peng} for the unitary groups of rank
+  six and seven over \(F^+\) attached to \(F\); \cite[Proposition~3.2.4]{Peng}
+  asserts it when \(F^+\ne\Q\) and defers the proof in these ranks to
+  a sequel;
+\item[(c)] the reciprocity law of the proof of
+  \cite[Theorem~5.1.8]{Peng} for the class in (a);
+\item[(d)] \cite[Theorem~2.0.1]{Lee} for the Shimura varieties used in
+  that proof.
+\end{enumerate}
+We have not shown that (a)--(d) together imply
+\(L_F(\Sym^5E,3)=0\); the remark describes a strategy, not a
+conditional theorem.
+\end{remark}
+
+The enclosure \(|L(\Sym^5E,3)|<8\cdot10^{-6}\) would also suffice together
 with a proved bound on the denominator of the ratio of the central
 value to an explicitly bounded period.
 
@@ -65,5 +101,8 @@ Give a structural proof that the two faithful eigenspaces of
 \end{problem}
 
 Such a proof would replace the certified \(L\)-value of
-Proposition~\ref{prop:hecke-value}, the only step of the upper bound
-whose size prevents a quick independent replay.
+Proposition~\ref{prop:hecke-value}, the step of the upper bound with
+the largest computation.  Its replay takes minutes; what such a proof
+would remove is the need to audit the error bounds (i)--(iii) and the
+enumeration of Lemma~\ref{lem:packing} against their programs.  In the
+lower bound the longest replays are the markings at \(653\).

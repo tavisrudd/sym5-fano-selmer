@@ -653,9 +653,12 @@ is the faithful component of \(\Upsilon\otimes\Z_\ell\) and
 \(\Upsilon_{\mathrm{sub}}\otimes\Z_\ell\) the sum of the other three,
 so \(\Upsilon_{\mathrm{sub}}+\mathcal C\) equals \(\Upsilon\) after
 tensoring with \(\Z_\ell\).  For \(\ell=7\), which is \(1\) modulo
-three, \(x^2-x+1=(x-5)(x-3)\) splits over \(\Z_7\), and the faithful
-component is the sum of the \(\theta\)- and \(\theta^{-1}\)-parts,
-because \(\theta(\sigma)=5\).  This gives the last two assertions and
+three, \(x^2-x+1=(x-[5])(x-[3])\) over \(\Z_7\), where
+\([a]\) is the Teichm\"uller lift of \(a\in\kk^\times\) (the integers \(5\) and \(3\) are
+roots only modulo seven), and the faithful component is the sum of the
+parts on which \(\sigma\) acts by \([5]\) and \([3]\), that
+is, of the \(\theta\)- and \(\theta^{-1}\)-parts, because
+\(\theta(\sigma)=5\).  This gives the last two assertions and
 shows that \(N\) is integral at \(\ell\).
 
 Let \(\ell\in\{2,3\}\), let \(H=\langle t\rangle\subset\Delta\) have
@@ -839,6 +842,64 @@ By Proposition~\ref{prop:class-number},
  \frac{\mathcal H}{H_0}=\frac{N}{[\mathcal C:\mathcal G']}.
 \end{equation}
 
+The index bound rests on a complete enumeration of the integer points of
+an ellipsoid in dimension \(48\).  The enumeration is carried out in
+integer arithmetic with rounded coefficients; the next lemma records the
+one-sided inequalities that make it complete.
+
+\begin{lemma}[Directed Fincke--Pohst enumeration]\label{lem:directed-fp}
+Let \(Q(y)=\sum_{i=1}^n d_i\big(y_i+\sum_{j>i}u_{ij}y_j\big)^2\) be a
+positive definite quadratic form on \(\Q^n\), with \(d_i>0\) and
+\(u_{ij}\) rational, and let \(R>0\).  Put
+\(L_i=\lfloor(R\,(Q^{-1})_{ii})^{1/2}\rfloor\), where \(Q^{-1}\) is the
+inverse of the Gram matrix.  Fix integers \(S,V\ge1\), and let
+\(s_{ij}\), \(\delta_i\), \(d_i'\) be integers with
+\[
+ |s_{ij}-Su_{ij}|\le\tfrac12,\qquad
+ \delta_i\ge\tfrac12\sum_{j>i}L_j,\qquad
+ 0<d_i'\le Vd_i .
+\]
+For \(y\in\Z^n\) put \(c_i(y)=\sum_{j>i}s_{ij}y_j\),
+\(e_i(y)=\max\big(0,|Sy_i+c_i(y)|-\delta_i\big)\) and
+\(\kappa_i(y)=d_i'e_i(y)^2\), all integers.  If \(Q(y)\le R\), then
+\(|y_i|\le L_i\) for every \(i\), and
+\begin{equation}\label{eq:fp-prune}
+ \kappa_i(y)\le RVS^2-\sum_{j>i}\kappa_j(y)\qquad(1\le i\le n).
+\end{equation}
+Consequently the recursion that chooses \(y_n,y_{n-1},\dots,y_1\) in
+turn, lets \(y_i\) run over \([-L_i,L_i]\cap\Z\), and abandons a
+partial vector \((y_i,\dots,y_n)\) as soon as \eqref{eq:fp-prune}
+fails at \(i\), reaches every \(y\in\Z^n\) with \(Q(y)\le R\).
+\end{lemma}
+
+\begin{proof}
+For the box: \(y_i=\langle y,\epsilon_i\rangle\) for the standard basis
+vector \(\epsilon_i\), so the Cauchy--Schwarz inequality for the inner
+product defined by \(Q\) gives \(y_i^2\le Q(y)\,(Q^{-1})_{ii}\le
+R\,(Q^{-1})_{ii}\), and \(|y_i|\le L_i\) because \(y_i\) is an integer.
+Put \(t_i=y_i+\sum_{j>i}u_{ij}y_j\), so that \(Q(y)=\sum_id_it_i^2\).
+By the box,
+\[
+ \Big|c_i(y)-S\sum_{j>i}u_{ij}y_j\Big|
+ \le\tfrac12\sum_{j>i}|y_j|\le\tfrac12\sum_{j>i}L_j\le\delta_i ,
+\]
+so \(|Sy_i+c_i(y)|-\delta_i\le S|t_i|\), and therefore
+\(0\le e_i(y)\le S|t_i|\).  With \(d_i'\le Vd_i\) this gives
+\(\kappa_i(y)\le VS^2d_it_i^2\), and summing,
+\(\sum_{i}\kappa_i(y)\le VS^2Q(y)\le RVS^2\).  Since every
+\(\kappa_j\) is nonnegative, \eqref{eq:fp-prune} follows for each
+\(i\).  The left side of \eqref{eq:fp-prune} and the sum on its right
+depend only on \(y_i,\dots,y_n\), so the recursion never abandons a
+partial vector of a point with \(Q(y)\le R\).
+\end{proof}
+
+Each rounding in the lemma moves in the safe direction: \(L_i\) is the
+integer part of an exact square root, each distance
+\(|Sy_i+c_i(y)|\) to a rounded centre is reduced by \(\delta_i\) before
+it is squared, and each diagonal entry is rounded down.  The
+enumeration may visit points outside the ellipsoid, but it omits none
+inside it.
+
 \begin{lemma}[Index bound; computer-assisted]\label{lem:packing}
 \([\mathcal C:\mathcal G']\le22{,}776{,}299\).
 \end{lemma}
@@ -861,23 +922,48 @@ certificate shows this in three steps.
   Minkowski form, by Gershgorin's theorem, since \(48\cdot0.51<25\).
   Hence every \(x\in\mathcal O_M\) of squared Minkowski norm at most
   \(707\) has \(G(x)\le707\cdot2^{20}\).
-\item \emph{Complete enumeration.}  After an LLL reduction of \(G\),
-  with unimodular transition matrix, an exact rational \(LDL^{\mathsf
-  T}\) decomposition (checked to reproduce \(G\)) bounds each coordinate
-  by \(|x_i|\le\lfloor(707\cdot2^{20}(G^{-1})_{ii})^{1/2}\rfloor\).  The
-  Fincke--Pohst recursion is run in fixed point with diagonal entries
-  rounded down and each centre widened by the accumulated rounding, so
-  every pruning step keeps a superset of the ellipsoid.  It visits
-  \(41{,}368{,}797\) integer vectors, counting \(0\) and both signs.
-  On the smaller radius \(250\) the same program agrees with PARI's
-  \texttt{qfminim}, which finds \(31\) vectors.
+\item \emph{Complete enumeration.}  An LLL reduction of \(G\) gives a
+  unimodular matrix \(U\), checked to have determinant \(\pm1\); put
+  \(Q=2^{-20}\,{}^{t}UGU\), so that the points \(x=Uy\) to be found are
+  the \(y\in\Z^{48}\) with \(Q(y)\le707\).  An exact rational
+  \(LDL^{\mathsf T}\) decomposition, checked to reproduce \(Q\), writes
+  \(Q\) in the form of Lemma~\ref{lem:directed-fp}.  The certificate
+  applies that lemma with \(R=707\), \(S=2^{16}\), \(V=2^{10}\),
+  \(s_{ij}\) the nearest integer to \(Su_{ij}\),
+  \(\delta_i=\sum_{j>i}L_j\) (twice what the lemma needs) and
+  \(d_i'=\lfloor Vd_i\rfloor\), asserting \(d_i'>0\); the integers
+  \(L_i\) are computed exactly as integer square roots of
+  \(\lfloor707\,(Q^{-1})_{ii}\rfloor\).  The recursion of the lemma
+  runs in \(64\)-bit integers, with \(128\)-bit products for
+  \(\kappa_i\); the certificate asserts beforehand bounds on
+  \(RVS^2\), on \(S L_i+\sum_{j>i}|s_{ij}|L_j+\delta_i\) and on
+  \(d_i'(SL_i+\sum_{j>i}|s_{ij}|L_j)^2\) that exclude overflow.  Since
+  \(Q(-y)=Q(y)\), the recursion takes the last nonzero coordinate
+  positive and records \(\pm y\).  It visits \(41{,}368{,}797\) integer
+  vectors, counting \(0\) and both signs; by
+  Lemma~\ref{lem:directed-fp} they include every \(y\) with
+  \(Q(y)\le707\).  As a check of the program, not of the lemma, on the
+  radius \(250\) the same program, with every visited vector listed
+  and filtered by the exact value of \(Q\), returns the set found by
+  PARI's \texttt{qfminim}, \(31\) vectors counting \(0\) and both
+  signs.
 \item \emph{The test.}  A point of \(\mathcal C\) satisfies
   \(u\cdot\sigma^3(u)=\mathrm N_{M/M_3}u=1\); the value is \(+1\) and
   not \(-1\), because \(\mathrm N_{M/M_3}u=|u|^2\) at the three
   complex places of the orbit of length three, where \(\sigma^3\) is
-  complex conjugation.  The certificate tests
-  \(u\cdot\sigma^3(u)\equiv1\) modulo four primes of degree one above
-  \(65731\), which splits completely in \(M\).  The survivors are
+  complex conjugation.  The prime \(65731\) splits completely in \(M\),
+  and the defining polynomial of \(M\) has \(48\) distinct roots
+  modulo \(65731\).  The certificate asserts that its polynomial
+  expression for \(\sigma^3\) maps the generator of \(M\) to a root of
+  the defining polynomial, so that it is an automorphism of \(M\), and
+  that it permutes the \(48\) roots modulo \(65731\) as an involution
+  without fixed points.  It chooses two primes
+  \(\mathfrak P_1,\mathfrak P_2\) of degree one above \(65731\) with
+  \(\sigma^3\mathfrak P_k\ne\mathfrak P_k\), reduces every visited
+  vector at \(\mathfrak P_k\) and \(\sigma^3\mathfrak P_k\), and
+  keeps it only if \(u\cdot\sigma^3(u)\equiv1\) modulo
+  \(\mathfrak P_1\) and \(\mathfrak P_2\).  Every point of
+  \(\mathcal C\) passes this test.  The survivors are
   reconstructed as algebraic numbers; they are exactly \(\pm1\).
 \end{enumerate}
 The translates of \(\tfrac12\mathcal B\) by the points of
@@ -1124,20 +1210,72 @@ computed in ball arithmetic and rounded up.
   most
   \(2D^2((c-1)!\,c!)^2\zeta(3)^8/\big(\pi(4c-10)\,50^{4c-10}\big)\).
 \item[(iii)] \emph{Evaluation of the products.}  The finite products are
-  evaluated in ball arithmetic of \(192\) bits from exact integer
-  moments of the logarithms of the local factors over the
-  \(21{,}336{,}326\) rational primes up to \(X\).  Prime powers up to
-  \(2^{44}\) are sorted into bins of relative width less than \(1/128\)
-  and expanded to \(21\) Taylor terms in the relative offset from the
-  bin centre; with \(|w|<51\) on the grid, the Taylor remainder is
-  bounded by the first omitted binomial coefficient times a geometric
-  series, times \((129/128)^3\cdot8\log\zeta(3)\), a bound for the absolute
-  mass of the logarithm.
-  The remaining prime powers are bounded by
-  \(8\cdot2^{44(b-3)}\zeta(2b)/(1-2^{-b})\) with \(b=3/4\).  The two
-  errors on the logarithm of each product, \(4.75\cdot10^{-27}\) and
-  \(8.2\cdot10^{-29}\), and the rounding of every operation are carried
-  inside the balls.
+  evaluated at the nodes \(w=3+ijh\), \(|jh|\le50\), from a table of
+  exact integer moments; the error of this compression is bounded on
+  the logarithm.  At a prime \(p\le X\) write the local factor of
+  \(L_K(s,\psi)\) as \(\prod_{r}(1-\alpha_rp^{-s})\) with at most eight
+  inverse roots \(\alpha_r\), each of absolute value one, and put
+  \(a_k(p)=\sum_r\alpha_r^k\in\Z[\xi]\), so that \(|a_k(p)|\le8\) and
+  \[
+   \log L_{K,X}(w,\psi)=\sum_{p\le X}\sum_{k\ge1}\frac{a_k(p)}{k}\,p^{-kw}
+  \]
+  for \(\Re w>1\), where \(L_{K,X}\) is the product over \(p\le X\).
+  The power sums \(a_k(p)\), \(k\le44\), are computed exactly from the
+  local factors by Newton's identities, one table for each Frobenius
+  class.  For \(n=p^k\le2^{44}\) let \(r=\max(0,\lfloor\log_2n\rfloor-7)\)
+  and let \(m=2^r\lfloor n/2^r\rfloor\) be \(n\) with its last \(r\)
+  binary digits cleared; then \(n=m(1+\eta_n)\) with
+  \(0\le\eta_n<2^{-7}\).  With \(\nu=\operatorname{lcm}(1,\dots,44)\)
+  the table contains, for each such \(m\) and \(0\le j\le20\), the
+  element
+  \[
+   \mu_{m,j}=\sum_{n:\ m(n)=m}\frac{\nu}{k}\,a_k(p)\,(n-m)^j
+   \in\Z[\xi],
+  \]
+  stored as two integers and accumulated exactly over the
+  \(21{,}336{,}326\) primes up to \(X\).  Since
+  \(n^{-w}=m^{-w}\sum_{j\ge0}\binom{-w}{j}\eta_n^j\),
+  \[
+   \log L_{K,X}(w,\psi)=\sum_m m^{-w}\sum_{j=0}^{20}\binom{-w}{j}
+   \frac{\mu_{m,j}}{\nu m^j}+E_{\mathrm T}(w)+E_{\mathrm P}(w),
+  \]
+  where \(E_{\mathrm T}\) is the Taylor remainder and \(E_{\mathrm P}\)
+  the sum over \(n=p^k>2^{44}\), which has \(k\ge2\) because
+  \(X<2^{44}\).  On the nodes \(|w|\le(9+2500)^{1/2}<51\), so for
+  \(j\ge21\) the ratio of consecutive terms of the binomial series
+  satisfies
+  \[
+   \Big|\binom{-w}{j+1}\eta^{j+1}\Big|\Big/\Big|\binom{-w}{j}\eta^j\Big|
+   \le\frac{|w|+j}{j+1}\cdot\frac1{128}\le\rho=\frac{72}{22\cdot128},
+  \]
+  and the remainder of each series is at most
+  \(\beta/(1-\rho)\) with
+  \(\beta=\prod_{i=0}^{20}\frac{51+i}{i+1}\cdot128^{-21}
+  =\binom{71}{21}128^{-21}<3.07\cdot10^{-27}\).  As
+  \(m>\tfrac{128}{129}n\), we have \(|m^{-w}|=m^{-3}<(129/128)^3n^{-3}\), and
+  \(\sum_{p,k}8\,p^{-3k}/k=8\log\zeta(3)\), so
+  \[
+   |E_{\mathrm T}(w)|\le\frac{\beta}{1-\rho}\Big(\frac{129}{128}\Big)^3
+   8\log\zeta(3)<4.75\cdot10^{-27}.
+  \]
+  For \(E_{\mathrm P}\) take \(b=3/4\) and \(N=2^{44}\): for \(n>N\),
+  \(n^{-3}\le N^{b-3}n^{-b}\), and
+  \(\sum_p\sum_{k\ge2}p^{-bk}\le\sum_pp^{-2b}/(1-2^{-b})<\zeta(2b)/(1-2^{-b})\),
+  so \(|E_{\mathrm P}(w)|\le8N^{b-3}\zeta(2b)/(1-2^{-b})<8.2\cdot10^{-29}\).
+  The certificate forms the sums
+  \(\sum_mm^{-3-ijh}\mu_{m,j}/(\nu m^j)\) in complex balls of
+  \(192\) bits, with the phases \(m^{-ijh}\) obtained by repeated
+  multiplication of a ball for \(e^{-ih\log m}\), multiplies them by
+  \(\binom{-w}{j}\) computed by the recurrence
+  \(\binom{-w}{j}=\binom{-w}{j-1}(-w-j+1)/j\), adds to the real and
+  imaginary parts of the result an interval of radius
+  \(|E_{\mathrm T}|+|E_{\mathrm P}|\), and exponentiates.  The product
+  for \(\overline\psi\) at \(w\) is the complex conjugate of the product
+  for \(\psi\) at \(\overline w\), which is also a node.  As a check of
+  the compression, not used in the bound, the same procedure on the
+  primes up to \(197\) agrees, at \(w=3\) and \(w=3\pm50i\), with the
+  product of the local factors computed directly from the ray class
+  character.
 \end{enumerate}
 The certificate \texttt{hecke\_value\_integral} computes a ball for
 \(\widetilde L_h\), widens \(|\widetilde L_h|\) by the sum of the

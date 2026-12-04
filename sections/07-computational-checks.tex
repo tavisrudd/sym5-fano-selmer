@@ -3,7 +3,8 @@
 Both theorems of this paper depend on computation.  Every program,
 input and output named in this section is contained in the
 computational supplement, which accompanies this article and is
-archived with it under its DOI\supplementcite.
+archived under a persistent identifier\supplementcite; what it contains
+is listed in Section~\ref{subsec:review}.
 Its \texttt{README.md} gives, for each computation, the replay command,
 the toolchain, the run time and the statement it serves, and its
 manifest \texttt{SHA256SUMS} lists the SHA-256 hash of every file.  A
@@ -58,7 +59,7 @@ Program & Establishes & Kind & Second route\\
  & producer; exact, with a Lefschetz count
  & K1: second enumerator and second incidence evaluator at \(23\)\\
 K1 \texttt{k1\_independence}\allowbreak\texttt{\_row}
- & entry of \(B\) at \(97\); row at \(653\)
+ & entry of \(B\) at \(97\); row at \(653\); Table~\ref{tab:raw}
  & producer; exact, with a Lefschetz count
  & K2 predicted the row at \(653\)\\
 \texttt{transport\_table}
@@ -163,7 +164,10 @@ Thus
  +\tfrac12\big(a_p^2\chi(h)^2-(a_p^2-2p)\chi(h^2)\big),
 \]
 with \(a_p=p+1-\#R(\F_p)\) and \(\chi\) the character of \(W\).  The
-program asserts this equality for every class; at \(p=97\) the four
+programs enumerate the four classes \(h_2,h_5,h_5',h_3\) of
+Lemma~\ref{lem:detector}, whose sums carry the raw logarithms, and
+assert this equality for each of them; the identity class is not
+enumerated.  At \(p=97\) the four
 counts are \(10483\), \(9410\), \(9410\), \(8676\), and at \(653\) they
 are \(427695\), \(426410\), \(426410\), \(427728\).  A missing or a
 spurious line would change the count.
@@ -176,16 +180,30 @@ through the relation \eqref{eq:triangle}, the program asserts that the
 defined edges connect all six labels, and every further defined edge is
 checked against the assembled star.  A line tangent to the conic
 \(Q_0\) has its double incidence counted twice, and an incidence at
-infinity or on the line \(w=0\) is treated in its own chart.  One
-transverse edge of every orbit is recomputed by the chord through the
-two incidence points, and in K1 all five star coordinates are recomputed
-in this way over every geometric line at \(23\) and \(97\), and for one
-marking of each source at \(653\).  The two evaluators share the
-enumerator and the descended basis.  The outputs record, for each class
-and marking, the number of lines, their Frobenius orbit lengths, and the
-five discrete logarithms of the sums \(\sigma_{h,i}\) with respect to
-the stated generator of \(R(\F_p)\); Table~\ref{tab:raw} is read off
-from these.
+infinity or on the line \(w=0\) is treated in its own chart.  For each
+orbit, the first edge in a fixed order on which the chord recipe is
+defined is recomputed by the chord through the two incidence points.
+The program asserts agreement wherever this check runs, and only that
+it runs at least once per class; it records the number of checks, which
+in every output at \(23\) and \(97\) equals the number of orbits.  In
+K1 the coordinates that carry the five raw logarithms are recomputed in
+this way, summed over all fixed lines, at \(23\) and \(97\)
+and for one marking of each source at \(653\).  The two evaluators
+share the enumerator and the descended basis.  The outputs record, for
+each class and marking, the number of lines, their Frobenius orbit
+lengths, and the five discrete logarithms of the sums \(\sigma_{h,i}\)
+with respect to the stated generator of \(R(\F_p)\).
+
+Table~\ref{tab:raw} is read off from the outputs of K1, which cover all
+twelve markings with the generator \(G_R\) defined in the proof of
+Proposition~\ref{prop:independence}.  The first computation agrees with
+them on the markings of \(z\) at \(23\) and \(97\).  For the markings
+of \(w\) at \(23\), \texttt{twist\_fixed\_lines} works on a rescaled
+model of the root curve and takes logarithms with respect to a point
+whose image in \(R(\F_{23})\) is \(-G_R\); its raw logarithms and its
+last-column value are therefore the negatives of those in
+Table~\ref{tab:raw}.  Its own transport accounts for this sign, and it
+obtains the same entry \(\Lambda_{23}(\cl B)\).
 
 \emph{The descent.}  The certificates build \(K\) from its octic
 polynomial, \(M_3=K(b)\) from the kernel polynomial of the dual isogeny,
@@ -289,10 +307,7 @@ would be likely to break the prediction.  It cannot detect an error that
 is the same at every prime, such as a wrong universal scale of the
 graph functional, a wrong fixed factor in the half-traces or in the
 transport, or a change of basis of the cycles, since the fitted matrix
-absorbs any fixed invertible matrix.  As a heuristic, a random plane in
-place of the true one would pass the two conditions with probability
-\(1/49\), if the two residues at \(653\) are treated as independent and
-uniform.  The moments of the two kernel units also vanish at the split
+absorbs any fixed invertible matrix.  The moments of the two kernel units also vanish at the split
 primes \(67033\) and \(88607\), which were not used to define them.
 
 \paragraph{K3: the octic value by another program.}  K3 evaluates
@@ -352,8 +367,7 @@ alternating sum of the logarithms of the pushforwards is \(4\bmod13\),
 the factor \(2\cdot36/120\) is \(11\bmod13\), and the direct value is
 \(44\equiv5\bmod13\) relative to the point \(G=(3,21)\).  The method of
 Theorem~\ref{thm:graph-functional}, carried out at the same member,
-prime and coefficient field, predicts \(5\); a value drawn at random
-would agree with probability \(1/13\).  The same computation, applied
+prime and coefficient field, predicts \(5\).  The same computation, applied
 to pairs of fibres of edge and star maps, reproduces the intersection
 numbers of \(4I_0\) in eight of nine test pairs, including the
 \(16\) points of the pair of disjoint edge fibres of
@@ -390,12 +404,8 @@ four cores, K3 about \(40\) minutes on twenty threads, and K4 about
 an empty working directory reproduced its output byte for byte.  Every
 output that replays in minutes was replayed from the archived
 supplement and matched byte for byte; the supplement lists these
-replays.  The program for the octic value was extended to record the
-real and imaginary parts and every component of its error budget, and
-its Euler-product tail now uses Lemma~\ref{lem:prime-tail} in place of
-exact prime counts; the replay reproduced the hashes of the prime data
-and of the moment table and every field that this change does not
-affect.  The outputs for the fields, the unit rows, the ray class
+replays.  The replay of the octic value also reproduced the recorded
+hashes of the regenerated prime data and moment table.  The outputs for the fields, the unit rows, the ray class
 character, the relative regulator and the central derivative were also
 reproduced by a second reader.  The certificate of the octic value has
 not been replayed independently of its author; K3 evaluates the same
@@ -423,9 +433,10 @@ following, in this order of weight.
   (i)--(iii) are those derived there, computed with outward rounding;
   and that the moments are those of the archived prime data.
 \item \emph{The index bound.}  That the enumeration of
-  Lemma~\ref{lem:packing} is complete: the Gershgorin step, the
-  directed rounding of the Fincke--Pohst recursion in
-  \texttt{hecke\_unit\_shell.c}, the test at the four places above
+  Lemma~\ref{lem:packing} is complete: the Gershgorin step, that
+  \texttt{hecke\_unit\_separation} and \texttt{hecke\_unit\_shell.c}
+  implement the integers and inequalities of
+  Lemma~\ref{lem:directed-fp}, the test at the places above
   \(65731\), and the one-sided rounding of the volume bound.
 \item \emph{The unit rows.}  That the marking of the places of \(M\)
   above the split primes, the generator \(\sigma\) with
@@ -440,3 +451,28 @@ following, in this order of weight.
   edge value.
 \end{enumerate}
 
+\paragraph{What a computational referee receives.}  The supplement
+accompanies the article under the DOI
+\href{https://doi.org/\supplementdoi}{\texttt{\supplementdoi}}, which
+resolves to its latest archived version; every archived version also
+has its own DOI and version label, so the version reviewed can be cited
+exactly.  An archived version contains:
+\begin{enumerate}
+\item the \LaTeX\ source and the PDF of the article;
+\item the folder \texttt{verification}, with its \texttt{README.md}
+  (for each computation the replay command, toolchain, run time and the
+  statement it serves, and the program locations of the inequalities
+  of Lemma~\ref{lem:directed-fp} and of the bounds (i)--(iii) of
+  Proposition~\ref{prop:hecke-value}) and the manifest
+  \texttt{SHA256SUMS};
+\item every program of Table~\ref{tab:certificates}, namely the SageMath
+  programs, the PARI/GP scripts, the C programs
+  \texttt{hecke\_prime\_}\allowbreak\texttt{stream.c} and
+  \texttt{hecke\_unit\_}\allowbreak\texttt{shell.c}, and the C++ program
+  \texttt{hecke\_prime\_}\allowbreak\texttt{moments.cpp};
+\item every archived output, the witness files listed under
+  \emph{The archived witnesses} above, and the marked sums of K1 and K2.
+\end{enumerate}
+It does not contain the prime data and the moment table of the octic
+computation, which a replay regenerates and checks against their
+recorded SHA-256 hashes, or the working directories of K4.

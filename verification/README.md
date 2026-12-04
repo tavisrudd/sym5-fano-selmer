@@ -2,8 +2,9 @@
 
 Supplement to *Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group
 for the Symmetric Fifth Power of an Elliptic Curve* (Tavis Rudd). It
-accompanies the article and is archived with it under the article's DOI,
-which is printed in the published article.
+accompanies the article and is archived under the DOI
+10.5281/zenodo.24802771, which resolves to the latest version; every
+archived version also has its own DOI and version label.
 
 This folder contains every program, input and compact output on which a
 computer-assisted statement of the article rests, together with the controls
@@ -58,7 +59,7 @@ Statement labels are those of the LaTeX source of the article.
 | `twist_target.py`, `twist_fixed_lines.py` | fixed lines at 23                           | producer; exact, Lefschetz count      | 47 s         |
 | `rational_pair_97.py`                    | `lem:smoothness`; entries at 23 and 97       | producer; exact, Lefschetz count      | 169 s        |
 | `rational_pair_chords.py`                | second incidence evaluator on the above      | check (asserts, prints a summary)     | 39 s         |
-| `k1_marked_sums.py`, `k1_independence_row.py` | entry of B at 97; row at 653 (`prop:independence`) | producer; exact            | see K1       |
+| `k1_marked_sums.py`, `k1_independence_row.py` | entry of B at 97; row at 653 (`prop:independence`); `tab:raw` | producer; exact | see K1       |
 | `transport_table.py`                     | `tab:transport`                              | verifier; exact                       | under 1 min  |
 | `selmer_descent_fields.py`               | fields K, M (`subsec:kummer`)                | producer; exact                       | 23 s         |
 | `residue_markings.py`                    | marked places of M above 65731, 67033, 88607; unit residues (`prop:unit-kernel`) | producer of a witness; exact | 25 s |
@@ -95,15 +96,60 @@ These files can be read without running a program.
 | four units (`prop:unit-kernel`)            | `selmer_unit_coordinates.json` (coordinates in that integral basis)  |
 | eight overgroup units (`lem:overgroup`)    | `hecke_unit_overgroup.json`: `units`, and in `old_generators` the exponent vectors of the generators of G in them |
 | residue-field embeddings, characters       | `residue_markings.json`: torsion basis, Weil pairing, line generators, the six places above each line in the order sigma^0..sigma^5, unit residues at the 48 places above 65731, seventh-power logarithms, projected line logarithms (weights 3^j) |
-| fixed lines and incidence (`lem:detector`, `prop:independence`) | `twist_fixed_lines.json`, `rational_pair_97.json`, `marked-sums-k1/*.json` (counts, orbit lengths, raw logarithms per class and marking), `detector_rows.json`, `transport_table.json` |
+| fixed lines and incidence (`lem:detector`, `prop:independence`) | `marked-sums-k1/*.json` (counts, orbit lengths and logarithms per class and marking for all twelve markings; `tab:raw` is read off from these), `twist_fixed_lines.json`, `rational_pair_97.json`, `detector_rows.json`, `transport_table.json` |
 | enumeration (`lem:packing`)                | `hecke_unit_separation.json`: vector count, survivors, exact volume bound, and under `enumeration_evidence` the Gram scale, the largest rounding error, and SHA-256 of the integral form, the LLL transform and the enumeration input |
 | root number, quadrature, balls (`prop:hecke-value`) | `hecke_ray_character.json` (root number, Euler-tail bound), `hecke_value_integral.json` (every entry of `tab:hecke-budget`, unrounded balls) |
 | central derivative (`thm:analytic-order`)  | `central_derivative.json`                                             |
+
+Sign convention at 23. `tab:raw` uses the logarithms of `marked-sums-k1/`,
+taken with respect to the lexicographically first point G_R of full order on
+the root curve, with the quotient map rho fixed as in Section 2 of the article
+(second coordinate k^3 alpha r). The two `z` markings at 23 in
+`twist_fixed_lines.json` and the two at 97 in `rational_pair_97.json` agree
+with them. For the `w` markings at 23 (`family_to_short_divisor` = -12),
+`twist_fixed_lines.py` works on a rescaled model and takes logarithms with
+respect to (0,3) there, a point whose image on the root curve is -G_R; its
+`raw_mod_ell` and `shadow_log_mod_ell` are therefore the negatives of the rows
+of `tab:raw` ((4,4,2,2,1), (0,4,5,5,1) and 3 against (3,3,5,5,6), (0,3,2,2,6)
+and 4). Its own transport accounts for the sign and gives the same entry of B
+at 23. The archived file is left as recorded.
+
+The fixed-line programs enumerate the four classes h_2, h_5, h_5', h_3 of
+`lem:detector` (the identity class is not enumerated) and assert the Lefschetz
+count for each. The transverse chord check runs on the first edge of each
+orbit on which the chord recipe is defined; the programs assert agreement
+wherever it runs and that it runs at least once per class, and record the
+number of checks (`chord_checks`), which equals the number of orbits in every
+output at 23 and 97.
 
 Parts of some outputs serve no statement of the article:
 `hecke_value_estimate.json` also contains smoothed prime sums that assume
 Riemann hypotheses, and `selmer_descent_rows.json` contains class groups of
 the intermediate fields computed under GRH. The article uses neither.
+
+## Where the proofs meet the code
+
+Two producers carry the decisive numerical steps of the upper bound. The
+article states the inequalities they implement; this table says where.
+
+| Statement and step                                                                                                                 | Program and location                                                                                                  |
+|------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| `lem:packing` step 1: integral form G below 2^20 times the Minkowski form (rounding < 0.51, shift 25)                              | `hecke_unit_separation.py`, `lower_gram`                                                                              |
+| `lem:packing` step 2: LLL transform U, exact LDL^T of Q, box L_i                                                                   | `hecke_unit_separation.py`, `certificate` (transform) and `enumeration_data` (`diag`, `upper`, `limits`)              |
+| `lem:directed-fp`: S = 2^16, V = 2^10, s_ij = round(S u_ij), delta_i = sum of L_j for j > i, d_i' = floor(V d_i), overflow asserts | `hecke_unit_separation.py`, `enumeration_data` (`scale`, `weight`, `slopes`, `errors`, `d`)                           |
+| `lem:directed-fp`: e_i, kappa_i and the pruning inequality `eq:fp-prune`; sign symmetry                                            | `hecke_unit_shell.c`, `enumerate` (`distance`, `cost`, `remaining`; the `nonzero` flag)                               |
+| `lem:packing` step 3: test u sigma^3(u) = 1 at two degree-one primes above 65731                                                   | `hecke_unit_separation.py`, `split_evaluations`; `hecke_unit_shell.c`, `visit`                                        |
+| `lem:packing`: radius-250 comparison with `qfminim` (a check)                                                                      | `hecke_unit_separation.py`, `certificate`                                                                             |
+| `lem:packing`: volume lower bound                                                                                                  | `hecke_unit_separation.py`, `trace_body_volume`                                                                       |
+| `prop:hecke-value` (iii): Frobenius class codes of the primes                                                                      | `hecke_prime_stream.c`; audited in `hecke_value_integral.py`, `audit_stream`                                          |
+| (iii): power sums a_k(p) by Newton's identities                                                                                    | `hecke_value_integral.py`, `trace_table`                                                                              |
+| (iii): bins m, offsets n - m, exact moments with weight lcm(1..44)/k                                                               | `hecke_prime_moments.cpp` (`shift`, `centre`, `offset`); `hecke_value_integral.py`, `read_moments`                    |
+| (iii): Taylor sum, binomial recurrence, error radius E_T + E_P, exponential                                                        | `hecke_value_integral.py`, `log_values` (`first`, `tail`, `taylor`, `omitted`)                                        |
+| (iii): check against direct local factors for p <= 197                                                                             | `hecke_value_integral.py`, `check_small_product`                                                                      |
+| (i), (ii) and the quadrature                                                                                                       | `hecke_value_integral.py`, `integral` (`strip_integral`, `mesh`, `tails`); the tail (i) in `hecke_ray_character.json` |
+
+In `hecke_prime_moments.cpp` the variable `centre` is the left endpoint m of
+the bin, so the offset n - m lies in [0, m/128).
 
 ## Replay commands
 
@@ -280,3 +326,10 @@ was written for this supplement.
 The expected outputs `sym5_local_data.out` and `sym5_feq_scan.out` of the
 local-factor checks were missing from the archive and its manifest; they were
 added after both scripts replayed against them.
+
+Third revision. `hecke_unit_separation.py` now asserts, in
+`split_evaluations`, that its polynomial for sigma^3 maps the generator of M
+to a root of the defining polynomial (so it is an automorphism of M) and that
+it permutes the 48 roots modulo 65731 as a fixed-point-free involution. The
+program was rerun from this folder on 3 December 2026 (about 2.5 minutes); its
+output is byte-identical to the archived `hecke_unit_separation.json`.

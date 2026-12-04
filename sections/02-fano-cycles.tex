@@ -172,7 +172,14 @@ are parametrized by a curve \(D\colon r^2=f(u^2)\) of genus two in
 curve \(r^2=f(v)\), which has the same invariants \(c_4,c_6\) as
 \(R_z\) up to the factors \(k^4,k^6\) with \(k=18(z+3)/(s-1)\).  We
 identify it with \(R_z\) by this scaling and obtain
-\(\rho\colon D\to R_z\).
+\(\rho\colon D\to R_z\); explicitly, if
+\(f(v)=\alpha v^3+\beta v^2+\gamma v+\delta\), then
+\[
+ \rho(u,r)=\big(k^2(\alpha u^2+\beta/3),\ k^3\alpha r\big).
+\]
+The sign of the second coordinate is a convention: the other choice
+composes \(\rho\) with \([-1]\), negates every discrete logarithm in
+Table~\ref{tab:raw}, and changes no rank or minor.
 
 A line \(L\subset X_s\) that does not meet \(\ell_0\) projects from
 \(\ell_0\) to a line in \(\PP^2\), which meets \(Q_0\) in two points.
@@ -341,13 +348,15 @@ Seven is the smallest prime at which the denominator is a unit and the
 projection of an integral class is integral.
 \end{remark}
 
-\begin{remark}[Integral K\"unneth projectors over the complex numbers]
+\begin{remark}[Integral Hodge classes over the complex numbers]
 \label{rem:paper-a}
-For a related pencil of cubic threefolds the integral K\"unneth
-projectors of the intermediate Jacobian are algebraic over \(\C\)
-\cite{EllipticIntegralHodge}.  The present construction does not use
-this.  It works with the elliptic model \(R_z^5\) over the field of
-definition and with the projector \(\Pi\), whose denominator is \(5!\).
+Integral Hodge classes on products of complex elliptic curves are
+studied in \cite{EllipticIntegralHodge}, which proves the integral Hodge
+conjecture in codimension at most four for such products and records a
+conditional consequence for powers of cubic threefolds.  The present
+construction uses neither.  It works with the elliptic model \(R_z^5\)
+over the field of definition and with the projector \(\Pi\), whose
+denominator is \(5!\).
 \end{remark}
 
 \subsection{The two cycles on \texorpdfstring{\(E^5\)}{E5}}

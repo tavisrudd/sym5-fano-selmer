@@ -1,8 +1,8 @@
 \section{The analytic order}\label{sec:analytic}
 
 We prove Theorem~\ref{thm:analytic-order}.  The statement that the
-order is exactly two is not proved here; it appears once, in
-Remark~\ref{rem:conditional-order}, with its hypotheses.
+order is exactly two is not proved here; Section~\ref{sec:questions}
+records a possible route to it.
 
 Let \(L(s)=L(\Sym^5E,s)\) be the \(L\)-function of the symmetric fifth
 power of \(H^1(E)\), in the arithmetic normalization, with Dirichlet
@@ -311,50 +311,3 @@ dominates at \(k=1\).  The enclosure
 of \(\Phi(0)=2L(3)\) is that of \(L(3)\), rounded outward.}
 \label{tab:central-budget}
 \end{table}
-
-\begin{remark}[Exact order two is conditional]\label{rem:conditional-order}
-We do not know whether \(L(\Sym^5E,3)=0\).  The following conditional
-argument is not part of the proofs of this paper and has not been
-checked by a specialist.  Let \(F=\Q(\sqrt3,\sqrt{-11})\) and
-\(F^+=\Q(\sqrt3)\).  By Artin formalism \(L_F(\Sym^5E,s)\) is the
-product of \(L(s)\) and the \(L\)-functions of the symmetric fifth
-powers of the quadratic twists of \(E\) by \(3\), \(-11\) and \(-33\).
-The argument has four unproved inputs: the three assumptions below and
-the following computation, which is not among the computations of this
-paper and is not in its supplement.
-\begin{enumerate}
-\item[(0)] \emph{A class modulo \(29\).}  A graph-functional computation
-  with coefficients modulo \(29\) gives a nonzero class of the cycle
-  \(A\) in the \(29\)-adic Selmer group over \(F\).
-\end{enumerate}
-Assume (0) and the following.
-\begin{enumerate}
-\item \emph{Localized comparison.}  For the unitary groups of rank six
-  and seven over \(F^+\) attached to \(F\), with signature
-  \((N-1,1)\) at one real place and \((N,0)\) at the other, and at the
-  levels used, the Galois representation on each Hecke multiplicity
-  space of the middle cohomology of the Shimura variety, localized at
-  the residual system of \(\Sym^5E\) modulo \(29\), is the one
-  predicted in \cite[Hypothesis~3.2.3]{Peng}.  That hypothesis is
-  deferred to a sequel in \cite{Peng} for these ranks; its proposed
-  proof uses the endoscopic classification for inner forms of unitary
-  groups \cite{KMSW} and \cite{LTXZZ}, \cite{YangZhu}.
-\item \emph{Reciprocity.}  The reciprocity law in the proof of
-  \cite[Theorem~5.1.8]{Peng} applies to the resulting integral
-  boundary class.
-\item \emph{Partial Frobenius.}  The theorem of
-  \cite[Section~2, Theorem~2.0.1]{Lee} applies to the Shimura datum,
-  level and normalization used in (1).
-\end{enumerate}
-Then \(L_F(\Sym^5E,3)=0\).  The certificate \texttt{cm\_transfer}
-bounds the three twisted central values away from zero,
-\[
- 0.945<L_3<0.947,\qquad 5.389<L_{-11}<5.392,\qquad 0.383<L_{-33}<0.386,
-\]
-so that \(L(\Sym^5E,3)=0\), and by Theorem~\ref{thm:analytic-order} the
-order of vanishing would be exactly two, equal to the dimension in
-Theorem~\ref{thm:selmer-basis}.  The works \cite{Peng}, \cite{Lee},
-\cite{YangZhu}, \cite{KMSW} and \cite{LTXZZ} are cited in the preprint
-versions named in the bibliography; we have not verified their
-publication status, and \cite{Peng} is used through its proof.
-\end{remark}

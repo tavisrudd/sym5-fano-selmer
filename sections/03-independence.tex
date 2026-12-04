@@ -104,7 +104,9 @@ seven by Step~3 below.
   \(Y\) at \(p\).
 \item \emph{Transport.}  If \(\phi\colon R\to R'\) is an isogeny of
   eligible curves over \(\F_p\) of degree prime to seven, then
-  \(\lambda_p\big((\phi^{\times5})_*Y\big)=(\deg\phi)^2\,\phi(\lambda_p(Y))\).
+  \(\lambda_p\big((\phi^{\times5})_*Y\big)=(\deg\phi)^2\,\phi(\lambda_p(Y))\)
+  for every cycle \(Y\) of codimension three on \(R^5\) with
+  coefficients in \(\ZZ\) and \(\Pi Y=Y\).
 \item \emph{Evaluation.}  Let \(s\) be an element of a number field,
   integral at a place \(v\) above \(p\) with residue field \(\F_p\),
   and let \(\mathcal O_v\) be the local ring of \(v\).  Suppose that the
@@ -159,7 +161,7 @@ smooth by hypothesis.  Its Fano scheme \(\mathcal S\) is smooth and
 projective over \(\mathcal O_v\) \cite[(4.2)]{AltmanKleiman}, and \(R_z\)
 extends to an abelian scheme \(\mathcal R\).  An abelian scheme over a discrete valuation
 ring is the N\'eron model of its generic fibre
-\cite[\S1.2]{BLR}, so each edge map of the generic fibre extends
+\cite[\S1.2, Proposition~8]{BLR}, so each edge map of the generic fibre extends
 uniquely to a morphism \(f_{ij}\colon\mathcal S\to\mathcal R\).  On the
 special fibre this extension agrees with the map defined by the
 incidence recipe of Definition~\ref{def:edge-maps} applied to the
@@ -313,18 +315,23 @@ nonzero constant term (so that \(D\) is nonsingular) and
 points and contains \(s=3\).  Over \(U\) the Fano scheme
 \(\mathcal S_U\) is smooth and projective \cite[(4.2)]{AltmanKleiman}
 and the curves \(R_z\) form an abelian scheme \(\mathcal R_U\).  As in
-Step~1 below, the N\'eron mapping property at every point of \(U\)
-\cite[\S1.2]{BLR} extends \(f_{45}\) and \(f_{23}\) from the generic
+Step~1 of the proof of Theorem~\ref{thm:graph-functional}, the N\'eron
+mapping property at every point of \(U\)
+\cite[\S1.2, Proposition~8]{BLR} extends \(f_{45}\) and \(f_{23}\) from the generic
 fibre to morphisms \(\mathcal S_U\to\mathcal R_U\) that restrict on
 each fibre to the edge maps of that member.  Put
 \(\mathcal L_1=f_{45}^*\mathcal O(0)\) and
 \(\mathcal L_2=f_{23}^*\mathcal O(0)\), line bundles on
 \(\mathcal S_U\), hence flat over \(U\).  On each fibre the degree of
-\(f_{45}^*[0]\cdot f_{23}^*[0]\) is
+\(f_{45}^*[0]\cdot f_{23}^*[0]\) is the intersection number
+\((\mathcal L_1\cdot\mathcal L_2\cdot S)\) \cite[Tags~0BEU,
+0BEY]{Stacks}, the coefficient of \(n_1n_2\) in the polynomial
+\(\chi(\mathcal L_1^{n_1}\otimes\mathcal L_2^{n_2})\) of total degree at
+most two \cite[Tags~0BEM, 0BEP]{Stacks}; so it equals
 \(\chi(\mathcal O)-\chi(\mathcal L_1^{-1})-\chi(\mathcal L_2^{-1})
-+\chi(\mathcal L_1^{-1}\otimes\mathcal L_2^{-1})\)
-\cite[V, Exercise~1.1]{Hartshorne}, and each Euler characteristic is
-constant on the integral scheme \(U\) \cite[III, Theorem~9.9]{Hartshorne}.
++\chi(\mathcal L_1^{-1}\otimes\mathcal L_2^{-1})\).  Each Euler
+characteristic is locally constant on \(U\) \cite[Tag~0B9T]{Stacks},
+hence constant, since \(U\) is connected.
 So the degree is \(16\) at every point of \(U\).  A member over a
 field \(k'\) of characteristic zero is the base change of the fibre at
 the image of \(s\) in \(U\), and intersection numbers do not change
@@ -590,7 +597,15 @@ identified with a point of \(E'(\F_p)[7]\) through \(G\).  It is
 linear, and \(\Lambda_p(\cl(Y))=\log_G\lambda_p(\overline Y)\) by
 \eqref{eq:lambda-cup}.  This proves part~(1).
 
-For part~(2), choose the classes \(x,y\) on \(R\) and \(x',y'\) on
+For part~(2), note first that \(\Pi Y=Y\) and \(\Pi={}^t\Pi\) give
+\(\int[Y]\cup\eta=\int[Y]\cup\Pi\eta\) for every class \(\eta\), and that
+\(\Pi\) commutes with \((\phi^{\times5})^*\) and \((\phi^{\times5})_*\) on
+cohomology, since it is built from permutations of the factors and
+\(\pi_1^{\otimes5}\), and \(\pi_1\) acts as the projection to
+\(H^1\), which \(\phi^*\) and \(\phi_*\) preserve.  By the projection
+formula and \eqref{eq:lambda-cup}, both sides of the claim therefore
+depend only on the components of K\"unneth type \((1,1)\) of the graph
+classes.  Choose the classes \(x,y\) on \(R\) and \(x',y'\) on
 \(R'\).  Then \(\phi^*x'=\alpha x\) and \(\phi^*y'=\beta y\) with
 \(\alpha\beta=\deg\phi\), so
 \((\phi\times\phi)^*(\pi_1\otimes\pi_1)[\Gamma_F]=
@@ -657,7 +672,11 @@ for these four elements, and \(\sigma_1=0\).  In terms of the
                          (0,2,2,5,3)&p\equiv6\pmod7.\end{cases}
 \]
 For \(p\equiv2\) the raw logarithms of every member satisfy
-\(r_1+3r_2+3r_3+3r_4=0\).
+\(r_1+3r_2+3r_3+3r_4=0\).  For \(p\equiv2\) the vectors \(\kappa\)
+of Theorem~\ref{thm:graph-functional}(3) determine \(\mathbf h_p\) only modulo the
+relation vector \((1,3,3,3,0)\), and the printed row is one choice; by
+the relation, every choice gives the same value of
+\(\mathbf h_p\cdot\mathbf r\).
 \end{lemma}
 
 Both lemmas are finite exact computations; their certificates are
