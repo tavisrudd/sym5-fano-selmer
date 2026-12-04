@@ -15,6 +15,82 @@ The exponent of an element of an \(A_m\)-module means the least \(r\)
 for which \(\varpi^r\) annihilates it. Write \(H_s^1\) for the
 quotient of local cohomology by unramified cohomology away from \(29\).
 
+\begin{lemma}[Rigidity of the even system at \(29\)]\label{lem:even-rigidity-29}
+The even residual polarized representation is rigid for
+\((\Sigma^{\Pi_0}_+,\varnothing)\) in the sense of
+\cite[Definition~3.6.1]{Peng}. Its restriction to
+\(G_{F(\mu_{29})}\) is absolutely irreducible.
+\end{lemma}
+
+\begin{proof}
+The even system is regular crystalline at \(29\), with a Hodge--Tate
+interval of width five over the unramified quadratic completions.
+It is therefore regular Fontaine--Laffaille there. It is unramified
+outside \(\Sigma^{\Pi_0}_+\) and the places over \(29\).
+The residual elliptic image contains \(\SL_2(\F_{29})\), by the
+transvection at \(11\) and irreducible Frobenius at \(5\).
+Commutators preserve this subgroup on restriction to
+\(F(\mu_{29})\), and the restricted highest weight five gives absolute
+irreducibility of its symmetric fifth. For minimal rigidity use
+the inequalities in \cite[proof of Proposition 4.1.1]{LTXZZDeformation}.
+At the places of \(F\) over \(2,3,11\) the residue sizes are \(4,3,11\)
+and have respective orders \(14,28,28\) modulo \(29\), all exceeding
+six. At \(11\) reduction stays split multiplicative with Tate
+valuation six. At \(3\) the elliptic trace is \(-1\) and the residual
+root ratio has order \(30\), so no power can equal the residue size
+of order \(28\). At \(2\) the positive valuation of the
+\(j\)-invariant gives potentially good supersingular reduction.
+The inertia image on the \(3\)-adic elliptic Tate module injects
+into \(\SL_2(\F_3)\), since the determinant is unramified and the
+principal congruence subgroup has no torsion. In the quotient
+by the kernel of inertia, a lift of a topological generator of
+residue Galois splits off that procyclic quotient. Hence good
+reduction is attained over a totally ramified extension of degree
+at most \(24\). Over the unchanged residue field \(\F_4\), the
+supersingular traces can only be \(-4,-2,0,2,4\), giving root
+ratios of orders \(1,2,3\), so their powers miss the residue
+size of order \(14\). The auxiliary extensions have degree less
+than \(29\), and \(\prod_{i=1}^6(q^i-1)\) is a unit at \(29\)
+for each of the three residue sizes \(q\). These local tests give
+minimal ramification at every place in \(\Sigma^{\Pi_0}_+\).
+\end{proof}
+
+\begin{lemma}[Singular cohomology and specialization]\label{lem:singular-specialization}
+Let \(w\nmid 29\), let \(M\) be a finite free \(\mathcal O\)-lattice
+with a continuous \(G_{F_w}\)-action, and let \(J\) be an ideal of a
+commutative \(\mathcal O\)-algebra acting on \(M\) and commuting with
+Galois. Choose a lift \(\Phi\) of arithmetic Frobenius. Suppose that
+\(M(-1)\) has a \(\Phi\)-stable saturated filtration whose graded pieces
+have no residual root \(1\), except possibly one on which the
+residual-root-one summand has \(\Phi=1\) integrally. Then the natural map
+\[
+ H_s^1(F_w,M)/JH_s^1(F_w,M) \longrightarrow H_s^1(F_w,M/JM)
+\]
+is an isomorphism.
+\end{lemma}
+
+\begin{proof}
+Let \(e\) be the integral B\'ezout projector for the residual factor
+\(X-1\) in the characteristic polynomial of \(\Phi\) on \(M(-1)\).
+On the complement of \(e\), \(\Phi-1\) has an integral polynomial
+inverse. Applying \(e\) to the filtration shows that \(\Phi=1\)
+on \(eM(-1)\), which maps isomorphically to its only possible
+nonzero graded piece.
+
+Let \(I^{(29')}\) be the kernel of the tame projection of inertia
+onto \(\Z_{29}(1)\) and let \(\tau\) generate that quotient. Put
+\(D=(M(-1)^{I^{(29')}})_{\langle\tau\rangle}\). Restriction to inertia
+identifies \(H_s^1(F_w,M)\) with \(D^{\Phi=1}\), by inflation--restriction
+and the cohomology of the procyclic tame quotient. Averaging over the
+prime-to-\(29\) inertia image commutes with \(J\)-specialization, as do
+the \(\tau\)-coinvariants by right exactness. Thus the analogous
+tame quotient for \(M/JM\) is \(D/JD\). The inertia invariants and
+the relations for the tame coinvariants are \(\Phi\)-stable, so \(e\)
+induces a projector on \(D\). Frobenius is the identity on \(eD\)
+and \(\Phi-1\) remains invertible on its complement, also after
+specialization. Hence \(D^{\Phi=1}/JD^{\Phi=1}=eD/JeD=(D/JD)^{\Phi=1}\).
+\end{proof}
+
 \begin{proposition}[Integral reciprocity]\label{prop:integral-reciprocity}
 Under the nonvanishing hypothesis of
 Theorem~\ref{thm:actual-packet-comparison}, after a fixed multiplication
@@ -33,8 +109,35 @@ Liu~\cite[Theorems 2.16 and 2.18]{LiuPotential}. The period gives a lower
 bound in the potential cokernel. To carry the bound to the pairing
 with \(z\), we check that the singular quotient commutes with the
 Hecke specialization and then construct a coefficient map over \(F\).
-The fixed losses come from the period, the torsion of one odd
-eigenquotient, and the choice of a Frobenius detecting \(z\).
+Table~\ref{tab:reciprocity-exponents} records the quantities used in
+the two exponent bounds.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}l
+  >{\raggedright\arraybackslash}p{.42\linewidth}
+  >{\raggedright\arraybackslash}p{.40\linewidth}@{}}
+\toprule
+Constant & Definition & Fixed data \\
+\midrule
+\(a\) & Valuation of \(P(f)\). & The integral vector at the chosen
+definite levels. \\
+\(b\) & An exponent killing the torsion of the odd eigenquotient
+\(U\). & The odd hyperspecial lattice and the fixed eigencharacter.
+Omitting the raising prime preserves their joint Hecke image. \\
+\(c\) & Valuation of the fixed-line coordinate of the scaled
+\(z\) at the chosen squared Frobenius lift. & The lift in the joint
+linear and affine image. Chebotarev realizes it modulo each required
+precision. \\
+\(d\) & Valuation of the different of
+\(\operatorname{Frac}(\mathcal O)/\Q_{29}\). & The coefficient ring of
+the two systems. \\
+\bottomrule
+\end{tabular}
+\caption{The exponent bounds use constants independent of the raising
+prime and the congruence precision.}
+\label{tab:reciprocity-exponents}
+\end{table}
 
 \paragraph{A common place.}
 First multiply \(z\) to kill its localizations at the fixed bad places
@@ -119,62 +222,59 @@ the places over \(2,3,11\), while the fixed Hecke omission set for
 both definite modules includes the union of their bad sets.
 
 On the even side apply \cite[Theorem 3.6.3 and Remark 3.6.4]{LTXZZDeformation}.
-The coefficient interval has width five, the completions at \(29\)
-are unramified quadratic and the even system is crystalline.
-The residual elliptic image contains \(\SL_2(\F_{29})\), by the
-transvection at \(11\) and irreducible Frobenius at \(5\).
-Commutators preserve this subgroup on restriction to
-\(F(\mu_{29})\), and the restricted highest weight five gives absolute
-irreducibility of its symmetric fifth. For minimal rigidity use
-the inequalities in \cite[proof of Proposition 4.1.1]{LTXZZDeformation}.
-The residue sizes at the places over \(2,3,11\) are \(4,3,11\)
-and have respective orders \(14,28,28\) modulo \(29\), all exceeding
-six. At \(11\) reduction stays split multiplicative with Tate
-valuation six. At \(3\) the elliptic trace is \(-1\) and the residual
-root ratio has order \(30\), so no power can equal the residue size
-of order \(28\). At \(2\) the positive valuation of the
-\(j\)-invariant gives potentially good supersingular reduction.
-The inertia image on the \(3\)-adic elliptic Tate module injects
-into \(\SL_2(\F_3)\), since the determinant is unramified and the
-principal congruence subgroup has no torsion. In the quotient
-by the kernel of inertia, a lift of a topological generator of
-residue Galois splits off that procyclic quotient. Hence good
-reduction is attained over a totally ramified extension of degree
-at most \(24\). Over the unchanged residue field \(\F_4\), the
-supersingular traces can only be \(-4,-2,0,2,4\), giving root
-ratios of orders \(1,2,3\), so their powers miss the residue
-size of order \(14\). At the raised place the simple pair for
+Use Lemma~\ref{lem:even-rigidity-29} for the fixed places. At the raised place the simple pair for
 \(V(-3)\) is \(p^{-6},p^{-4}\) modulo \(\varpi\), by the squared
 spectrum above. Theorem~\ref{thm:actual-packet-comparison} supplies
 concentration at every subordinate level, including with larger
 omission sets. These are conditions D0--D4 of the deformation theorem.
 
-The fixed even definite module is nonzero by the period and is
-free of positive rank over the unramified deformation ring.
-In \cite[\S6.4 and Proposition B.3.5(2)]{LTXZZ} its raising
-quotient is the quotient by \(s-p^{-6}\), where \(s\) is the
-distinguished Frobenius root. This is a nonzero congruence ring.
-The inertia filtration piece surjects onto the definite quotient
-and injects into the raised singular cohomology
-\cite[Proposition 6.3.1(4) and Lemma 5.9.3(6)]{LTXZZ}.
-Thus the raised module is nonzero before applying the deformation
-theorem on that side. The actual generic comparison and residual
+Denote the unramified and raised deformation rings by \(R_{\rm unr}\)
+and \(R_{\rm ram}\). Their common congruence quotient is
+\(R_{\rm cong}=R_{\rm unr}/(s-p^{-6})=R_{\rm ram}/(x)\), where \(s\)
+is the distinguished Frobenius root and \(x\) the tame ramification
+parameter \cite[\S6.4 and Proposition B.3.5(2)]{LTXZZ}.
+The fixed definite module \(D\) is nonzero by the period and free
+over \(R_{\rm unr}\); the raising congruence puts \(s-p^{-6}\)
+in the maximal ideal. Write \(H\) for the localized raised middle cohomology
+\(H^5_T(M_6,R\Psi\mathcal O(3))\) at the special maximal level.
+The maps of \cite[Proposition 6.3.1(4) and Lemma 5.9.3(6)]{LTXZZ}
+are
+\[
+ D\otimes_{R_{\rm unr}}R_{\rm cong}
+ \;\longleftarrow\;
+ F_{-1}H^1(I_w,H)
+ \;\longrightarrow\;
+ H_s^1(F_w,H).
+\]
+On the left, the definite Hecke quotient by
+\((p+1)R_{6,p}^\circ-I_{6,p}^\circ\) is the restriction to
+\(R_{\rm cong}\) \cite[\S6.4]{LTXZZ}. The left map is surjective
+and the right map injective. Since the
+left module is nonzero, so is the raised module. This establishes
+nonvanishing before applying the deformation theorem on that side. The actual generic comparison and residual
 absolute irreducibility give a rank-six universal matrix action
 on the raised free module. In detail the universal Galois matrices
 span the full matrix algebra modulo the maximal ideal, hence
 integrally by Nakayama. Relations act by zero on each rational
 Hecke constituent and then on the free integral cohomology. The
 multiplicity module is a summand of a free module over the local
-deformation ring, hence free. The multiplicity ranks on the two
-sides agree by \cite[Proposition 6.4.1 and Lemma 6.4.2]{LTXZZ},
-using transfer at the fixed minimal levels and the special
-invariants at \(\mathfrak p\). The congruence ring has finite
-\(\mathcal O\)-length: the equation on \(s\) imposes the normalized
-pair \(p,p^{-1}\), excluded by spherical temperedness at every
-characteristic-zero point of the unramified ring. Both outer
-modules of the filtration comparison are free of the same rank
-over this ring by the tame calculation of \cite[\S6.4]{LTXZZ}.
-Length equality makes both maps isomorphisms. In particular, the
+deformation ring, hence free. The left outer module is free over \(R_{\rm cong}\) of rank
+\(d_{\rm unr}=\operatorname{rank}_{R_{\rm unr}}D>0\).
+On the raised side let \(\mathcal H\) be the free multiplicity
+module of rank \(d_{\rm ram}\). For the universal rank-six action
+in the cohomological twist, the tame singular quotient is
+\(R_{\rm ram}/(x)\) \cite[\S6.4]{LTXZZ}. The right outer module is
+therefore \(\mathcal H\otimes_{R_{\rm ram}}R_{\rm cong}\).
+The characteristic-zero count in \cite[Proposition~6.4.1 and
+Lemma~6.4.2]{LTXZZ} identifies \(d_{\rm unr}=d_{\rm ram}\):
+it compares the definite eigenspace with one sixth of the raised
+middle-degree eigenspace, using transfer at the fixed minimal
+levels of \cite[Proposition D.2.3]{LTXZZ} and the special
+invariants at \(\mathfrak p\). Finally \(R_{\rm cong}\) has finite
+\(\mathcal O\)-length, since the normalized pair \(p,p^{-1}\)
+is excluded by spherical temperedness in characteristic zero.
+Thus the outer modules have equal finite length, and both arrows
+are isomorphisms. In particular, the
 raised even middle cohomology after specialization at the fixed
 eigencharacter modulo \(\varpi^m\) has the form
 \(R_{0,m}^c\otimes_{A_m} U_m\) with a finite multiplicity module
@@ -182,10 +282,16 @@ eigencharacter modulo \(\varpi^m\) has the form
 \(R_{0,m}^c\simeq T_m^D\) in the cohomological convention
 \cite[proof of Theorem 3.9.2]{Peng}.
 
-On the odd side, the integral Hecke correspondences between the
-hyperspecial and special middle cohomologies commute with Galois
-and Hecke away from \(p\). At the hyperspecial level their composite
-has unit determinant. The intertwiner formula
+On the odd side, write \(H^\circ_1\) and \(H^\bullet_1\) for
+the localized degree-six middle cohomology at the hyperspecial and
+non-hyperspecial special maximal levels, respectively. The integral
+Hecke correspondences
+\[
+ H^\circ_1\xrightarrow{\ a\ }H^\bullet_1
+ \xrightarrow{\ b\ }H^\circ_1
+\]
+commute with Galois and Hecke away from \(p\). At the hyperspecial
+level their composite \(ba\) has unit determinant. The intertwiner formula
 \cite[Proposition B.4.3(1) and Lemma 8.1.7]{LTXZZ} expresses its
 scalar up to a power of \(p\) by a product of factors
 \((\alpha+p)(\alpha+p^{-1})/\alpha\), where \(\alpha\) ranges over
@@ -275,21 +381,43 @@ outer columns \(-1,1\) of the second page vanish in odd rows.
 The second differential between them changes row parity, and
 higher differentials go outside the column range.
 
-Both second pages consequently abut to cohomology concentrated
-in total degree eleven. Torsion in an integral second-page term
-of total degree eleven would contribute by the coefficient
-sequence in total degree ten on the reduced second page. Hence
-the integral terms are free and the filtration is saturated.
+The integral and residual second pages therefore degenerate before
+any comparison between them. Generic cohomology concentration,
+together with the abutment comparison in \cite[Lemma 5.11.2]{LTXZZ},
+leaves exactly the following possible bidegrees on either page:
+\[
+\begin{array}{c|ccc}
+ & i=-1 & i=0 & i=1\\ \hline
+ i+j=11 & (-1,12) & (0,11) & (1,10)
+\end{array}
+\]
+All terms outside total degree eleven vanish; the outer columns also
+vanish in odd rows. In each row the integral first-page complex is
+termwise free, so its coefficient sequence gives
+\[
+ 0\longrightarrow E_2^{i,j}/\varpi
+ \longrightarrow E_{2,\mathrm{res}}^{i,j}
+ \longrightarrow E_2^{i+1,j}[\varpi]\longrightarrow 0.
+\]
+Torsion in an integral second-page term of total degree eleven would
+therefore contribute to the residual page in total degree ten.
+Hence the integral terms are free and the filtration is saturated.
 The tensor of the factor pages also gives a saturated filtration.
 Over the fraction field the rows recover the weight filtration
 from their distinct Frobenius weights at fixed total degree,
 using purity from the ordinary and compact-support comparison
 on the strata. The product map is an isomorphism on abutments
 by \cite[Lemma 5.11.2]{LTXZZ}; it identifies the rational weight
-filtrations and hence the integral ones by saturation. The three
-terms in bidegrees \((-1,12),(0,11),(1,10)\) are accordingly
-\(A_{-1}\otimes B, A_0\otimes B, A_1\otimes B\), with \(B\) the
-odd middle module in twist \(3\).
+filtrations and hence the integral ones by saturation. Writing \(A_i\) for the even terms in bidegrees \((-1,6)\),
+\((0,5)\), and \((1,4)\), respectively, and \(B\) for the odd
+middle term in bidegree \((0,6)\), both with twist \(3\), the
+three product terms are accordingly
+\[
+\begin{array}{c|ccc}
+(i,j) & (-1,12) & (0,11) & (1,10)\\ \hline
+E_2^{i,j} & A_{-1}\otimes B & A_0\otimes B & A_1\otimes B .
+\end{array}
+\]
 
 After twist \((-1)\), the first term has residual roots among
 \(p^{-2}\) times the odd parameters, and the middle term among
@@ -324,15 +452,46 @@ For the second isomorphism, the residual-one projector on
 \(A_1(-1)\otimes e_B B\). The even factor is a quotient of
 \(H^4_T(M_6^\dagger,\mathcal O(2))\), on which Frobenius is
 exactly one \cite[Lemmas 5.9.3(1) and 5.6.2(3)]{LTXZZ}.
-Thus Frobenius acts as the identity on the entire residual-one
-block of \(M(-1)\). To compute \(H_s^1\), take prime-to-\(29\)
-inertia averages, then pro-\(29\) tame coinvariants with the
-twist \((-1)\), then residue-field invariants. The averaging
-and coinvariant operations commute with \(J\). The Frobenius
-projector descends to the coinvariants. There \(\Phi-1\) is zero
-on its image and has an integral polynomial inverse on the
-complement. Taking invariants thus commutes with \(J\) in this
-calculation, proving the second isomorphism without any loss.
+Lemma~\ref{lem:singular-specialization} now applies. For the
+filtration on the tame quotient \(D\) of that lemma, write
+\(\widetilde\mu:E_2^{-1,12}\to E_2^{1,10}(-1)\) for the graded
+monodromy map. The proof of \cite[Theorem~2.9, (2.6)--(2.7)]{LiuPotential}
+identifies the last graded piece of \(D\) with its cokernel. If
+\(e\) is the residual-one projector of the lemma, then
+\(eD\) is that cokernel on the residual-one block. The other
+graded pieces still have \(\Phi-1\) invertible. In particular,
+the tame quotient retains any torsion of this cokernel. The
+freeness and saturation used above identify the requisite pieces
+before taking tame coinvariants, and the projector gives an exact
+direct summand after taking them.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.24\linewidth}
+  >{\raggedright\arraybackslash}p{.32\linewidth}
+  >{\raggedright\arraybackslash}p{.33\linewidth}@{}}
+\toprule
+Integral module & Map or residual-one part & Source of the comparison \\
+\midrule
+\(C_6\xrightarrow{\Delta_6} C^6\) & Potential map from
+coinvariants to invariants of strata classes. Its cokernel is
+\(H_s^1(F_w,M)\). & \cite[Definition~2.14 and Theorem~2.16]{LiuPotential}. \\
+\(M(-1)\) & The saturated filtration identifies \(eM(-1)\) with
+\(A_1(-1)\otimes e_BB\). & \cite[Lemmas~5.9.3(1), 5.11.2 and
+7.2.5(2)--(3)]{LTXZZ} and the filtration calculation above. \\
+\(D\), the twisted tame quotient & \(eD\) is the residual-one
+part of \(\operatorname{coker}\widetilde\mu\), and equals
+\(D^{\Phi=1}\). & \cite[proof of Theorem~2.9]{LiuPotential}
+and Lemma~\ref{lem:singular-specialization}. \\
+\(D/JD\) & \((D/JD)^{\Phi=1}=eD/JeD\). & Averaging, right exactness
+of tame coinvariants and the projector. \\
+\bottomrule
+\end{tabular}
+\caption{The maps commute with the two spherical Hecke actions away
+from the omitted places and all places over \(p\). Specialization
+uses their joint ideal \(J\).}
+\label{tab:singular-lattices}
+\end{table}
 
 \paragraph{The period and the coefficient map.}
 Let \(f\) be the fixed integral definite period vector and set

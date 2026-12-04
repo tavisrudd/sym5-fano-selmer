@@ -1,0 +1,135 @@
+\subsection{The seven-primary leading term}\label{subsec:leading-term-seven}
+
+Put \(D=V/T\). For each place \(v\), define the discrete local condition by
+\[
+ H^1_f(\Q_v,D)=\operatorname{im}\bigl(H^1_f(\Q_v,V)\longrightarrow
+ H^1(\Q_v,D)\bigr).
+\]
+Let \(S=H^1_f(\Q,D)\) consist of the classes satisfying these conditions at
+every place. The real local cohomology \(H^1(\mathbf R,D)\) vanishes,
+since the real Galois group has order two and \(D\) is seven-primary.
+Put
+\[
+ \operatorname{Sha}^{\mathrm{BK}}_7=
+ S/\operatorname{im}\bigl(H^1_f(\Q,V)\longrightarrow S\bigr).
+\]
+These are the image conditions of \cite[\S2]{DummiganWatkins}.
+
+\begin{theorem}[Discrete Selmer quotient (computer-assisted)]\label{thm:sha-seven}
+\(\operatorname{Sha}^{\mathrm{BK}}_7=0\).
+\end{theorem}
+
+\begin{proof}
+The scalar \(-1\) in the image on \(E[7]\) acts by \(-1\) on \(T/7T\),
+so \(H^0(\Q,D[7])=0\) and hence \(H^0(\Q,D)=0\). The multiplication-by-seven
+sequence for \(D\) identifies \(H^1(\Q,T/7T)\) with \(H^1(\Q,D)[7]\),
+using \(t\mapsto t/7\bmod T\) to identify \(T/7T\) with \(D[7]\).
+Let \(a\in H^1(\Q,T/7T)\) correspond to a class in \(S[7]\).
+
+For a finite prime \(p\ne7\), Proposition~\ref{prop:local-conditions}(1)
+gives \(H^1_f(\Q_p,V)=0\). Thus \(a_p\) is in the connecting image of
+\(H^0(\Q_p,D)/7H^0(\Q_p,D)\). If \(d\in H^0(\Q_p,D)\) lifts to
+\(u\in V\), this connecting cocycle is \(g\mapsto(gu-u)/7\bmod T\).
+Under \(T/7T\simeq D[7]\) it is the reduction of the integral boundary
+\(g\mapsto gu-u\). The integral classes are unramified at the good primes
+and at \(11\) by Proposition~\ref{prop:local-conditions}(1) and~(4). At \(2\),
+the entire residual local group vanishes by part~(3).
+
+At \(7\), put \(D^+=V^+/T^+\). The discrete restriction comes from
+\(H^1(\Q_7,D^+)\) by Proposition~\ref{prop:local-conditions}(2). The
+three residual graded characters of \((D/D^+)[7]\) in that proposition
+are nontrivial, so \(H^0(\Q_7,D/D^+)=0\). Consequently
+\(H^1(\Q_7,(D/D^+)[7])\to H^1(\Q_7,D/D^+)\) is injective. The image
+of \(a_7\) in the latter group is zero. Since \(T^+\) is saturated in
+\(T\), the residual quotient sequence then shows that \(a_7\) comes from
+\(H^1(\Q_7,T^+/7T^+)\).
+
+The injection of Corollary~\ref{cor:kummer} sends \(a\) into \(\mathcal K_0\)
+by the valuation argument of Proposition~\ref{prop:kummer-space}(1).
+The evaluation in Lemma~\ref{lem:ordinary} vanishes on \(T^+/7T^+\), and
+the moment vanishes on the whole image of \(H^1(\Q,T/7T)\). By
+Corollary~\ref{cor:delta-zero}, \(\mathcal K_0=\mathcal K_{\mathrm u}\),
+where the two equations in Proposition~\ref{prop:unit-kernel} cut out a
+two-dimensional kernel. Thus \(\dim_{\kk} S[7]\le2\).
+
+The global image \(S_0\) of \(H^1_f(\Q,V)\) in \(S\) is the quotient by
+\(\Sel(T)\), hence is isomorphic to \((\Q_7/\Z_7)^2\) by
+Theorem~\ref{thm:selmer-basis}. Divisibility gives an exact sequence
+\[
+ 0\longrightarrow S_0[7]\longrightarrow S[7]\longrightarrow
+ (S/S_0)[7]\longrightarrow0.
+\]
+Since \(S_0[7]\) has dimension two, \((S/S_0)[7]=0\). The quotient is
+seven-primary torsion, so it vanishes.
+\end{proof}
+
+For \(p\ne7\), write \(c_{p,7}\) for the order of
+\(H^1_f(\Q_p,T)/H^1_{\mathrm{ur}}(\Q_p,T)\), with the integral finite
+condition the inverse image of the rational one. At \(11\), both groups
+are the full group of order seven by Proposition~\ref{prop:local-conditions}
+(1) and~(4), giving \(c_{11,7}=1\). At \(2\), the wild inertia calculation
+in part~(3) gives \(H^0(\Q_2,D)=0\) and hence
+\(H^1_f(\Q_2,T)=0\). At the good primes \(p\ne7\), all integral local
+classes are unramified by the same proposition. Thus \(c_{p,7}=1\) for
+every \(p\ne7\).
+
+For the real factor, take the motive, Betti lattice and rational realization
+\[
+ \mathcal M=\Sym^5 h^1(E)(3),\qquad
+ L_B=\Sym^5 H_1(E(\C),\Z)(-2),\qquad V_B=L_B\otimes\Q .
+\]
+Dummigan--Watkins define \(c_\infty\) as the order of
+\((V_B/L_B)^+/(V_B^+/L_B^+)\) in this twist \cite[p.~140]{DummiganWatkins}.
+Since the discriminant is negative, conjugation exchanges two integral
+generators of \(H_1(E(\C),\Z)\) \cite[Lemma~3.2]{DummiganWatkins}.
+It therefore exchanges three pairs of quintic monomials. Each fixed
+coset in a swapped pair has a fixed rational representative, so
+\(c_\infty=1\). With positive discriminant, an integral split eigenbasis
+gives one class of order two from each of the three anti-invariant
+monomials. For \(\Sym^5 h^1(E)(3)\), the displayed definition thus gives
+the reverse of the two values in the printed Lemma~3.4 of
+\cite{DummiganWatkins}.
+
+Write \(L(s)=L(\Sym^5 E,s)\) for the uncompleted Euler product. By
+Theorem~\ref{thm:analytic-order}, \(L^*(\mathcal M,0)=L''(3)/2!\). If \(u_+\) and
+\(u_-\) are the periods of a N\'eron differential on primitive integral
+conjugation eigencycles, the positive period in this Betti convention is
+\(\Omega=|u_+^6u_-^3/(2\pi i)^3|\) by
+\cite[Proposition~3.3(2)]{DummiganWatkins}. Let \(R_{AB}\) be the absolute
+determinant of the Beilinson--Bloch height pairing in the bases \((A,B)\)
+and their images under the Poincar\'e identification
+\(\mathcal M\simeq\mathcal M^\vee(1)\) on \(E^5\). Use K\"unnemann's
+arithmetic intersection pairing over \(\Q\), with finite terms weighted
+by \(\log\#\kappa(v)\) at a place \(v\) with residue field \(\kappa(v)\).
+If computed after a finite extension, divide the arithmetic degree by
+the extension degree \cite[\S\S1.2--1.4 and Corollary~1.7]{KunnemannHeight}.
+
+Assume the rational motivic comparison isomorphisms and the
+nondegeneracy of the height pairing \cite[\S3.2, (17)]{BurnsFlach}.
+The weight-\(-1\) Bloch--Kato leading-term conjecture
+\cite[\S5, pp.~382--383]{BlochKato} then gives
+\begin{equation}\label{eq:leading-term-seven}
+ q=\frac{|L''(3)|}{2!\,\Omega R_{AB}}\in\Q_{>0},\qquad v_7(q)=0.
+\end{equation}
+To see the valuation, the diagonal factor \(c_{7,7}\) is one by the
+good-reduction calculation of \cite[\S4, p.~140]{DummiganWatkins}, using
+\cite[Theorem~4.1(iii)]{BlochKato}. The crystalline Frobenius eigenvalues
+have complex absolute value \(7^{-1/2}\), and the filtration has jumps from
+\(-3\) to \(2\), within the Fontaine--Laffaille bound \(6<7\).
+At \(7\) the N\'eron differential and an integral lift of its Serre-dual
+class give an integral de Rham basis. The symmetrizer and Tate twist
+induce the prescribed de Rham quotient lattice, whose volume is
+unchanged on changing the lift.
+
+Poincar\'e duality on integral cohomology at \(7\) restricts to a perfect
+pairing on \(T\) because \(\Pi\) is an integral self-transpose idempotent
+(Proposition~\ref{prop:sym5-projector}). Thus \(T\simeq T^\vee(1)\), and
+both global invariant torsion factors are trivial at \(7\) by the
+scalar \(-1\) argument. Under the two rational motivic comparison
+isomorphisms, the integral lattices for the height determinant are the
+pullbacks of \(\Sel(T)\) and \(\Sel(T^\vee(1))\), respectively. By
+Theorem~\ref{thm:selmer-basis}, the first lattice has basis \((A,B)\).
+The perfect pairing transports this basis to the second lattice, so both
+indices at \(7\) are one. Together with Theorem~\ref{thm:sha-seven} and
+the local factors, this accounts for every term at \(7\) in the
+conjectural formula.

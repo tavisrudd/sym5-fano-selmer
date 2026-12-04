@@ -34,8 +34,13 @@ seven-adic Tate module of `E`.
 3. **Independence modulo algebraic equivalence.** No nontrivial rational
    combination of `A` and `B` is algebraically equivalent to zero, over the
    algebraic closure of the rationals or over the complex numbers.
+4. **Discrete Selmer group.** With the local conditions on `V/T` defined by
+   image from `V = T ⊗ Q_7`, the seven-primary Bloch–Kato
+   Shafarevich–Tate group vanishes. In the integral bases specified in the
+   paper, the leading-term conjecture predicts a rational factor that is a
+   seven-adic unit. The real height determinant remains open.
 
-Both theorems are computer-assisted. The argument uses no Riemann hypothesis.
+Both main theorems are computer-assisted. The argument uses no Riemann hypothesis.
 
 ## How the proof works
 

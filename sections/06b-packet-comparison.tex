@@ -5,7 +5,20 @@ Write \(F^+=\mathbf Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and let
 \(c\) denote CM conjugation. Assume that \(L(\Sym^5E/F,3)\ne0\).
 We use the unitary normalization of \cite[(3.1)]{Peng}, so that
 this is central nonvanishing for the rank-six cuspidal base change
-\(\Pi_0\) at \(1/2\). The signatures of the Shimura data used below
+\(\Pi_0\) at \(1/2\). In this normalization
+\(\rho_{\Pi_0,29}(3)=\Sym^5 V_{29}(E)(-2)|_{G_F}\), up to
+isomorphism, and \(\mathbf Q\) is a strong coefficient field
+\cite[proof of Corollary~5.1.9]{Peng}. Peng's Theorem~B
+\cite[Theorem~5.1.8]{Peng} is formulated at each admissible coefficient
+place. Its cofinite admissibility lemma gives no test for membership at
+29. Table~\ref{tab:peng-admissibility} gives the tests at this prime.
+Peng's proof also uses Hypothesis~3.2.3 in ranks six and seven.
+The proof of his Proposition~3.2.4 refers this case to a sequel to
+Kisin--Shin--Zhu. Here we establish the packet comparison on the two
+localizations used in the argument and check the integral specialization
+separately.
+
+The signatures of the Shimura data used below
 are \((N-1,1)\) at the distinguished real place and \((N,0)\) at
 the other, with trivial algebraic coefficients. The auxiliary period
 is on totally definite groups of the same ranks.
@@ -98,17 +111,19 @@ nonzero local Fourier--Jacobi functional. Keep the prescribed
 type at \(p_*\). At both real places the lowest types are
 \(\det_1^4\det_2^{-3}\) for the contragredient auxiliary lift and
 \(\det_1^3\det_2^{-3}\) for \(\sigma_0\), as in Peng's proof.
-Proposition~5.1.5 of \cite{Peng} globalizes the types at all three
-finite places together. Its global theta lift has base change
-\((\mathrm{BC}(\bar\sigma_1)\otimes\mu^{-1})\boxplus1\)
-and a nonzero period with \(\pi_0\), by
-\cite[Lemma~5.1.4]{Peng}. Here \(\bar\sigma_1\) and the splitting
-character \(\mu\) use Peng's theta convention. At each \(q_i\) the
-splitting twist cancels and gives the prescribed parameter. The
-six-dimensional global block is cuspidal since its local component
-at \(q_1\) is supercuspidal.
 
-We give the spherical refinement of this globalization at 29.
+\begin{lemma}[Spherical globalization at \(29\)]\label{lem:spherical-globalization-29}
+With the even system and prescribed types at \(p_*,q_1,q_2\) and the
+real places just constructed, the argument of
+\cite[Proposition~5.1.5]{Peng} gives a
+cuspidal \(\sigma_1\) with nonzero Fourier--Jacobi period and a
+hyperspecial-fixed vector at the place of \(F^+\) over \(29\).
+Its theta lift \(\pi_1\) has nonzero period with \(\pi_0\) and
+base change \((\mathrm{BC}(\bar\sigma_1)\otimes\mu^{-1})\boxplus 1\),
+unramified at both places of \(F\) over \(29\).
+\end{lemma}
+
+\begin{proof}
 The two quadratic fields are both inert at 29, so \(F/F^+\) is split
 at the place \(v\) over 29. The even representation there is
 spherical. An unramified local splitting character is available:
@@ -130,34 +145,72 @@ oscillator representation the indicator of the integral lattice in
 the polarization is hyperspecial-fixed, since the lattice is
 preserved and the splitting character is trivial on units.
 
-In the proof of Peng's Proposition~5.1.5, include \(v\) among the
-prescribed places and tensor the chosen local types with these two
-spherical vectors. To see that a nonzero vector of the resulting
-tensor type gives a nonzero product of an automorphic form and a
-theta function, fix the local tensor at all prescribed places and
-vary the data outside them. Evaluation at the identity, as the
-outside automorphic vectors vary, separates the prescribed
-automorphic vectors. Indeed, by outside right translations, a
-vector in the common kernel vanishes at every point whose prescribed
-coordinates are the identity. Its left rational translates are
-dense by weak approximation at the prescribed places, which also
-follows from the rational Cayley chart on the unitary group.
-Evaluation of the theta sums separates the prescribed Schwartz
-functions as well. Find a rational point at which the local
-Schwartz product is nonzero, using weak approximation, and require
-the outside Schwartz function to be supported on the translated
-integral lattice through that point. Shrink its support at one more
-finite place to that point. The rational points in the sum stay in a
-fixed fractional-ideal lattice at infinity, since their denominators
-are bounded. The archimedean Schwartz bound is summable on the
-lattice, so the sums tend to the nonzero value at the chosen point.
-On the finite coordinate spans of the local tensor these two families
-of functionals span the dual spaces. A pair thus detects the tensor,
-and the global product is already hyperspecial-fixed at \(v\).
-Cuspidal projection in Peng's argument preserves this invariance,
-and the original supercuspidal type forces cuspidality of the
-resulting constituent. Its split local base change, splitting twist
-and sum with the trivial character are all unramified at 29.
+Let \(S\) consist of the prescribed real and finite places and \(v\).
+Keep the compact induction data of \cite[Proposition~5.1.5]{Peng}
+at \(p_*,q_1,q_2\). At each of these inert places \(u\), the center
+\(Z_u\) is compact. Local Fourier--Jacobi nonvanishing and compact
+averaging select a copy of the dual inducing type on \(Z_uK_u\)
+in \(\sigma_{0,u}\otimes\omega_u\). At each real place take the
+lowest vector of \(\sigma_{0,u}\) tensored with the vacuum for
+the positive line \(V_1\). In the holomorphic Fock model the
+lowering operators annihilate the vacuum. The vacuum for
+\(V_7=V_6\perp V_1\) is the product of the two vacua in the
+compatible splittings of the seesaw \cite[Lemma~5.1.4]{Peng}.
+The quotient of their \(V_7\) and \(V_6\) characters above is
+\(\det_1\). The tensor is thus killed by the lowering algebra and
+has character \(\det_1^4\det_2^{-3}\). It generates the prescribed
+irreducible generalized Verma module by
+\cite[Proposition~5.1.5(c) and proof of Theorem~5.1.8]{Peng}.
+At \(v\) impose only hyperspecial invariance, using the product
+of the two spherical vectors just constructed.
+
+Choose a nonzero tensor \(t\) in these types. It belongs to
+\(U\otimes D\), where \(U\subset\bigotimes_{u\in S}\sigma_{0,u}\)
+and \(D\subset\bigotimes_{u\in S}\mathcal S(L_u)\) are the
+finite spans of the automorphic and Schwartz coordinates in an
+expansion of \(t\). For outside data \(a,b\) consider the two
+linear functionals
+\[
+  u\longmapsto (u\otimes a)(1),\qquad
+  d\longmapsto \sum_{x\in L(F^+)}d(x_S)b(x^S).
+\]
+The first family separates \(U\). If \(u\) is in its common kernel,
+outside right translations show that \(u\otimes a\) vanishes on
+the subgroup with identity \(S\)-coordinates for every \(a\).
+Its left rational translates are dense by weak approximation on
+the unitary group, using its rational Cayley chart.
+For nonzero \(d\), weak approximation on \(L\) gives a rational
+\(x_0\) with \(d((x_0)_S)\ne0\). Outside \(S\), choose compact
+integral cosets through \(x_0\) and shrink the coset at one
+additional finite place to \((x_0)_u\). With finite supports at
+\(S\) fixed, only points of a fixed fractional-ideal lattice can
+contribute. The archimedean Schwartz bound is summable on that
+lattice, so the sums tend to \(d((x_0)_S)\). Thus the second
+family separates \(D\).
+
+The two spans are \(U^\vee,D^\vee\). The outside data vary
+independently, hence some pair of evaluations detects \(t\).
+The resulting finite sum of products of automorphic forms with
+theta functions is nonzero. The multiplication map intertwines the
+diagonal \(S\)-action, so its nonzero image retains the prescribed
+types and the invariance at \(v\). In particular its translates at
+\(q_1\) belong to the specified irreducible compact induction,
+by Frobenius reciprocity. Every proper constant term vanishes:
+its evaluation at any point factors through a Jacquet module for
+a conjugate proper parabolic at this supercuspidal place.
+Project onto a cuspidal summand pairing nontrivially with the sum.
+The projection is equivariant and preserves the local types and
+hyperspecial invariance. At least one product in the sum pairs
+nontrivially; taking the contragredient summand gives the required
+Fourier--Jacobi period. The seesaw \cite[Lemma~5.1.4]{Peng} then
+gives a nonzero period of the theta lift with \(\pi_0\). Here
+\(\bar\sigma_1\) and \(\mu\) use Peng's theta convention. At each
+\(q_i\) the splitting twist cancels and gives the prescribed
+parameter. The six-dimensional global block is cuspidal since its
+local component at \(q_1\) is supercuspidal. Its split local base
+change, splitting twist and sum with the trivial character are all
+unramified at 29.
+\end{proof}
 
 Choose fixed neat levels supporting a definite period vector
 \(f\) with \(P(f)\ne0\). At places bad only for the odd member, a
@@ -175,13 +228,76 @@ period vector and a sufficiently large coefficient ring of integers
 \(a=v_\varpi(P(f))\). All these choices precede the raising prime
 and the precision.
 
+\begin{lemma}[Reconstruction from spectral containment]
+\label{lem:spectral-reconstruction}
+Let \(H\) be a possibly disconnected reductive group over an
+algebraically closed field of characteristic zero, and \(W,D\)
+semisimple representations. Suppose the spectrum of \(W(g)\)
+is contained, as a set, in the spectrum of \(D(g)\) for every
+\(g\in H\). Suppose a cocharacter of \(H^0\) gives the same
+multiset of weights on both spaces, each with multiplicity one.
+Then \(W\simeq D\) in either of the following cases:
+\begin{enumerate}
+\item \(D\) is irreducible;
+\item \(D=R\oplus\chi\), with \(R\) irreducible and \(\chi\) a
+character, and some \(h\in H\) acts on \(R\) as
+\(\chi(h)\zeta I\) with \(\operatorname{ord}(\zeta)>\dim R\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Take a maximal torus \(S\subset H^0\) containing the cocharacter.
+For each weight of \(W\) the product of its differences with the
+weights of \(D\) vanishes on \(S\). Its coordinate ring is a
+domain, so this weight occurs in \(D\). The cocharacter separates
+the weights and fixes their multiplicities. Thus \(W,D\) have
+isomorphic, multiplicity-free restrictions to \(H^0\).
+
+Put \(R=D\) in the first case. The components of \(H\) permute the
+irreducible \(H^0\)-summands of \(R\) transitively. Fix a Borel
+containing \(S\) and let \(\lambda\) be the highest weight of one
+such summand. Choose an inner product on \(X^*(S)_{\mathbf R}\)
+invariant under \(N_H(S)/S\), a finite group. Representatives of
+the components preserving the Borel and \(S\) permute the highest
+weights. Their norms agree, and the other weights lie in the convex
+hulls of their Weyl orbits. Hence an average of weights of \(R\)
+can equal \(\lambda\) only if every term equals \(\lambda\).
+
+On the stabilizer of this summand, choose a representative \(g\)
+modulo \(H^0\) preserving the Borel and \(S\). The highest-weight
+line in \(W\) gives an eigenvalue \(b\lambda(s)\) on \(gs\).
+On \(R\), each cycle \(C\) of \(g\) on the weight lines gives
+a factor \(X^{|C|}-b_C\prod_{\beta\in C}\beta(s)\), with
+\(b_C\) constant. Spectral containment on \(gs\) makes a factor
+vanish identically at \(b\lambda(s)\). In the second case the
+character factor has a different \(S\)-weight. Thus
+\(|C|\lambda=\sum_{\beta\in C}\beta\); extremality forces the
+singleton \(\{\lambda\}\). The two actions agree on this line.
+After identifying the \(H^0\)-summands their intertwiners for
+\(g\) differ only by a scalar, now fixed. Transporting the
+stabilizer isomorphism around the orbit identifies the entire
+\(R\)-part.
+
+In the second case the remaining \(H^0\)-line in \(W\) is
+\(H\)-stable; its character \(\nu\) restricts to \(\chi\) on
+\(S\). Testing \(hs\) as \(s\) varies, the distinct \(S\)-weights
+of \(R\) exclude every factor except the character, so
+\(\nu(h)=\chi(h)\). Twist by \(\chi^{-1}\). If the remaining
+character were nontrivial at \(g\), testing \(gh^j\) would put
+\(\operatorname{ord}(\zeta)\) distinct multiples of its value
+among the eigenvalues of \(R(g)\), a contradiction.
+\end{proof}
+
 \begin{theorem}[Actual packet comparison]\label{thm:actual-packet-comparison}
-Let \(G=\operatorname{Res}_{F^+/\mathbf Q}U(V_N)\) be any of the
-standard indefinite inner forms of signature as above. Take any
-allowed neat level \(K\), and localize at the residual spherical
-eigencharacter of the designated rank-\(N\) system away from a finite
-set containing its bad places, the coefficient prime and the places
-of nonhyperspecial level. For every contributing automorphic
+Let \(N\in\{6,7\}\), let \(G=\operatorname{Res}_{F^+/\mathbf Q}U(V_N)\) be
+a standard indefinite inner form of signature as above, and let
+\(\Sigma\) be any finite set of places of \(F^+\) containing the
+ramified places of the datum and the designated rank-\(N\) system,
+and the places over \(29\). Take a neat level of the form
+\(K=K_\Sigma\prod_{v\notin\Sigma}U(\Lambda_v)(\mathcal O_{F^+,v})\),
+where \(\Lambda_v\) is a self-dual lattice at \(v\). Localize at the
+designated residual spherical eigencharacter away from \(\Sigma\).
+For every contributing automorphic
 representation \(\pi\) write \(D_\pi=\rho_{\mathrm{BC}(\pi),29}\)
 in Peng's normalization. If the base change is cuspidal, its tower
 middle-cohomology multiplicity space is \(D_\pi^c\). Otherwise
@@ -334,75 +450,36 @@ by the eigencharacter test on \(gh^j\). The constant term gives
 of the orbit of \(e\), contradicting irreducibility in dimension
 seven. This proves irreducibility at 29 also in the odd cuspidal case.
 
-\emph{Reconstruction on all components.}
-Take the joint reductive Zariski closure \(H\) of the semisimplified
-cohomological and comparison representations. Write \(W,D\) for
-these representations, taking the sum of the two cohomology spaces
-in the two-block case. Containment extends to \(H\) by the same
-polynomial divisibility. Work over \(\mathbf C_{29}\) and take a maximal torus \(S\) of
-\(H^0\) containing a Hodge--Tate cocharacter of the joint
-representation.
-For each \(S\)-weight of \(W\), its difference from the weights of
-\(D\) has product zero as a function on \(S\); the domain
-\(\mathbf C_{29}[S]\) forces equality with one weight.
-The cocharacter separates the \(D\)-weights, and the equality of
-Hodge--Tate multisets gives equality of \(S\)-characters, with
-multiplicity one for each weight. The restrictions to \(H^0\) are consequently isomorphic and
-multiplicity free.
+\emph{Application of Lemma~\ref{lem:spectral-reconstruction}.}
+Take the joint Zariski closure of the semisimplified tower and
+comparison representations over \(\mathbf C_{29}\). It is
+reductive since its faithful representation is semisimple.
+Spectral containment extends to this closure by the monic
+divisibility above. Apply the Hodge--Tate grading to the joint representation at one
+fixed embedding. Its tensor compatibility gives a cocharacter into
+\(H^0\) \cite[\S5, (35)--(36)]{DPSFamilies}; equivalently one may
+first restrict to the finite extension killing the component group.
+Use the inverse of the grading cocharacter of that reference for
+our convention in which the cyclotomic character has weight \(-1\).
+The multiset on each side is \(0,\ldots,N-1\).
 
-Consider first an irreducible block \(R\) of \(D\), either all of
-\(D\) or its six-block. Its \(H^0\)-summands are transitively
-permuted by \(H\). Fix a Borel containing \(S\) and one of these
-summands with highest weight \(\lambda\). Representatives of the
-components can be chosen to preserve the Borel and torus. For an
-inner product invariant under the finite torus normalizer quotient,
-all these highest weights have the same norm. All other weights of
-\(R\) lie in the convex hulls of their respective Weyl orbits,
-so their norms are at most that norm. By Cauchy--Schwarz, an average
-of \(R\)-weights can equal \(\lambda\) only when each weight in
-the average equals \(\lambda\).
-
-On the stabilizer of the chosen summand, multiply by an element
-of \(H^0\) to choose a representative \(g\) preserving the Borel
-and torus. The two actions on the summand intertwine the same
-twisted \(H^0\)-action, so their ratio is scalar by Schur's lemma.
-On its highest-weight line \(W(gs)\) has eigenvalue
-\(b\lambda(s)\), for \(s\in S\). On \(R(gs)\) a cycle \(C\)
-of weight lines of length \(d\) has polynomial
-\(X^d-b_C\prod_{\beta\in C}\beta(s)\), with \(b_C\) independent
-of \(s\). Containment, applied in the domain of functions on
-\(S\), makes one such factor vanish identically at
-\(b\lambda(s)\). In the two-block case the extra character factor
-cannot vanish identically since its weight differs from \(\lambda\).
-Thus \(d\lambda=\sum_{\beta\in C}\beta\) in the character lattice,
-forcing \(C=\{\lambda\}\). The scalars on the highest-weight line
-agree. Transporting this stabilizer isomorphism around the orbit
-of summands gives an isomorphism of the corresponding
-\(H\)-representations. In the two-block case the character's
-\(H^0\)-isotypic line is \(H\)-stable, because its weight differs
-from every weight of \(R\). Its complement is the space to which
-the preceding argument applies.
-
-It remains to identify that line in the two-block case. Write
-\(\mu_0\) for its character and \(\chi\) for the comparison
-character; they agree on \(H^0\). At the image of the chosen
-inertia element, \(R(h)=\chi(h)\zeta I_6\), with \(\zeta\)
-of order seven (inverted if necessary by conjugation).
-Containment on \(hs\) forces \(\mu_0(h)=\chi(h)\), because the
-weight of \(\chi\) is distinct from the weights of \(R\).
-After twisting by \(\chi^{-1}\), any \(g\) with
-\(\mu_0(g)\ne1\) would then force the seven numbers
-\(\zeta^{-j}\mu_0(g)\), \(0\le j\le6\), into the spectrum of
-\(R(g)\) by testing \(gh^j\). Thus the line is \(\chi\).
-In the two-block case the two separate tower spaces have
-dimensions one and six, so each semisimplification is irreducible.
-The same holds for the whole multiplicity space in the cuspidal
-case. An irreducible semisimplification is already the actual
-representation. The resulting isomorphisms descend to
-\(\overline{\mathbf Q}_{29}\), since intertwining is defined by
-linear equations and invertibility is open. Taking level invariants now gives the asserted
-finite-level decomposition. Either swapped invariant space can
-vanish.
+For a cuspidal parameter take \(W=W(\pi_f)^{\rm ss}\) and
+\(D=D_\pi^c\); irreducibility was proved above. For a two-block
+parameter take \(W\) to be the sum of the two swapped
+semisimplified tower spaces and \(D=R_\pi^c\oplus\chi_\pi^c\).
+On the six-block, the transported pro-seven inertia element
+acts by a primitive seventh root times its action on the
+character. Indeed its residual spectrum has this form and
+reduction is injective on roots of unity of seven-power order
+at 29. The finite inertia image on this pro-seven group is
+semisimple. The second case of the lemma applies since \(7>6\).
+The dimensions one and six now identify the respective tower
+spaces. Each irreducible semisimplification is already the actual
+multiplicity representation. Intertwining is given by linear
+equations and invertibility is open, so these isomorphisms descend
+to \(\overline{\mathbf Q}_{29}\). At finite level take invariants
+of each swapped finite part separately; either invariant space
+can vanish.
 
 \emph{Integral concentration.}
 At a completely split testing prime the local group is a product
@@ -427,3 +504,54 @@ multiplication by \(\varpi\) and finite generation give integral
 vanishing in all other degrees and torsion-freeness in degree
 \(N-1\), hence freeness over \(\mathcal O\).
 \end{proof}
+
+The place \(29\) of the strong coefficient field \(\mathbf Q\)
+is admissible for \(\Pi_0\) in the sense of
+\cite[Definition~5.1.6]{Peng}. The order, fixed line, forbidden root and cyclotomic tests at 13
+verify the inert-element clause of \((\Lambda4)\). The remaining
+admissibility conditions have separate inputs. The tests below use
+\(F_{\mathrm{rflx}}=F\) and \(F_{\mathrm{rflx},+}=F^+\), since
+\(F/\mathbf Q\) is Galois.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.76\linewidth}@{}}
+\toprule
+Condition & Witness at \(29\) \\
+\midrule
+\((\Lambda1)\) & \(29\ge 4\cdot3+2\). \\
+\((\Lambda2)\) & The omitted places \(\Sigma^{\Pi_0}_+\) lie over \(2,3,11\). \\
+\((\Lambda3)\) & The residual symmetric fifth is absolutely irreducible.
+The fifth symmetric power of the Weil pairing, with twist \((-2)\),
+gives the perfect lattice pairing into \(\Z_{29}(1)\). \\
+\((\Lambda4\text{-}1)\) & The elliptic image over \(F\) contains \(-I\) on
+\(E[29]\), which acts by \(-1\) on the residual twisted fifth power. \\
+\((\Lambda4\text{-}2)\) & The inert Frobenius class at \(13\) has cyclotomic
+residue \(13\). Its square has simple root \(1\) and omits \(-13\) on
+the twisted fifth power. \\
+\((\Lambda5)\) & The even representation is rigid for
+\((\Sigma^{\Pi_0}_+,\varnothing)\) by Lemma~\ref{lem:even-rigidity-29}.
+The residual symmetric fifth remains absolutely irreducible over
+\(F(\mu_{29})\). \\
+\((\Lambda6)\) & The split Frobenius test at \(23\) in the proof of
+Theorem~\ref{thm:actual-packet-comparison} gives cohomological
+genericity for every standard indefinite form and level in the
+definition, with any finite enlargement of the omitted set. \\
+\bottomrule
+\end{tabular}
+\caption{Fixed-prime witnesses for admissibility of the even system.}
+\label{tab:peng-admissibility}
+\end{table}
+
+For the scalar condition, the two elementary unipotents in the proof
+of Theorem~\ref{thm:actual-packet-comparison} generate
+\(\SL_2(\F_{29})\), which is perfect and survives the abelian base
+changes to \(F\) and \(F(\mu_{29})\). The pairing is perfect since
+\(5!\) is a unit. For \((\Lambda4\text{-}2)\), the Frobenius
+at \(13\) lies over a split place of \(F^+/\mathbf Q\) inert in
+\(F/F^+\). Its polarized residual image has order prime to \(29\):
+its square acts on the rank-six lattice with the six distinct roots
+\(24,7,25,23,20,1\), and the scalar component has prime-to-\(29\)
+order. The squared image is the operator \(h_\gamma\) of
+\cite[Notation~2.6.2]{LTXZZ}. These roots and \(13^2\ne1\) modulo
+\(29\) verify all four conditions of \cite[Lemma~2.3.4]{Peng}.

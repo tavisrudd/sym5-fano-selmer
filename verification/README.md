@@ -47,6 +47,11 @@ it.
 | msolve             | 0.9.5                       | control K4                                |
 | Singular           | through libSingular in SageMath | control K4                            |
 
+The [producer audit](producer-audit.md) traces the two upper-bound computations
+and the two-trace recount, including their controls and limits. The central
+derivative producer bounds the derivative; exact central vanishing uses the
+separate 29-adic argument.
+
 ## The computations
 
 Statement labels are those of the LaTeX source of the article.
@@ -71,7 +76,7 @@ Statement labels are those of the LaTeX source of the article.
 | `hecke_unit_separation.py`               | `lem:packing`; `eq:P0`                       | producer; exact enumeration, directed rounding | 143 s |
 | `hecke_ray_character.py`                 | character and root number (`prop:hecke-value`) | producer; exact                    | 24 s         |
 | `hecke_value_integral.py`                | `prop:hecke-value`                           | producer; rigorous bound              | 2 min        |
-| `central_derivative.py`                  | `thm:analytic-order`                         | producer; rigorous bound              | 11 s         |
+| `central_derivative.py`                  | derivative bound in `lem:central-derivative` | producer; rigorous bound              | 11 s         |
 | `sym5_local_data.gp`, `sym5_feq_scan.gp` | checks of `lem:sym5-local`                   | numerical checks, not certificates    | see below    |
 | `cm_transfer.py`                         | nonvanishing of the three companion twists   | producer; rigorous bound              | 39 s         |
 | `graph-two-traces-71.gp`, `recount-two-traces-71.py` | two-trace evaluation at 71            | exact identity and independent line enumeration | under 1 min |
@@ -101,7 +106,7 @@ These files can be read without running a program.
 | fixed lines and incidence (`lem:detector`, `prop:independence`) | `marked-sums-k1/*.json` (counts, orbit lengths and logarithms per class and marking for all twelve markings; `tab:raw` is read off from these), `twist_fixed_lines.json`, `rational_pair_97.json`, `detector_rows.json`, `transport_table.json` |
 | enumeration (`lem:packing`)                | `hecke_unit_separation.json`: vector count, survivors, exact volume bound, and under `enumeration_evidence` the Gram scale, the largest rounding error, and SHA-256 of the integral form, the LLL transform and the enumeration input |
 | root number, quadrature, balls (`prop:hecke-value`) | `hecke_ray_character.json` (root number, Euler-tail bound), `hecke_value_integral.json` (every entry of `tab:hecke-budget`, unrounded balls) |
-| central derivative (`thm:analytic-order`)  | `central_derivative.json`                                             |
+| derivative bound (`lem:central-derivative`) | `central_derivative.json`                                             |
 
 Sign convention at 23. `tab:raw` uses the logarithms of `marked-sums-k1/`,
 taken with respect to the lexicographically first point G_R of full order on
