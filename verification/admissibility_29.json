@@ -1,0 +1,48 @@
+{
+  "determinant_at_5_mod_29": 14,
+  "discriminant_at_5": 18,
+  "ell": 29,
+  "frobenius_ratio_order_at_3": 30,
+  "good_at_2_trace_to_ratio_order": {
+    "-2": 3,
+    "-4": 1,
+    "0": 2,
+    "2": 3,
+    "4": 1
+  },
+  "inert_13": {
+    "squared_eigenvalues": [
+      1,
+      7,
+      20,
+      23,
+      24,
+      25
+    ],
+    "trace": -4
+  },
+  "orders_of_residue_sizes": {
+    "11": 28,
+    "3": 28,
+    "4": 14
+  },
+  "split_23": {
+    "satake_ratios": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      13,
+      16,
+      20,
+      22,
+      25
+    ],
+    "trace": 3
+  },
+  "vj_at_2_and_11": [
+    13,
+    -3
+  ]
+}

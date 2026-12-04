@@ -2,9 +2,9 @@
 
 Both theorems of this paper depend on computation.  Every program,
 input and output named in this section is contained in the
-computational supplement, which accompanies this article and is
-archived under a persistent identifier\supplementcite; what it contains
-is listed in Section~\ref{subsec:review}.
+computational supplement supplied with this manuscript.
+Section~\ref{subsec:review} lists its contents. Published versions
+are archived under a persistent identifier\supplementcite.
 Its \texttt{README.md} gives, for each computation, the replay command,
 the toolchain, the run time and the statement it serves, and its
 manifest \texttt{SHA256SUMS} lists the SHA-256 hash of every file.  A
@@ -25,7 +25,7 @@ Proposition~\ref{prop:unit-kernel}).  We also distinguish exact
 computations, in finite fields, number fields, the integers or the
 rationals, from rigorous numerical bounds, which use ball arithmetic and
 explicit error terms derived in the text.  Table~\ref{tab:certificates}
-classifies every computation in these terms and names its second route,
+classifies the Selmer and analytic computations in these terms and names its second route,
 if any.
 
 The tools are SageMath~10.9 \cite{Sage}, PARI/GP~2.17.3 \cite{PARI},
@@ -108,7 +108,7 @@ K1 \texttt{k1\_independence}\allowbreak\texttt{\_row}
  & numerical checks, not certificates
  & the lemma is proved in the text\\
 \texttt{cm\_transfer}
- & twist values in Remark~\ref{rem:conditional-order} only
+ & twist values in Theorem~\ref{thm:analytic-order}
  & producer; rigorous bound
  & none\\
 \midrule
@@ -127,7 +127,7 @@ K4 \texttt{k4\_close}
 \bottomrule
 \end{tabular}
 \caption{The computations.  Every row above the rule except
-\texttt{cm\_transfer} and the two checks of Lemma~\ref{lem:sym5-local}
+the two checks of Lemma~\ref{lem:sym5-local}
 is used in a proof; K1 supplies two of the three rows of
 Proposition~\ref{prop:independence}.  The controls K2 to K4 are not used
 in any proof.}
@@ -135,6 +135,24 @@ in any proof.}
 \end{table}
 
 \subsection{What each computation decides}
+
+\paragraph{The class at 29.}
+The PARI/GP verifier for Theorem~\ref{thm:fano-class-29},
+\path{graph-two-traces-71.gp}, checks the conjugation identity on
+\(60\cdot5\) coordinates, expands the two polynomial tensors in all
+\(100\) exterior coordinates, and checks the isogeny transport and
+order of the resulting point. The arithmetic inputs are the logs
+\(81,63\) for the two twists of Frobenius at each marking.
+The independent program \path{recount-two-traces-71.py} enumerates
+lines in reduced-echelon charts and sums by Frobenius orbit and edge.
+It obtains \(6027,4116\) fixed lines, respectively, and compares the
+sums with the two incidence records. Both enumerations use the same
+geometric edge maps. The checks include smoothness at the two markings
+and the admissibility calculations for the even representation.
+\texttt{cm\_transfer} gives the three quadratic-twist intervals used
+in Section~\ref{subsec:rational-factor}; the local factors and signs
+of the twists enter the calculation before ball integration.
+
 
 \emph{Fixed lines.}  For a marked cubic over \(\F_p\) and
 \(h\in A_5\), the lines fixed by \(hF\) are the \(\F_p\)-rational lines
@@ -452,11 +470,11 @@ following, in this order of weight.
 \end{enumerate}
 
 \paragraph{What a computational referee receives.}  The supplement
-accompanies the article under the DOI
-\href{https://doi.org/\supplementdoi}{\texttt{\supplementdoi}}, which
+is distributed with the article. The concept DOI
+\href{https://doi.org/\supplementdoi}{\texttt{\supplementdoi}}
 resolves to its latest archived version; every archived version also
 has its own DOI and version label, so the version reviewed can be cited
-exactly.  An archived version contains:
+exactly.  The accompanying package contains:
 \begin{enumerate}
 \item the \LaTeX\ source and the PDF of the article;
 \item the folder \texttt{verification}, with its \texttt{README.md}

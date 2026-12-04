@@ -1,0 +1,429 @@
+\subsection{The auxiliary period and the cohomology of congruent packets}
+\label{subsec:packet-comparison}
+
+Write \(F^+=\mathbf Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and let
+\(c\) denote CM conjugation. Assume that \(L(\Sym^5E/F,3)\ne0\).
+We use the unitary normalization of \cite[(3.1)]{Peng}, so that
+this is central nonvanishing for the rank-six cuspidal base change
+\(\Pi_0\) at \(1/2\). The signatures of the Shimura data used below
+are \((N-1,1)\) at the distinguished real place and \((N,0)\) at
+the other, with trivial algebraic coefficients. The auxiliary period
+is on totally definite groups of the same ranks.
+
+\paragraph{Local choices.}
+The two places \(q_1,q_2\) of \(F^+\) above 349 have the same inert
+local field pair \(K_1/K=\mathbf Q_{349^2}/\mathbf Q_{349}\).
+Here is a six-dimensional local parameter with two useful inertia
+tests. Put \(M=K_1(u)\), \(u^6=349\), and induce from \(W_M\) to
+\(W_{K_1}\) the character given on the first unit quotient by
+\[
+  1+ux\longmapsto
+  \exp\!\left(2\pi i\,
+  \operatorname{Tr}_{\mathbf F_{349^2}/\mathbf F_{349}}(\bar x)/349\right),
+\]
+and trivial on \(u\), Teichm\"uller units and higher units.
+The six conjugates on the first unit quotient are distinct by the
+nondegeneracy of trace. Their orders survive reduction at 29, so
+induction is absolutely irreducible in both characteristics.
+Lift conjugation by sending \(u\) to \(-u\); it inverts the inducing
+character. On the square of a Weil lift the character equals its own
+inverse and has odd order, hence is trivial. The induced parameter is
+therefore conjugate-orthogonal by the coset pairing of
+\cite[Appendix A.1]{Peng}. Its image has order dividing \(6\cdot349^6\).
+Twist by a character of exact order seven on
+\(\mathbf F_{349^2}^{\times}/\mathbf F_{349}^{\times}\), inflated
+trivially on the uniformizer. This quotient has order 350. The twist
+is conjugate-orthogonal and acts on a pro-seven inertia element by
+a primitive seventh-root scalar. Adjoin the trivial character to
+this six-block. Use conjugate local identifications at the two places.
+The wild inertia characters on the six-block then have distinct nonzero
+exponents proportional to the six sixth roots of unity in
+\(\mathbf F_{349}\) on one common trace direction. Thus one wild
+inertia element has seven distinct eigenvalues, including the added
+one, on both residual factors. Its cyclotomic value is one.
+
+Choose also a fixed avoiding place \(p_*\) of degree one in \(F^+\)
+in the rational Frobenius class of 13 in \(F(E[29])\), of sufficiently large rational norm. The elliptic roots at 13 modulo 29 are 5
+and 20, and the six eigenvalues of the twisted symmetric fifth
+at its unsquared Frobenius are \(13,23,5,20,22,1\) modulo 29.
+In \cite[Lemma A.1.3]{Peng} use all of \(\mathbf F_{29}\) as the
+forbidden set for the six auxiliary roots at \(p_*\).
+At 349 the elliptic trace is 14, by counting on the given equation.
+At \(p_*\) the trace is \(-4\) modulo 29. At each prime the trace
+is nonzero and has absolute value less than the prime, so the
+elliptic Frobenius roots \(\alpha,\beta\) have unequal valuations
+there. On the inert quadratic extension the normalized symmetric
+fifth has roots \((\alpha/\beta)^{5-2i}\), \(0\le i\le5\).
+They form three distinct inverse pairs, with no self-dual member.
+The even local parameters and their duals are tempered and have
+connected centralizers, each a product of three tori. Their packets
+across pure inner forms thus have one member, spherical on the
+quasi-split form \cite[Theorem~1.6.1]{KMSW}.
+
+\paragraph{Globalization and the fixed level.}
+Start with the even construction of \cite[proof of Theorem~5.1.8]{Peng}.
+It uses a skew-Hermitian space \(W_6\) of signature \((3,3)\) at both
+real places, with representation \(\sigma_0\) of base change
+\(\Pi_0^\vee\). Its equal-rank theta lift gives \(\pi_0\) of base
+change \(\Pi_0\) on a totally definite space \(V_6\).
+We first arrange that \(\pi_0\) has hyperspecial vectors at every
+even good place. At any remaining nonsplit good place where a repair
+is needed, prescribe the spherical even member on the self-dual
+quasi-split group and its equal-rank local theta partner on the
+skew-Hermitian side. At split places the general linear representation
+is fixed by its parameter. There are only finitely many repairs.
+A place over 11 can absorb either sign in the product of local
+Hermitian invariants. The elliptic parameter there is multiplicative,
+and the six-dimensional special parameter has a packet member on
+each even pure inner form. Make this correction on \(W_6\) before
+globalizing \(\sigma_0\). For this simple generic global parameter
+the component group modulo the center is trivial, so the pure-inner
+multiplicity formula imposes no additional sign. Central nonvanishing
+gives the global equal-rank theta lift with the prescribed local
+members, by the same theta nonvanishing and local uniqueness used
+in Peng's construction.
+
+Set \(V_7=V_6\perp\langle 1\rangle\). At each \(q_i\), the local
+Gan--Gross--Prasad theorem selects an even and odd pair for the
+prescribed parameters. The even singleton packet identifies the
+smaller space and even member with \(V_{6,q_i}\) and \(\pi_{0,q_i}\).
+The selected odd space is \(V_{7,q_i}\). The even dual
+singleton also identifies the skew-Hermitian space and representation
+in the local theta construction with \(W_{6,q_i}\) and
+\(\sigma_{0,q_i}\). Applying
+\cite[Theorems~4.2.1 and~4.3.3, Proposition~4.3.1 and the local
+construction in Theorem~5.1.8]{Peng} at both places supplies the
+compactly induced types on the fixed skew-Hermitian groups with
+nonzero local Fourier--Jacobi functional. Keep the prescribed
+type at \(p_*\). At both real places the lowest types are
+\(\det_1^4\det_2^{-3}\) for the contragredient auxiliary lift and
+\(\det_1^3\det_2^{-3}\) for \(\sigma_0\), as in Peng's proof.
+Proposition~5.1.5 of \cite{Peng} globalizes the types at all three
+finite places together. Its global theta lift has base change
+\((\mathrm{BC}(\bar\sigma_1)\otimes\mu^{-1})\boxplus1\)
+and a nonzero period with \(\pi_0\), by
+\cite[Lemma~5.1.4]{Peng}. Here \(\bar\sigma_1\) and the splitting
+character \(\mu\) use Peng's theta convention. At each \(q_i\) the
+splitting twist cancels and gives the prescribed parameter. The
+six-dimensional global block is cuspidal since its local component
+at \(q_1\) is supercuspidal.
+
+We give the spherical refinement of this globalization at 29.
+The two quadratic fields are both inert at 29, so \(F/F^+\) is split
+at the place \(v\) over 29. The even representation there is
+spherical. An unramified local splitting character is available:
+the field \(k=\mathbf Q(\sqrt{-11})\) has class number one by the
+Minkowski bound and inertness of 2. On prime-to-different principal
+ideals use the unitary character
+\[
+ (a)\longmapsto
+ \left(\frac{a\bmod\sqrt{-11}}{11}\right)\frac{a}{|a|}.
+\]
+This is independent of the generator since both factors change sign
+under \(-1\). Its archimedean component gives a conjugate self-dual
+Hecke character restricting to the quadratic character of \(k\);
+the restriction follows by evaluating at rational primes away from
+11. Choose the character or its inverse to obtain Peng's
+archimedean convention, and pull back by \(N_{F/k}\). At \(v\) the
+trace additive character has conductor the integers. In the split
+oscillator representation the indicator of the integral lattice in
+the polarization is hyperspecial-fixed, since the lattice is
+preserved and the splitting character is trivial on units.
+
+In the proof of Peng's Proposition~5.1.5, include \(v\) among the
+prescribed places and tensor the chosen local types with these two
+spherical vectors. To see that a nonzero vector of the resulting
+tensor type gives a nonzero product of an automorphic form and a
+theta function, fix the local tensor at all prescribed places and
+vary the data outside them. Evaluation at the identity, as the
+outside automorphic vectors vary, separates the prescribed
+automorphic vectors. Indeed, by outside right translations, a
+vector in the common kernel vanishes at every point whose prescribed
+coordinates are the identity. Its left rational translates are
+dense by weak approximation at the prescribed places, which also
+follows from the rational Cayley chart on the unitary group.
+Evaluation of the theta sums separates the prescribed Schwartz
+functions as well. Find a rational point at which the local
+Schwartz product is nonzero, using weak approximation, and require
+the outside Schwartz function to be supported on the translated
+integral lattice through that point. Shrink its support at one more
+finite place to that point. The rational points in the sum stay in a
+fixed fractional-ideal lattice at infinity, since their denominators
+are bounded. The archimedean Schwartz bound is summable on the
+lattice, so the sums tend to the nonzero value at the chosen point.
+On the finite coordinate spans of the local tensor these two families
+of functionals span the dual spaces. A pair thus detects the tensor,
+and the global product is already hyperspecial-fixed at \(v\).
+Cuspidal projection in Peng's argument preserves this invariance,
+and the original supercuspidal type forces cuspidality of the
+resulting constituent. Its split local base change, splitting twist
+and sum with the trivial character are all unramified at 29.
+
+Choose fixed neat levels supporting a definite period vector
+\(f\) with \(P(f)\ne0\). At places bad only for the odd member, a
+spherical even vector is cyclic. Moving its translates to the odd
+factor in the invariant functional allows the even level there to be
+hyperspecial. Where both members are unramified use the spherical
+test in \cite[Lemma~3.9.1]{Peng}. At the fixed even minimal places
+over \(2,3,11\), take transferable compact subgroups inside the
+stabilizer of the vector as in
+\cite[Definition~D.2.1, Lemma~D.2.2(3), Proposition~D.2.3]{LTXZZ}.
+Shrinking preserves the nonzero period, with Haar measure, or
+multiplies it by an index with counting measure. Fix an integral
+period vector and a sufficiently large coefficient ring of integers
+\(\mathcal O\) at 29 with uniformizer \(\varpi\), and write
+\(a=v_\varpi(P(f))\). All these choices precede the raising prime
+and the precision.
+
+\begin{theorem}[Actual packet comparison]\label{thm:actual-packet-comparison}
+Let \(G=\operatorname{Res}_{F^+/\mathbf Q}U(V_N)\) be any of the
+standard indefinite inner forms of signature as above. Take any
+allowed neat level \(K\), and localize at the residual spherical
+eigencharacter of the designated rank-\(N\) system away from a finite
+set containing its bad places, the coefficient prime and the places
+of nonhyperspecial level. For every contributing automorphic
+representation \(\pi\) write \(D_\pi=\rho_{\mathrm{BC}(\pi),29}\)
+in Peng's normalization. If the base change is cuspidal, its tower
+middle-cohomology multiplicity space is \(D_\pi^c\). Otherwise
+\(N=7\) and \(D_\pi=R_\pi\oplus\chi_\pi\) with \(R_\pi\) of
+dimension six. The two finite parts exchanged at \(q_1\) contribute
+\(R_\pi^c\) and \(\chi_\pi^c\), one each in the tower. At level
+\(K\) each multiplicity space is tensored with the invariants of its
+own finite part.
+
+The localized integral cohomology is free over \(\mathcal O\) in
+degree \(N-1\) and vanishes in the other degrees. These conclusions
+hold after any finite enlargement of the omitted set.
+\end{theorem}
+
+\begin{proof}
+The definite real factor makes the Hermitian space anisotropic over
+\(F^+\), hence the Shimura varieties are proper. The even system
+is residually absolutely irreducible. At 11 the Tate valuation is
+three, giving a nontrivial transvection on \(E[29]\), and at 5 the
+Frobenius discriminant is \(-11\), a nonsquare modulo 29. Global
+irreducibility conjugates the transvection to one with a different
+fixed line. Their powers give all elementary unipotents in the two
+directions, generating \(\mathrm{SL}_2(\mathbf F_{29})\).
+The commutator contains this group and survives the restriction
+to the abelian extension \(F\). The symmetric fifth is absolutely
+irreducible on it since the highest weight is five. For the odd
+system the residual six-block is absolutely irreducible at \(q_1\)
+by the local construction. By Chebotarev and Brauer--Nesbitt,
+congruent contributors have the same residual semisimplification.
+The spectrum theorem \cite[Theorem~2.6 and Corollary~7.6]{ChenZou}
+applies in relative rank zero. The residual constituent dimensions
+give the relevant generic base changes by
+\cite[Proposition~2.1.1 and Lemma~3.4.6]{Peng}: a cusp or, in
+rank seven, a six-dimensional cusp and a character. In the two-block
+case the reduction of each block is forced by its dimension, so
+the six-block retains the specified local residual irreducibility.
+
+\emph{Spectral containment.}
+For a finite part \(\pi_f\), let \(W(\pi_f)\) be its multiplicity
+space in the characteristic-zero middle-degree cohomology of the
+tower. The datum with distinguished entry
+\(\operatorname{diag}(1,\ldots,1,\bar z/z)\) and trivial compact
+entry is of abelian type. Indeed the PEL unitary datum of common
+rational similitude lifts these entries to
+\(\operatorname{diag}(z,\ldots,z,\bar z)\) and \(zI\), with common
+multiplier \(z\bar z\) and the same derived group. At a rational
+prime \(p\) split completely in \(F\), away from the level and bad
+places and with \(p\ne29\), the local group is
+\(\mathrm{GL}_N\times\mathrm{GL}_N\) with product hyperspecial
+level. Lee's two partial geometric Frobenii commute, satisfy their
+Hecke polynomials and multiply to geometric Frobenius
+\cite[Theorem~2.0.1 and (2.11.3)]{Lee}. The compact factor has zero
+cocharacter and polynomial \(X-1\). The other cocharacter gives
+the degree-\(N\) standard Satake polynomial with factor
+\(p^{(N-1)/2}\).
+
+The Satake orientation is the conjugate one, as in the rank-one
+comparison \cite[Proposition~3.2.11]{LTXZZ}. To see its effect in
+rank \(N\), twist the tower by finite-order determinant characters.
+Multiplication by their character functions twists geometric
+Frobenius by the rank-one value given by Shimura reciprocity. The
+opposite orientation would multiply the Satake roots by its inverse.
+The ratio of these two scalar twists has arbitrarily large order
+at a split prime. Indeed a local norm-one uniformizer has opposite
+nonzero valuations at the two CM places. For a fixed power of that
+uniformizer any global witnesses in the ray quotients would differ
+by a global norm-one unit, of which there are finitely many. Shrinking
+level at another place excludes all such witnesses. Thus the order
+of the uniformizer in the ray quotients is unbounded. Were the
+orientation reversed, twisting by powers of a character with
+squared value of order greater than \(N\) would force more than
+\(N\) distinct multiples of a cohomological eigenvalue among the
+\(N\) roots of a fixed polynomial. In the orientation fixed by
+reciprocity the roots are the eigenvalues of \(D_\pi^c\).
+Degree-one places of the Galois field \(F\) have density one and
+remain sufficient for Chebotarev after any finite omissions.
+The characteristic polynomial of \(W(\pi_f)(g)\) divides that of
+\(D_\pi^c(g)\) raised to \(\dim W(\pi_f)\) on this dense set.
+Divisibility is closed by polynomial division with a monic divisor,
+so containment holds on every Galois element.
+
+\emph{Hodge weights.}
+For a simple global parameter the component group modulo the
+center is trivial. The generic pure-inner multiplicity formula
+\cite[Theorem~1.7.1]{KMSW} allows all \(N\) cohomological
+discrete-series labels at the distinguished real place, each once
+for the given finite part. The compact real place contributes one
+coefficient-compatible member. At the distinguished place the
+label with negative coordinate \(j\) has \(j-1\) noncompact roots
+on one side of the positive system and \(N-j\) on the other.
+Matsushima's formula gives one middle-degree Hodge line of type
+\((j-1,N-j)\), with the two entries exchanged for the conjugate
+complex structure. A matrix idempotent in the characteristic-zero
+Hecke action at a level with invariants extracts the Hodge structure
+of the multiplicity space.
+
+In rank seven with two blocks, the component group modulo the
+center has order two. At \(q_1\) the residual six-block is locally
+irreducible, so the characteristic-zero six-dimensional local
+parameter is irreducible as well, by local--global compatibility up
+to semisimplification \cite[Theorem~1]{Varma}. The two nonisomorphic local
+blocks of the tempered parameter have the required self-dual sign.
+The component group has one generator per block, with their product
+central. Relevance on this form is witnessed by the given member.
+Fixing the inner form fixes the value on the central product, so
+the packet bijection \cite[Theorem~1.6.1(5)]{KMSW} gives both
+characters with that value. Exchanging them reverses the global
+block sign. If the character block has real coordinate \(k\),
+Atobe's sign formula \cite[Theorem~A.4]{Atobe} gives
+\((-1)^{k-1}\) for a positive coordinate and \((-1)^k\) for the
+negative one, up to a common normalization character. Thus the
+swap exchanges the singleton label \(j=k\) and its six-label
+complement, keeping all other finite components fixed. The two
+spaces together have the full Hodge--Tate multiset \(0,\ldots,N-1\).
+This agrees with that of \(D_\pi^c\): the infinity characters
+\(\arg^{1-N+2j}\), \(0\le j<N\), acquire exponents \((j+1-N,-j)\)
+after Peng's common rank-\(N\) normalization. With cyclotomic
+Hodge--Tate weight \(-1\) they give \(N-1-j\) and \(j\) at
+conjugate embeddings. In particular the trivial automorphic
+character in rank seven has weight three before the middle Tate twist.
+
+\emph{Irreducibility of cuspidal systems.}
+In rank six irreducibility follows by reduction. In rank seven,
+a reducible semisimple lift has a character constituent \(\xi\)
+and a six-dimensional constituent, by the residual dimensions.
+The character is de Rham and unramified almost everywhere and
+therefore has compatible algebraic Hecke-character realizations.
+Patrikis--Taylor \cite[Theorem~D]{PatrikisTaylor} gives an irreducible
+realization at a second coefficient prime, which we take away from
+\(7,29,349\). The character is an eigenvalue on every element of
+that realization by unramified compatibility and Chebotarev.
+For the pro-seven element \(h\) at \(q_1\), the congruence kernel
+is pro-29, so the rank-seven lift at 29 has eigenvalues
+\((\zeta,\ldots,\zeta,1)\) on \(h\), where \(\zeta\) has order
+seven and the line has value one. Varma's semisimplified
+local--global compatibility at \(q_1\) transfers the same spectrum
+to the second realization. Semisimplification preserves the inertia
+eigenvalues and the monodromy correction vanishes on pro-seven
+inertia at either coefficient prime. The unramified local Langlands
+normalizations do not affect this spectrum. Divide the second realization
+by its compatible \(\xi\). In a basis with \(h\) acting as
+\(\operatorname{diag}(\zeta I_6,1)\), let \(e\) be the last basis
+vector and \(e^*\) its coordinate. For every \(g\) the polynomial
+\[
+  \det\!\left(1-D(g)\operatorname{diag}(tI_6,1)\right)
+\]
+has degree at most six and vanishes at all seven powers of \(\zeta\)
+by the eigencharacter test on \(gh^j\). The constant term gives
+\(e^*D(g)e=1\). Consequently \(e^*\) is invariant on the span
+of the orbit of \(e\), contradicting irreducibility in dimension
+seven. This proves irreducibility at 29 also in the odd cuspidal case.
+
+\emph{Reconstruction on all components.}
+Take the joint reductive Zariski closure \(H\) of the semisimplified
+cohomological and comparison representations. Write \(W,D\) for
+these representations, taking the sum of the two cohomology spaces
+in the two-block case. Containment extends to \(H\) by the same
+polynomial divisibility. Work over \(\mathbf C_{29}\) and take a maximal torus \(S\) of
+\(H^0\) containing a Hodge--Tate cocharacter of the joint
+representation.
+For each \(S\)-weight of \(W\), its difference from the weights of
+\(D\) has product zero as a function on \(S\); the domain
+\(\mathbf C_{29}[S]\) forces equality with one weight.
+The cocharacter separates the \(D\)-weights, and the equality of
+Hodge--Tate multisets gives equality of \(S\)-characters, with
+multiplicity one for each weight. The restrictions to \(H^0\) are consequently isomorphic and
+multiplicity free.
+
+Consider first an irreducible block \(R\) of \(D\), either all of
+\(D\) or its six-block. Its \(H^0\)-summands are transitively
+permuted by \(H\). Fix a Borel containing \(S\) and one of these
+summands with highest weight \(\lambda\). Representatives of the
+components can be chosen to preserve the Borel and torus. For an
+inner product invariant under the finite torus normalizer quotient,
+all these highest weights have the same norm. All other weights of
+\(R\) lie in the convex hulls of their respective Weyl orbits,
+so their norms are at most that norm. By Cauchy--Schwarz, an average
+of \(R\)-weights can equal \(\lambda\) only when each weight in
+the average equals \(\lambda\).
+
+On the stabilizer of the chosen summand, multiply by an element
+of \(H^0\) to choose a representative \(g\) preserving the Borel
+and torus. The two actions on the summand intertwine the same
+twisted \(H^0\)-action, so their ratio is scalar by Schur's lemma.
+On its highest-weight line \(W(gs)\) has eigenvalue
+\(b\lambda(s)\), for \(s\in S\). On \(R(gs)\) a cycle \(C\)
+of weight lines of length \(d\) has polynomial
+\(X^d-b_C\prod_{\beta\in C}\beta(s)\), with \(b_C\) independent
+of \(s\). Containment, applied in the domain of functions on
+\(S\), makes one such factor vanish identically at
+\(b\lambda(s)\). In the two-block case the extra character factor
+cannot vanish identically since its weight differs from \(\lambda\).
+Thus \(d\lambda=\sum_{\beta\in C}\beta\) in the character lattice,
+forcing \(C=\{\lambda\}\). The scalars on the highest-weight line
+agree. Transporting this stabilizer isomorphism around the orbit
+of summands gives an isomorphism of the corresponding
+\(H\)-representations. In the two-block case the character's
+\(H^0\)-isotypic line is \(H\)-stable, because its weight differs
+from every weight of \(R\). Its complement is the space to which
+the preceding argument applies.
+
+It remains to identify that line in the two-block case. Write
+\(\mu_0\) for its character and \(\chi\) for the comparison
+character; they agree on \(H^0\). At the image of the chosen
+inertia element, \(R(h)=\chi(h)\zeta I_6\), with \(\zeta\)
+of order seven (inverted if necessary by conjugation).
+Containment on \(hs\) forces \(\mu_0(h)=\chi(h)\), because the
+weight of \(\chi\) is distinct from the weights of \(R\).
+After twisting by \(\chi^{-1}\), any \(g\) with
+\(\mu_0(g)\ne1\) would then force the seven numbers
+\(\zeta^{-j}\mu_0(g)\), \(0\le j\le6\), into the spectrum of
+\(R(g)\) by testing \(gh^j\). Thus the line is \(\chi\).
+In the two-block case the two separate tower spaces have
+dimensions one and six, so each semisimplification is irreducible.
+The same holds for the whole multiplicity space in the cuspidal
+case. An irreducible semisimplification is already the actual
+representation. The resulting isomorphisms descend to
+\(\overline{\mathbf Q}_{29}\), since intertwining is defined by
+linear equations and invertibility is open. Taking level invariants now gives the asserted
+finite-level decomposition. Either swapped invariant space can
+vanish.
+
+\emph{Integral concentration.}
+At a completely split testing prime the local group is a product
+of two general linear groups, of Coxeter number \(N<29\).
+For rank six use the Frobenius class at 23. Direct counting gives
+\(\#E(\mathbf F_{23})=21\); the elliptic roots modulo 29 are
+15 and 17 with ratio 6. Its powers with exponents from \(-5\)
+through 5, omitting zero, are
+\(4,5,6,7,9,13,16,20,22,25\), so no ratio of distinct Satake
+roots is 23. This test works in both split factors. For rank
+seven, the joint wild inertia element at 349 fixes \(F\), has
+cyclotomic residue one, and has distinct eigenvalues in both
+factors. Chebotarev in the joint residual fields therefore
+produces completely split testing primes meeting Yang--Zhu's
+genericity condition in both ranks
+\cite[Example~1.3 and Theorem~1.5]{YangZhu}, outside any proposed
+finite set. The ordinary and compactly supported mod-\(\varpi\)
+degree bounds are complementary, and properness gives concentration in
+degree \(N-1\). Further localization at the full residual
+eigencharacter preserves it. The coefficient sequence for
+multiplication by \(\varpi\) and finite generation give integral
+vanishing in all other degrees and torsion-freeness in degree
+\(N-1\), hence freeness over \(\mathcal O\).
+\end{proof}

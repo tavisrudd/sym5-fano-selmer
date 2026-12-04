@@ -30,15 +30,12 @@ seven-adic Tate module of `E`.
    `T ⊗ Q_7` has dimension two.
 2. **Analytic order.** `L(Sym^5 E, s)` is entire, its completed form is
    invariant under `s ↦ 6 - s`, and `40.146611 < L''(Sym^5 E, 3) < 40.146971`.
-   Hence the order of vanishing at the central point `s = 3` is zero or two.
+   The central value vanishes, and the order at the central point `s = 3` is exactly two.
 3. **Independence modulo algebraic equivalence.** No nontrivial rational
    combination of `A` and `B` is algebraically equivalent to zero, over the
    algebraic closure of the rationals or over the complex numbers.
 
-Scope. Both theorems are computer-assisted, and neither assumes a Riemann
-hypothesis. The paper does not prove that the central value vanishes: exact
-analytic order two, and so equality with the Selmer rank, appears only as a
-conditional remark whose hypotheses are named there.
+Both theorems are computer-assisted. The argument uses no Riemann hypothesis.
 
 ## How the proof works
 
@@ -69,10 +66,14 @@ Hecke character `ψ` of `K` of order six, as a rational number with
 denominator at most 22,776,299, and a certified enclosure of the `L`-value
 leaves a single such rational.
 
-**Analytic order.** The local factors, conductor `2^12 · 11^5` and sign `+1`
-are derived by hand; automorphy of the symmetric fifth power gives an entire
-completed `L`-function, and a contour formula with explicit error bounds
-encloses the second derivative at the centre.
+**Analytic order.** The first Fano cycle gives a nonzero 29-adic class
+detected at 71. Over the field obtained by adjoining the square roots of 3
+and −11, a nonzero central value would give a unitary period. The associated
+Shimura diagonal would then pair with the Fano class at one raising prime
+with order exceeding the bound on the sum of the other local contributions.
+Global reciprocity forces central vanishing. Certified nonvanishing for the
+three quadratic twists isolates the rational factor. Its positive sign and
+nonzero second derivative give exact order two.
 
 ## Proof and evidence boundary
 
@@ -81,7 +82,7 @@ local conditions, the Kummer description and the class-number identity are
 proved in the text, with classical results imported by citation. The theorems
 also rest on exact computations (fixed-line sums, units and their residues,
 an index bound by lattice enumeration) and on rigorous ball-arithmetic bounds
-(the octic Hecke `L`-value and the central derivative). Section 7 of the
+(the octic Hecke `L`-value, three twist values and the central derivative). Section 7 of the
 manuscript says, for every computation, whether it produces a result or
 verifies a witness, what is exact and what is a rigorous bound. It also
 describes four controls that reach the decisive numbers by a second route: a

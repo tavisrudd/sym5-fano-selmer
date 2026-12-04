@@ -93,14 +93,23 @@ invariant under \(s\mapsto6-s\), and
 \[
  40.146611<L''(\Sym^5E,3)<40.146971 .
 \]
-Hence the order of vanishing of \(L(\Sym^5E,s)\) at \(s=3\) is zero or
-two.
+Its order of vanishing at \(s=3\) is exactly two. In particular,
+\[
+ \ord_{s=3}L(\Sym^5E,s)=\dim_{\Q_7}H^1_f(\Q,V)=2 .
+\]
 \end{theorem}
 
-We do not prove that the central value vanishes.
-Remark~\ref{rem:conditional-order} outlines a possible route to the
-vanishing, which would make the order exactly two, equal to the
-dimension in Theorem~\ref{thm:selmer-basis}.
+The analytic equality uses a second specialization of \(A\).
+At \(71\), two twisted traces of lines recover a point of order \(29\),
+giving a nonzero rational \(29\)-adic class over
+\(F=\Q(\sqrt3,\sqrt{-11})\). Suppose the central value over \(F\) were
+nonzero. A unitary period would then give a diagonal cycle whose local
+Tate pairing with this class, at a suitably chosen prime, has arbitrarily
+large order. Global reciprocity rules this out. The integral comparison
+at the chosen prime matters because the rank-seven auxiliary representation
+has reducible reduction. The three companion quadratic twists have
+nonzero central values, so the zero over \(F\) belongs to the rational
+factor. Its nonzero second derivative determines its multiplicity.
 
 \subsection*{What is proved in the text and what is computed}
 
@@ -139,10 +148,14 @@ Step & Proved in the text & Computed\\
     (Section~\ref{sec:analytic})
   & Conductor exponents at \(2\) of \(E\) and of its twist by
     \(\Q(i)\); enclosure from \(320000\) Dirichlet coefficients\\
+7 & Nonzero class at \(29\); integral reciprocity over \(F\);
+    biquadratic factorization
+  & Two trace sums at \(71\), signed graph tensor, and three strict
+    twist enclosures\\
 \bottomrule
 \end{tabular}
 \caption{The steps of the two theorems.  Steps 1 to 5 prove
-Theorem~\ref{thm:selmer-basis}; step 6 proves
+Theorem~\ref{thm:selmer-basis}; steps 6 and 7 prove
 Theorem~\ref{thm:analytic-order}.}
 \label{tab:computations}
 \end{table}

@@ -1,0 +1,129 @@
+\subsection{A nonzero class at 29}\label{subsec:fano-29}
+
+Set \(F^+=\Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and
+\(T_{29}=\Sym^5 T_{29}(E)(-2)\). We shall use the class of a single
+surface. Nonzero central value over \(F\) would produce a unitary period;
+the reciprocity law then produces a second global class with which the
+first has a nonzero local pairing at just one place, up to a bounded
+error. We begin by detecting the first class on the original rational curve.
+
+\begin{theorem}[The class at 29; computer-assisted]\label{thm:fano-class-29}
+The cycle \(A\) of Definition~\ref{def:cycles-AB} has a class
+\(z\in H^1_f(\Q,T_{29})\). At \(71\) its mod-\(29\) graph functional
+is the Kummer class of \((20,32)\in E(\F_{71})\), of order \(29\).
+Its image in \(H^1_f(F,T_{29}\otimes\Q_{29})\) is nonzero.
+\end{theorem}
+
+\begin{proof}
+All denominators of the cycle, including \(5!\) in its projector and
+two in its half-trace, are units at \(29\). The same degree-five edge
+map as in Proposition~\ref{prop:sym5-projector} gives its integral class.
+At \(29\) the fifth power has good reduction, and the rational
+Abel--Jacobi class is finite by \cite[Theorem~3.2]{Niziol}, applied
+to the fifth power of the smooth projective elliptic model as in
+Corollary~\ref{cor:cycles-in-selmer}. At a prime different
+from \(29\) there are no rational invariants: after restriction to good
+reduction Frobenius has weight one on the twisted covariant module;
+at split multiplicative reduction the inertia-fixed line is
+\(\Q_{29}(3)\). Local Tate duality, self-duality, and the local Euler
+characteristic give zero rational \(H^1\). This gives the integral finite
+condition by inverse image.
+
+\emph{Specialization.}
+Over \(k=\F_{71}\), the operation on a cycle \(Y\) is
+\[
+ C(Y)=\operatorname{pr}_{5*}
+       (Y\cdot\Gamma_{\Frob}^{12}\cdot\Gamma_{\Frob}^{34}).
+\]
+It commutes with the arithmetic cycle class and its Hochschild--Serre
+edge. The image of a projected cycle is a divisor of degree zero on
+\(E_k\); its Abel--Jacobi class is the Kummer class of its Albanese sum.
+Smooth proper base change identifies this computation with unramified
+localization of \(z\). Both marked cubics at \(s=29,42\), the roots of
+\(-11\) in \(k\), are smooth; the chord and root curves are nonsingular
+there. The Jacobian-ideal test and the discriminant tests are the ones
+in Lemma~\ref{lem:smoothness}, evaluated at these markings.
+
+Write \(q=71\). The two eigenvalues on \(E[29]\) are \(1,q\).
+In a symplectic eigenbasis \(e,f\) in that order the oriented contraction
+\(b(x,y)=\int x\cup\Frob^*y\) has \(b(e,f)=1\),
+\(b(f,e)=-q\), since pullback acts by the dual isogeny.
+On the twisted symmetric fifth, the monomial with two \(f\)'s is the
+unique Frobenius coinvariant. Averaging its ten placements gives
+\((1-q)^2/10=26\bmod29\) after both contractions. Thus the graph detects
+the entire unramified line.
+
+\emph{Evaluation by two twisted traces.}
+Use \(I_0,c,\mathsf D\) of \eqref{eq:I0}--\eqref{eq:system}, now over
+\(\F_{29}\). The cup on the marked Fano surface is \(4I_0\): the two
+calibrating divisors of Lemma~\ref{lem:calibration} intersect in degree
+\(16\), and \(I_0\) takes value four on their classes. The determinant
+\((6\gamma^5)^2\) of the polarization on the star basis, with
+\(\gamma^2=4\), and the index two of the exterior-square cup map are
+units at \(29\). This is the argument of Section~\ref{subsec:graph-proof}
+over the present coefficient ring. Replacing the star by the based
+star leaves each \(y_i\) fixed and subtracts a constant from each
+\(x_i\). Two constants multiply to zero by cohomological dimension
+one. With one constant the four remaining indices are distinct,
+and the two cross products in \eqref{eq:I0} cancel.
+
+For \(u=(2\,3)(4\,5)\), \(v=(0\,1\,2)(3\,5\,4)\), write \(s_{h,i}\)
+for the log on edge \(i\) of the sum over the lines fixed by \(h\Frob\),
+using the generator \((1,13)\) of the root curve of order \(87\).
+We claim that the graph log for the projected difference on the root
+curve is \(-8(s_{u,2}+s_{v,0})\) modulo \(29\).
+To see why the evaluation takes place on the arithmetic surface, apply
+\(c\) on both sides of its diagonal. Transposition fixes \(c\) and
+\(c^2=c\), so this is the same projected correspondence as applying
+\(c\) on one side. On each geometric factor \(c\) kills the trivial
+representations in degrees zero and four and the copies of \(W\) in
+degrees one and three. Its tensor square has only degree four.
+The geometric coevaluation thus has a unique arithmetic lift on this
+summand. The edge cup maps are equivariant on arithmetic classes:
+the triangle constants of \eqref{eq:triangle} are killed by two and the
+local elliptic group has odd order. Moving \(c\) between the two legs
+of the inverse tensor puts its marked expression on this summand.
+Pullback along the graph of \(h\Frob\), followed by cup
+with the Lang class in slot \(i\) and trace, measures the log sum:
+the fixed points have multiplicity one since Frobenius has zero differential.
+
+Here is the finite tensor identity converting the two measurements into
+the oriented graph. Put \(K=(I+J_5)^{-1}\), where \(J_5\) is the
+all-ones matrix, let \(A_h\) be the inverse action of \(h\) on the
+star basis, and put \(M_h=qKA_h^{t}+A_hK\). The four-form for \(h\)
+in the primitive inverse cup pairing has \(x_ix_jy_ky_l\)-coefficient
+equal to the negative \((ij,kl)\)-minor of \(M_h\). Indeed the
+contraction summand factors through the trivial representation and is
+killed by \(c\); the remaining exterior square has this minor with the
+sign of interchanging the middle factors. For \((g,i)=(u,2),(v,0)\)
+weight the four-forms by \(c_{g^{-1}h}\), sum over \(h\), and wedge on
+the left with \(x_i\). Let \(S(q)\) be the sum of these two tensors
+and \(D\) the signed shuffle tensor defining \(\mathsf D\).
+Conjugation averaging leaves the sum of the two raw evaluations
+unchanged on inserting \(c\); the difference has \(60\cdot5\) zero
+coefficients. Averaging \(S(q)\) over the group gives
+\[
+  60\,\overline{S(q)}=-6(q-1)^2D+(5q^2+6q+5)B_0 ,
+\]
+where all \(\binom53\binom52=100\) coefficients of \(B_0\) are
+constant integers of absolute value at most two. The supplement
+checks both identities by expansion over the sixty permutations.
+At \(71\), \(5q^2+6q+5=29\cdot884\). Antisymmetrizing the oriented
+graph gives \((q-1)^2D/10\); the measured tensor gives its negative.
+The cup scale four and the factor two from subtracting the inverse
+surface give the claimed multiplier.
+
+At both markings the two fixed-line counts are \(6027,4116\), and
+the logs are \(81,63\), respectively. Thus \(-8(81+63)=8\bmod29\).
+On the cyclic group of order \(87\), multiplication by \(30\) realizes
+the projection to its 29-primary part. Transport by the degree-three
+isogeny in \(A\) multiplies each graph contraction by three, in
+addition to applying the isogeny to the remaining elliptic factor.
+The result is \((39,38)\) in the quotient chart at both markings;
+the half-trace is \((20,32)\) on \(E\). It has order \(29\) and
+survives in \(E(k)/29E(k)\), since \(29^2\nmid87\).
+Finally \(\det(1-\Frob_5\mid T_{29})=10044/125\equiv14\bmod29\);
+hence \(((T_{29}\otimes\Q_{29})/T_{29})^{G_\Q}=0\). The integral
+class injects into rational cohomology. Corestriction after restriction
+to \(F\) is multiplication by four.
+\end{proof}

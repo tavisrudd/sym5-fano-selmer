@@ -1,8 +1,9 @@
 \section{The analytic order}\label{sec:analytic}
 
-We prove Theorem~\ref{thm:analytic-order}.  The statement that the
-order is exactly two is not proved here; Section~\ref{sec:questions}
-records a possible route to it.
+The central derivative can be bounded independently of central vanishing.
+We first give that calculation. We then detect a Fano class at \(29\),
+prove vanishing over a biquadratic field by reciprocity, and identify
+the factor that vanishes.
 
 Let \(L(s)=L(\Sym^5E,s)\) be the \(L\)-function of the symmetric fifth
 power of \(H^1(E)\), in the arithmetic normalization, with Dirichlet
@@ -188,6 +189,9 @@ trivial character of \(\GL_1\), the Rankin--Selberg factors
 Jacquet, Piatetski-Shapiro and Shalika are those of \(V_p\).  At
 \(\infty\) these factors are defined through the Langlands parameter
 \cite[Lecture~8, \S3]{Cogdell}, so they are those of \(V_\infty\).
+At finite places \cite[\S\S5.1--5.2]{JPSS} identifies the fractional
+ideal of the integral against the trivial character with that of the
+standard matrix-coefficient integral, with the usual shift.
 By \cite[Theorem~9.1]{Cogdell}, applied to \(\Pi\) and the trivial
 character, the product \(L(s,\Pi\times1)\) of these factors over all
 places is entire, bounded in vertical strips of finite width, and
@@ -215,7 +219,10 @@ Put
  Q=\frac{\sqrt{N_5}}{(2\pi)^3}.
 \]
 
-\begin{proof}[Proof of Theorem~\ref{thm:analytic-order}]
+\begin{lemma}[Central derivative; computer-assisted]\label{lem:central-derivative}
+One has \(40.146611<L''(3)<40.146971\).
+\end{lemma}
+\begin{proof}
 \emph{Analytic continuation.}  The function \(\Phi(z)\) is a positive
 constant multiple of \(\Lambda(3+z)\).  By
 Lemma~\ref{lem:sym5-analytic} it is entire, satisfies
@@ -311,3 +318,52 @@ dominates at \(k=1\).  The enclosure
 of \(\Phi(0)=2L(3)\) is that of \(L(3)\), rounded outward.}
 \label{tab:central-budget}
 \end{table}
+
+\input{sections/06a-fano-class-29}
+\input{sections/06b-packet-comparison}
+\input{sections/06c-integral-reciprocity}
+
+\subsection{The rational factor}\label{subsec:rational-factor}
+
+\begin{proof}[Proof of Theorem~\ref{thm:analytic-order}]
+Write \(L_\delta(s)=L(\Sym^5 E^{(\delta)},s)\). All four factors are
+holomorphic at \(3\) by the same automorphy and functional-equation
+theorems as in Lemma~\ref{lem:sym5-analytic}. The regular representation
+of \(\Gal(F/\Q)\) is the sum of its four characters. The symmetric fifth
+takes a quadratic twist to the same twist of the symmetric fifth, so
+Artin formalism, including the factors on inertia invariants, gives
+\[
+ L(\Sym^5 E/F,s)= L_1(s)L_3(s)L_{-11}(s)L_{-33}(s).
+\]
+The left side vanishes at \(3\) by Proposition~\ref{prop:integral-reciprocity}
+applied to the class of Theorem~\ref{thm:fano-class-29} and the
+comparison of Theorem~\ref{thm:actual-packet-comparison}. The companion
+factors satisfy the following strict bounds.
+\[
+\begin{array}{r|r|r|c}
+ \delta & \text{conductor} & \text{coefficients used} &
+               \text{interval for }L_\delta(3)\\ \hline
+ 3   &1878498864  &400000  &(0.945,0.947)\\
+ -11 &7256313856  &800000  &(5.389,5.392)\\
+ -33 &20663487504 &1400000 &(0.383,0.386)
+\end{array}
+\]
+For each twist the calculation uses its own minimal elliptic model,
+conductor, Dirichlet coefficients and symmetric-fifth sign \(+1\).
+These arithmetic inputs use PARI's exact local-data and coefficient
+routines. The contour proof of Lemma~\ref{lem:central-derivative}
+with \(k=1\) and the indicated cutoff gives the enclosures. Its
+coefficient bound still holds: at potentially good places one takes
+inertia invariants after good reduction, and at potentially multiplicative
+places the Euler factor has at most one root of absolute value one.
+The ball arithmetic encloses the finite integral sum; the Dirichlet
+tail, discretization and grid truncation are bounded separately.
+
+Thus \(L_1(3)=0\). The archimedean factor is nonzero there and the sign
+is positive, so the order is even. Lemma~\ref{lem:central-derivative}
+excludes order four or higher. In fact \(L''(3)=[z^2]\Phi\) now gives
+\[
+             20.073395 < L''(3)/2! < 20.0733965 .
+\]
+The dimension assertion follows from Theorem~\ref{thm:selmer-basis}.
+\end{proof}

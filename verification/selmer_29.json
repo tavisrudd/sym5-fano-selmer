@@ -1,0 +1,166 @@
+{
+  "branch": "A",
+  "cup": {
+    "cup_rank": 3,
+    "ell": 29,
+    "fixed_symmetric_power_indices": [
+      2
+    ],
+    "p": 71,
+    "raw_relations": [],
+    "raw_to_unit_graph": [
+      0,
+      28,
+      0,
+      0,
+      28
+    ]
+  },
+  "ell": 29,
+  "markings": [
+    {
+      "classes": [
+        {
+          "count": 6027,
+          "logs": [
+            48,
+            81
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "count": 5042,
+          "logs": [
+            69
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "count": 5042,
+          "logs": [
+            84
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "count": 4116,
+          "logs": [
+            63
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "exponent": 8,
+      "image": [
+        39,
+        38
+      ],
+      "s": 29
+    },
+    {
+      "classes": [
+        {
+          "count": 6027,
+          "logs": [
+            33,
+            81
+          ],
+          "permutation": [
+            0,
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "count": 5042,
+          "logs": [
+            3
+          ],
+          "permutation": [
+            0,
+            2,
+            4,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "count": 5042,
+          "logs": [
+            18
+          ],
+          "permutation": [
+            0,
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "count": 4116,
+          "logs": [
+            63
+          ],
+          "permutation": [
+            1,
+            2,
+            0,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "exponent": 8,
+      "image": [
+        39,
+        38
+      ],
+      "s": 42
+    }
+  ],
+  "minimal_point": [
+    20,
+    32
+  ],
+  "p": 71,
+  "point_order": 29,
+  "raw_generator": [
+    1,
+    13
+  ]
+}

@@ -1,0 +1,469 @@
+\subsection{Integral reciprocity}\label{subsec:integral-reciprocity}
+
+We use the two systems, levels and definite period of
+Theorem~\ref{thm:actual-packet-comparison}. Write
+\(T_{29}=\Sym^5 T_{29}(E)(-2)\), \(V=T_{29}[1/29]\), and let
+\(z\) be the class of Theorem~\ref{thm:fano-class-29}, restricted to
+\(F\) when paired below. Fix the coefficient ring of integers
+\(\mathcal O\) for the period data, with uniformizer \(\varpi\).
+For \(A_m=\mathcal O/\varpi^m\) put
+\[
+ T_m=T_{29}\otimes_{\Z_{29}}A_m,
+ \qquad T_m^D=\Hom_{A_m}(T_m,A_m(1)).
+\]
+The exponent of an element of an \(A_m\)-module means the least \(r\)
+for which \(\varpi^r\) annihilates it. Write \(H_s^1\) for the
+quotient of local cohomology by unramified cohomology away from \(29\).
+
+\begin{proposition}[Integral reciprocity]\label{prop:integral-reciprocity}
+Under the nonvanishing hypothesis of
+Theorem~\ref{thm:actual-packet-comparison}, after a fixed multiplication
+of \(z\), there are constants \(a,b,c,d\) and, for every sufficiently
+large \(m\), a degree-one place \(\mathfrak p\) of \(F^+\) inert in
+\(F\), its extension \(w\) to \(F\), and a class
+\(c_m\in H^1(F,T_m^D)\) with the following properties. The local
+Tate pairing of \(z\bmod\varpi^m\) and \(c_m\) at \(w\) has exponent
+at least \(m-a-b-c\). The sum of the pairings at the other places has
+exponent at most \(d\). Thus \(L(\Sym^5 E/F,3)=0\).
+\end{proposition}
+
+The diagonal Shimura cycle supplies \(c_m\). Its special-fibre class
+measures the singular localization through the potential map of
+Liu~\cite[Theorems 2.16 and 2.18]{LiuPotential}. The period gives a lower
+bound in the potential cokernel. To carry the bound to the pairing
+with \(z\), we check that the singular quotient commutes with the
+Hecke specialization and then construct a coefficient map over \(F\).
+The fixed losses come from the period, the torsion of one odd
+eigenquotient, and the choice of a Frobenius detecting \(z\).
+
+\paragraph{A common place.}
+First multiply \(z\) to kill its localizations at the fixed bad places
+away from \(29\). At a potentially good place, pass to good reduction:
+the eigenvalues on \(V\) have complex absolute value \(q^{1/2}\), where
+\(q\) is the residue cardinality. At a potentially multiplicative
+place, pass to split multiplicative reduction: the inertia invariants
+in \(V\) form the fifth Tate line, with Frobenius \(q^3\).
+In each case the rational finite localization vanishes because
+Frobenius has no eigenvalue one on inertia invariants. Corestriction
+descends this vanishing. The integral classes at the finitely many
+fixed places are therefore torsion and one multiplier kills them.
+
+Use the avoiding Frobenius of Theorem~\ref{thm:actual-packet-comparison}
+in the compact joint linear image over \(F^+\), including the
+polarized systems, \(T_{29}\), the cyclotomic character and the
+quadratic quotient for \(F/F^+\). Take its prime-to-\(29\) part
+\(\gamma\) in the closure of the cyclic group it generates. This part
+has finite order because the congruence kernel is pro-\(29\).
+The squared residual eigenvalues on \(T_{29}\) are
+\(24,7,25,23,20,1\), obtained by squaring
+\(13,23,5,20,22,1\) at the unsquared rational Frobenius. These come
+from the elliptic residual roots \(5,20\) in the Frobenius class
+of \(13\). The fixed line of \(\gamma^2\) thus has unsquared sign
+\(+1\) and is split integrally by the cyclic averaging projector \(P\).
+
+Let \(K\subset G_F\) be the kernel of the joint linear action. Then
+\(z(K)\) spans \(V\). Indeed the joint algebraic monodromy group over
+\(F\) is reductive on its identity component by semisimplicity.
+The Lie algebra of the compact image is an ideal in the algebraic
+Lie algebra, by Zariski density, so is reductive. Its action on \(V\)
+is absolutely irreducible. In the elliptic image, split multiplicative
+reduction at \(11\) supplies a nonzero unipotent Lie direction. The
+irreducible residual Frobenius at \(5\) conjugates it to a direction
+with a different fixed line. These generate \(\mathfrak{sl}_2\) on the
+elliptic Tate module, and restriction to the finite-index subgroup
+over \(F\) preserves the Lie algebra. Its symmetric fifth is
+absolutely irreducible in characteristic zero. The determinant on
+\(V\) is the cube of the cyclotomic character, which has open image.
+Since the derived Lie algebra acts with trace zero, some central
+Lie element acts by a nonzero scalar. Exponentiating a sufficiently
+small multiple gives a central element of an open subgroup acting by
+a scalar other than one. The central cocycle identity makes rational
+\(H^1\) of that subgroup on \(V\) vanish. Restriction and
+corestriction give the same vanishing for the whole compact image.
+Inflation--restriction now detects the nonzero class on \(K\), and
+irreducibility makes the span of its values all of \(V\).
+
+Lift \(\gamma\) to \(g\in G_{F^+}\) and translate by \(k\in K\).
+Since \(z\) is defined over \(\Q\), the projected cocycle value at
+\((kg)^2\) is \(2P(z(g)+z(k))\). Choose \(k\) with this value
+nonzero and let \(c\) be its \(\varpi\)-valuation on the fixed line.
+Chebotarev in the finite joint linear and affine image gives, at
+each required precision, a degree-one \(\mathfrak p\) representing
+this class, outside any fixed finite set. Its rational prime \(p\)
+splits in \(F^+\), is inert in \(\Q(\sqrt{-11})\), and satisfies
+\(p\equiv13\pmod{29}\). Frobenius at \(w\) represents the square.
+The unramified localization of \(z\) there has valuation \(c\) for
+\(m>c\) on the simple fixed line modulo \(\varpi^m\).
+
+These data verify the five place conditions of
+\cite[Setup 3.7.2]{Peng}. The fixed exclusions give (PI1) and
+\(29\nmid p(p^2-1)\) gives (PI2). The induced CM type gives the
+unramified quadratic reflex completion in (PI3). In the unitary
+Satake convention the squared arithmetic even eigenvalues are
+\(p\) times the inverses of the normalized parameters. The fixed
+line gives the simple parameter \(p\) at full congruence precision.
+The odd parameter has the simple central \(+1\), with its other
+six residual roots outside \(\F_{29}\). Only \(+1\) can combine with
+the even parameters to give \(p\) in the tensor. This proves (PI4).
+For (PI5), the even parameter omits \(-1\) because the squared
+arithmetic spectrum omits \(-13\), and the odd parameter omits
+\(-13\).
+
+\paragraph{Integral level comparisons.}
+Use the primed Shimura varieties of \cite[Setup 3.7.2]{Peng}, with
+the special maximal compact on the nonsplit even group at
+\(\mathfrak p\) and the paired special odd level. Keep the fixed
+levels elsewhere, including the unraised place above \(p\).
+The initial raising set is empty. The even minimal set consists of
+the places over \(2,3,11\), while the fixed Hecke omission set for
+both definite modules includes the union of their bad sets.
+
+On the even side apply \cite[Theorem 3.6.3 and Remark 3.6.4]{LTXZZDeformation}.
+The coefficient interval has width five, the completions at \(29\)
+are unramified quadratic and the even system is crystalline.
+The residual elliptic image contains \(\SL_2(\F_{29})\), by the
+transvection at \(11\) and irreducible Frobenius at \(5\).
+Commutators preserve this subgroup on restriction to
+\(F(\mu_{29})\), and the restricted highest weight five gives absolute
+irreducibility of its symmetric fifth. For minimal rigidity use
+the inequalities in \cite[proof of Proposition 4.1.1]{LTXZZDeformation}.
+The residue sizes at the places over \(2,3,11\) are \(4,3,11\)
+and have respective orders \(14,28,28\) modulo \(29\), all exceeding
+six. At \(11\) reduction stays split multiplicative with Tate
+valuation six. At \(3\) the elliptic trace is \(-1\) and the residual
+root ratio has order \(30\), so no power can equal the residue size
+of order \(28\). At \(2\) the positive valuation of the
+\(j\)-invariant gives potentially good supersingular reduction.
+The inertia image on the \(3\)-adic elliptic Tate module injects
+into \(\SL_2(\F_3)\), since the determinant is unramified and the
+principal congruence subgroup has no torsion. In the quotient
+by the kernel of inertia, a lift of a topological generator of
+residue Galois splits off that procyclic quotient. Hence good
+reduction is attained over a totally ramified extension of degree
+at most \(24\). Over the unchanged residue field \(\F_4\), the
+supersingular traces can only be \(-4,-2,0,2,4\), giving root
+ratios of orders \(1,2,3\), so their powers miss the residue
+size of order \(14\). At the raised place the simple pair for
+\(V(-3)\) is \(p^{-6},p^{-4}\) modulo \(\varpi\), by the squared
+spectrum above. Theorem~\ref{thm:actual-packet-comparison} supplies
+concentration at every subordinate level, including with larger
+omission sets. These are conditions D0--D4 of the deformation theorem.
+
+The fixed even definite module is nonzero by the period and is
+free of positive rank over the unramified deformation ring.
+In \cite[\S6.4 and Proposition B.3.5(2)]{LTXZZ} its raising
+quotient is the quotient by \(s-p^{-6}\), where \(s\) is the
+distinguished Frobenius root. This is a nonzero congruence ring.
+The inertia filtration piece surjects onto the definite quotient
+and injects into the raised singular cohomology
+\cite[Proposition 6.3.1(4) and Lemma 5.9.3(6)]{LTXZZ}.
+Thus the raised module is nonzero before applying the deformation
+theorem on that side. The actual generic comparison and residual
+absolute irreducibility give a rank-six universal matrix action
+on the raised free module. In detail the universal Galois matrices
+span the full matrix algebra modulo the maximal ideal, hence
+integrally by Nakayama. Relations act by zero on each rational
+Hecke constituent and then on the free integral cohomology. The
+multiplicity module is a summand of a free module over the local
+deformation ring, hence free. The multiplicity ranks on the two
+sides agree by \cite[Proposition 6.4.1 and Lemma 6.4.2]{LTXZZ},
+using transfer at the fixed minimal levels and the special
+invariants at \(\mathfrak p\). The congruence ring has finite
+\(\mathcal O\)-length: the equation on \(s\) imposes the normalized
+pair \(p,p^{-1}\), excluded by spherical temperedness at every
+characteristic-zero point of the unramified ring. Both outer
+modules of the filtration comparison are free of the same rank
+over this ring by the tame calculation of \cite[\S6.4]{LTXZZ}.
+Length equality makes both maps isomorphisms. In particular, the
+raised even middle cohomology after specialization at the fixed
+eigencharacter modulo \(\varpi^m\) has the form
+\(R_{0,m}^c\otimes_{A_m} U_m\) with a finite multiplicity module
+\(U_m\) of trivial Galois action. Polarization gives
+\(R_{0,m}^c\simeq T_m^D\) in the cohomological convention
+\cite[proof of Theorem 3.9.2]{Peng}.
+
+On the odd side, the integral Hecke correspondences between the
+hyperspecial and special middle cohomologies commute with Galois
+and Hecke away from \(p\). At the hyperspecial level their composite
+has unit determinant. The intertwiner formula
+\cite[Proposition B.4.3(1) and Lemma 8.1.7]{LTXZZ} expresses its
+scalar up to a power of \(p\) by a product of factors
+\((\alpha+p)(\alpha+p^{-1})/\alpha\), where \(\alpha\) ranges over
+the relevant normalized parameter pairs. Each factor is a unit
+by (PI5) and inversion. The same local invariant-vector calculation
+identifies the two rational ranks. Freeness of the two lattices
+therefore gives an integral isomorphism, which descends after
+taking any away-from-\(p\) eigenquotient.
+
+For the fixed definite Hecke modules, and for the fixed hyperspecial
+odd middle lattice, take the image of the spherical Hecke algebra
+in the product of its module endomorphisms and the fixed period
+characters. This image is a finite \(\mathcal O\)-module. Choose
+finitely many generators and representatives of finite Hecke
+support. Excluding every rational prime in these supports ensures
+that omitting all places over \(p\) leaves the joint image unchanged.
+Eigenquotients on the fixed modules can therefore be formed
+independently of \(p\). This argument includes the period character,
+so that the local period eigenrelations can still be used at
+\(\mathfrak p\).
+
+\paragraph{The potential map and specialization.}
+Let \(Q\) be the product blow-up of \cite[\S5.11]{LTXZZ} over
+\(\F_{p^2}\) and \(Z\) the codimension-six diagonal Shimura cycle
+on the generic product of dimensions five and six. Put
+\[
+ M_\eta=(H^5(3)\otimes_{\mathcal O} H^6(3))_{(\mathfrak m_0,\mathfrak m_1)},
+ \qquad
+ M=H^{11}_T(Q,R\Psi\mathcal O(6))_{(\mathfrak m_0,\mathfrak m_1)} .
+\]
+The factors on the left are integral geometric generic cohomology
+at the moving levels and the subscript \(T\) on the right denotes
+the support of \cite[\S5.11]{LTXZZ}. Nearby cycles identify the
+restriction of \(M_\eta\) at \(w\) with \(M\). The localization is
+at the two away-from-\(p\) residual Hecke ideals \(\mathfrak m_i\).
+Use the spherical algebras away from the fixed omitted places and
+all places above \(p\). Let \(\mathfrak n_i\) be the kernels of their
+fixed eigencharacters \(\phi_i\bmod\varpi^m\), and put
+\(J=(\mathfrak n_0,\mathfrak n_1,\varpi^m)\) in the commuting
+Hecke and scalar actions.
+
+Write \(C_\Delta=\operatorname{coker}(\Delta_6:C_6\to C^6)\) for
+the localized integral potential cokernel of the special fibre.
+The comparison and the two coefficient maps below give
+\begin{equation}\label{eq:diagonal-reciprocity}
+\begin{array}{@{}c@{\;}c@{\;}c@{\;}c@{\;}c@{}}
+ H^1(F,M_\eta)&\xrightarrow{\bmod J}&H^1(F,M_\eta/JM_\eta)
+     &\xrightarrow{\pi_{m,*}}& H^1(F,T_m^D)\vphantom{\Big|}\\
+ \downarrow\scriptstyle{\operatorname{loc}^s_w}
+     &&\downarrow\scriptstyle{\operatorname{loc}^s_w}
+     &&\downarrow\scriptstyle{\operatorname{loc}^s_w}\\
+ C_\Delta&\longrightarrow&H_s^1(F_w,M/JM)
+     &\xrightarrow{\pi_{m,*}}& H_s^1(F_w,T_m^D).
+\end{array}
+\end{equation}
+The upper-left class is the Abel--Jacobi class of \(Z\), since
+geometric degree twelve vanishes after localization. The left
+vertical map identifies its singular localization with
+\([\cl(Z_{\rm sp})]\) by the integral potential comparison. The
+lower-left map is quotient by \(J\) followed by the isomorphism
+\[
+ C_\Delta/JC_\Delta
+   \simeq H_s^1(F_w,M)/JH_s^1(F_w,M)
+   \simeq H_s^1(F_w,M/JM).
+\]
+We verify the two isomorphisms separately.
+
+For the first use the semistable model and incidence maps of
+\cite[Lemmas 5.6.2, 5.9.3, 5.11.2--3 and 7.2.5]{LTXZZ}. The
+factor calculation, including vanishing on the localized odd
+intersection stratum, is \cite[Lemmas 3.5.1 and 3.7.6]{Peng}.
+Here are the checks of the three conditions of
+\cite[Definition 2.15]{LiuPotential} on the actual localization.
+For degeneration (N1), the first-page strata groups are free, so
+the incidence argument works over \(\mathcal O\) and its residue
+field. In the product, projection of the two triple-stratum
+maps to the diagonal edge and the edge \(Q^{\dagger,\circ}\)
+gives injectivity out of column \(-2\). The former projection for
+the remaining triple is section Gysin in a projective line bundle,
+split by integration. The latter is Gysin on the odd factor, dual
+to surjective restriction from the circle to the intersection.
+Duality gives surjectivity into column \(2\). In odd rows the
+triple and diagonal strata vanish. The surviving edge
+\(Q^{\bullet,\dagger}\) has Gysin and restriction isomorphisms
+with \(Q^{\bullet,\circ}\) in the relevant degrees. Thus the two
+outer columns \(-1,1\) of the second page vanish in odd rows.
+The second differential between them changes row parity, and
+higher differentials go outside the column range.
+
+Both second pages consequently abut to cohomology concentrated
+in total degree eleven. Torsion in an integral second-page term
+of total degree eleven would contribute by the coefficient
+sequence in total degree ten on the reduced second page. Hence
+the integral terms are free and the filtration is saturated.
+The tensor of the factor pages also gives a saturated filtration.
+Over the fraction field the rows recover the weight filtration
+from their distinct Frobenius weights at fixed total degree,
+using purity from the ordinary and compact-support comparison
+on the strata. The product map is an isomorphism on abutments
+by \cite[Lemma 5.11.2]{LTXZZ}; it identifies the rational weight
+filtrations and hence the integral ones by saturation. The three
+terms in bidegrees \((-1,12),(0,11),(1,10)\) are accordingly
+\(A_{-1}\otimes B, A_0\otimes B, A_1\otimes B\), with \(B\) the
+odd middle module in twist \(3\).
+
+After twist \((-1)\), the first term has residual roots among
+\(p^{-2}\) times the odd parameters, and the middle term among
+\(p^{-1}\) times products of a nonraising even parameter and an
+odd one \cite[Lemma 7.2.5(3)]{LTXZZ}. The place conditions exclude
+one in both cases. Thus \(\Phi-1\), for arithmetic Frobenius \(\Phi\)
+over \(\F_{p^2}\), is integrally invertible there and on all their
+subquotients, giving (N2).
+
+For weak semisimplicity (N3), the even-degree strata reduce, with
+the prescribed twists, to Tate terms and the middle odd factor
+\cite[Lemma 7.2.5(4)]{LTXZZ}. By the actual packet comparison, a
+cuspidal odd multiplicity space has a single root reducing to
+one and that root is exactly \(+1\). In a split odd packet the
+six-dimensional constituent has no such root and the character
+constituent has root \(+1\). Either constituent can have zero
+multiplicity at the level in question. The residual-one block
+of \(B\) is therefore fixed over the fraction field. The integral
+Bézout projector \(e_B\) splitting its residual characteristic
+factor makes \(\Phi=1\) on \(e_BB\) by freeness, and \(\Phi-1\)
+has an integral polynomial inverse on the complement. This
+gives weak semisimplicity on the strata and on the required
+subquotients by \cite[Lemma 2.1.4]{LTXZZ}. These checks and the
+compact-support comparison of \cite[Lemma 3.7.6(5)]{Peng} verify
+the hypotheses used in \cite[Proposition 7.2.7 and footnote 29]{LTXZZ}.
+Now \cite[Theorems 2.16 and 2.18]{LiuPotential} identify the
+integral cokernel with the singular group and carry the
+specialization to the boundary in \eqref{eq:diagonal-reciprocity}.
+
+For the second isomorphism, the residual-one projector on
+\(M(-1)\) has a single surviving filtration piece,
+\(A_1(-1)\otimes e_B B\). The even factor is a quotient of
+\(H^4_T(M_6^\dagger,\mathcal O(2))\), on which Frobenius is
+exactly one \cite[Lemmas 5.9.3(1) and 5.6.2(3)]{LTXZZ}.
+Thus Frobenius acts as the identity on the entire residual-one
+block of \(M(-1)\). To compute \(H_s^1\), take prime-to-\(29\)
+inertia averages, then pro-\(29\) tame coinvariants with the
+twist \((-1)\), then residue-field invariants. The averaging
+and coinvariant operations commute with \(J\). The Frobenius
+projector descends to the coinvariants. There \(\Phi-1\) is zero
+on its image and has an integral polynomial inverse on the
+complement. Taking invariants thus commutes with \(J\) in this
+calculation, proving the second isomorphism without any loss.
+
+\paragraph{The period and the coefficient map.}
+Let \(f\) be the fixed integral definite period vector and set
+\(a=v_\varpi(P(f))\). On \(C_\Delta/JC_\Delta\) use the functional
+\(\ell_f([x])=\langle\nabla x,f\rangle\), with the incidence
+operator of \cite[Construction 5.11.7]{LTXZZ}. This functional
+kills the potential relations: the incidence calculation of
+\cite[Theorem 7.2.8(1)]{LTXZZ} puts the surviving term in the even
+eigenideal through the relation \((p+1)R_{\rm even}-I_{\rm even}\).
+The odd eigenconditions hold on the fixed period vector. On
+\(\cl(Z_{\rm sp})\) the strict transform misses the circle/bullet
+component, leaving the bullet/intersection and bullet/bullet
+terms of \(\nabla\). Adjunction in the definite trace pairing and
+\cite[Theorem 5.11.5(3) and Theorem 7.2.8(3)]{LTXZZ} evaluate
+their sum at
+\[
+ \ell_f([\cl(Z_{\rm sp})])=(p+1)\phi_0(I_{\rm even})
+      \phi_1(T_{\rm odd})P(f)\pmod{\varpi^m}.
+\]
+The prefactor is a unit by the place conditions. The exponent
+bound uses only this unit valuation, which is also the one
+obtained with the inverse operator in
+\cite[Proposition 3.7.8(2)]{Peng}. Thus the bottom middle class
+of \eqref{eq:diagonal-reciprocity} has exponent at least \(m-a\).
+
+Use the odd level transport to form the fixed hyperspecial odd
+eigenquotient \(U\) of \(H^6(3)\). Let \(L=U/U_{\rm tors}\) and
+choose \(b\) with \(\varpi^b U_{\rm tors}=0\). The map
+\(L\to U\) sending an element to \(\varpi^b\) times any lift is
+Galois-equivariant, with both composites with the quotient given
+by multiplication by \(\varpi^b\). These identities survive
+tensoring, specialization and singular cohomology. Passing
+to \(L\) therefore costs at most \(b\) in exponent.
+
+The rational odd comparison and the fixed eigencharacter give a
+sum of copies of the conjugate six-dimensional block and of the
+trivial representation in the weight-zero normalization. For the
+prescribed element \(h\) of pro-seven inertia at \(349\), the
+operator \(e=\frac17\sum_{j=0}^6 h^j\) is integral on \(L\).
+It projects rationally to the trivial constituents because \(h\)
+acts on the six-dimensional block by a primitive seventh root.
+Thus equivariance and idempotence descend by torsion freeness.
+In particular \(eL\) is a free trivial lattice. The complementary
+tensor after even specialization has zero singular quotient at
+\(w\). In fact, for an unramified finite module \(D\),
+\(H_s^1(F_w,D)=D(-1)^{\Phi=1}\). The roots of the twisted dual
+even factor are in \(\F_{29}\) modulo \(\varpi\), while the six
+complementary odd roots lie outside that field. Their products
+cannot be one. The projected boundary therefore still has
+exponent at least \(m-a-b\). Choose an \(\mathcal O\)-linear
+coordinate on \(eL\) attaining at least this exponent. Its map
+from the odd lattice is defined integrally before reduction.
+
+The simple fixed line of \(T_m^D(-1)\) splits integrally, and
+singular cohomology of the even specialization is this line
+tensored with \(U_m\). Choose a cyclic summand of \(U_m\) where
+the exponent of the boundary is attained. For a summand of
+length \(j\), its embedding in \(A_m\) by multiplication by
+\(\varpi^{m-j}\) preserves that exponent. This defines the
+final even coordinate. The odd and even coordinate maps compose
+to the global coefficient map \(\pi_m:M_\eta/JM_\eta\to T_m^D\).
+Define \(c_m\) by the top row of \eqref{eq:diagonal-reciprocity}.
+It satisfies
+\[
+ \exp_\varpi(\operatorname{loc}_w^s c_m)\ge m-a-b.
+\]
+
+\begin{lemma}[Finite conditions for the projected class]\label{lem:projected-finite}
+At each \(v\mid29\), \(c_m\) satisfies the torsion Fontaine--Laffaille
+finite condition. It is unramified at each good \(v\nmid29\) other
+than \(w\), including the place above the unraised place of
+\(F^+\) over \(p\). One may take
+\(d=v_\varpi(\mathfrak D_{\operatorname{Frac}(\mathcal O)/\Q_{29}})\)
+as the exponent bound for the sum of local pairings away from \(w\).
+\end{lemma}
+
+\begin{proof}
+At \(29\), apply the integral odd coordinate to the geometric
+Abel--Jacobi class first. Its target is the free even lattice
+\(H_0=H^5(3)_{\mathfrak m_0}\). The rational extension is de Rham
+by the regulator comparison
+\cite[diagram before Theorem 5.9 and Remark 5.10]{NekovarNiziol}
+with \(r=6\) and \(i=11\). To apply this to a cycle that is
+homologically trivial on the localized summand, use the rational
+Hecke projector in degrees eleven and twelve, realized by
+algebraic correspondences, to obtain a cycle with zero geometric
+class and the projected regulator. The even constituents are
+crystalline of weight \(-1\) at hyperspecial level
+\cite[Lemma 2.1.3]{Peng}. Crystalline Frobenius on
+\(H_0^*(1)[1/29]\) has no fixed vector by its weight. The
+Bloch--Kato dimension formulas \cite[Corollary 3.8.4]{BlochKato} give \(H_g^1=H_f^1\)
+on the rational even coefficients. Thus the integral projected
+class belongs to the inverse image of the rational finite group.
+The completions are unramified over \(\Q_{29}\) and the even
+Hodge--Tate interval contains zero and has width five. Reduction
+lands in the Fontaine--Laffaille condition by
+\cite[Definition 2.4.2 and Lemma 2.4.3(2)]{LTXZZ}, and the final
+finite even coefficient map preserves it by functoriality.
+The argument applies to a finite coordinate chosen after
+specialization. Theorem~\ref{thm:fano-class-29} and the same
+reduction criterion give the finite condition for \(z\).
+The different kills the resulting coefficient-valued pairing by
+\cite[Lemma 2.2.7]{LTXZZ}, as in \cite[(3.9)]{Peng}.
+
+At every good \(v\nmid29\) other than \(w\), the free even lattice
+after odd projection is unramified and rationally of weight
+\(-1\). Its rational \(H^1\) is zero by the local Euler
+characteristic and duality. The integral localization restricts
+to torsion in the torsion-free \(H^1(I_v,H_0)\), so is
+unramified. This property survives the coefficient pushout.
+The other place over \(p\) has its original hyperspecial level
+and is included in this argument. The class \(z\) is unramified
+at the good places too, and the pairings of unramified classes
+vanish \cite[Lemmas 2.2.3 and 2.4.3(1)]{LTXZZ}. At the fixed
+bad places away from \(29\) the scaled \(z\) has zero localization.
+There are no real places of \(F\). The same different kills the
+sum because the coefficient field is fixed.
+\end{proof}
+
+\paragraph{The global sum.}
+At \(w\), the unramified line of \(T_m\) and the singular line of
+\(T_m^D\) are perfectly paired. Indeed the prime-to-\(29\)
+projector on the Frobenius action and its dual split off paired
+summands, with the singular twist canceling the Tate twist in
+\(T_m^D\). The two local coordinates have valuations \(c\) and
+at most \(a+b\). Their pairing in \(A_m\) has exponent at least
+\(m-a-b-c\). Global reciprocity for the cup product with
+coefficients in \(A_m(1)\) makes the sum of the coefficient-valued
+local invariants zero \cite[Definition 3.3.3 and proof of
+Theorem 3.9.2, (3.6)--(3.10)]{Peng}. By
+Lemma~\ref{lem:projected-finite}, the sum away from \(w\) is
+annihilated by \(\varpi^d\). Choosing \(m>a+b+c+d\) contradicts
+the exponent at \(w\). This proves
+Proposition~\ref{prop:integral-reciprocity}.
