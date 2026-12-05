@@ -1,5 +1,5 @@
 {
-  "content_sha256": "990b81e804103727a18c76ddccbdbf223fea044621aef8caad14a4b03b4ba64e",
+  "content_sha256": "08c1346128676d2606716ccf52e386d2de3c612426f14def455888e31db4414f",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,7 +44,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "fb9ca93bf49ae86614a4600154f775b9883caecc0117562f24f829ffbe7b3c62",
+      "sha256": "5370f78000d0313c085226d4ffa5228ed56c3b8166a98def014e9896e8690275",
       "source_blob": null
     },
     {
@@ -75,13 +75,13 @@
       "source_blob": "bcef321dd6868c265674c25e6af6772ae1bc240d"
     },
     {
-      "bytes": 14107,
+      "bytes": 14309,
       "mode": "100644",
       "path": "refs.bib",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "7227ec864f989ef42806ed87c79884aab37a1507ace0da6752e7138381bef5e1",
-      "source_blob": "135c96a70d477fbf86c4396e9135e5df2f391318"
+      "sha256": "884b0460af6851021324b7af9a6e756f6157e691a9feae7ab05be8b056910a2f",
+      "source_blob": "b209ab459963982aa49007c7d8d29427d266b893"
     },
     {
       "bytes": 13846,
@@ -165,13 +165,13 @@
       "source_blob": "b5aa9b5de38f06e33d5bf996584fd3cf8556e39e"
     },
     {
-      "bytes": 7142,
+      "bytes": 7731,
       "mode": "100644",
       "path": "sections/06d-leading-term.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "e65b3d5253699eff298ee04639e73ac4b59966491abb3d49298073073e928530",
-      "source_blob": "0911327bc16d1e878a36e3a47b98c9897ba22b1a"
+      "sha256": "6a0c9bfaf637c43a79cb77677f68b962cb9dc3a9ef47239c9a4084dace65540b",
+      "source_blob": "78ae2767ecb70f41ecd06d8c0f5040e9b835fccb"
     },
     {
       "bytes": 27899,
@@ -192,13 +192,13 @@
       "source_blob": "02151a471e7ce7e1fe62f334acf3894c9737448e"
     },
     {
-      "bytes": 520522,
+      "bytes": 521593,
       "mode": "100644",
       "path": "sym5_fano_selmer.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "a89337962a7843e02b690581119004a66147de6c73e79d532a9f49b030f7a7c0",
-      "source_blob": "4c39e0e6321c44dae195cdad2a7ed74dc47e4ef8"
+      "sha256": "da72c9349bcf3d384d31c640d3704c764ef7527a1a9ad28e0ba917da816a2803",
+      "source_blob": "09c61e4ee9682e53762e4d7839327476bbe60753"
     },
     {
       "bytes": 4775,
