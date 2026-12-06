@@ -126,6 +126,15 @@ fails on LaTeX warnings.
 - `flake.nix` and `flake.lock` specify the build environment.
 - `.zenodo.json` contains the deposit metadata.
 
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with proof
+exploration, literature research, exact computation, verification, and
+manuscript drafting and revision. The author checked the resulting arguments,
+computations, code, and cited sources, reviewed and edited all AI-assisted
+material, and assumes responsibility for all content.
+
 ## Citation
 
 Tavis Rudd, *Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for
