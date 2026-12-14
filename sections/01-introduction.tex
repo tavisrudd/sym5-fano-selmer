@@ -94,11 +94,12 @@ the corresponding eigenspace of the seven-torsion of the class
 group of \(M\).  The local condition at seven
 and the vanishing of the moment give two independent equations on the
 units (Proposition~\ref{prop:unit-kernel}).  The class-group eigenspace
-vanishes: a relative class-number formula writes a normalized form of
+vanishes by a rational separation argument. A relative class-number
+formula expresses a normalized form of
 \(|L_K(1,\psi)|^2\), for a Hecke character \(\psi\) of \(K\) of order
 six, as a rational number whose denominator is at most
-\(22{,}776{,}299\), and a certified enclosure of the \(L\)-value of
-width \(1.4\cdot10^{-8}\) leaves one such rational
+\(22{,}776{,}299\). The certified enclosure puts this rational
+within \(8.4\cdot10^{-9}\) of one, so it must equal one
 (Propositions~\ref{prop:class-number} and~\ref{prop:hecke-value}).
 
 \begin{theorem}[Analytic order, computer-assisted]\label{thm:analytic-order}
@@ -126,9 +127,13 @@ Under (D) we give a separate argument. A nonzero central value
 over \(F\) would give a unitary period. The associated diagonal
 cycle would pair nontrivially with the Fano class at one prime
 and trivially everywhere else, contradicting global reciprocity.
-To detect the pairing despite reducible residual cohomology
-in rank seven, we follow one boundary class through the two
-Hecke actions. The three companion quadratic twists have
+We pull a class from the rank-seven variety back along the
+diagonal. This reduces detection of the pairing to a single
+intersection number on the rank-six variety. The point is to
+show that the class it detects survives passage to the
+symmetric fifth power at finite precision.
+
+The three companion quadratic twists have
 nonzero central values, so the zero over \(F\) belongs to the rational
 factor. Its nonzero second derivative determines its multiplicity.
 

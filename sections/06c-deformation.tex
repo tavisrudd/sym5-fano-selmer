@@ -1,14 +1,18 @@
 \subsubsection{A fixed denominator for the even character}
-The even Hecke algebra will vary with the raising prime. We need an
-operator isolating the period character on a quotient of each such
-algebra, with a cost bounded before choosing the prime. We obtain
-it from the rational tangent space at a single polarized Galois
-representation.
+At each raised level we need a split Hecke operator that isolates
+the even period character after we kill the new inertia. We bound
+its cost before choosing the raising prime. Once the ramification
+is confined to a fixed set, arbitrarily deep congruences in the
+cotangent spaces would give a single nonzero adjoint Selmer class.
+Newton and Thorne's vanishing theorem rules this out.
 
-Write \(K=\operatorname{Frac}(\mathcal O)\), \(\kappa=\mathcal O/(\varpi)\),
-and use the untwisted representation
-\(\rho=\rho_{\Pi_0,29}\) on the symmetric fifth of the
-\(H^1\)-lattice over \(F\), with scalars extended to \(\mathcal O\).
+Write \(K=\operatorname{Frac}(\mathcal O)\), \(A_j=\mathcal O/(\varpi^j)\)
+and \(\kappa=A_1\). Let \(\rho=\rho_{\Pi_0,29}\) be the untwisted
+representation of \(G_F\) on the lattice
+\[
+ T_\rho=\Sym^5 H^1_{\mathrm{et}}(E_{\overline{\Q}},\Z_{29})
+            \otimes_{\Z_{29}}\mathcal O .
+\]
 Its reduction \(\bar\rho\) is absolutely irreducible by the image
 calculation in Theorem~\ref{thm:actual-packet-comparison}.
 Fix a finite set \(\Sigma\) of finite places of \(F^+\) containing those
@@ -16,8 +20,9 @@ above \(29\), the ramification of \(F/F^+\) and all fixed exceptional
 places, including \(t\). Omit the moving prime from \(\Sigma\).
 By split operators we mean integral spherical operators at places
 split in \(F/F^+\) outside the omissions, allowing either choice of
-place upstairs. Denote the period character on this abstract algebra
-by \(\phi_0\). Further finite omissions will be allowed.
+place upstairs. Denote the period character of \(\Pi_0\) on this
+abstract \(\mathcal O\)-algebra by \(\phi_0\). Further finite
+omissions will be allowed.
 
 We use the split Satake identification with the coefficients of
 the untwisted Frobenius polynomials, including the inverse of the
@@ -29,7 +34,9 @@ Frobenius roots \(q^{5/2}\alpha\) multiplies these eigenvalues by
 \(q^{i(i-1)/2}\), a unit. The opposite split identification replaces
 the normalized roots by their inverses. We allow both, using the
 place for \(\rho\) when taking its trace and the conjugate place
-for \(\rho^c\).
+for \(\rho^c\). Write \(e_6\in\{1,c\}\) for the orientation in
+the cohomological comparison, so \(r^{e_6}\) denotes \(r\) or
+its conjugate.
 
 \begin{lemma}[Descent by traces]\label{lem:trace-lattice}
 Let \(S\) be a finite flat reduced local \(\mathcal O\)-algebra
@@ -43,11 +50,11 @@ with equal traces are conjugate.
 
 Suppose an \(\mathcal O\)-free finite lattice \(A\) with commuting
 \(S\)- and \(G_F\)-actions is rationally a sum of the corresponding
-conjugate representations twisted by \(3\), with the indicated
-\(S\)-characters. Then
+representations in orientation \(e_6\), twisted by \(3\), with
+the indicated \(S\)-characters. Then
 \[
              A\simeq V\otimes_S U,\qquad
-             V=r_S^c(3),\qquad U=e_{11}A
+             V=r_S^{e_6}(3),\qquad U=e_{11}A
 \]
 for matrix units on \(V\), with \(G_F\) acting on the first factor.
 \end{lemma}
@@ -70,8 +77,9 @@ of rank \(36\) reducing to \(M_6(\kappa)\).
 Lift a rank-one idempotent to \(e\in\mathcal E\), for instance by
 iterating \(a\mapsto3a^2-2a^3\) from any lift, which squares the
 idempotence defect up to a polynomial factor. The summand
-\(\mathcal E e\) is free of rank six since it is projective over the local ring and has
-this rank on reduction. Left multiplication identifies \(\mathcal E\)
+\(\mathcal E e\) is free of rank six since it is projective over
+the local ring and has this rank on reduction. Left multiplication
+identifies \(\mathcal E\)
 with \(\operatorname{End}_S(\mathcal E e)\) by reduction and
 Nakayama's lemma. This gives \(r_S\) with the prescribed
 specializations.
@@ -91,169 +99,235 @@ units give the asserted factorization, without any flatness
 condition on \(U\) over \(S\).
 \end{proof}
 
-Use the polarized group \(\mathcal G_6\) of
-\cite[\S2.1]{LTXZZDeformation} with multiplier
-\(\chi=\varepsilon_{29}^{-5}\) on \(G_{F^+}\), where
-\(\varepsilon_{29}\) is cyclotomic. Write \(\gamma\) for complex
-conjugation, lifting \(c\). The symmetric fifth has a perfect
-alternating form \(J_{\rm alt}\) with multiplier \(\chi\) by the
-elliptic pairing and \(5!\in\mathcal O^\times\). On the original
-extension of \(\rho\) from \(\Q\), the matrix \(C\) of \(\gamma\)
-satisfies \(C^2=1\) and \(C^t J_{\rm alt} C=-J_{\rm alt}\).
-Thus \(C J_{\rm alt}^{-1}\) is symmetric and conjugates
-\(\chi\rho^\vee\) to \(\rho^c\). Since \(\chi(\gamma)=-1\),
-\cite[Lemma~2.1.3]{LTXZZDeformation} gives a polarized extension.
-Fix its reduction.
-
-We use crystalline and polarized compatibility for the regular
-algebraic conjugate self-dual cuspidal systems as in
-\cite[Proposition~2.3.3(2)]{LTXZZDeformation}. In particular
-the coefficient places have hyperspecial level and unramified
-transfers. Fix a common bounded interval of crystalline weights
-there from the trivial coefficient system, enlarged if necessary
-to be stable under multiplier duality.
+For the even systems of (D) we use two consequences of
+\cite[Notation~2.3.1 and Proposition~2.3.3(2b,c)]{LTXZZDeformation}.
+For \(\chi=\varepsilon_{29}^{-5}\), with \(\varepsilon_{29}\)
+cyclotomic, their untwisted traces satisfy
+\[
+             t(g^c)=\chi(g)t(g^{-1}).
+\]
+At the places above \(29\) the representations are crystalline of
+weights in \([0,5]\), since the transfers are unramified there and
+the coefficient weight is zero. We take \(\Q_{29}(1)\) to have
+weight \(-1\). The fixed system \(\rho\) satisfies the same
+conditions by the elliptic pairing and good reduction.
+In the application \(x\) will be the sole possible nonzero
+entry of a tame inertia generator minus the identity.
 
 \begin{lemma}[Fixed annihilator]\label{lem:fixed-annihilator}
-There is a complete Noetherian local polarized deformation ring
-quotient \(R\) with target \(\theta:R\to\mathcal O\) corresponding
-to \(\rho\), and an element \(u_0\in R\) satisfying
+There is an integer \(h_0\ge0\) with the following property.
+Let \(S\) be a split Hecke image as in Lemma~\ref{lem:trace-lattice}
+with the Frobenius normalization and the two conditions above.
+Suppose \(x\) is in its maximal ideal and \(r_S\bmod x\) is
+unramified outside the places over \(\Sigma\). Put
 \[
-    u_0\ker\theta=0,\qquad \theta(u_0)=\varpi^{h_0}
+ J=(T_S-\phi_0(T):T\text{ a split operator})\subset S,
 \]
-for a fixed \(h_0\ge0\). The following application holds for
-any split Hecke image \(S\) as in Lemma~\ref{lem:trace-lattice}
-with the indicated Frobenius normalization. Suppose the rational
-systems have the stated polarizations and crystalline interval.
-If \(x\) belongs to the maximal ideal of \(S\) and \(r_S\bmod x\)
-is unramified outside \(\Sigma\) over \(F\), there is a map
-\(\psi:R\to S/(x)\) inducing that representation.
-
-An integral split operator, also denoted \(u_0\), realizes
-\((\psi(u_0),\varpi^{h_0})\) on \(S/(x)\) and the period character.
-In \(S/(x)\) we have
+where \(T_S\) denotes the image of \(T\) in \(S\).
+There is an integral split operator of period value \(\varpi^{h_0}\)
+whose image \(s\in S\) satisfies
 \[
-      (T-\phi_0(T))u_0=0,\qquad
-      \theta(z)u_0=0\quad(z\in\ker\psi)
+                 sJ\subset xS,\qquad sJ(U/xU)=0 .
 \]
-for every split operator \(T\) outside the omissions. The
-representative can vary with the level.
+The operator may depend on the level and the finite omissions.
 \end{lemma}
 
 \begin{proof}
-\emph{The fixed ring.}
-Start with the universal unframed polarized deformation ring
-\(\mathcal P\) with fixed multiplier, unrestricted at \(\Sigma\)
-and unramified elsewhere. Absolute irreducibility on \(G_F\)
-gives representability by \cite[Definition~3.1.6 and
-Proposition~3.1.7]{LTXZZDeformation}. Use local maps to Artinian
-local \(\mathcal O\)-algebras with residue field \(\kappa\)
-inducing the identity there. Keep a map if, at every coefficient
-place of \(F\), the underlying finite \(\Z_{29}\)-representation
-is a quotient of two stable lattices in a crystalline representation
-with the chosen weights. Divide \(\mathcal P\) by the intersection
-of their kernels to obtain \(R\). Denote the restriction to
-\(G_F\) of a representative of its tautological deformation
-by \(r_R\). Its characteristic polynomials are independent of
-the representative. The reductions of the target give \(\theta\).
-
-Every continuous finite specialization of \(R\) still passes this
-test. The embedding into the product of the finite test rings is
-topological by compactness. Any open ideal thus contains an
-intersection of finitely many projection kernels. The tautological
-module modulo that intersection embeds in a finite sum of the
-corresponding test modules. Submodules and quotients preserve the
-test by taking inverse images between lattices. Extension to the
-finite target ring is a quotient of finitely many copies of the
-module over the image ring.
-
-\emph{Generation by split traces.}
-Consider a relative tangent vector at the residual point, with
-values in \(\kappa[\epsilon]/(\epsilon^2)\), killing the variations
-of all split traces outside any prescribed finite omissions.
-Chebotarev gives constant traces on \(G_F\). The trace proof in
-Lemma~\ref{lem:trace-lattice} identifies the restriction with the
-constant lift by strict conjugacy. The matrix for \(\gamma\)
-can now differ from its constant value only by a scalar reducing
-to one. Conjugating by a scalar changes that matrix by a square,
-so this difference disappears since \(2\) is invertible.
-The polarized tangent vector is zero. Consequently the split traces
-minus lifts of their residues span the relative cotangent space.
-Choose a finite spanning set. Nakayama's lemma and completeness
-give topological generation of \(R\) over \(\mathcal O\).
-
-\emph{The tangent at the target.}
-Put \(I=\ker\theta\). A functional \(I/I^2\to K\) gives a
-derivation at \(\theta\). Since \(I/I^2\) is finite over
-\(\mathcal O\), scaling by a power of \(\varpi\) gives a continuous
-map to \(\mathcal O[\epsilon]/(\epsilon^2)\) lifting \(\theta\).
-Its tangent cocycle takes values in the fixed-multiplier adjoint
-of \(\rho\). This is the full endomorphism space over \(F\),
-with \(\gamma\) acting by negative adjunction for the symmetric
-pairing, as in \cite[\S1]{NewtonThorneAdjoint}.
-
-At a coefficient place of \(F\), the underlying rank-twelve
-\(\mathcal O\)-lattice passes the test modulo \(29^n\) for every
-\(n\). Forget the \(\mathcal O\)-action and shift the weight
-interval by a common Tate twist. Tong Liu's theorem
-\cite[p.~633, Conjecture~1.0.1 proved there]{TongLiu}
-makes the rational extension crystalline. Indeed the test allows
-different pairs of lattices for different \(n\). The extension
-class therefore satisfies the finite condition. At every other
-finite place of \(F\), local compatibility for the cuspidal
-transfer gives a generic Weil--Deligne representation, since
-the local general linear representation is generic. By
-\cite[Definition~1.1 and following discussion]{NewtonThorneAdjoint},
-\(H^1=H_f^1\) there for the endomorphism representation.
-These finite conditions descend to \(F^+\) by restriction and
-corestriction, on inertia away from \(29\) and after tensoring
-with crystalline periods at \(29\).
-
-The target is regular algebraic, cuspidal and polarized. At a
-place over \(11\) its local component is a twist of Steinberg.
-Indeed the elliptic Tate monodromy remains nonzero after finite
-extension and its fifth symmetric power has a single Jordan
-block of size six. Full local compatibility identifies this
-parameter. Thus \cite[Example~2.35]{NewtonThorneAdjoint} gives
-enormous image over \(F(\mu_{29^\infty})\).
-By \cite[Theorem~5.2]{NewtonThorneAdjoint} the polarized
-adjoint Selmer group vanishes. The cocycle is a rational
-coboundary, so all trace derivatives vanish. Split generation
-therefore kills the derivation and \((I/I^2)\otimes_{\mathcal O}K=0\).
-
-Choose \(h\) with \(\varpi^h I\subset I^2\). For a column \(y\)
-of \(s\) generators of \(I\), write \(\varpi^h y=Hy\) with
-entries of \(H\) in \(I\). The adjugate identity gives
+\emph{The fixed adjoint.}
+Let \(M=\operatorname{End}_{\mathcal O}(T_\rho)\), with \(G_F\)
+acting by conjugation. Choose a complex conjugation \(\gamma\)
+lifting \(c\) and let \(C\) be its matrix on the extension
+of \(T_\rho\) from \(\Q\). The alternating form \(J_{\rm alt}\)
+induced by the elliptic pairing is perfect since \(5!\) is a unit.
+As \(C^2=1\) and \(C^tJ_{\rm alt}C=-J_{\rm alt}\), we have
 \[
-         u_0=\det(\varpi^h 1_s-H),\qquad u_0I=0,\qquad h_0=hs .
+ P=J_{\rm alt}C=P^t,\qquad B=P^{-1},\qquad
+ \rho(g)^tP\rho(g^c)=\chi(g)P .
 \]
-For \(I=0\) take \(u_0=1\) and \(h_0=0\).
+The adjoint of \cite[\S1]{NewtonThorneAdjoint} extends the action
+to \(G_{F^+}\) by \(\gamma X=-BX^tB^{-1}\), including sign
+\(-1\) on scalars. The regular algebraic conjugate self-dual
+cuspidal \(\Pi_0\) has automorphic polarizing character
+\(\delta_{F/F^+}^6=1\), for the quadratic character of \(F/F^+\),
+and Galois multiplier \(\chi\).
 
-\emph{Passage to the moving quotient.}
-By polarization on every characteristic-zero factor and reducedness
-of \(S\), the traces of \(r_S^c\) and \(\chi r_S^\vee\) agree.
-The trace pairing gives a conjugator \(B\) over \(S\), scaled
-to lift the chosen residual conjugator. Applying conjugation
-twice shows \(BB^{-t}\) is scalar. Its square is one by
-transposition and its reduction is \(+1\) by symmetry. Hence
-\(B=B^t\). Sending \(\gamma\) to \((B,-\chi(\gamma))\) times
-the disconnected generator gives the fixed-multiplier lift by
-\cite[Lemma~2.1.3]{LTXZZDeformation}.
+We check the enormous image condition of
+\cite[Definition~2.27]{NewtonThorneAdjoint} by exhibiting
+eigenprojectors that span \(M\). The residual elliptic image
+still contains \(\SL_2(\F_{29})\) over \(F(\mu_{29^\infty})\),
+since that group is perfect and the field is abelian over \(\Q\).
+Lift \(\operatorname{diag}(b,b^{-1})\) there for a generator
+\(b\) of \(\F_{29}^\times\). On \(T_\rho\) the six residual
+eigenvalues have exponents \(5,3,1,-1,-3,-5\) modulo \(28\).
+They lift to distinct roots in \(\mathcal O\) with unit
+differences, so the projector for the lift of \(b^5\) is integral.
+Its conjugates reduce to
+\[
+             v^5\otimes f^5/f(v)^5,\qquad f(v)\ne0 ,
+\]
+where \(v\) is a binary vector over \(\F_{29}\) and \(f\) a linear
+form. Indeed one can choose a determinant-one basis on the
+lines \(\langle v\rangle\) and \(\ker f\). For each \(v\) choose
+six distinct forms with \(f(v)=1\). Their fifth powers are
+a basis of the dual by Vandermonde. Choose \(v\) on six distinct
+lines as well. Their fifth powers form a basis by the same
+calculation since the binomial coefficients are units.
+The resulting \(36\) projectors span by reduction and Nakayama's
+lemma. Their trace pairings thus detect every nonzero matrix,
+in particular a nonzero vector of each simple submodule.
+By \cite[Theorem~5.2]{NewtonThorneAdjoint},
+\[
+                       H^1_f(F^+,M\otimes_{\mathcal O}K)=0 .
+\]
 
-Modulo \(x\) it is unramified outside \(\Sigma\) since inertia
-there lies in \(G_F\). Its finite reductions pass the crystalline
-test, being quotients of the free \(S\)-module viewed as an
-\(\mathcal O\)-lattice in the sum of the rational systems.
-They give the map \(\psi\) by completeness. This uses no lift
-of \(S/(x)\) to characteristic zero.
+\emph{A finite algebra at each level.}
+Put \(Q=S/(x)\) and write \(G=G_{F,\Sigma}\) for the Galois
+group unramified outside the places over \(\Sigma\). Both
+\(r_Q=r_S\bmod x\) and \(\rho\) factor through \(G\). In
+\(Q\times\mathcal O\) let \(D\) be the \(\mathcal O\)-algebra
+generated by the joint traces
+\[
+ t(g)=(\Tr r_Q(g),\Tr\rho(g)),\qquad g\in G.
+\]
+Write \(\theta:D\to\mathcal O\) for the second projection and
+\(I=\ker\theta\). The algebra \(D\) is finite over \(\mathcal O\),
+hence closed. The two residues agree. An element of nonzero
+residue has an inverse in \(D\) by a geometric series after
+scalar normalization, so \(D\) is local. The trace symmetry
+holds in \(D\) since it holds on each characteristic-zero
+factor of the reduced \(S\) before taking the quotient.
 
-Finally every split generator has a simultaneous lift to \(R\)
-by the Frobenius polynomial formula above. Conversely all the
-split traces have joint values in the integral Hecke image
-in \(S/(x)\times\mathcal O\). This image is closed as an
-\(\mathcal O\)-submodule of a finite module. Topological
-generation therefore realizes the joint value of \(u_0\) by an
-actual integral operator. For any \(b\in R\) we have
-\(u_0 b=\theta(b)u_0\). Applying this first to lifts of the
-split operators and then to \(z\in\ker\psi\) gives the two
-assertions without requiring \(\phi_0\) to factor through \(S\).
+The joint image of the split algebra on \(Q\) and the period
+is exactly \(D\). It contains every \(t(g)\) by split Chebotarev
+and closedness, even with the extra finite omissions. Conversely
+the split generators belong to \(D\) by the Satake formula
+and Newton identities applied to \(t(g^i)\), since \(6!\)
+is a unit and the determinants are invertible in \(D\).
+The trace pairing proof of Lemma~\ref{lem:trace-lattice}
+also gives a free lift \(r_D\) over \(D\) of rank six.
+Indeed the same \(36\) matrices form a basis on both factors
+by reduction, even if \(Q\) has nilpotents. Their trace Gram
+determinant is a unit in \(D\), so their \(D\)-span is again
+a free algebra to which the idempotent argument applies.
+Choose the basis to give \(\rho\) exactly under \(\theta\).
+
+At a place above \(29\), every continuous local specialization
+of \(r_D\) to a ring of finite cardinality is, over \(\Z_{29}\),
+a quotient of two stable lattices in a crystalline representation
+of weights in \([0,5]\). Indeed this holds modulo \(\varpi^k\)
+on each factor, using \(S^6\) as a lattice in the sum of the
+rational systems before passing to \(Q\). By compactness the
+kernel of the specialization contains the common kernel of the
+two projections modulo \(\varpi^k\) for some \(k\). Modulo that
+common kernel the free representation embeds in the sum of
+the two reductions. Pass to the image ring and then to the
+finite target ring by tensoring. The latter module is a quotient
+of finitely many copies over the image ring. The lattice
+condition survives finite sums, submodules and quotients by
+taking inverse images between lattices.
+
+\emph{A uniform bound.}
+Let \(L_D=I/I^2\). Any \(\mathcal O\)-linear map
+\(\lambda:L_D\to A_j\) gives the specialization
+\[
+ D\longrightarrow A_j[\epsilon]/(\epsilon^2),\qquad
+ d\longmapsto\theta(d)+\epsilon\lambda(d-\theta(d)),
+\]
+using the scalar section and reducing the constant term.
+The resulting representation is \((1+\epsilon z(g))\rho(g)\)
+for \(z\in Z^1(G,M/\varpi^jM)\), with
+\[
+          \Tr(z(g)\rho(g))=\lambda(t(g)-\theta(t(g))).
+\]
+The trace differences span \(L_D\) over \(\mathcal O\).
+Thus \(z\) determines \(\lambda\), and a surjective \(\lambda\)
+has nonzero trace variation modulo \(\varpi\).
+
+For each fixed \(j\) this set of continuous cocycles is finite.
+A cocycle together with the fixed residual action modulo
+\(\varpi^j\) gives a homomorphism to a fixed finite semidirect
+product. Its kernel cuts out an extension of bounded degree
+unramified outside a fixed set. Local discriminants are bounded
+in bounded degree, so Hermite--Minkowski applies. This is where
+we need to have killed the moving inertia.
+
+If no common power of \(\varpi\) killed the \(L_D\), elementary
+divisors would give surjections to \(A_j\) for arbitrarily
+large \(j\), allowing the level to vary. By successive extraction
+the associated cocycles stabilize modulo every fixed power.
+Their limit is a continuous \(z:G\to M\) with nonzero trace
+variation modulo \(\varpi\).
+
+We show that this limit contradicts the fixed adjoint vanishing.
+Over \(K[\epsilon]/(\epsilon^2)\) write \(r=(1+\epsilon z)\rho\).
+The representation
+\[
+                 g\longmapsto B\chi(g)r(g^c)^{-t}B^{-1}
+\]
+has constant term \(\rho\) and the same traces as \(r\) by
+the trace symmetry at \(g^{-1}\). The trace pairing argument
+over the dual numbers gives conjugacy by a matrix reducing to
+the identity modulo \(\epsilon\). Thus \(z(g)\) and
+\(-Bz(g^c)^tB^{-1}\) are cohomologous. After inflation to \(G_F\)
+the rational class descends uniquely to \(G_{F^+}\) by
+restriction to the index-two subgroup in characteristic zero.
+
+At \(29\) the place of \(F^+=\Q(\sqrt3)\) is unramified quadratic
+and splits in \(F=F^+(\sqrt{-11})\). Indeed \(3\) is a nonsquare
+modulo \(29\) and \(-11\) becomes a square in the quadratic
+residue field. For each \(n\) the integral self-extension
+defined by \(z\) modulo \(29^n\) comes from a stabilized
+specialization above at precision at least \(n v_\varpi(29)\).
+Forget the dual numbers and the coefficient action and use a
+common Tate twist to align weight conventions if necessary.
+By \cite[Proposition~6]{Breuil99} the rational extension is
+crystalline, since \(5\le29-2\) and the lattice condition
+holds at every precision. Crystalline periods give an exact
+sequence over \(F_v\otimes_{\Q_{29}}K\) at each \(v\mid29\)
+of \(F\). It splits over this product of fields, hence over
+\(B_{\rm cris}\) by comparison. This gives the finite condition.
+
+Away from \(29\) pass locally over \(F\) to good or split
+multiplicative reduction. In the good case \(M(1)[1/29]\)
+has no fixed vector by purity. In the multiplicative case
+the inertia logarithm \(N\) on \(T_\rho[1/29]\) has one
+Jordan block of size six. Its centralizer has basis
+\(1,N,\ldots,N^5\). Arithmetic Frobenius conjugates \(N\)
+to \(qN\) for residue cardinality \(q\), so after twisting
+by one its eigenvalues on the centralizer are \(q,\ldots,q^6\).
+Again there are no fixed vectors, hence none over the original
+place. By trace self-duality, local duality and the Euler
+characteristic formula, \(H^1\) for \(M[1/29]\) has dimension
+\(\dim H^0\). The unramified subgroup has this same dimension
+by taking the cokernel of Frobenius minus identity on inertia
+invariants. Thus every class is unramified, and this condition
+descends to \(F^+\) by restriction and corestriction on inertia.
+
+The descended class is therefore zero. A rational coboundary
+has identically zero trace variation by cyclicity of trace,
+contrary to the surviving variation modulo \(\varpi\).
+We have proved that some fixed \(\varpi^e\), \(e\ge1\),
+kills every \(L_D\). Counting the maps at this precision gives
+\[
+ |\kappa|^{\operatorname{length}_{\mathcal O}L_D}
+ =|\Hom_{\mathcal O}(L_D,A_e)|
+ \le |Z^1(G,M/\varpi^e M)|.
+\]
+Choose \(h_0\) bounding these lengths.
+
+\emph{An integral operator.}
+Lift elementary generators of \(L_D\) of lengths \(a_i\)
+to elements \(y_i\) of \(I\). They generate \(I\) by Nakayama's
+lemma. Write \(\varpi^{a_i}y_i=\sum_j H_{ij}y_j\) with
+\(H_{ij}\in I\). By the adjugate identity,
+\[
+ u=\varpi^{h_0-\sum_i a_i}
+       \det\bigl(\operatorname{diag}(\varpi^{a_i})-H\bigr),
+ \qquad uI=0,\qquad \theta(u)=\varpi^{h_0},
+\]
+including the empty determinant. Realize \(u\) by a split
+operator and take its image \(s\) on \(S\) before reducing
+modulo \(x\). Each joint split value minus its period value
+lies in \(I\), so \(sJ\subset xS\). This does not require
+\(\phi_0\) to factor through \(S\).
 \end{proof}

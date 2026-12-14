@@ -14,6 +14,9 @@
           basePackages = with pkgs; [ python3 texliveFull git coreutils ];
         in {
           manuscript = pkgs.mkShell { packages = basePackages; };
+          manuscript-pdf = pkgs.mkShell {
+            packages = basePackages ++ [ pkgs.poppler-utils ];
+          };
           default = pkgs.mkShell { packages = basePackages; };
         });
     };

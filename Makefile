@@ -25,6 +25,12 @@ warnings: manuscript
 		exit 1; \
 	fi
 
+.PHONY: visual visual-update
+visual visual-update:
+	nix develop --no-write-lock-file .\#manuscript-pdf --command \
+		env SOURCE_DATE_EPOCH=$(SOURCE_DATE_EPOCH) FORCE_SOURCE_DATE=$(FORCE_SOURCE_DATE) TZ=UTC \
+		python3 visual_proof/build.py $(if $(filter visual-update,$@),--update)
+
 clean:
 	$(LATEXMK) -c $(SOURCE)
 

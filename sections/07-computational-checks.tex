@@ -86,8 +86,8 @@ K1 \texttt{k1\_independence}\allowbreak\texttt{\_row}
  & verifier of four units; exact
  & K2 recomputes the unit rows by another evaluation\\
 \texttt{selmer\_relative}\allowbreak\texttt{\_regulator}
- & the constant \eqref{eq:regulator-constant}; \(|\det\Omega|^2\)
- & exact determinant; \(4096\)-bit balls
+ & discriminant of \(M\), constant \eqref{eq:regulator-constant} and \(|\det\Omega|^2\)
+ & exact discriminant and determinant, \(4096\)-bit balls
  & the constant is derived in the text\\
 \texttt{hecke\_value}\allowbreak\texttt{\_estimate}
  & Lemma~\ref{lem:overgroup}; Euler factors against prime decomposition
@@ -244,8 +244,11 @@ pairing, and each place of \(M\) above \(q\) corresponds to a line and
 a generator of it.  The character conventions are those of
 Section~\ref{subsec:residual}, with \(\theta(\sigma)=5\), and all unit
 rows are evaluated on the representatives \(u_\theta\) of
-Section~\ref{subsec:two-rows}.  The unit rows are checked for invariance
-under a change of the torsion basis.
+Section~\ref{subsec:two-rows}.  At \(65731\) the program
+\texttt{selmer\_descent\_rows} also rotates the torsion basis
+from \((P,Q)\) to \((Q,-P)\). On two control elements with a
+valuation of one away from seven it checks that the moment
+coordinates change from \((x,y)\) to \((y,-x)\).
 
 \emph{The octic value.}  This is the long computation.  A C program
 produces the Frobenius data of the \(21{,}336{,}326\) primes up to

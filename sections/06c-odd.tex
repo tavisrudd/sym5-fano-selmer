@@ -1,221 +1,41 @@
-\subsubsection{The period functional and the fixed odd lattice}
-\label{subsec:fixed-odd-lattice}
+\subsubsection{A fixed test for the period}\label{subsec:fixed-odd-lattice}
 
-Two choices must be independent of the prime at which we raise the
-level. The first tests classes against the definite period. The second
-isolates the odd Hecke character with a fixed denominator. For the
-latter we shall move the odd Shimura variety to one reference space
-and compare two levels there by integral correspondences.
+Write \(D_0,D_1\) for the free \(\mathcal O\)-modules of functions
+on the definite sets at \(K_6,K_7\), and \(\phi_0,\phi_1\) for the
+spherical characters of \(\pi_0,\pi_1\) outside \(\Sigma\).
+Push the constant function one on the definite diagonal at
+\(K_6\) forward to \(\delta\in D_0\otimes D_1\).
+The period is \(P(f)=\langle\delta,f\rangle\) for the bilinear
+counting pairing. With pullback by right translations, the
+transpose of a double coset \(H\) is the inverse double coset
+\(H^*\). Indeed the two projections of the correspondence
+are exchanged and neatness makes the weights uniform.
+For a trace along an isomorphism use inverse pullback on
+both sides of a correspondence. At good inert places
+reversal of the hyperbolic pairs gives \(H^*=H\) for spherical
+double cosets \cite[Notation~B.2.1]{LTXZZ}.
 
-\paragraph{The transpose of the period test.}
-Write \(\phi_0,\phi_1\) for the spherical Hecke characters of
-\(\pi_0,\pi_1\) outside the fixed omissions \(\Sigma\) in
-\(F^+\). Denote by \(C_{\rm def}\) the \(\mathcal O\)-module of
-functions on the product of the two definite sets at \(K_6,K_7\).
-Let \(\delta\) be the pushforward of the constant function one
-from the definite diagonal at \(K_6\). For the bilinear counting
-pairing we have \(P(f)=\langle\delta,f\rangle\).
-Use pullback by right translations on functions and on cohomology.
-The transpose of an integral double coset \(T\) is its inverse
-double coset \(T^*\), by exchanging the projections of the finite
-correspondence. Neatness makes the counting weights uniform.
-
-For \(T\) in factor \(j\), applied to the complex vector \(f\), the positive
-Hermitian pairing gives
-\(\phi_j(T^*)=\overline{\phi_j(T)}\).
-Thus \(T^*\bar f=\phi_j(T)\bar f\). Conjugate the algebraic
-coordinates first, then embed at \(29\) and clear denominators,
-obtaining an integral multiple \(f^\lambda\) of the embedded conjugate.
-Extending linearly from double cosets gives
+We fix integral vectors \(g_0,f_1\) in the two contragredient
+finite isotypes such that
 \[
- \lambda=\langle\,\cdot\,,f^\lambda\rangle,\qquad
- \lambda T=\phi_j(T)\lambda,\qquad
- a=v_\varpi(\lambda(\delta))<\infty .
+ H^*g_0=\phi_0(H)g_0,\qquad H^* f_1=\phi_1(H)f_1,\qquad
+ a=v_\varpi\langle\delta,g_0\otimes f_1\rangle<\infty ,
 \]
-Indeed \(\lambda(\delta)\) is a nonzero multiple of the image of
-\(\overline{P(f)}\). The functional extends to localization at
-the residual characters since each inverted element acts on it
-by a unit. At split places this construction keeps the original
-characters even when \(T\ne T^*\). For tower maps given covariantly
-by traces, the trace of an isomorphism is inverse pullback.
-Use inverse translations there to obtain the same convention on
-both sides of an equivariant correspondence. In particular the
-incidence maps of \cite[Construction~5.11.7 and Remark~5.11.8]{LTXZZ}
-use the same away action. At a good inert place every hyperspecial
-double coset is invariant under inversion by reversal of the
-hyperbolic pairs \cite[Notation~B.2.1]{LTXZZ}.
-
-\paragraph{One reference space.}
-Choose a rank-seven Hermitian space \(V_{\rm ref}\) of signatures
-\((6,1)\) and \((7,0)\) with the distinguished place and embedding
-of Theorem~\ref{thm:actual-packet-comparison}. A diagonal form with
-these signs suffices. At every finite place \(v\) choose a similarity
-\(d_v:V_{7,v}\to V_{{\rm ref},v}\) from the definite space.
-Transport \(K_7\) by these conjugations to \(K_{\rm ref}\).
-Use isometries of self-dual lattices almost everywhere and above
-\(29\). At split places this is duality of free lattices. At
-unramified inert places of odd residue characteristic one splits
-off unit vectors successively by reduction and lifting, using
-surjectivity of the norm on units. Include the remaining exceptional
-places in \(\Sigma\). These identifications transport levels and
-Hecke labels only.
-
-Here and below odd rank gives the required similarities. For
-two seven-dimensional forms \(H,H'\) take
-\(b=\det(H')/\det(H)\) in chosen bases. The determinant ratio
-for \(H'\) and \(bH\) is \(b^{-6}=N_{F/F^+}(b^{-3})\).
-Over local fields the two forms are therefore isometric by the
-classification of Hermitian forms. Globally, if the signatures
-agree then \(b\) is totally positive and the same conclusion
-holds by the Hasse principle. This also handles the exceptional
-finite places.
-
-On the reference Shimura variety at \(K_{\rm ref}\) take geometric
-degree-six cohomology with coefficients \(\mathcal O(3)\).
-Form the joint image of the spherical algebra outside \(\Sigma\)
-on this entire module and on \(\mathcal O\) via \(\phi_1\).
-It is finite over \(\mathcal O\). Fix module generators of the
-image and representatives of finite support. Require the moving
-rational prime \(p\) to avoid every rational prime below these
-supports. Consequently omitting \emph{all} places over \(p\)
-leaves the joint image unchanged. Write
-\(\Sigma(p)=\Sigma\cup\{v:v\mid p\}\).
-In particular localization at the residual character gives
-one fixed reference module \(B_{\rm ref}\), free over \(\mathcal O\)
-by Theorem~\ref{thm:actual-packet-comparison}.
-
-After inverting \(\varpi\) the joint image is semisimple by
-the automorphic decomposition. Take the idempotent \(e_1\)
-of the \(K\)-factor for \(\phi_1\). The inclusion of the character
-in the joint image ensures this factor exists even if its
-cohomological space is zero. Choose \(h_1\ge0\) and an integral
-representative \(u_1\), using the fixed supports, such that
-\[
-           u_1=\varpi^{h_1}e_1\quad\text{in the rational image},
-           \qquad \phi_1(u_1)=\varpi^{h_1}.
-\]
-Thus \(\lambda u_1=\varpi^{h_1}\lambda\) on the definite side.
-
-\paragraph{Matching the moving level.}
-We give the comparison for any good rational prime \(p\ne29\)
-as chosen below. It splits in \(F^+\). Write \(w^+\) for the
-distinguished place over \(p\), inert in \(F\), and \(w\) for
-the place above it. Assume \(p\not\equiv-1\bmod29\) and that
-in the odd target twisted by \(3\) the residual spectrum of
-arithmetic Frobenius at \(w\) consists of a simple \(1\) and
-six roots outside \(\F_{29}\). The prime will avoid the fixed
-omissions and supports above.
-
-Let \(M\) be the indefinite odd enlargement in
-\cite[Definition~5.2.6 and Notation~5.10.1]{LTXZZ}. Denote by
-\(B\) the geometric degree-six cohomology with coefficients
-\(\mathcal O(3)\) at its actual level, localized at the residual
-odd character outside \(\Sigma(p)\). Here we use the generic
-fibre in \cite[(5.2) and Lemma~5.2.7]{LTXZZ}.
-We claim there is an isomorphism
-\[
-                  B_{\rm ref}\ \simeq\ B
-\]
-over \(\mathcal O[G_F]\) commuting with the Hecke action outside
-\(\Sigma(p)\).
-
-Choose a global similarity \(j:M\to V_{\rm ref}\) as above.
-Its positive real multipliers preserve the negative line
-domain and the chosen complex orientation, giving an isomorphism
-of Shimura data. Away from \(p\), compose the specified local
-isometries from \(V_7\) to \(M\) with \(j\) and compare with
-\(d_v\). At the other place over \(p\) do the same using an
-isometry of self-dual lattices. Each discrepancy is a
-self-similarity \(s\) of multiplier \(b_v\). Since
-\(N(\det s)=b_v^7\), dividing \(s\) by the scalar
-\(\det(s)/b_v^3\) makes it unitary without changing conjugation.
-These changes are integral almost everywhere. Adelic translations
-therefore align the levels and double cosets. All maps are
-\(F\)-linear, so the two projections at a split place are preserved.
-
-At \(w^+\) the lattice \(\Lambda\) of \(M\) satisfies
-\(\Lambda\subset\Lambda^\vee\) with quotient of length one.
-Relative to the reference self-dual lattice the determinant
-identity shows that the multiplier of \(j\) has odd valuation,
-since norms have even valuation. Rescale \(j\) locally by a
-scalar to make that valuation \(-1\), leaving conjugation
-unchanged. With \(L=j\Lambda\) for this rescaled map we have
-\[
- pL\subset L^\vee=pj\Lambda^\vee\subset L,\qquad
- \operatorname{length}(L^\vee/pL)=1 .
-\]
-The reference form multiplied by \(p\) induces a nondegenerate
-Hermitian form on the six-dimensional residue space \(L/L^\vee\).
-The preimage of a maximal isotropic three-plane is self-dual,
-since duality there takes orthogonal complements. Carry that
-lattice to the reference one by a unitary translation. Now the
-reference hyperspecial \(K^\circ\) and the stabilizer \(K^\bullet\)
-of the translated \(L\) have the relative position of
-\cite[p.~134, (8.1)--(8.2)]{LTXZZ}.
-
-By functoriality of canonical models, the datum isomorphism and
-the translations \([x,g']\mapsto[x,g'u]\) from level \(J\) to
-\(u^{-1}Ju\) give isomorphisms over \(F\), preserving pullback
-and trace. This identifies the moving variety with the reference
-one at the changed special level. No identification of the
-varying even spaces or diagonal cycles has been made.
-
-\paragraph{The integral comparison.}
-Use the two unnormalized operators \(T^{\bullet\circ}\) and
-\(T^{\circ\bullet}\) of \cite[Definition~5.8.1]{LTXZZ}, given
-by pullback and trace through the intersection of the levels.
-They commute with Galois and all away operators. We check the
-local argument of \cite[Lemma~8.1.7]{LTXZZ} for the reducible
-odd residual system.
-
-By the moving-place calculation in the proof of
-Theorem~\ref{thm:actual-packet-comparison}, a contributor at
-either level is a constituent of an unramified principal series
-with normalized roots \(1,\alpha_i,\alpha_i^{-1}\), \(1\le i\le3\).
-The roots are units and none reduces to \(-p\) or \(-p^{-1}\).
-Both spaces of special maximal invariants of the principal series
-are lines by Iwasawa decomposition. On the hyperspecial line
-the composite \(T^{\circ\bullet}T^{\bullet\circ}\) acts by
-\[
- p^{12}\prod_{i=1}^3
-  (\alpha_i+\alpha_i^{-1}+p+p^{-1})
-  = p^{12}\prod_{i=1}^3
-       \frac{(\alpha_i+p)(\alpha_i+p^{-1})}{\alpha_i},
-\]
-a unit by \cite[Proposition~B.4.3(1)]{LTXZZ} and the exclusions.
-In characteristic zero taking compact invariants is exact.
-The unique constituent with the hyperspecial line must have
-the other line too, since the composite remains nonzero on it.
-It accounts for both lines, so the two maps are isomorphisms
-on every contributing constituent. This proves equality of
-rational ranks in addition to invertibility of the composite.
-
-Both localized lattices are free by
-Theorem~\ref{thm:actual-packet-comparison}. The composite on
-\(B_{\rm ref}\) has unit determinant, so the forward map is
-a split injection with free complement of rank zero. This
-proves the claimed integral isomorphism. In particular \(B\)
-is unramified at \(w\) by good reduction on the reference
-side \cite[Lemma~4.2.4]{LTXZZ}.
-
-\paragraph{The odd image.}
-Transport \(u_1\) by this comparison and factor it through
-its actual image
-\[
- B_*=u_1 B,\qquad
- B\xrightarrow{\ v\ }B_*\xrightarrow{\ i\ }B,\qquad
- v(b)=u_1b,\quad i(b_*)=b_*,\quad iv=u_1 .
-\]
-The maps are integral, Galois-equivariant and compatible with
-the away action. The lattice \(B_*\) is free and lies rationally
-in the fixed character space. We use the surjection \(v\)
-and inclusion \(i\) separately, with no saturation assumption.
-By Theorem~\ref{thm:actual-packet-comparison} the pro-seven
-inertia element \(h\) at \(q_1\) gives the global splitting
-\[
- e=\tfrac17\sum_{j=0}^6 h^j,\qquad
- B_*=eB_*\oplus(1-e)B_* .
-\]
-The first summand is free with trivial \(G_F\)-action. On the
-second, all Frobenius roots at \(w\) reduce outside \(\F_{29}\).
-The argument so far allows the first summand to be zero.
+where each eigenrelation uses the corresponding spherical
+algebra. To see this, take the algebraic test of the preceding
+period calculation in the chosen product isotype. The full
+finite Hecke algebra separates the finite parts, since a simple
+representation with level invariants is generated by them
+and determined by their simple Hecke module. The Hermitian
+pairing gives \(\phi_j(H^*)=\overline{\phi_j(H)}\) on double
+cosets. Conjugate the coordinates before embedding at \(29\)
+and clear denominators. This preserves nonvanishing and puts
+the test in the product of the two dual isotypes. Each
+isotype intersects its function lattice in a saturated
+submodule, hence a direct summand over \(\mathcal O\).
+Splitting both inclusions shows that the integral test lies
+in the tensor product of these intersections. Some pure term
+has nonzero period. Fix it before choosing \(p\).
+In particular \(f_1\) belongs to the full finite type
+\(\pi_1^\vee\). We shall use this stronger information when
+we turn a local incidence class into a global functional.

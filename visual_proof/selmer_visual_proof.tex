@@ -1,0 +1,561 @@
+\pdftrailerid{}
+\documentclass[10pt]{article}
+\usepackage[a4paper,landscape,left=15mm,right=15mm,top=14mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,stix2,plex-mono,microtype,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Can two cycles fill the whole lattice?},
+ pdfauthor={Tavis Rudd},pdfsubject={A visual guide to Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for the Symmetric Fifth Power of an Elliptic Curve},pdflang={en}}
+\definecolor{ink}{HTML}{282820}
+\definecolor{blue}{HTML}{254C87}
+\definecolor{red}{HTML}{AD3D28}
+\definecolor{gold}{HTML}{94712B}
+\definecolor{secondary}{HTML}{514F45}
+\definecolor{quiet}{HTML}{F0F0EF}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\newcommand{\sizeat}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\mono}[1]{{\color{blue}\ttfamily\sizeat{9}{11}#1}}
+\newcommand{\captionline}[1]{\par{\color{secondary}\sizeat{9.5}{11.5}#1\par}}
+\newcommand{\argumentlabel}[1]{{\color{secondary}\itshape\sizeat{9.5}{11.5}#1}}
+\newsavebox{\panelheading}
+\newcommand{\sub}[2]{%
+ \sbox{\panelheading}{{\sizeat{16}{18}#1}\hspace{6pt}\argumentlabel{#2}}%
+ \ifdim\wd\panelheading>\linewidth
+   \PackageError{visual-proof}{Panel heading and argument label exceed the column}{Shorten the panel heading.}%
+ \fi
+ \noindent\makebox[\linewidth][s]{{\sizeat{16}{18}#1}\hspace{6pt}\hfill\argumentlabel{#2}}%
+ \par\vspace{6pt}}
+\newcommand{\hr}{\par{\color{quiet}\hrule height .8pt}\par}
+\newcommand{\repo}{\href{https://github.com/tavisrudd/sym5-fano-selmer}{\mono{github.com/tavisrudd/sym5-fano-selmer}}}
+\newcommand{\plate}[4]{\newpage\def\pageno{#1}%
+ \mono{VISUAL GUIDE / 0#1 / #2}\par\vspace{8pt}
+ {\sizeat{22}{25}#3\par}\vspace{4pt}
+ {\sizeat{12}{14}#4\par}\vspace{11pt}\hr\vspace{13pt}}
+\newcommand{\takeaway}[1]{\par\vfill\hr\vspace{10pt}
+ {\centering\sizeat{13}{16}\bfseries #1\par}
+ \vspace{15pt}\repo\hfill\mono{\pageno/8}}
+\newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}\sizeat{10.5}{12.6}\raggedright}{\end{minipage}}
+\newenvironment{fig}{\par\vspace{8pt}\centering\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,line join=round,every node/.style={font=\sizeat{10.5}{12.6}}]
+ \path[use as bounding box] (0,0) rectangle (12,5.4);}
+ {\end{tikzpicture}\par\vspace{7pt}\raggedright}
+\tikzset{axis/.style={secondary,thin,->},solidline/.style={blue,line width=1.2pt},
+ other/.style={gold,densely dashed,line width=1.1pt},highlight/.style={red,line width=1.3pt}}
+
+
+\newcommand{\F}{\mathbf F}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\okdot}[1]{\fill[blue] #1 circle (2.6pt);}
+\newcommand{\covergrid}{
+\foreach \x in {0,...,6}{
+ \foreach \y in {0,...,6}{
+  \fill[secondary!45] (\x,\y) circle(1.2pt);}
+ \node[secondary,below=5pt] at (\x,0) {$\x$};
+ \node[secondary,left=5pt] at (0,\x) {$\x$};}
+\draw[blue,line width=1.2pt] (0,0)--(6,0);
+\draw[gold,line width=1.2pt,dashed] (0,0)--(0,6);
+\draw[red,line width=1pt,dash dot] (0,0)--(6,6);
+\foreach \x in {1,...,6}{
+ \fill[blue] (\x,0) circle (3.1pt);
+ \draw[fill=white,gold,line width=1.15pt] (0,\x) circle (3.1pt);
+ \node[rectangle,fill=red,rotate=45,inner sep=2.5pt] at (\x,\x) {};}
+\draw[ink,fill=white,line width=1.25pt] (0,0) circle (5pt);
+\fill[ink] (0,0) circle (2pt);}
+\begin{document}\color{ink}\sizeat{10.5}{12.6}
+\mono{VISUAL GUIDE / SYMMETRIC FIFTH POWERS}\par
+\vfill
+\begin{minipage}{.466\linewidth}
+{\sizeat{36}{40}Can two cycles fill\\the whole lattice?\par}
+\vspace{15pt}
+{\sizeat{15}{19}A visual guide to the Selmer basis proof\\and the conditional argument for a double zero\par}
+\vspace{32pt}
+{\sizeat{13}{16}Fano Surfaces of Cubic Threefolds and a Rank-Two\\Selmer Group for the Symmetric Fifth Power\\of an Elliptic Curve\par}
+\vspace{11pt}\mono{Tavis Rudd / December 2026}
+\end{minipage}\hfill
+\begin{minipage}{.50\linewidth}
+\centering
+\begin{tikzpicture}[x=1.27cm,y=1.27cm,every node/.style={font=\sizeat{12}{14}}]
+ \covergrid
+ \node[anchor=west,blue] at (6.25,0) {$p=23$};
+ \node[anchor=west,red] at (6.25,6) {$p=653$};
+ \node[anchor=south,gold] at (0,6.26) {$p=97$};
+ \node[ink] at (3,-.9) {coefficient of $A$};
+ \node[rotate=90] at (-.88,3) {coefficient of $B$};
+\end{tikzpicture}\par\vspace{12pt}\raggedright
+\captionline{\argumentlabel{exact example}\quad Each dot represents a combination of two cycles modulo seven.
+The three marked sets are the combinations missed by three different tests.
+Can you find a second point they all miss?}
+\end{minipage}
+\vfill\hr\vspace{10pt}
+\repo\hfill\mono{A visual guide in eight plates}
+
+\plate{1}{THE TWO CYCLES}{Five coordinates from a single line}
+{Take a line on a cubic threefold. Five incidence maps turn it into a point of a product of elliptic curves. Let the line move.}
+\begin{panel}
+\sub{Choose a centre for the star}{from the paper}
+The lines on a smooth cubic threefold form a surface $S$.
+For our cubics, each pair of the six markings defines a map
+from $S$ to an elliptic curve $R$. Keep the five pairs containing $5$.
+\begin{fig}
+\coordinate (c) at (2.7,2.7);
+\foreach \i in {0,1,2,3,4}{
+ \coordinate (p\i) at ({2.7+1.92*cos(90+72*\i)},{2.7+1.92*sin(90+72*\i)});
+ \draw[solidline] (c)--(p\i);
+ \okdot{(p\i)}
+ \node at ({2.7+2.34*cos(90+72*\i)},{2.7+2.34*sin(90+72*\i)}) {$\i$};
+ \node[anchor=west] at (7.3,{4.6-.95*\i}) {$f_{\i5}(\ell)-f_{\i5}(\ell_0)$};}
+\fill[red] (c) circle (7pt) node[white] {$5$};
+\draw[->,ink] (5.15,2.7)--(6.88,2.7);
+\node[above] at (6,2.8) {$\ell\in S$};
+\draw[blue,line width=.8pt] (7.4,.32)--(7.17,.32)--(7.17,5.08)--(7.4,5.08)
+ (10.53,.32)--(10.76,.32)--(10.76,5.08)--(10.53,5.08);
+\node at (11.5,2.7) {$\in R^5$};
+\end{fig}
+\captionline{The star indexes five maps. Subtract the value at the base line $\ell_0$ in every coordinate. The image has codimension three.}
+\medskip
+Subtract the inverse surface, apply the projector at right and
+average conjugate markings. Section 2 transports the cycles for
+$z=-11$ and $729/z=-729/11$ to $A$ and $B$ on $E^5$, where
+\[
+ E\colon y^2=x^3-x^2-77x+289\qquad (176\mathrm{c}2).
+\]
+\end{panel}\hfill
+\begin{panel}
+\sub{Two minus signs make a plus}{local argument}
+Keep degree one on every factor. The projector then takes a
+signed average over all $5!$ permutations. Try just one swap on
+a tensor of five degree-one classes.
+\begin{fig}
+\foreach \i/\a/\b in {0/u/v,1/v/u,2/w/w,3/x/x,4/y/y}{
+ \node[blue] at ({.7+1.12*\i},4.56) {$\a$};
+ \node[blue] at ({.7+1.12*\i},.86) {$\b$};}
+\foreach \x in {2.94,4.06,5.18} \draw[secondary,->] (\x,4.16)--(\x,1.28);
+\draw[red,->,line width=1.2pt] (.7,4.16)--(1.82,1.28);
+\draw[blue,->,line width=1.2pt,preaction={draw=white,line width=4pt}] (1.82,4.16)--(.7,1.28);
+
+\node[anchor=west] at (6.4,3.98) {signed average};
+\node[anchor=west] at (6.4,2.85) {swap in cohomology};
+\node[anchor=east,red] at (11.8,3.98) {$-1$};
+\node[anchor=east,blue] at (11.8,2.85) {$-1$};
+\draw[secondary] (6.5,2.2)--(11.7,2.2);
+\node[anchor=west] at (6.4,1.44) {net sign};
+\node[anchor=east] at (11.8,1.44) {$+1$};
+\end{fig}
+\captionline{Read the bottom entries by following the arrows. Transpositions generate the permutation group. The signed projector therefore selects the ordinary symmetric fifth power.}
+\medskip
+Five ones add to five. The projector kills the geometric cycle
+class in degree six but leaves a place in degree five for the
+Abel--Jacobi invariant $\cl$. Both denominators, $120$ and $2$, are
+units at seven. The local conditions put both classes in
+the integral Selmer lattice $\Sel(T)$ for $T=\Sym^5 T_7(E)(-2)$ by \S\S2 and 4.1.
+\end{panel}
+\takeaway{The geometric class disappears. How can we tell whether the two arithmetic classes are independent?}
+
+
+\plate{2}{THREE REDUCTIONS}{Which combinations does each test miss?}
+{Write $a\,\cl(A)+b\,\cl(B)$ with $a,b$ modulo seven. A relation must give zero at every prime where we can measure it.}
+\begin{panel}
+\sub{Pair four slots and keep the fifth}{from the paper}
+At a good prime $p$, write $F_p$ for the Frobenius map.
+Intersect the reduced cycle with two copies of its graph.
+Push the zero-cycle to the last factor, add there and project
+to the seven-primary part.
+\begin{fig}
+\foreach \i in {1,...,5}{
+ \coordinate (t\i) at ({2*\i-.05},3.33);
+ \draw[blue,thick] (t\i) circle (.34);
+ \node at (t\i) {$\i$};}
+\foreach \i/\j in {1/2,3/4}{
+ \draw[solidline,->] ([yshift=11pt]t\i) to[out=74,in=106] node[above] {$F_p$} ([yshift=11pt]t\j);
+ \draw[secondary] ([yshift=-16pt]t\i)--++(0,-.26)--++(2,0)--++(0,.26);
+ \node at ({2*\i+.95},1.94) {one graph};}
+\draw[highlight,->] (9.95,2.9)--(9.95,1.18);
+\node[red] at (9.95,.69) {$E(\F_p)[7]$};
+\node[anchor=west] at (1.42,.69) {$3+1+1=5$ \quad in $E^5$};
+\end{fig}
+\captionline{\argumentlabel{illustration}\quad Numbers here label product slots. The arcs specify intersection classes. They make no assumption of transverse intersection.}
+\medskip
+For the three primes at right, the seven-primary group is cyclic
+of order seven. Section 3 proves that its logarithm tests the
+Abel--Jacobi class. To compute the test, sum over lines fixed by
+$hF_p$ for symmetries $h\in A_5$ of the cubic.
+\end{panel}\hfill
+\begin{panel}
+\sub{Draw the zero sets}{local argument}
+The certified sums in \S3.3 give the two entries in each row.
+Multiply them by $a$ and $b$ and add. The pairs that give zero form a line on the grid.
+\begin{fig}
+\begin{scope}[shift={(1.15,.98)},scale=.59]
+\covergrid
+\end{scope}
+\node at (5.24,.98) {$a$}; \node at (1.15,5.12) {$b$};
+\foreach \x/\s in {6.26/p,7.54/A,8.53/B,10.51/{\text{zero set}}}
+ \node at (\x,4.62) {$\s$};
+\draw[secondary] (5.78,4.19)--(11.55,4.19);
+\foreach \y/\p/\a/\b/\s/\c in {3.6/23/0/1/{b=0}/blue,2.52/97/3/0/{a=0}/gold,1.44/653/5/2/{b=a}/red}{
+ \node[\c] at (6.26,\y) {$\p$};
+ \node at (7.54,\y) {$\a$}; \node at (8.53,\y) {$\b$};
+ \node[\c] at (10.51,\y) {$\s$};}
+\end{fig}
+\captionline{Each marked set contains seven coefficient pairs. The joins guide the eye through discrete points. In the third row $5a+2b=2(b-a)$ in $\F_7$.}
+\medskip
+At $653$ the points $(262,644)$ and $(262,9)$ are negatives,
+as $644+9=653$. That explains the diagonal.
+The first two rows already have determinant $-3\equiv4$.
+Every pair of rows works.
+\end{panel}
+\takeaway{The only invisible coefficient pair is $(0,0)$. There are at least two independent classes modulo seven.}
+
+\plate{3}{THE DESCENT}{How much room is left for another class?}
+{The tests see the plane spanned by the cycles. To bound the entire Selmer group we must start with all possible classes.}
+\begin{panel}
+\sub{Eight lines, six choices above each}{from the paper}
+The seven-torsion $E[7]$ is a plane over $\F_7$. A line has
+one of seven slopes, or it is vertical. Its stabilizer gives a
+field $K$ of degree eight because the Galois image is full.
+\begin{fig}
+\foreach \x in {0,...,7}{
+ \draw[blue!40] ({1.2+1.39*\x},.91)--++(0,3.57);
+ \foreach \j in {0,...,5}
+  \fill[blue] ({1.2+1.39*\x},{1.14+.62*\j}) circle (2.2pt);
+ \ifnum\x=7 \node at (10.93,.47) {$\infty$};
+ \else \node at ({1.2+1.39*\x},.47) {$\x$};\fi}
+\draw[highlight,rounded corners=7pt] (4.98,.82) rectangle (5.76,4.56);
+\node at (5.37,4.99) {one embedding of $K$};
+\draw[secondary] (.42,1.14)--(.22,1.14)--(.22,4.24)--(.42,4.24);
+\node[rotate=90,fill=white,inner sep=2pt] at (.22,2.69) {$6$};
+\end{fig}
+\captionline{Each column labels a line. The dots above it are the six extensions of that embedding to the character field $M$, cyclic of degree six over $K$.}
+\medskip
+The special exponent $5=7-2$ realizes $T/7T$ as the kernel
+of a moment map. Shapiro's lemma and Kummer theory place the
+residual Selmer classes in one eigenspace of $M^\times/M^{\times7}$.
+Sections 4.2--4.3 leave units and a possible ideal-class contribution.
+\end{panel}\hfill
+\begin{panel}
+\sub{Four units face two tests}{visual proof}
+By \S4.4 the four displayed negatives form a basis of the unit
+eigenspace. A Selmer class in it must pass both tests, local
+at seven and global by the moment. Cover the last two columns.
+\begin{fig}
+\fill[blue!7] (4.88,2.53) rectangle (8.08,4.37);
+\foreach \i in {1,2,3,4}\node at ({4.12+1.56*\i},4.93) {$-[u_{\i}]_\theta$};
+\node[anchor=west] at (.43,3.88) {local test};
+\node[anchor=west] at (.43,3.01) {moment};
+\node[anchor=west,red] at (.43,1.69) {first solution};
+\node[anchor=west,gold] at (.43,.82) {second solution};
+\foreach \i/\a/\b/\c/\d in {1/0/4/1/0,2/2/4/0/1,3/4/1/6/3,4/4/4/1/0}{
+ \foreach \y/\t in {3.88/\a,3.01/\b,1.69/\c,.82/\d}
+  \node at ({4.12+1.56*\i},\y) {$\t$};}
+\draw[secondary] (.51,2.16)--(11.4,2.16);
+\draw[highlight] (5.14,1.31)--(6.12,1.31);
+\draw[other] (6.74,.45)--(7.68,.45);
+\end{fig}
+\captionline{The shaded minor has determinant $0\cdot4-2\cdot4\equiv6$. The last two coordinates determine the first two. Check each lower row against both upper rows.}
+\medskip
+The two solutions are independent in their first two coordinates.
+For example the first gives $24+4=28$ and $4+6+4=14$,
+both zero modulo seven. So the common kernel on the units has
+dimension exactly two.
+\end{panel}
+\takeaway{The units allow at most two directions. A third would have to come from the class group.}
+
+
+\plate{4}{THE LAST POSSIBLE CONTRIBUTION}{How many digits force equality?}
+{A rational can have a large denominator and still be easy to recognize. The trick is to measure its distance from the integer one.}
+\begin{panel}
+\sub{Find the forbidden gap}{local argument}
+A class-number identity in \S4.5 gives a positive rational
+$r=\mathcal H/H_0$, with $\mathcal H=|L_K(1,\psi)|^2$ for a
+Hecke character of order six. Write $r=a/b$ in lowest terms.
+The packing bound gives $b\le 22\,776\,299$.
+\begin{fig}
+\node at (6,5.02) {$10^9(r-1)$};
+\draw[secondary] (.56,2.45)--(11.44,2.45);
+\foreach \x/\t in {1.70/-43,6/0,10.30/43}{
+ \draw[secondary] (\x,2.30)--(\x,2.60);
+ \node[below] at (\x,2.26) {$\t$};}
+\draw[blue,very thick,<-] (.57,2.45)--(1.67,2.45);
+\draw[blue,very thick,->] (10.33,2.45)--(11.43,2.45);
+\foreach \x in {1.7,10.3}\draw[blue,fill=white,thick] (\x,2.45) circle(2.25pt);
+\draw[blue,densely dashed] (1.7,2.63)--(1.7,3.87)--(10.3,3.87)--(10.3,2.63);
+\node[fill=white,text=blue] at (6,3.87) {only $0$ is possible here};
+\draw[highlight,line width=3pt] (5.16,2.45)--(6.84,2.45);
+\fill[ink] (6,2.45) circle(2.5pt);
+\draw[red] (5.16,2.25)--(5.16,.96)--(6.84,.96)--(6.84,2.25);
+\node[below,red] at (6,.83) {certified interval $(-8.4,8.4)$};
+\end{fig}
+\captionline{One common scale in billionths. The outer rays give necessary bounds for a nonzero difference. The red interval comes from the certified Hecke value and the regulator in \S4.}
+\medskip
+If $a\ne b$, then $|a-b|\ge1$, so
+\[
+ |r-1|\ge\frac1b\ge\frac1{22\,776\,299}>43\cdot10^{-9}.
+\]
+The interval rules that out. We have $r=1$ exactly.
+\end{panel}\hfill
+\begin{panel}
+\sub{Why the basis is integral}{local argument}
+By \S4 the equality identifies the integer $N$ of the class-number
+formula with an index prime to seven. Two nonnegative class-group
+lengths sum to $v_7(N)=0$. Both vanish, removing the last possible
+contribution to the descent.
+\begin{fig}
+\foreach \y/\txt in {4.49/{detected classes},1.15/{allowed dimension}}{
+ \node[anchor=west] at (.05,\y) {\txt};}
+\foreach \i in {0,...,4}{
+ \node[secondary] at ({4.3+1.73*\i},2.8) {$\i$};
+ \draw[secondary!45] ({4.3+1.73*\i},2.42)--++(0,-.28)
+ ({4.3+1.73*\i},3.18)--++(0,.28);}
+\draw[blue,line width=1.8pt,->] (7.76,3.85)--(11.75,3.85);
+\draw[gold,dashed,line width=1.8pt,<-] (4.3,1.75)--(7.76,1.75);
+\draw[red,rounded corners=5pt,line width=1pt] (7.39,1.36) rectangle (8.13,4.24);
+\okdot{(7.76,3.85)}
+\draw[gold,fill=white,thick] (7.76,1.75) circle(2.8pt);
+\node[blue] at (9.49,4.55) {at least two};
+\node[gold] at (5.88,1.05) {at most two};
+\node at (1.87,2.83) {$\dim_{\F_7}\Sel(T)/7$};
+\end{fig}
+\captionline{The arrows show the two inequalities on the same integer scale. The first comes from the tests on the cycles, the second from descent.}
+\medskip
+Section 4.1 gives freeness and injective reduction into the
+ambient cohomology modulo seven. Our two classes are a basis
+after reduction. Nakayama's lemma lifts generation to $\Z_7$.
+In a free module of rank two, two generators are a basis.
+\end{panel}
+\takeaway{For 176c2 the two cycles fill the entire seven-adic Selmer lattice. This conclusion needs no assumption about a central zero.}
+
+\plate{5}{A DIFFERENT PRIME}{Can a cycle force a zero when the sign is positive?}
+{To study $L(\Sym^5 E,s)$ at its centre $s=3$, keep $A$ and change the coefficient prime from seven to $29$.}
+\begin{panel}
+\sub{Two sums at the prime 71}{local argument}
+Section 6.4 evaluates two twisted Frobenius sums. The correction
+term has coefficient $5p^2+6p+5=29\cdot884$ at $p=71$.
+Reduce modulo $29$ and watch it disappear.
+\begin{fig}
+\node[anchor=west,secondary] at (.15,4.81) {fixed lines};
+\node[anchor=west,secondary] at (.15,3.66) {logarithm of sum};
+\foreach \x/\n/\s in {4.74/6027/81,7.02/4116/63}{
+ \node at (\x,4.81) {$\n$};
+ \node[blue] at (\x,3.66) {$\s$};
+ \draw[blue] (\x,3.26)--(\x,2.85)--(5.88,2.27);}
+\node[red] at (5.88,1.87) {$-8(81+63)\equiv8$};
+\node[secondary] at (10.07,4.81) {extra tensor};
+\node at (10.07,3.66) {$29\cdot884$};
+\draw[secondary,densely dashed,->] (10.07,3.21)--(10.07,2.34);
+\node at (10.07,1.87) {$0$};
+\draw[red,->] (5.88,1.46)--(5.88,.93);
+\node at (5.88,.46) {after transport and averaging \quad $(20,32)\in E(\F_{71})$};
+\end{fig}
+\captionline{The two columns are separate enumerations of fixed lines. The tensor identity, scale $-8$, isogeny and half-trace are inputs from \S6.4.}
+\medskip
+The measured point has order $29$ in a group of order
+$87=3\cdot29$. It cannot be $29$ times a point of this group.
+Thus the global class of $A$ survives reduction.
+\end{panel}\hfill
+\begin{panel}
+\sub{A global class that survives}{from the paper}
+A nonzero reduction could still come from torsion. At the prime
+five the determinant of $1-\mathrm{Frob}_5$ on $T_{29}=
+\Sym^5 T_{29}(E)(-2)$ is $14$ modulo $29$. There is no fixed
+vector modulo $29$, hence no global invariant of order $29$
+in the rational lattice quotient.
+\begin{fig}
+\node at (6,4.78) {$F=\Q(\sqrt3,\sqrt{-11})$};
+\node[blue] at (2.15,3.36) {$z=\cl(A)\ne0$};
+\node[red] at (9.56,3.36) {$z_F$ over $F$};
+\draw[solidline,->] (3.68,3.36)--(8.25,3.36) node[midway,above,ink] {restrict};
+\draw[highlight,->] (9.56,2.93)--(9.56,1.49)--(3.72,1.49);
+\node at (6.41,1.05) {corestrict};
+\node[blue] at (2.15,1.49) {$4z\ne0$};
+\end{fig}
+\captionline{Section 6.4 first injects integral global cohomology into rational cohomology. The trip to $F$ and back multiplies by four, so the restricted Selmer class $z_F$ cannot vanish.}
+\medskip
+Under hypothesis (P) of \S6.5, Peng's fixed-prime result applies
+at $29$, including the assumed cohomological comparison.
+A nonzero central value over $F$ would make this rational
+Selmer group zero. The class $z_F$ rules that out.
+\end{panel}
+\takeaway{Under (P) the central value over $F$ vanishes. The next two plates give the separate argument under (D).}
+
+
+\plate{6}{THE DIRECT ARGUMENT UNDER (D)}{An intersection on one variety detects ramification}
+{Assume the unitary, period and geometric inputs (D) of \S6.5. Suppose the central value over $F$ is nonzero. Then \S6.6 gives a nonzero period.}
+\begin{panel}
+\sub{Move the test onto the graph}{from the paper}
+At a chosen auxiliary prime the two Shimura varieties have
+models $X_0,X_1$ with two components each. On the rank-seven variety $X_1$ the period
+supplies a test $\kappa$. On the graph of $\iota:X_0\to X_1$
+the second coordinate is determined by the first.
+\begin{fig}
+\foreach \x/\name in {3.63/{X_0},9.54/{X_1}}{
+ \node at (\x,4.97) {$\name$};
+ \draw[blue,line width=1.4pt] ({\x-1.34},3.66)--({\x+1.34},3.66);
+ \draw[red,dashed,line width=1.4pt] ({\x-1.34},1.36)--({\x+1.34},1.36);
+ \draw[secondary] (\x,3.6)--(\x,1.42);
+ \draw[secondary,fill=white] (\x,2.51) circle (2.7pt);
+ \node[anchor=west,secondary] at ({\x+.12},2.51) {$\dagger$};}
+\node[anchor=west] at (.03,3.66) {circle};
+\node[anchor=west] at (.03,1.36) {bullet};
+\foreach \x in {3.63,9.54}\node[blue] at (\x,4.09) {$0$};
+\node[red] at (9.54,.82) {$\kappa_\bullet$};
+\node[red] at (3.63,.82) {$\iota_\bullet^*\kappa_\bullet$};
+\draw[solidline,->] (5.25,3.66)--(7.91,3.66) node[midway,above,ink] {$\iota$};
+\draw[highlight,->] (7.91,1.36)--(5.25,1.36) node[midway,above,ink] {pull back};
+\end{fig}
+\captionline{\argumentlabel{illustration}\quad Each vertical join records a common intersection. The odd bullet test restricts to zero there. The picture shows restrictions, not dimensions or distances.}
+\medskip
+The two values are Frobenius-fixed and agree on the intersection,
+so Mayer--Vietoris gives a lift. The ambiguity has Frobenius
+root $-p$. Since $p+1$ is a unit at 29, exactly one lift is fixed.
+Section 6.7 gives global invariance for its full Hecke type.
+After pullback only the bullet contributes to the period test.
+\end{panel}\hfill
+\begin{panel}
+\sub{Which way can inertia move?}{local argument}
+Put $q=p^2$, with $p\equiv13\pmod{29}$. On the even variety
+\S6.8.5 confines the arithmetic Frobenius roots to three sizes.
+The outer roots are exactly $1$ and $q$.
+\begin{fig}
+\foreach \x/\s/\l in {1.7/1/1,6/p/{|\lambda|=p},10.3/{p^2}/q}{
+ \draw[secondary!50,dashed] (\x,1.13)--(\x,3.38);
+ \node at (\x,.69) {$\s$};
+ \node at (\x,2.97) [fill=white] {$\l$};}
+\draw[secondary] (.62,1.38)--(11.38,1.38);
+\foreach \x in {1.7,6,10.3}\draw[secondary] (\x,1.26)--(\x,1.5);
+\foreach \x in {1.7,10.3}\okdot{(\x,2.31)}
+\draw[red,fill=white,thick] (6,2.31) circle(3pt);
+\draw[highlight,->] (1.7,3.53)--(1.7,4.14)--(10.3,4.14)--(10.3,3.53);
+\node[red,above] at (6,4.23) {multiply by $q$};
+\end{fig}
+\captionline{Horizontal position is $\log_p|\lambda|$. Multiply a root in the middle by $q$ and its size becomes $p^3$, outside the list. The middle mark may represent several roots.}
+\medskip
+For the logarithm $N$ of tame inertia,
+$\Phi N\Phi^{-1}=qN$. It can only carry the $1$-space to
+the $q$-space. The residual roots $1,24$ are simple.
+So there is just one possible entry $x$, which may be zero.
+\end{panel}
+\takeaway{The vertex test in \S6.8 detects an inertia class $d$. Does it survive passage to finite coefficients?}
+
+\plate{7}{THE DIRECT ARGUMENT UNDER (D)}{How much of the intersection survives?}
+{Choose $m>a+h_0+c$ before choosing the auxiliary prime. The incidence scalar at that prime has valuation $L\ge m$.}
+\begin{panel}
+\sub{Cancel the extra precision}{local argument}
+Let $k$ be the exponent of the image of $d$ in the quotient
+at precision $m$. The argument in \S6.8.5 turns annihilation
+there into an operator killing $d$ before reduction.
+\begin{fig}
+\node[anchor=west] at (.3,4.98) {required valuation};
+\draw[blue,line width=1.3pt] (.53,4.37)--(10.15,4.37);
+\foreach \x/\s in {.53/0,7.49/m,10.15/L}{
+ \draw[blue] (\x,4.19)--(\x,4.55);
+ \node[blue,below] at (\x,4.12) {$\s$};}
+\draw[secondary,dashed] (7.49,3.45)--(7.49,1.43);
+\draw[secondary,dashed] (10.15,3.45)--(10.15,1.43);
+\foreach \x/\y/\s/\c in {.53/5.06/k/blue,5.06/6.21/{h_0}/gold,6.21/7.49/a/red,7.49/10.15/{L-m}/secondary}{
+ \fill[\c!9] (\x,1.72) rectangle (\y,2.89);
+ \draw[\c,line width=.9pt] (\x,1.72) rectangle (\y,2.89);
+ \node at ({.5*(\x+\y)},2.31) {$\s$};}
+\node[anchor=west] at (.3,.89) {smallest total allowed by the test};
+\end{fig}
+\captionline{\argumentlabel{illustration}\quad The lower bar shows the limiting equality. The costs are symbolic. The estimate works for every $L\ge m$.}
+\medskip
+Here $k$ counts the powers of a uniformizer needed to kill
+the image. Separating the even character costs $h_0$.
+Evaluating the period costs $a$. The vertex test therefore gives
+\[
+ k+(L-m)+h_0+a\ge L,\qquad k\ge m-a-h_0 .
+\]
+\end{panel}\hfill
+\begin{panel}
+\sub{One term cannot sum to zero}{local argument}
+A cyclic coordinate keeps this exponent and gives a global
+class $c_m$. At the selected place $w$, pair it with $M z_F$ for a fixed nonzero multiplier $M$.
+The loss $c$ on the fixed line includes this multiplication.
+\begin{fig}
+\foreach \x/\s/\r in {1.52/{\text{other good}}/{\text{unramified}},4.46/{\text{fixed bad}}/{M z_v=0},7.36/{v\mid 29}/{\text{finite}},10.49/{w}/{\text{detected}}}{
+ \node at (\x,4.66) {$\s$};
+ \node[secondary] at (\x,2.22) {$\r$};}
+\foreach \x in {1.52,4.46,7.36}\node[blue] at (\x,3.46) {\Large$0$};
+\foreach \x in {3,5.89,8.87}\node at (\x,3.46) {\large$+$};
+\node[red] at (10.49,3.46) {\Large$\alpha$};
+\draw[highlight] (10.49,1.8)--(10.49,1.04)--(8.67,1.04);
+\node[anchor=east] at (8.61,1.04) {exponent at least $m-a-h_0-c>0$};
+\end{fig}
+\captionline{Here $z_v$ is the localization of $z_F$. Choose $M$ to kill all fixed bad localizations away from 29. At 29 the finite local conditions are orthogonal by \S6.8.6. Two unramified classes pair to zero. There are no real places.}
+\medskip
+Global reciprocity says these local invariants sum to zero. But the
+only surviving term has positive exponent. The assumption
+of a nonzero central value over $F$ has led to a contradiction.
+\end{panel}
+\takeaway{Under (D) the central value over $F$ vanishes too. The loss in precision stays bounded as the prime varies.}
+
+
+\plate{8}{THE RATIONAL FACTOR}{Which of the four factors vanishes?}
+{Keep either hypothesis (P) or (D). The four characters of the biquadratic field give four factors. We want the one for the trivial character.}
+\begin{panel}
+\sub{Eliminate the three twists}{local argument}
+Write $L_\delta$ for the symmetric fifth power twisted by
+the quadratic character of $\Q(\sqrt\delta)$, with $L_1$
+untwisted. Section 6.9 gives
+\[
+ 0=L(\Sym^5 E/F,3)=L_1(3)L_3(3)L_{-11}(3)L_{-33}(3).
+\]
+\begin{fig}
+\foreach \y/\t/\lo/\hi in {4.42/3/0.945/0.947,3.15/{-11}/5.389/5.392,1.88/{-33}/0.383/0.386}{
+ \node[anchor=east] at (1.46,\y) {$L_{\t}(3)$};
+ \draw[secondary!45] (1.86,\y)--(8.17,\y);
+ \draw[solidline] ({1.86+1.05*\lo},{\y-.22})--({1.86+1.05*\lo},{\y+.22});
+ \draw[blue] ({1.86+1.05*\hi},{\y-.22})--({1.86+1.05*\hi},{\y+.22});
+ \node[anchor=west] at (8.56,\y) {$(\lo,\hi)$};}
+\draw[red,line width=.9pt] (1.86,.95)--(1.86,4.85);
+\foreach \i in {0,...,6}\node at ({1.86+1.05*\i},.59) {$\i$};
+\end{fig}
+\captionline{All three certified open intervals lie strictly to the right of zero. The two ends of each interval are closer than the stroke width at this scale. Exact bounds are printed beside them.}
+\medskip
+Each of the three factors we can eliminate has sign $+1$.
+Only the nonzero enclosures let us divide by them. Hence
+the zero over $F$ belongs to $L_1$.
+\end{panel}\hfill
+\begin{panel}
+\sub{Reflect about the centre}{visual proof}
+The completed function satisfies $\Lambda(3+t)=\Lambda(3-t)$.
+The completing factor is regular and nonzero there. The order
+of $L_1$ is therefore even.
+\begin{fig}
+\foreach \i in {0,...,6}{
+ \node[secondary] at ({1.05+1.64*\i},4.7) {$\i$};
+ \draw[secondary!45] ({1.05+1.64*\i},4.24)--++(0,-.23);}
+\foreach \i in {1,3,5}{
+ \draw[secondary,line width=1pt] ({.86+1.64*\i},3.57)--++(.38,-.38)
+ ({.86+1.64*\i},3.19)--++(.38,.38);}
+\foreach \i in {0,2}\fill[blue] ({1.05+1.64*\i},3.38) circle (3.1pt);
+\draw[secondary] (7.37,3.38)--(11.65,3.38);
+\draw[secondary] (7.37,3.16)--(7.37,3.6);
+\node[anchor=west,secondary] at (9.57,2.61) {and higher};
+\draw[highlight,->] (1.05,2.97)--(1.05,1.82);
+\node[red,anchor=west] at (.35,1.36) {excluded by};
+\node[red,anchor=west] at (.35,.83) {(P) or (D)};
+\draw[blue,thick] (4.33,3.38) circle (.29);
+\node[blue] at (4.33,2.41) {order two};
+\node[anchor=west] at (6.41,1.36) {orders $\ge4$ would give};
+\node[anchor=west] at (6.41,.83) {$L_1''(3)=0$};
+\end{fig}
+\captionline{Read the top row as possible orders, starting at zero. Reflection excludes odd orders. A nonzero second derivative excludes every order from four on.}
+\medskip
+The unconditional estimate of Theorem 1.2 is
+\[
+ 40.146611<L_1''(3)<40.146971 .
+\]
+This leaves zero and two. The central vanishing proved under
+either hypothesis rules out order zero.
+\end{panel}
+\takeaway{The Selmer rank is two. Under (P) or (D), the order of vanishing at $s=3$ is also two.}
+\end{document}

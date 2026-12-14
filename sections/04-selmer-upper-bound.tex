@@ -292,10 +292,13 @@ degree three, whose roots are the abscissas of \(\ell\).  With
 generator of the kernel of the isogeny dual to \(E\to E/\ell\), one has
 \(M_2=K(\sqrt d)\), \(M_3=K(x(Q))\) and \(M=M_2M_3\).  The field \(M\)
 has degree \(48\), signature \((6,21)\) and discriminant of absolute
-value \(2^{64}\,7^{49}\,11^{36}\).  These facts are verified by the
-certificate \texttt{selmer\_descent\_fields}, except the class number
-of \(K\), which \texttt{selmer\_descent\_rows} certifies with PARI's
-unconditional \texttt{bnfcertify}.  The generator \(\sigma\)
+value \(2^{64}\,7^{49}\,11^{36}\).  The field data are verified by
+\texttt{selmer\_descent\_fields} with two exceptions.
+The certificate \texttt{selmer\_relative\_regulator} checks the
+discriminant of \(M\) using the intermediate discriminants.
+The certificate \texttt{selmer\_descent\_rows} checks the class
+number of \(K\) with PARI's unconditional \texttt{bnfcertify}.
+The generator \(\sigma\)
 of \(\Delta\) fixed in Section~\ref{subsec:residual} acts by
 \(\sqrt d\mapsto-\sqrt d\) and \(x(Q)\mapsto x(2Q)\); it multiplies a
 generator of \(\ell\) by a nonsquare and the complementary generator by
@@ -1383,8 +1386,8 @@ A direct computation of the class group of a field of degree \(48\)
 with discriminant \(2^{64}7^{49}11^{36}\) is not available without a
 Riemann hypothesis.  The relative class-number formula expresses the
 unknown seven-part through a rational number whose denominator divides
-a unit index.  A packing argument bounds that index, and an enclosure
-narrower than the gap between admissible rationals determines the
-rational exactly.  Eight correct digits suffice because the index
-bound is about \(2.3\cdot10^7\).
+a unit index.  A packing argument bounds that index by \(D=22{,}776{,}299\).
+Distinct rationals of denominator at most \(D\) can be much closer
+than \(1/D\), but every such rational other than one has distance
+at least \(1/D\) from one. This is why eight correct digits suffice.
 \end{remark}

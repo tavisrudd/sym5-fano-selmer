@@ -1,10 +1,12 @@
 \subsection{Integral reciprocity}\label{subsec:integral-reciprocity}
 
-Retain the period and the hypotheses of (D). We will test just one
-class on the product of the two Shimura varieties. Its boundary
-will be measured before passing to Frobenius invariants. This
-order lets us use a functional on a submodule instead of an
-isomorphism of singular cohomology groups after specialization.
+Assume (D). We use the odd factor of the graph twice.
+Its definite period supplies an integral linear functional.
+Pulling the class that represents this functional back along
+the graph lets us test ramification on the even variety alone.
+The same functional on generic cohomology must be invariant
+under the global Galois group. This will follow from the
+odd part of Theorem~\ref{thm:actual-packet-comparison}.
 
 Extend scalars to the ring \(\mathcal O\) fixed by the period data.
 Write
@@ -19,23 +21,22 @@ modulo unramified classes away from \(29\).
 \begin{proposition}[Integral reciprocity under (D)]\label{prop:integral-reciprocity}
 Suppose \(L(\Sym^5 E/F,3)\ne0\). After a fixed multiplication
 of the class \(z\) of Theorem~\ref{thm:fano-class-29}, there
-are constants \(a,h_0,h_1,c\) with the following property.
-For every \(m>a+h_0+h_1+c\) there are a degree-one place
+are constants \(a,h_0,c\) with the following property.
+For every \(m>a+h_0+c\) there are a degree-one place
 \(w^+\) of \(F^+\) inert in \(F\), its extension \(w\), and
 a class \(c_m\in H^1(F,T_m^D)\) such that the pairing
 of \(z\bmod\varpi^m\) with \(c_m\) at \(w\) has exponent
-at least \(m-a-h_0-h_1-c\). All other local pairings vanish.
+at least \(m-a-h_0-c\). All other local pairings vanish.
 Consequently \(L(\Sym^5 E/F,3)=0\).
 \end{proposition}
 
-We start with precision \(m\). Evaluating the period costs \(a\),
-isolating the two characters costs \(h_0+h_1\), and pairing on
-one Frobenius line costs \(c\). To keep these losses fixed we
-first construct the odd operator and an even annihilator in a
-fixed deformation ring. Its Hecke representative at the raised
-level can vary. In what follows \(\Sigma\) denotes the fixed
-exceptional set, and
-\(\Sigma(p)\) includes the places over the new rational prime
+There are three fixed costs. They come from evaluating a
+definite period (\(a\)), separating the even character
+(\(h_0\)) and pairing on one Frobenius line (\(c\)).
+Only the even separating operator, as distinct from its cost,
+will depend on the raised level. Write \(\Sigma\) for the fixed
+omissions and let
+\(\Sigma(p)\) include the places over the new rational prime
 \(p\) as well. We use the comparison theorem with either set of
 omissions. For a nonsplit prime above \(p\), arithmetic Frobenius
 on a Tate twist by one multiplies eigenvalues by \(p^2\).
@@ -44,9 +45,7 @@ on a Tate twist by one multiplies eigenvalues by \(p^2\).
 \input{sections/06c-deformation}
 
 \paragraph{A common place.}
-Reserve the support of the odd operator and the primes of the
-finite set of split traces generating the even ring. Multiply
-\(z\) to kill its localizations at the fixed bad places
+Multiply \(z\) to kill its localizations at the fixed bad places
 away from \(29\). Put \(V=T_{29}[1/29]\). At a potentially good place, pass to good reduction. There
 the eigenvalues on \(V\) have complex absolute value \(q^{1/2}\), where
 \(q\) is the residue cardinality. At a potentially multiplicative
@@ -98,7 +97,7 @@ Since \(z\) is defined over \(\Q\), the projected cocycle value at
 nonzero and let \(c\) be its \(\varpi\)-valuation on the fixed line.
 For the rest of the proof take
 \begin{equation}\label{eq:fixed-cost}
-                     m>a+h_0+h_1+c .
+                     m>a+h_0+c .
 \end{equation}
 Chebotarev in the finite joint linear and affine image gives, at
 each required precision, a degree-one \(w^+\) representing
@@ -111,13 +110,17 @@ with the cyclotomic coordinate of \(\gamma\).
 The unramified localization of \(z\) there has valuation \(c\) for
 \(m>c\) on the simple fixed line modulo \(\varpi^m\).
 
-These data verify the five place conditions of
+We record the local tests in the notation of
 \cite[Setup 3.7.2]{Peng}. The fixed exclusions give (PI1) and
 \(29\nmid p(p^2-1)\) gives (PI2). The induced CM type gives the
 unramified quadratic reflex completion in (PI3). In the unitary
 Satake convention the squared arithmetic even eigenvalues are
 \(p\) times the inverses of the normalized parameters. The fixed
 line gives the simple parameter \(p\) at full congruence precision.
+In fact the even parameters reduce to
+\(4^{\pm1},4^{\pm3},4^{\pm5}\) by dividing \(13\) by the
+six squared roots above. This verifies the hypothesis of
+Theorem~\ref{thm:actual-packet-comparison}(3).
 The odd parameter has the simple central \(+1\), with its other
 six residual roots outside \(\F_{29}\). Only \(+1\) can combine with
 the even parameters to give \(p\) in the tensor. This proves (PI4).

@@ -1,7 +1,8 @@
 \subsubsection{An integral test on the vertices}\label{subsubsec:vertex-test}
 
-Let \(A\) be the localized geometric \(H^5(3)\) of the raised
-even variety, with \(B\) as in Section~\ref{subsec:fixed-odd-lattice}.
+Let \(A,B\) be the localized geometric middle lattices of the
+raised even and odd varieties, respectively \(H^5(3)\) and
+\(H^6(3)\), at the split residual characters outside \(\Sigma(p)\).
 Here is the precise level convention. Use the indefinite
 uniformization datum of \cite[Definition~5.2.6 and
 Notation~5.10.1]{LTXZZ} and the lattice chain of Notation~5.10.13
@@ -24,16 +25,16 @@ compares the generic cohomology there. The graph of
 \S5.10, the product of Notation~5.11.1 and the geometric
 reciprocity calculation of Theorem~5.11.5 are functorial
 on the paired category. We use these constructions directly.
-The fixed deformation ring allowed unrestricted ramification
-at the old omitted places away from \(29\).
-Take the integral models, the diagonal and the blowup
-\(\mathcal Q\) of their product from
-\cite[Theorem~5.2.5, Notation~5.11.1(6)--(8) and p.~123
-before Proposition~7.2.7]{LTXZZ}.
-We use the projectivity assertion of Theorem~5.2.5(1) there.
-Indeed the generic varieties are proper by Remark~5.2.8 there,
-hence projective by quasi-projectivity. This additional comparison
-gives projective models. The product in \cite[Notation~5.11.1(1)]{LTXZZ}
+Write \(\mathcal X_0,\mathcal X_1\) for the two regular
+strictly semistable models over the strict henselian trait.
+Their relative dimensions are five and six. They are projective
+by \cite[Theorem~5.2.5(1) and Remark~5.2.8]{LTXZZ}, since
+the generic varieties are proper and quasi-projective.
+Write \(\iota:\mathcal X_0\to\mathcal X_1\) for the morphism
+in (5.21) there. Its restrictions to the two components and
+their intersection are given by (5.22), and (5.23) identifies
+the generic map.
+The product in \cite[Notation~5.11.1(1)]{LTXZZ}
 is over the finite étale scheme \(T_p(W_0,K_0^p)\) of
 Definition~3.5.4 there. At neat auxiliary level this is a
 torsor for \(T_0(\mathbf A^{\infty,p})/(T_0(\Z_{(p)})K_0^p)\)
@@ -46,22 +47,15 @@ This uses no division by its order and makes no transitivity
 assertion about the components within a fibre. Retain the
 whole invariant family for Galois descent.
 
-The strict semistable model has relative dimension eleven.
-Write \(Q\) for its geometric special fibre. A vertex is a
-component indexed by the two choices of stratum on the factors,
-allowing a disjoint union within each index. Order the indices
-\[
-  0=\circ\circ,\qquad 1=\circ\bullet,\qquad
-  2=\bullet\bullet,\qquad 3=\bullet\circ.
-\]
-The edges are \(01,12,23,03,02\), the triples \(012,023\).
-Use target minus source on each edge for both restriction
-and Gysin. Write \(\partial\) for alternating restriction from
-vertices to edges, and \(\partial_!\) for the corresponding
-Gysin back. All cohomology below is geometric with the two
-residual localizations outside \(\Sigma(p)\). Suppress twists
-when the source and target specify them.
+Traces sum over components at one index as in
+\cite[Definition~3.5.8]{LTXZZ}. On factor \(j\) denote the
+two unions of smooth components by \(X_{j,\circ},X_{j,\bullet}\)
+and their intersection by \(X_{j,\dagger}\). On the even
+factor use bullet minus circle for the restriction difference
+\(\partial\) and the same signs for Gysin \(\partial_!\).
+All special-fibre groups are geometric.
 
+\paragraph{The scalar at the raising place.}
 Write \(\alpha_i^{\pm1}\), \(1\le i\le3\), for the unitary
 even Satake pairs at \(w^+\), and put
 \(\mu_i=\alpha_i+\alpha_i^{-1}\), \(x_i=\mu_i-p-p^{-1}\).
@@ -96,60 +90,29 @@ the choice of place. Temperedness excludes equality in
 characteristic zero. The intertwining in the proof of
 \cite[Lemma~B.3.6]{LTXZZ} holds for each summand separately.
 
-Let \(\nabla\) be the four-term map of
-\cite[Construction~5.11.7]{LTXZZ} from vertex degree twelve
-to \(C_{\rm def}\). It first pushes down to the original
-products, then tests bidegree \((6,6)\) on vertices \(1,2\).
-It uses the even operators \(I^\circ,(p+1)T^{\circ\bullet}\)
-respectively after the two incidence restrictions. The common
-odd operator is
+On degree-six classes with twist three on the two even
+components use the row
 \[
- K_1=I^\circ\operatorname{Inc}_\dagger^*
-        +(p+1)^2 T^{\circ\bullet}\operatorname{Inc}_\bullet^*.
+ J_{g_0}(v_\circ,v_\bullet)=\lambda\big(
+ I^\circ\operatorname{inc}_{\circ}^*v_\circ
+ +uT^{\circ\bullet}\operatorname{inc}_{\bullet}^*v_\bullet\big),
+ \quad \lambda(d)=\langle d,g_0\rangle,\quad u=p+1 .
 \]
-We need only the following part of the potential calculation
-in \cite[proof of Theorem~7.2.8]{LTXZZ}.
+These are the even incidence maps of
+\cite[Construction~5.11.7]{LTXZZ}.
 
 \begin{lemma}\label{lem:vertex-scalar}
-On integral classes in vertex degree ten,
-\[
-              \lambda\nabla\partial_!\partial
-                   \equiv0\pmod{\varpi^L}.
-\]
-On the class of the specialized diagonal in vertex degree
-twelve, \(\lambda\nabla\) has valuation \(a\).
+For integral degree-four classes \(v\) of twist two on the
+even components in the indicated localization,
+\(J_{g_0}\partial_!\partial v\in\varpi^L\mathcal O\).
 \end{lemma}
 
 \begin{proof}
-\emph{Strata.}
-Write \(\dagger\) for the intersection on either factor.
-We use \cite[Lemmas~5.6.2 and~5.9.2--3]{LTXZZ}.
-On the odd intersection the possible middle group in degree
-five vanishes by the negative Satake pair exclusion in
-\cite[Lemma~3.5.1]{Peng}. Here we use the local compatibility
-for that exclusion and the residual semisimplification of the
-odd system. Its six nontrivial normalized roots miss
-\(-p^{\pm1}\), and \(1\) also misses both. Restriction from
-the odd circle to the intersection is an isomorphism in even
-degrees through ten and is surjective in all degrees.
-The reverse Gysin splits by duality, with the same test on
-the dual localization. Thus the outside arrows of each row
-of the odd weight complex are split injection and split
-surjection. Only its middle column survives. Its cohomology is
-free by Theorem~\ref{thm:actual-packet-comparison}, since
-it is the entire graded piece of the abutment. The split
-sequences give freeness of all odd vertex groups. They vanish
-in odd degrees by the same calculation. This justifies integral
-K\"unneth projections even in the presence of torsion on the
-even factor.
+It suffices to identify an integral-valued row by testing
+on the exact split character \(\phi_0\) in characteristic zero.
+We will exhibit the denominator in that identity.
 
-\emph{The even calculation in degree four.}
-Fix an odd output \(b\) of \(K_1\) and put
-\(\lambda_b(d)=\lambda(d\otimes b)\). We need a single row
-of the even computation. We can therefore work rationally at
-the exact away character \(\phi_0\) and check one denominator.
-
-Let \(D_0\) be the even definite circle module and \(V_4\)
+Let \(V_4\) denote
 degree four, twisted by two, on the even bullet. Use the line
 bundle \(\mathcal L\) chosen on p.~111 of \cite{LTXZZ} and put
 \[
@@ -162,12 +125,9 @@ bundle \(\mathcal L\) chosen on p.~111 of \cite{LTXZZ} and put
  \end{split}
 \]
 Write \(u=p+1\), and let \(I,R,T,G\) be the values of
-\(I^\circ,R^\circ,T^\circ,g\) at \(\phi_0\). All definite
-constituents at this away character have base change \(\Pi_0\)
-by strong multiplicity one. Here and for the primitive summand
-below we use the local identification at the omitted place
-\(w^+\) under (D), as in \cite[Proposition~C.3.1(2)]{LTXZZ}.
-Hence the spherical values there are the ones just specified.
+\(I^\circ,R^\circ,T^\circ,g\) at \(\phi_0\). By Theorem~\ref{thm:actual-packet-comparison}(3)
+these spherical values apply to the entire definite
+part at this exact split character.
 By \cite[Propositions~5.8.8--9, pp.~111--112]{LTXZZ},
 on this part of \(D_0^2\) we have
 \[
@@ -201,89 +161,32 @@ the hyperplane generator by \(u\). The intersection has one
 copy of \(D_0\) and a primitive summand, semisimple for the
 away spherical algebra in characteristic zero. At \(\phi_0\)
 the latter contributes at most one further copy in dimension.
-In fact the transfer is tempered at \(w^+\) and its roots
-exclude the exact pairs \(p,p^{-1}\) and \(-1,-1\). Thus
-\cite[Lemma~C.2.2(1) and Proposition~C.2.1(2)]{LTXZZ}
-give a hyperspecial vector whenever the primitive type occurs
-and bound its type multiplicity by one. In (5.13) there,
-each automorphic multiplicity times the dimension of away
-invariants is consequently counted at least as often in
-\(D_0\). This proves the assertion by the determinant above.
+Indeed in \cite[Proposition~5.6.4 and (5.13)]{LTXZZ}
+use the same global multiplicities and away invariants for
+the two counts. Theorem~\ref{thm:actual-packet-comparison}(3)
+gives the original hyperspecial member. It is a subquotient
+of unramified principal series. Restriction of the latter
+to the hyperspecial group is induction from its integral
+Borel by Iwasawa decomposition. For the inflated primitive
+type \(\Omega_6\), or its dual, Borel invariants are those
+for the residue Borel. Thus compact reciprocity and
+\cite[Proposition~C.2.1(2)]{LTXZZ} bound the multiplicity
+by one, also in the subquotient by exactness. The spherical
+line itself has dimension one. This proves the assertion by the determinant above.
 
-Let \(t\) denote even restriction followed by Gysin, the even
-test and \(\lambda_b\). In \cite[Lemma~5.9.3(7)]{LTXZZ}
-multiply the three rows by
+Put \(t=J_{g_0}\partial_!\partial\). In
+\cite[Lemma~5.9.3(7)]{LTXZZ} multiply the three rows by
 \((I^\circ,0,uT^{\circ\bullet})\) and precompose the last
-column with \(T^{\bullet\circ}\). This gives zero on the
-circle generator and \(tj=(0,IG\lambda_b)\). Hence on \(V_4\)
+column with \(T^{\bullet\circ}\). The first two entries
+give \(uI-uI\) and \(u^2I-u^2I\). The last gives
+\(-I^2+uIR=IG\). Thus \(t\) vanishes on the circle and
+\(tj=(0,IG\lambda)\). Hence on \(V_4\)
 \[
- t(v)=G\,\frac{I\lambda_b(L_1v)+u^2\lambda_b(L_2v)}{uD}.
+ t(v)=G\,\frac{I\lambda(L_1v)+u^2\lambda(L_2v)}{uD}.
 \]
 Indeed the rows agree on \(j\) by multiplication, and both
 kill every other rational away character. Equality in the
 fraction field suffices since the values are integral.
 This proves divisibility by \(G\) without an integral
 projection to the exact eigenspace.
-
-\emph{Product classes.}
-On pullbacks from either original product with odd index
-\(\bullet\), the exceptional edge integrates a pullback
-to zero. Proper pushforward and the projection formula on the
-other edges give the even composite just considered tensored
-with \(K_1\) on bidegree \((4,6)\). On bidegree \((6,4)\) the
-odd Gysin followed by \(K_1\) vanishes by
-\cite[Lemma~5.9.2(3)]{LTXZZ}, using
-\(I^\circ=T^{\circ\bullet}T^{\bullet\circ}\).
-No other bidegree reaches \((6,6)\). For the two products
-with odd index \(\circ\), reaching a tested vertex requires
-either that same odd Gysin or the exceptional edge. This
-settles all four products.
-
-\emph{Exceptional classes.}
-The edge \(02\) is a projective line bundle over the product
-\(Z_0\) of the two intersections. Use its actual sections in
-\cite[Lemma~5.11.3]{LTXZZ}. For projection \(\pi\) and either
-section \(s\), one has
-\(\pi_*s_!=s^*\pi^*=1\) and \(\pi_*\pi^*=0\).
-Neither triviality of the bundle nor equality of the section
-classes is needed. Write \(i_j\) for the exceptional divisor
-in vertex \(j=0,2\), and \(k_j\) for the inclusion of \(Z_0\)
-in the original product at vertex \(j\).
-The two remaining sources are \(i_{j!}\pi^*\beta\) for
-\(\beta\) of degree eight. After applying
-\(\partial_!\partial\) and blowing down, their tested components are
-\[
-\begin{array}{c|cc}
- & 1 & 2\\ \hline
- i_{0!}\pi^*\beta &-k_{1!}\beta & k_{2!}\beta\\
- i_{2!}\pi^*\beta &-k_{1!}\beta &(1+1-1)k_{2!}\beta .
-\end{array}
-\]
-Indeed each transverse edge gives the section term with the
-incidence sign. The self-intersection on \(02\) has relative
-degree \(-1\) on either side. It enters at vertex \(2\) with
-opposite signs from the two sources. Only bidegree \((4,4)\)
-can contribute, and its odd Gysin is killed by \(K_1\).
-This proves the congruence.
-
-\emph{The diagonal.}
-Only vertex \(2\) of the tested pair meets the strict transform
-of the diagonal, as checked below. The last two terms of
-\(\nabla\) and \cite[Theorem~5.11.5(3)]{LTXZZ} therefore give
-\[
-       (p+1)\phi_0(I^\circ)\phi_1(T^\circ)\lambda(\delta).
-\]
-The two spherical operators are self-adjoint by inversion of
-the hyperbolic pairs. The first eigenvalue is a unit by
-\cite[Proposition~B.3.5]{LTXZZ} and the exclusion of \(-1\).
-For the second write \(1,\beta_i^{\pm1}\) for the odd roots.
-By \cite[Proposition~B.4.3(2)]{LTXZZ},
-\[
-       \phi_1(T^\circ)=p^{12}\prod_{i=1}^3
-          (\beta_i+\beta_i^{-1}-2).
-\]
-This is a unit because the central \(1\) is simple on reduction.
-The exclusion of \(-p^{\pm1}\) served a different purpose,
-the comparison of the odd levels. This proves the valuation
-assertion.
 \end{proof}
