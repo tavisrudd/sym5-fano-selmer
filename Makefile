@@ -16,7 +16,7 @@ check: lint manuscript warnings
 lint:
 	$(PYTHON) verification/lint_tex_spacing.py $(SOURCE) sections/*.tex
 
-manuscript: $(SOURCE) sections/*.tex refs.bib
+manuscript: $(SOURCE) sections/*.tex refs.bib period-refs.bib packet-refs.bib deformation-refs.bib boundary-refs.bib
 	$(PYTHON) verification/lint_tex_spacing.py $(SOURCE) sections/*.tex
 	$(LATEXMK) $(LATEXMK_FLAGS) $(SOURCE)
 

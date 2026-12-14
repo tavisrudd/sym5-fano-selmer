@@ -114,7 +114,7 @@ K1 \texttt{k1\_independence}\allowbreak\texttt{\_row}
  & numerical checks, not certificates
  & the lemma is proved in the text\\
 \texttt{cm\_transfer}
- & twist values in Theorem~\ref{thm:analytic-order}
+ & twist values in Section~\ref{subsec:rational-factor}
  & producer; rigorous bound
  & none\\
 \midrule
@@ -135,12 +135,13 @@ K4 \texttt{k4\_close}
 \caption{The computations.  Every row above the rule except
 the two checks of Lemma~\ref{lem:sym5-local}
 is used in a proof; K1 supplies two of the three rows of
-Proposition~\ref{prop:independence}.  The controls K2 to K4 are not used
-in any proof.}
+Proposition~\ref{prop:independence}.  K2 to K4 are controls.
+For the detection at \(29\) by two traces at \(71\), see
+Section~\ref{subsec:decisions}.}
 \label{tab:certificates}
 \end{table}
 
-\subsection{What each computation decides}
+\subsection{What each computation decides}\label{subsec:decisions}
 
 \paragraph{The class at 29.}
 The PARI/GP verifier for Theorem~\ref{thm:fano-class-29},
@@ -255,8 +256,9 @@ and differ in their weights and meshes.  The output records every
 entry of that table: the tail bound of Lemma~\ref{lem:prime-tail} and
 the sharper sum over exact prime counts that checks it, the exact
 rational weight integrals \(W_c\), the bounds \(J_2\), \(J_4\), the
-node tail, the two errors on the logarithms, the unrounded balls and
-the enclosures, together with the hashes of the regenerated prime data.
+node tail, the two errors on the logarithms and outward-rounded bounds
+for the finite balls and final enclosures, together with the hashes
+of the regenerated prime data.
 
 \emph{The archived witnesses.}  The supplement contains, as files that
 can be read without running a program: the octic polynomial of \(K\),
@@ -284,10 +286,10 @@ survivors and the exact rational volume bound; and the root number,
 quadrature and ball outputs of Proposition~\ref{prop:hecke-value} and
 Theorem~\ref{thm:analytic-order}.
 
-\emph{Conductor and sign.}  Lemma~\ref{lem:sym5-local} is derived by
-hand from the conductor exponents at \(2\) of \(E\) and of its twist
-by \(\Q(i)\), which Tate's algorithm gives.  Two computations check
-it.  The coefficients of \(L(\Sym^5E,s)\) built from the traces
+\emph{Conductor and sign.}  Lemma~\ref{lem:sym5-local} derives the
+two conductor exponents at \(2\) from a tame cubic extension
+and a quadratic twist. Two computations check the resulting
+local data.  The coefficients of \(L(\Sym^5E,s)\) built from the traces
 \(a_p\) at good primes and the Euler factors of the lemma at \(2\) and
 \(11\) agree with those of PARI's \texttt{lfunsympow} up to \(20000\).
 With these coefficients, the numerical test of the functional equation
@@ -351,9 +353,8 @@ admissible value is at relative distance \(4.4\cdot10^{-8}\).  Its
 complex value \(0.92653826509-0.02929789241\,i\) lies in the enclosures
 of \(\Re L_K(1,\psi)\) and \(\Im L_K(1,\psi)\) of
 Proposition~\ref{prop:hecke-value} and differs from the certified
-ball by less than \(10^{-11}\) in each part; the sign of the imaginary
-part confirms that the two programs use the same character and not
-complex conjugate ones.  In the
+ball by less than \(10^{-11}\) in each part.  The sign of the imaginary
+part distinguishes the common value from its complex conjugate. In the
 labelling of Convention~\ref{conv:psi}, the character selected in the
 K3 script has the value \(\xi^2\) at \(\mathfrak q_1\); it is
 \(\psi'\), and the certified computation uses \(\psi\).  The two have

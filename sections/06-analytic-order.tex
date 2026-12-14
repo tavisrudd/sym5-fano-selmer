@@ -1,9 +1,9 @@
 \section{The analytic order}\label{sec:analytic}
 
-The central derivative can be bounded independently of central vanishing.
+The second derivative can be bounded independently of central vanishing.
 We first give that calculation. We then detect a Fano class at \(29\),
-prove vanishing over a biquadratic field by reciprocity, and identify
-the factor that vanishes.
+give two conditional arguments for vanishing over a biquadratic
+field, and identify the factor that must then vanish.
 
 Let \(L(s)=L(\Sym^5E,s)\) be the \(L\)-function of the symmetric fifth
 power of \(H^1(E)\), in the arithmetic normalization, with Dirichlet
@@ -60,7 +60,9 @@ representation contains it twice, and the rest is a pair of
 characters.
 
 \begin{proof}
-(1) The reduction at \(11\) is split multiplicative and the
+(1) The displayed equation of \(E\) has discriminant
+\(-2^8\cdot11^3\). At \(11\) the node \((8,0)\) has tangent cone
+\(y^2=(x-8)^2\). Thus the reduction is split multiplicative and the
 \(j\)-invariant is not integral at \(11\), so the monodromy operator
 \(N\) of \(\sigma_{11}\) is nonzero \cite[(4.3)]{Tate}, the
 semisimple part is unramified, and Frobenius acts on \(\ker N\) as on
@@ -70,24 +72,30 @@ twist.  On \(\Sym^5\) the operator \(N\) is a single Jordan block, so
 eigenvalue \(1\) before the twist; this gives the Euler factor.
 By \cite[(4.1.6)]{Tate}, \(a(V_{11})=0+6-1=5\), and the local constant
 is that of an unramified representation, which is \(1\) by
-\cite[(3.2.6.1)]{Tate}, times \(\det(-\Phi\mid V_{11}/\ker N)\).  The
-five eigenvalues of \(\Phi\) on \(V_{11}/\ker N\) are positive powers of
-\(11\), so \(w_{11}=(-1)^5\).
+\cite[(3.2.6.1)]{Tate}, times the monodromy determinant. On
+\(V_{11}/\ker N\) the eigenvalues of \(\Phi\) are
+\(11^{j-5/2}\) for \(1\le j\le5\). The further twist by
+\(|\cdot|^{1/2}\) in the root number gives \(11^{j-3}\),
+whose product is \(1\). The determinant of minus Frobenius
+therefore gives \(w_{11}=(-1)^5\).
 
 (2) Let \(E'\colon y^2=x^3+x^2-77x-289\) be the twist of \(E\) by
 \(\Q(i)\), and \(\sigma'\) its representation at \(2\), normalized as
-above, so that \(\sigma_2=\chi\otimes\sigma'\).  Tate's algorithm gives
-conductor \(176\) for \(E\) and \(44\) for \(E'\), so \(a(\sigma_2)=4\)
-and \(a(\sigma')=2\).  The \(2\)-adic valuation of \(j\) is \(13\), so
-the reduction of \(E'\) is potentially good, \(N=0\), and, being
-additive, it has \(\sigma'^{I}=0\).  The conductor exponent
-\(2=\dim\sigma'+\mathrm{Sw}(\sigma')\) forces the Swan conductor to
-vanish: wild inertia acts trivially.  Hence \(\sigma'|_I=\xi\oplus
-\xi^{-1}\) for a nontrivial character \(\xi\) of tame inertia.
-Conjugation by a Frobenius raises tame characters to the power \(2\)
-\cite[(4.2)]{Tate},
-so \(\{\xi^2,\xi^{-2}\}=\{\xi,\xi^{-1}\}\); as \(\xi\ne1\), \(\xi\) has
-order three and Frobenius exchanges the two eigenlines.  Therefore
+above, so that \(\sigma_2=\chi\otimes\sigma'\).
+Take \(\lambda^3=2\). Substituting \(x=1+\lambda^4 X\) and
+\(y=2+\lambda^6 Y\) on \(E'\) gives
+\[
+ Y^2+Y=X^3+(4/\lambda^4)X^2-(72/\lambda^8)X-368/\lambda^{12}.
+\]
+This is integral with smooth reduction \(Y^2+Y=X^3+1\).
+The discriminant valuation over \(\Q_2\) is \(8\) modulo \(12\),
+so good reduction requires an extension. The tame cubic extension
+just exhibited gives \(N=0\) and inertia of order three.
+Since the determinant is trivial, \(\sigma'|_I=\xi\oplus\xi^{-1}\)
+for a character \(\xi\) of order three. Thus \(a(\sigma')=2\).
+The character \(\chi\) has conductor exponent two and break one,
+so \(\chi\otimes\sigma'\) has both breaks one and \(a(\sigma_2)=4\).
+Frobenius exchanges the two tame eigenlines \cite[(4.2)]{Tate}. Therefore
 \(\sigma'=\Ind\theta\), induced from the unramified quadratic extension
 \(K=\Q_2(\zeta_3)\), with \(\theta|_{\mathcal O_K^\times}\) of order
 three.  Comparing determinants, \(\theta|_{\Q_2^\times}\) is the
@@ -132,8 +140,7 @@ not depend on the twist \cite[(3.4.5)]{Tate}.  So
 \(w_\infty=i^6\,i^4\,i^2=1\).
 \end{proof}
 
-The conductor exponents at \(2\) of \(E\) and of \(E'\) are the only
-inputs that are computed.  Two checks of the lemma are recorded in
+Two computational checks of the local calculation are recorded in
 Section~\ref{sec:computational-checks}.
 
 \subsection{Continuation and functional equation}
@@ -326,6 +333,9 @@ of \(\Phi(0)=2L(3)\) is that of \(L(3)\), rounded outward.}
 \subsection{The rational factor}\label{subsec:rational-factor}
 
 \begin{proof}[Proof of Theorem~\ref{thm:analytic-order}]
+The completed function is even about its centre. Its archimedean
+factor is nonzero there. Since \(L''(3)>0\), the order is either
+zero or two. We now assume (P) or (D).
 Write \(L_\delta(s)=L(\Sym^5 E^{(\delta)},s)\). All four factors are
 holomorphic at \(3\) by the same automorphy and functional-equation
 theorems as in Lemma~\ref{lem:sym5-analytic}. The regular representation
@@ -335,9 +345,9 @@ Artin formalism, including the factors on inertia invariants, gives
 \[
  L(\Sym^5 E/F,s)= L_1(s)L_3(s)L_{-11}(s)L_{-33}(s).
 \]
-The left side vanishes at \(3\) by Proposition~\ref{prop:integral-reciprocity}
-applied to the class of Theorem~\ref{thm:fano-class-29} and the
-comparison of Theorem~\ref{thm:actual-packet-comparison}. The companion
+The left side vanishes at \(3\) under (P) by
+Section~\ref{subsec:conditional-zero}, or under (D) by
+Proposition~\ref{prop:integral-reciprocity}. The companion
 factors satisfy the following strict bounds.
 \[
 \begin{array}{r|r|r|c}

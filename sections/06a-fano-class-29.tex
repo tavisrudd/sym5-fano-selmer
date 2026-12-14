@@ -2,10 +2,11 @@
 
 Set \(F^+=\Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and
 \(T_{29}=\Sym^5 T_{29}(E)(-2)\). We shall use the class of a single
-surface. Nonzero central value over \(F\) would produce a unitary period;
-the reciprocity law then produces a second global class with which the
-first has a nonzero local pairing at just one place, up to a bounded
-error. We begin by detecting the first class on the original rational curve.
+surface. Under (D) of Section~\ref{subsec:conditional-zero},
+a nonzero central value over \(F\) would produce a unitary period.
+The reciprocity law would then give a second global class pairing
+nontrivially with the first at just one place. Detecting the first
+class on the rational curve requires neither analytic hypothesis.
 
 \begin{theorem}[The class at 29; computer-assisted]\label{thm:fano-class-29}
 The cycle \(A\) of Definition~\ref{def:cycles-AB} has a class
@@ -15,16 +16,22 @@ Its image in \(H^1_f(F,T_{29}\otimes\Q_{29})\) is nonzero.
 \end{theorem}
 
 \begin{proof}
-All denominators of the cycle, including \(5!\) in its projector and
-two in its half-trace, are units at \(29\). The same degree-five edge
+The denominators \(5!\) in the projector, \(60\) in the group
+averages and two in the half-trace are units at \(29\), as is
+the isogeny degree three. The same degree-five edge
 map as in Proposition~\ref{prop:sym5-projector} gives its integral class.
-At \(29\) the fifth power has good reduction, and the rational
-Abel--Jacobi class is finite by \cite[Theorem~3.2]{Niziol}, applied
-to the fifth power of the smooth projective elliptic model as in
-Corollary~\ref{cor:cycles-in-selmer}. At a prime different
-from \(29\) there are no rational invariants: after restriction to good
-reduction Frobenius has weight one on the twisted covariant module;
-at split multiplicative reduction the inertia-fixed line is
+At \(29\) take the closure of a cycle representative on the fifth
+power of the smooth projective elliptic model over \(\Z_{29}\).
+Apply the same relative projector with rational coefficients.
+It kills geometric degree six and preserves the projected generic
+class. Now \cite[Theorem~3.2]{Niziol} with \(i=3\), applied on this
+model, puts the generic Hochschild--Serre edge in the finite
+subspace. The finite condition respects the direct summand.
+At a prime different from \(29\) there are no rational invariants.
+After passage to good reduction with residue cardinality \(q\),
+arithmetic Frobenius on the twisted covariant module has eigenvalues
+of complex absolute value \(q^{1/2}\). At split multiplicative
+reduction the inertia-fixed line is
 \(\Q_{29}(3)\). Local Tate duality, self-duality, and the local Euler
 characteristic give zero rational \(H^1\). This gives the integral finite
 condition by inverse image.
@@ -38,11 +45,17 @@ Over \(k=\F_{71}\), the operation on a cycle \(Y\) is
 It commutes with the arithmetic cycle class and its Hochschild--Serre
 edge. The image of a projected cycle is a divisor of degree zero on
 \(E_k\); its Abel--Jacobi class is the Kummer class of its Albanese sum.
-Smooth proper base change identifies this computation with unramified
-localization of \(z\). Both marked cubics at \(s=29,42\), the roots of
-\(-11\) in \(k\), are smooth; the chord and root curves are nonsingular
-there. The Jacobian-ideal test and the discriminant tests are the ones
-in Lemma~\ref{lem:smoothness}, evaluated at these markings.
+For the two markings \(s=29,42\), the roots of \(-11\) in \(k\),
+the supplement applies the Jacobian-ideal and discriminant tests
+of Lemma~\ref{lem:smoothness} also at \(71\). Both cubics are
+smooth and the chord and root curves are nonsingular. The relative
+Fano surfaces are smooth and projective \cite[(4.2)]{AltmanKleiman}.
+The edge maps extend to the good elliptic model by the N\'eron
+property and agree with the chord formulas on the transverse open.
+Proper pushforward and the projectors commute with specialization.
+Smooth proper base change therefore identifies the specialized
+edge with the unramified localization of \(z\) at finite coefficients.
+Only on the special fibre do we apply the Frobenius graphs.
 
 Write \(q=71\). The two eigenvalues on \(E[29]\) are \(1,q\).
 In a symplectic eigenbasis \(e,f\) in that order the oriented contraction
@@ -114,7 +127,9 @@ The cup scale four and the factor two from subtracting the inverse
 surface give the claimed multiplier.
 
 At both markings the two fixed-line counts are \(6027,4116\), and
-the logs are \(81,63\), respectively. Thus \(-8(81+63)=8\bmod29\).
+the logs are \(81,63\), respectively. The two enumerations in the
+supplement supply these inputs to the tensor identity, using the
+same marked edge maps. Thus \(-8(81+63)=8\bmod29\).
 On the cyclic group of order \(87\), multiplication by \(30\) realizes
 the projection to its 29-primary part. Transport by the degree-three
 isogeny in \(A\) multiplies each graph contraction by three, in
@@ -122,8 +137,14 @@ addition to applying the isogeny to the remaining elliptic factor.
 The result is \((39,38)\) in the quotient chart at both markings;
 the half-trace is \((20,32)\) on \(E\). It has order \(29\) and
 survives in \(E(k)/29E(k)\), since \(29^2\nmid87\).
-Finally \(\det(1-\Frob_5\mid T_{29})=10044/125\equiv14\bmod29\);
-hence \(((T_{29}\otimes\Q_{29})/T_{29})^{G_\Q}=0\). The integral
-class injects into rational cohomology. Corestriction after restriction
-to \(F\) is multiplication by four.
+The local point detects a reduction of the global class. To pass
+to rational cohomology we use a different prime. At \(5\) the
+elliptic trace is \(-3\), giving
+\(\det(1-\Frob_5\mid T_{29})=10044/125\equiv14\bmod29\).
+Thus \(T_{29}/29\) has no global invariants. Any nonzero invariant
+in \((T_{29}\otimes\Q_{29})/T_{29}\) would give one of order
+\(29\). The exact sequence therefore injects the integral global
+cohomology into rational cohomology, even though the rational local
+group at \(71\) is zero. Corestriction after restriction to \(F\)
+is multiplication by four.
 \end{proof}

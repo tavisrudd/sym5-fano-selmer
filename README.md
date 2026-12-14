@@ -30,7 +30,8 @@ seven-adic Tate module of `E`.
    `T ⊗ Q_7` has dimension two.
 2. **Analytic order.** `L(Sym^5 E, s)` is entire, its completed form is
    invariant under `s ↦ 6 - s`, and `40.146611 < L''(Sym^5 E, 3) < 40.146971`.
-   The central value vanishes, and the order at the central point `s = 3` is exactly two.
+   The order at `s = 3` is zero or two. Under either set of hypotheses
+   (P) or (D) in the paper it is exactly two.
 3. **Independence modulo algebraic equivalence.** No nontrivial rational
    combination of `A` and `B` is algebraically equivalent to zero, over the
    algebraic closure of the rationals or over the complex numbers.
@@ -62,9 +63,11 @@ these rows are independent.
 the kernel of a moment map on a representation induced from a character of
 the stabilizer of a line in `E[7]`. Shapiro's lemma and Kummer theory place
 the reduction of the Selmer lattice in one eigenspace of `M^×/M^×7` for a
-field `M` of degree 48 over an octic field `K`. That eigenspace consists of
-four unit directions and one eigenspace of the seven-torsion of the class
-group. The local condition at seven and the vanishing of the moment give two
+field `M` of absolute degree 48 and degree six over the octic field `K`.
+The image has valuations divisible by seven at every finite place.
+In this restricted eigenspace the units give four directions. The
+quotient is the corresponding eigenspace of the seven-torsion of the
+class group. The local condition at seven and the vanishing of the moment give two
 independent equations on the units. The class-group eigenspace vanishes: a
 relative class-number formula expresses a normalized `|L_K(1, ψ)|^2`, for a
 Hecke character `ψ` of `K` of order six, as a rational number with
@@ -72,13 +75,17 @@ denominator at most 22,776,299, and a certified enclosure of the `L`-value
 leaves a single such rational.
 
 **Analytic order.** The first Fano cycle gives a nonzero 29-adic class
-detected at 71. Over the field obtained by adjoining the square roots of 3
-and −11, a nonzero central value would give a unitary period. The associated
-Shimura diagonal would then pair with the Fano class at one raising prime
-with order exceeding the bound on the sum of the other local contributions.
-Global reciprocity forces central vanishing. Certified nonvanishing for the
-three quadratic twists isolates the rational factor. Its positive sign and
-nonzero second derivative give exact order two.
+detected at 71. It remains nonzero after adjoining the square roots of
+3 and −11. We give two conditional arguments for central vanishing over
+this field. Route (P) verifies admissibility at 29 and assumes Peng's
+fixed-prime theorem, including its cohomological comparison. Route (D)
+assumes the specified unitary classification, theta and period results,
+local compatibility and geometric inputs. A nonzero central value would
+give a Shimura diagonal pairing nontrivially with this class at one prime
+and trivially everywhere else. Global reciprocity rules this out. On
+either route three nonzero twist values locate the zero on the rational
+factor. Its sign and second derivative then give order two.
+The seven-adic Selmer basis is independent of both assumptions.
 
 ## Proof and evidence boundary
 

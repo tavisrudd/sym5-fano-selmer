@@ -40,6 +40,12 @@ Two members of the pencil, with parameters \(z=-11\) and
 defined over \(\Q\) with coefficients in the localization \(\ZZ\) of
 \(\Z\) at seven (Definition~\ref{def:cycles-AB}).
 
+The functional equation has sign \(+1\). Can one of these cycles
+force the central value to vanish even though the sign allows it
+to be nonzero? We use one cycle at \(29\) for that question.
+At seven the two cycles give a basis theorem independent of
+the analytic argument.
+
 \begin{theorem}[Selmer basis; computer-assisted]\label{thm:selmer-basis}
 The seven-adic \'etale Abel--Jacobi classes \(\cl(A)\) and \(\cl(B)\) of
 the two Fano cycles form a \(\Z_7\)-basis of the integral Selmer lattice
@@ -62,7 +68,8 @@ The two inequalities are proved by different means.
 reduction of a cycle on \(E^5\) with the graph of Frobenius on the first
 two factors and on the next two, and push the result to the fifth
 factor.  The seven-primary part of the resulting point of \(E(\F_p)\) is
-a linear functional \(\lambda_p\) of the Abel--Jacobi class
+a functional \(\lambda_p\) on reduced cycles that factors
+through a linear functional \(\Lambda_p\) on Abel--Jacobi classes
 (Theorem~\ref{thm:graph-functional}).  We do not intersect directly.
 The class of the diagonal of \(S\times S\), cut down by an idempotent of
 the group algebra of \(A_5\), is determined in the cohomology of the
@@ -80,9 +87,11 @@ from a character of the stabilizer of a line in \(E[7]\)
 (Proposition~\ref{prop:induced}).  Shapiro's lemma and Kummer theory
 then place the reduction of \(\Sel(T)\) inside one eigenspace of
 \(M^\times/M^{\times7}\), for a field \(M\) of degree \(48\) that is
-cyclic of degree six over the octic field \(K\) of the line.  That
-eigenspace is four unit directions and one eigenspace of the
-seven-torsion of the class group of \(M\).  The local condition at seven
+cyclic of degree six over the octic field \(K\) of the line.
+The image has valuations divisible by seven at every finite place.
+This restricted eigenspace has four unit directions and quotient
+the corresponding eigenspace of the seven-torsion of the class
+group of \(M\).  The local condition at seven
 and the vanishing of the moment give two independent equations on the
 units (Proposition~\ref{prop:unit-kernel}).  The class-group eigenspace
 vanishes: a relative class-number formula writes a normalized form of
@@ -92,13 +101,15 @@ six, as a rational number whose denominator is at most
 width \(1.4\cdot10^{-8}\) leaves one such rational
 (Propositions~\ref{prop:class-number} and~\ref{prop:hecke-value}).
 
-\begin{theorem}[Analytic order; computer-assisted]\label{thm:analytic-order}
+\begin{theorem}[Analytic order, computer-assisted]\label{thm:analytic-order}
 The \(L\)-function \(L(\Sym^5E,s)\) is entire, its completed form is
 invariant under \(s\mapsto6-s\), and
 \[
  40.146611<L''(\Sym^5E,3)<40.146971 .
 \]
-Its order of vanishing at \(s=3\) is exactly two. In particular,
+Its order at \(s=3\) is zero or two. Assuming either (P) or (D)
+of Section~\ref{subsec:conditional-zero}, the order is two. Thus
+under either assumption
 \[
  \ord_{s=3}L(\Sym^5E,s)=\dim_{\Q_7}H^1_f(\Q,V)=2 .
 \]
@@ -107,12 +118,17 @@ Its order of vanishing at \(s=3\) is exactly two. In particular,
 The analytic equality uses a second specialization of \(A\).
 At \(71\), two twisted traces of lines recover a point of order \(29\),
 giving a nonzero rational \(29\)-adic class over
-\(F=\Q(\sqrt3,\sqrt{-11})\). Suppose the central value over \(F\) were
-nonzero. A unitary period would then give a diagonal cycle whose local
-Tate pairing with this class, at a suitably chosen prime, has arbitrarily
-large order. Global reciprocity rules this out. The integral comparison
-at the chosen prime matters because the rank-seven auxiliary representation
-has reducible reduction. The three companion quadratic twists have
+\(F=\Q(\sqrt3,\sqrt{-11})\). Under (P) the contrapositive of
+Peng's fixed-prime theorem gives a central zero over \(F\).
+We verify admissibility at \(29\) and retain the cohomological
+comparison used in that theorem as a hypothesis.
+Under (D) we give a separate argument. A nonzero central value
+over \(F\) would give a unitary period. The associated diagonal
+cycle would pair nontrivially with the Fano class at one prime
+and trivially everywhere else, contradicting global reciprocity.
+To detect the pairing despite reducible residual cohomology
+in rank seven, we follow one boundary class through the two
+Hecke actions. The three companion quadratic twists have
 nonzero central values, so the zero over \(F\) belongs to the rational
 factor. Its nonzero second derivative determines its multiplicity.
 
@@ -151,16 +167,16 @@ Step & Proved in the text & Computed\\
 6 & Local factors, conductor and sign of \(L(\Sym^5E,s)\); contour
     formula and error bounds for \(L''(\Sym^5E,3)\)
     (Section~\ref{sec:analytic})
-  & Conductor exponents at \(2\) of \(E\) and of its twist by
-    \(\Q(i)\); enclosure from \(320000\) Dirichlet coefficients\\
-7 & Nonzero class at \(29\); integral reciprocity over \(F\);
+  & Derivative enclosure from \(320000\) Dirichlet coefficients\\
+7 & Nonzero class at \(29\), conditional vanishing over \(F\),
     biquadratic factorization
   & Two trace sums at \(71\), signed graph tensor, and three strict
     twist enclosures\\
 \bottomrule
 \end{tabular}
 \caption{The steps of the two theorems.  Steps 1 to 5 prove
-Theorem~\ref{thm:selmer-basis}; steps 6 and 7 prove
+Theorem~\ref{thm:selmer-basis}. Step 6 bounds the derivative.
+Step 7 uses (P) or (D) for the equality in
 Theorem~\ref{thm:analytic-order}.}
 \label{tab:computations}
 \end{table}
@@ -203,7 +219,7 @@ curves in a one-parameter family, via modified diagonal cycles
 On the Selmer side, Liu, Tian, Xiao, Zhang and Zhu prove vanishing of
 Bloch--Kato Selmer groups of Rankin--Selberg motives in analytic rank
 zero, and rank one when the class of a diagonal cycle is nonzero
-\cite{LTXZZ}.  For symmetric powers of elliptic curves, Peng proves, in
+\cite{LTXZZ}.  For symmetric powers of elliptic curves, Peng states, in
 analytic rank zero, vanishing for all but finitely many \(\ell\) of the
 Selmer groups of odd symmetric powers of a modular non-CM elliptic curve
 over a totally real field other than \(\Q\), after base change to a CM

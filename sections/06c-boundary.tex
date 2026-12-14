@@ -1,0 +1,263 @@
+\subsubsection{From the supported graph to inertia}
+\label{subsubsec:boundary}
+
+Write \(M=A\otimes_{\mathcal O}B\). Localized geometric
+cohomology on the generic product, with twist six, is \(M\)
+in degree eleven and zero otherwise by K\"unneth and
+Theorem~\ref{thm:actual-packet-comparison}. The diagonal cycle
+therefore has a localized Abel--Jacobi class
+\(b\in H^1(F,M)\). Write \(D(N)=H^1(I_w,N)\) for inertia
+cohomology. For unipotent tame action with generator \(\tau\),
+\[
+              D(N)=(N/XN)(-1),\qquad X=\tau-1 .
+\]
+Indeed the action factors through the pro-\(29\) tame quotient,
+whose kernel has no higher cohomology on these coefficients.
+We fix a basis of its Tate module in the geometric calculation.
+The singular quotient maps isomorphically onto
+\(D(N)^{\Phi=1}\) by inflation--restriction.
+For lattices use the inverse limit of the finite sequences.
+Let \(y\) be the restriction of \(b\) to inertia.
+
+\begin{lemma}[Testing the boundary]\label{lem:test-boundary}
+There is an away Hecke stable submodule \(Y\subset D(M)\)
+containing \(y\), and an \(\mathcal O\)-linear map
+\[
+           \ell_Y:Y\longrightarrow A_L
+\]
+transforming by \(\phi_0,\phi_1\) with
+\(v_\varpi(\ell_Y(y))=a\).
+\end{lemma}
+
+\begin{proof}
+We use the supported boundary in
+\cite[(2.17)--(2.20)]{LiuPotential}. We give the filtered
+argument because we need this map only on \(Y\), without
+assuming that the full potential cokernel computes singular
+cohomology.
+
+\emph{The integral cycle and its closure.}
+Take the image of the commutative away algebra on geometric
+degrees eleven and twelve and on the target character.
+This is a finite algebra over the complete local ring
+\(\mathcal O\). Lift its idempotent at the joint residual
+character to a finite linear combination of away operators.
+It kills degree twelve, acts as one on the localized degree
+eleven, and evaluates to one at the target. Apply it to
+the diagonal, using a common refinement for each translated
+graph and the finite union of their supports. This construction
+precedes localization of the ambient groups. It needs no
+Hecke action on a fixed support.
+
+The graph at fine level in \cite[(5.21)--(5.22)]{LTXZZ}
+lifts isomorphically to its strict transform. In local
+semistable coordinates \(xy=XY=\pi_w\), the circle divisors
+have equations \(x,X\), and on the graph \(X=ax,\ Y=by\).
+Thus \(ab=1\) since \(\pi_w\) is a nonzerodivisor. The
+blowup ideal restricts to the invertible ideal \((x)\).
+The lift is closed by separatedness and has dense generic
+fibre. In the chart with \(X/x\) invertible the equations
+are \(X=ax,\ y=aY\). Only the two matching vertices meet
+the graph, each with multiplicity one. This holds on the
+smooth loci as well by allowing a unit equation.
+
+Use first \(\Lambda=\Z/29^n\) over the strict henselian
+trait. The graph and the ambient blowup are strictly semistable
+of relative dimensions five and eleven. For the lifted immersion
+\(i\), transitivity and \cite[Proposition~1.1.1(2)]{SaitoWeight}
+give \(Ri^!\Lambda_{\mathcal Q}=\Lambda_{\rm graph}(-6)[-12]\).
+The supported class is one in this trace normalization. Its
+generic restriction is the fundamental class. On a matching
+vertex it is supported on the smooth graph there. By smooth
+purity we can check its value at the dense smooth open of each
+component, where the six transverse parameters give value one.
+This proves the specialization used in
+Lemma~\ref{lem:vertex-scalar}. The prime-to-\(p\) level changes
+are finite étale, since choosing the refined orbit in
+\cite[Definition~5.2.1]{LTXZZ} is a locally constant finite
+choice. The strata pull back and the blowup commutes with
+flat base change. Pullback and trace commute with the supported
+classes, nearby cycles and filtration below, as seen by
+diagonal and sum on a splitting cover. We take the indicated
+pushforwards with their multiplicities.
+
+\emph{The filtered arrow.}
+Write \(\mathcal R=R\Psi\Lambda\), suppressing the common
+twist six. In Saito's shifted perverse category let
+\(F_i=\ker X^{i+1}\), \(G^j=\operatorname{im}X^j\).
+By \cite[Lemmas~2.1.3, 2.2.1 and Corollary~2.2.2]{SaitoWeight},
+\[
+  M_r\mathcal R=\sum_{i-j=r}(F_i\cap G^j),\qquad
+  X M_r\subset M_{r-2},\qquad F_0=\tau_{\le0}\mathcal R=\Lambda .
+\]
+Here the truncation is ordinary, and the last inclusion
+\(F_0\to\mathcal R\) is the specialization unit. The image
+of \(F_0\subset M_0\) in \(\mathcal G_0=\operatorname{gr}_0^M\)
+is given by restriction to the vertices, by the alternating
+resolution in Corollary~2.2.2(4) there. More generally, for
+\(a_k\) the union map of the \((k+1)\)-fold intersections,
+the terms of \(\mathcal G_r\) are
+\[
+   a_{i+j,*}\Lambda(-i)[-i-j],\qquad i-j=r,\quad i,j\ge0 .
+\]
+They have nonnegative ordinary degrees. On these terms \(X\)
+sends \((i,j)\) to \((i-1,j+1)\) by the tame generator for
+\(i>0\), and is zero at the end. The first differential
+\(d_1\) is alternating restriction and Gysin
+\cite[Proposition~2.2.3, Corollary~2.2.4 and
+Proposition~2.2.6]{SaitoWeight}. We use the signs of
+\cite[p.~105]{LTXZZ} throughout. Put
+\[
+ \mathcal R'=\mathcal R/M_{-2},\qquad
+ \mathcal R''=\mathcal R/M_0,\qquad
+ N:\mathcal R''\longrightarrow\mathcal R'
+\]
+with \(N\) induced by \(X\). Let \(u:\mathcal R\to\mathcal R'\)
+be the quotient.
+
+\emph{Compatibility of the lifts.}
+Let \(C\) be the restriction to the special fibre of the
+total-space complex with supports in the closure, with
+its arrow to \(\Lambda\). Write \(C_\eta\) for the
+generic support complex. For an arrow \(\alpha:S\to\mathcal R\)
+write \(W_S=\operatorname{Cone}(\alpha)\), with differential
+\(d(r,s)=(dr+\alpha s,-ds)\) and triangle projection
+\(p_S(r,s)=s\). The cohomological boundary is induced by
+\(-p_S\) as in \cite[p.~4]{SaitoWeight}. Abbreviate \(W_\Lambda=W_1\) and
+\(W_{R\Psi(C_\eta)}=W_\eta\). At each coefficient level the
+support counit and specialization give the following diagram.
+Each row continues to the shift of its first term.
+\[
+\begin{array}{ccccccl}
+ R\Psi(C_\eta)&\longrightarrow&\mathcal R&\longrightarrow&
+ W_\eta&\longrightarrow&R\Psi(C_\eta)[1]\\
+ \uparrow&&\Vert&&\uparrow&&\uparrow\\
+ C&\longrightarrow&\mathcal R&\longrightarrow&W_C&\longrightarrow&C[1]\\
+ \downarrow&&\Vert&&{\scriptstyle j}\downarrow&&\downarrow\\
+ \Lambda&\longrightarrow&\mathcal R&\longrightarrow&W_1&\longrightarrow&\Lambda[1]\\
+ \downarrow&&\Vert&&{\scriptstyle b_1}\downarrow&&\downarrow\\
+ M_0&\longrightarrow&\mathcal R&\longrightarrow&\mathcal R''&\longrightarrow&M_0[1].
+\end{array}
+\]
+The same class on the trait gives both images of the supported
+class in the second row. Its lift in degree eleven maps upwards
+to the generic complement and downwards to the filtered quotient.
+The diagram at \(n+1\) maps to that at \(n\) by reduction of
+coefficients, with the filtration maps described below.
+The natural maps give
+\[
+ W_C\xrightarrow{j}W_1\xrightarrow{b_1}\mathcal R''
+             \xrightarrow{N}\mathcal R',
+ \qquad
+ W_C\xrightarrow{D_C}\mathcal R\xrightarrow{u}\mathcal R',
+ \qquad Nb_1j=uD_C .
+\]
+Here is a check of the last identity. Use equivariant complexes,
+then restrict the action to the chosen generator. For either
+\(C_0=C\) or \(C_0=\Lambda\), with trivial action, the map
+from the cone to \(\mathcal R\) is
+\(D_{C_0}(r,s)=Xr\). It is a chain map since the given
+arrow is invariant. In particular \(D_C=D_\Lambda j\).
+The maps \(uD_\Lambda\) and \(Nb_1\) agree on \(\mathcal R\).
+Their difference factors through \(\Lambda[1]\) in the
+derived category after forgetting the action. It vanishes
+since \(\mathcal R'\) is in nonnegative ordinary degrees.
+This last argument uses the constant sheaf between the
+support and nearby cycles.
+
+Choose \(v\in H^{11}(W_C)\) with \(-p_Cv\) equal to the
+supported class. The image of the supported class
+in ambient degree twelve is zero by the multiplier and
+specialization. In the cone of the top arrow the image
+of this lift differs from a generic complement lift by
+an ambient class. Indeed the supported images agree, and
+generic semipurity and left exactness in the derived
+sense give \(H^{11}(R\Psi(C_\eta))=0\).
+Proper comparison identifies the ambient terms, also by
+\cite[Lemma~5.11.2]{LTXZZ}. Applying \(\tau-1\) to the generic
+lift computes the inertia cocycle, so \(D_C\) of the special
+lift represents \(y\) modulo \(XH^{11}(\mathcal R)\).
+The image of that lift by \(b_1j\) in \(H^{11}(\mathcal R'')\)
+has connecting class in \(H^{12}(M_0)\) equal to the supported
+class mapped to \(M_0\), by the map of triangles. Its projection
+to \(\mathcal G_0\) is therefore the vertex specialization.
+
+Use the reduction of the same integral multiplier at each level,
+extending the finite diagrams to \(\mathcal O/29^n\mathcal O\)
+for its coefficients. Vanishing of the integral ambient class
+implies vanishing of its image at every level. The transition
+maps on nearby cycles induce filtration maps by functoriality
+of the kernels and images, using restriction of scalars, exact
+on the perverse hearts by stalks and costalks. In the displayed
+graded description these are coefficient maps by the Kummer
+construction. The groups, cones, kernels and images at every
+finite level are finite. Thus Mittag--Leffler gives compatible
+lifts and preserves the exact sequences. Extend scalars to
+\(\mathcal O\), and localize the ambient diagrams. These steps
+do not identify torsion cohomology with reduction of a lattice.
+
+\emph{Two denominators.}
+Write \(\mathcal P=\mathcal R/M_{-1}\). The triangle of
+\(\mathcal G_1,\mathcal R'',\mathcal G_2\) gives
+\[
+ H^{10}(\mathcal G_2)\xrightarrow{d_1}H^{11}(\mathcal G_1)
+          \longrightarrow H^{11}(\mathcal R'')\longrightarrow0
+\]
+since \(H^{11}(\mathcal G_2)\) is triple degree nine, zero.
+The first arrow is split injective. Project to edge \(03\)
+first, which sees just triple \(023\) by the split odd Gysin.
+Then use edge \(02\), where the other triple maps by section
+Gysin split by integration. Hence
+\(H^{10}(\mathcal G_1)\to H^{10}(\mathcal R'')\) is surjective.
+Its composite into \(H^{11}(\mathcal G_0)\) is injective.
+Indeed in this odd row only the even bullet times odd
+intersection, edge \(23\), can contribute, by the strata
+calculation and \cite[Lemma~5.6.2]{LTXZZ}. Projection to
+vertex \(3\) gives the split odd Gysin. Thus
+\(H^{10}(\mathcal G_0)\to H^{10}(\mathcal P)\) is surjective.
+The triangle of \(\mathcal G_{-1},\mathcal R',\mathcal P\)
+now identifies the following submodule:
+\[
+ U_1=H^{11}(\mathcal G_{-1})/d_1H^{10}(\mathcal G_0)
+                       \ \subset\ H^{11}(\mathcal R').
+\]
+
+Use the tame identification
+\(\mu:H^{11}(\mathcal G_1)\to H^{11}(\mathcal G_{-1})\)
+on edge cohomology. On a representative \(\mu t\) of \(U_1\)
+take
+\[
+            \lambda\nabla\operatorname{pr}_{\rm vertices}d_1 t
+                          \pmod{\varpi^L}.
+\]
+The ambiguity from vertices of \(\mathcal G_0\) is exactly
+Lemma~\ref{lem:vertex-scalar}. The extra triple term of
+\(H^{10}(\mathcal G_0)\) is the image of \(H^{10}(\mathcal G_2)\)
+by the graded tame arrow. Since that arrow commutes with
+\(d_1\), this ambiguity dies by \(d_1^2=0\).
+Next \(XH^{11}(\mathcal R')\subset U_1\), with representatives
+\(\mu t\) obtained by projection to \(\mathcal R''\).
+For these classes \(d_1t=0\) because the projection lifts
+to \(H^{11}(\mathcal P)\), so its connecting class in
+\(H^{12}(\mathcal G_0)\) vanishes.
+
+In the chosen tame basis set
+\[
+ Y=\{d\in D(M): u_* d\in U_1/XH^{11}(\mathcal R')\},
+ \qquad u_*:D(M)\to H^{11}(\mathcal R')/XH^{11}(\mathcal R').
+\]
+For the supported lift \(v\in H^{11}(W_C)\), choose
+\(t\in H^{11}(\mathcal G_1)\) mapping to \(b_1jv\).
+By \(Nb_1j=uD_C\), the class of \(\mu t\) represents \(u_*y\).
+Thus \(y\in Y\). The cohomological boundary on \(b_1jv\)
+followed by projection to \(\mathcal G_0\) is \(d_1t\).
+Its vertex component is the specialization of the diagonal
+since the two boundaries use the same sign. The two ambiguities
+therefore give
+\[
+ \ell_Y(y)=\lambda\nabla\operatorname{pr}_{\rm vertices}d_1t
+                          \pmod{\varpi^L}.
+\]
+All ambient maps commute with the away operators. The valuation
+is \(a<L\) by Lemma~\ref{lem:vertex-scalar}.
+\end{proof}

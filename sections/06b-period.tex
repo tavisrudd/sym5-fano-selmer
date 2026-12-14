@@ -1,0 +1,546 @@
+\subsection{From a central value to a definite period}
+\label{subsec:packet-comparison}
+
+Keep \(F/F^+\) and \(\Pi_0\) of Section~\ref{subsec:conditional-zero}
+and write \(c\) for CM conjugation. Suppose \(L(1/2,\Pi_0)\ne0\).
+We shall turn
+nonvanishing into a period on two definite unitary groups. The
+period must survive imposing hyperspecial level above \(29\).
+We also need to control the odd parameter on inertia and on a lift
+of Frobenius. We construct these data directly, following the seesaw
+in \cite[\S5.1]{Peng}. The almost-all-primes conclusion of that
+corollary gives no test at \(29\).
+
+We assume the unitary classification in the following forms.
+On the quasi-split group we use Mok's classification including
+localization at a specified split place, as in
+\cite[proof of Lemma~6.14, Case U]{ChenZou}. On pure inner forms
+we use the almost-everywhere parameter identity and the generic
+multiplicity formula \cite[Theorems~2.1 and~2.6]{ChenZou}, with
+the local packet description \cite[Theorem~1.6.1]{KMSW}.
+For the status of the quasi-split input, \cite[p.~5]{AtobeEtAl}
+leaves the twisted weighted fundamental lemma as a condition.
+The preprint \cite[\S1.14]{HalleckDube} claims the twisted
+weighted fundamental lemma in sufficiently large residue
+characteristic and explains why enlarging the finite exceptional
+set suffices for global stabilization.
+We retain the classification hypotheses throughout.
+
+\paragraph{The even lift.}
+Let \(W\) be the split skew-Hermitian space of rank six over
+\(F/F^+\), of signature \((3,3)\) at both real places. Use the
+trace additive character with real components \(x\mapsto e^{-2\pi i x}\).
+At infinity order the two compact factors by \(+i,-i\) in a
+diagonal basis of \(W\) as in \cite[\S\S2.1, 4.1]{IchinoTheta}.
+Write \(\theta_{W,V}\) for the theta integral against the
+\emph{conjugate} of the input
+form, as in \cite[p.~36]{Peng}. Use splitting characters
+\(\chi_W=\chi_{V_6}=1\) and
+\(\chi_{V_7}=\chi_{\langle1\rangle}=\mu\) for
+\(V_7=V_6\perp\langle1\rangle\). Here \(\mu\) is unitary,
+restricts to the quadratic character \(\eta\) of \(F/F^+\),
+and has infinite components \(z/|z|\) at the embeddings extending
+one fixed embedding of \(k=\Q(\sqrt{-11})\).
+
+We may take \(\mu\) unramified away from \(11\). Indeed \(k\)
+has class number one by the Minkowski bound and inertness of \(2\).
+On fractional ideals prime to the different use
+\[
+ (a)\longmapsto
+ \left(\frac{a\bmod\sqrt{-11}}{11}\right)\frac{a}{|a|}.
+\]
+Both factors change sign under \(-1\). The associated Hecke
+character or its inverse has the required infinite type and
+restricts to the quadratic character of \(k/\Q\), by quadratic
+reciprocity on rational primes away from \(11\). Pull back by
+\(N_{F/k}\). In particular \(\mu^c=\mu^{-1}\).
+
+The simple generic parameter \(\Pi_0^\vee\) gives a cuspidal
+\(\sigma_0\) on \(U(W)\). Take the holomorphic members of lowest
+type \(\det_1^3\det_2^{-3}\) at infinity and spherical members at
+unramified places. The global component group modulo the center is
+trivial, so the multiplicity formula permits these choices.
+Discrete occurrence gives cuspidality by \cite[Proposition~7.3]{ChenZou},
+whose Assumption~7.2 is vacuous here. The members are tempered
+by \cite[Proposition~2.3.3(1)]{LTXZZDeformation} and local
+packet compatibility.
+
+For a positive definite target of dimension \(m\) with splitting
+character \((z/|z|)^{m_0}\), the Fock vacuum pairs its trivial
+representation with the compact type
+\[
+     \det_1^{(m+m_0)/2}\det_2^{(-m+m_0)/2}
+\]
+on \(U(W)\). This is the empty-partition case of
+\cite[Lemma~7.10]{IchinoTheta} with \(p=q=3\), \(r=m\), \(s=0\)
+and \(n_0=0\). The compact-target invariant part realizes the
+corresponding irreducible module by \cite[Proposition~4.3.1(3)]{Peng}.
+For \((m,m_0)=(6,0),(7,1)\) these are the holomorphic discrete
+series with lowest types \(\det_1^3\det_2^{-3}\) and
+\(\det_1^4\det_2^{-3}\), respectively \cite[pp.~42--43]{Peng}.
+
+\paragraph{Nonvanishing in equal rank.}
+We shall detect a definite target by pairing a Siegel Eisenstein
+series with cusp forms. At each exceptional finite place we can
+make the local integral a volume. The target will be chosen
+\emph{after} the global pairing has been shown to be nonzero.
+
+Put \(G=U(W)\) and \([G]=G(F^+)\backslash G(\mathbf A_{F^+})\).
+On \(U(W\oplus(-W))\) take the Siegel parabolic stabilizing the
+diagonal plane. Write \(I(s)\) for normalized induction of
+\(|\det|^s\) from its Levi, with absolute value over \(F\).
+The exponent including the half modulus is \(s+3\).
+For a standard factorizable section \(\Phi_s\) and a pure tensor
+\(u\in\sigma_0\) with unit local vectors, consider
+\[
+ Z(s)=\int_{[G]^2}\overline{u(g_1)}u(g_2)
+       E((g_1,g_2),s,\Phi_s)\,dg_1\,dg_2 .
+\]
+For large \(\Re s\) use the unfolding in
+\cite[\S\S11.5--11.6]{GQT}. To stay in the range of their
+\S11.4 one may take an auxiliary positive definite eight-space
+with trivial splitting character in those two paragraphs. Its
+Witt index is zero, so the lower-lift condition is empty.
+For an arbitrary holomorphic section, the integral and its
+unfolding depend on the auxiliary space only through that
+character. No assertion about a theta lift to dimension eight
+is used. The open orbit has diagonal stabilizer. With the inner
+product linear in the first variable, the inner integral is
+\(\int_{[G]}\overline{u(xg)}u(x)\,dx\). The conjugate input
+has transfer \(\Pi_0\), which is self-dual.
+
+Use the unnormalized spherical formula in \cite[\S2.4]{LiTheta}.
+Conjugating by \((1,-1)\) carries the anti-diagonal there to
+the diagonal, preserves the unramified compact subgroup and
+commutes with \((g,1)\). Up to a fixed nonzero measure factor
+the identity is
+\[
+ \begin{aligned}
+ Z(s)&=\frac{L^S(s+1/2,\Pi_0)}
+    {\prod_{i=1}^6 L^S(2s+i,\eta^{6-i})}\prod_{v\in S}Z_v(s),\\
+ Z_v(s)&=\int_{G(F^+_v)}
+ \overline{\langle\sigma_{0,v}(g)u_v,u_v\rangle}
+ \,\Phi_{v,s}((g,1))\,dg .
+ \end{aligned}
+\]
+Here \(S\) contains the real places and all finite exceptions
+to normalized unramified data. Omit all places above \(S\)
+in the numerator. The ratio is regular and nonzero at zero
+by central nonvanishing, temperedness at the omitted places
+and \(L(1,\eta)\ne0\). We use meromorphic continuation of
+the identity. The Eisenstein series is holomorphic at zero
+by \cite[Proposition~6.1]{GQT}, and rapid decay permits
+evaluation there under the global pairing.
+
+At finite \(v\in S\), the representatives \((g,1)\) trivialize
+the induced line bundle on the open chart of graphs of isometries.
+For \(\Phi_{v,0}\) take the indicator of a small compact open subgroup \(J_v\)
+fixing \(u_v\), with \((J_v,1)\) in the compact subgroup used
+for induction. Extend by zero off the chart and continue in
+the compact picture. The section on the chart remains this
+indicator for all \(s\), so \(Z_v(s)=\operatorname{vol}(J_v)\).
+
+At a real place take the positive definite six-space and let
+\(u_v\) correspond to its unit vacuum \(\varphi_v\) in the
+oscillator. Use the Siegel--Weil section from the doubled
+Schwartz function associated to
+\(\varphi_v\otimes\overline{\varphi_v}\) by
+\cite[\S11.3]{GQT}. This is the doubled vacuum in compatible
+Fock models. Evaluation at zero in this identification is
+the oscillator inner product. Hence at \(s=0\) the local
+integrand is the squared absolute value of the lowest matrix
+coefficient, up to a nonzero scalar. It is integrable by discrete
+series and has nonzero integral. For \(\Re s\ge0\) the extra
+factor \(|\det a|_{\C}^s\), with \(a\) the Siegel Levi component
+of \((g,1)\), is bounded uniformly on compact sets of \(s\).
+Indeed take the top exterior vector of the diagonal plane over
+\(\mathbf R\). In a compact-invariant norm the image under
+\((g,1)^{-1}\) has norm proportional to \(|\det a|_{\C}^{-1}\),
+and projection onto the second copy gives a fixed nonzero wedge.
+Thus the local integral is holomorphic on the right half-plane
+and tends to its value at zero by dominated convergence.
+We conclude that \(Z(0)\ne0\).
+
+Now decompose \(\Phi_0\) into Siegel--Weil sections. At each
+nonsplit finite place the two images from the local six-spaces
+span \(I_v(0)\) by \cite[Proposition~5.2(ii)]{GQT}. At split
+places \(I_v(0)\) is irreducible by \cite[Proposition~5.1]{GQT},
+since \(m=n=6\). The Siegel--Weil map for the unique local
+space is nonzero by evaluation at the identity, hence onto.
+Almost everywhere the spherical section comes
+from the unramified lattice function. Keeping the prescribed
+real sections gives a finite sum indexed by collections of
+local Hermitian spaces. The value of the Eisenstein series at
+zero depends only on \(\Phi_0\). By the functional equation and
+\cite[\S6.3 and Lemma~6.3(ii)]{GQT} it vanishes on each
+incoherent summand, since the intertwining operator acts by
+\(-1\) there.
+
+Consequently some summand with a global six-space \(V_6\)
+still pairs nontrivially. Its real forms are definite, so the
+theta integral converges. By the equal-rank Siegel--Weil
+formula \cite[Case~2, Proposition~5.8(i)]{YamanaSW},
+\cite[Theorem~7.1]{GQT}, the corresponding Eisenstein value
+is a nonzero scalar multiple of that integral. We need only
+proportionality. In matching the moment map a factor of two
+in the Hermitian form preserves its isometry class, since
+\(2^6=N_{F/F^+}(2^3)\) and both signatures are unchanged.
+Under the doubling identification the Schwartz data are finite sums
+of products, with the vacuum pair at infinity. Poisson
+summation for the change of polarization gives the corresponding
+sum of products of theta kernels on the two copies of \(G\),
+with the second kernel conjugated. Integrating
+first over \([G]^2\) thus expresses the pairing as a sum of
+Petersson pairings of theta lifts of \(u\). Compactness of
+the target quotient and cuspidal decay justify the interchange.
+In particular \(\theta_{W,V_6}(\sigma_0)\ne0\).
+We use local-global compatibility and reversal for cuspidal lifts
+\cite[Proposition~4.4.1]{Peng} in the form
+\[
+ \pi_0=\overline{\theta_{W,V_6}(\sigma_0)},\qquad
+ \sigma_0=\theta_{V_6,W}(\overline{\pi_0}).
+\]
+In particular \(\pi_0\) has trivial infinite components.
+
+\paragraph{Two local tests at \(13\).}
+Write \(q_1,q_2\) for the places of \(F^+\) above \(13\) and
+\(p_*=q_1\). Both are inert in \(F\), since \(4^2\equiv3\)
+and \(-11\equiv2\) is a nonsquare. The elliptic trace is \(-4\).
+Indeed the cubic on the right of the equation of \(E\) takes
+nonzero square values at \(0,1,2,4,5,8,9,10\) and vanishes at
+\(12\) modulo \(13\). The elliptic roots \(\alpha,\beta\) have
+different \(13\)-adic valuations. On the unramified quadratic
+extension the unitary even roots are
+\((\alpha/\beta)^e\), \(e=\pm1,\pm3,\pm5\). The three distinct
+non-self-dual pairs give connected centralizer, a product of
+three tori. Thus the even packets and their duals are singletons
+across pure inner forms, spherical on the quasi-split forms.
+The roots of arithmetic Frobenius on the Tate module
+reduce to \(5,20\) at \(29\). Hence its square acts on
+\(\rho_{\Pi_0,29}(3)\) with roots
+\[
+ 13\cdot4^e=23,25,20,7,1,24\pmod{29},
+ \qquad e=1,-1,3,-3,5,-5
+\]
+in that order. Here the ratio is \(20/5\), and the remaining
+factor \(13\) comes from the weight \(-1\) normalization.
+
+We prescribe a single six-dimensional Weil representation \(B\)
+at each \(q_i\), using conjugate identifications. Write
+\(D=\Q_{13}\), let \(D_1/D\) be unramified quadratic and put
+\(M=D_1(u)\), \(u^6=13\). Let \(\tau u=\zeta u\) for a primitive
+sixth root in \(D\), and let \(c_0\) fix \(u\) and induce
+conjugation on \(D_1\). Via local reciprocity take the character
+\(\xi\) of \(W_M\) trivial on \(u\), residue roots of unity and
+second units, with
+\[
+ \xi(1+ux)=\zeta_{13}^{\Tr_{\F_{169}/\F_{13}}(\bar x)}
+\]
+for a primitive thirteenth root \(\zeta_{13}\).
+Its six conjugates are distinct even on wild inertia and after
+reduction at \(29\). They split the coset lines of
+\(R=\Ind_{W_M}^{W_{D_1}}\xi\), permuted transitively, proving
+absolute irreducibility in both characteristics.
+
+The lift for the sign and the lift for the spectrum serve
+different purposes. Take \(s\) over \(\tau^3c_0\). It inverts
+\(\xi\), so \(\xi(s^2)=1\) by odd order. In the right translation
+model the perfect pairing
+\[
+ b(f,g)=\sum_{x\in W_M\backslash W_{D_1}} f(x)g(sxs^{-1})
+\]
+is independent of representatives, invariant under \(h,shs^{-1}\)
+in the two variables, and satisfies \(b(g,f)=b(f,R(s^2)g)\)
+by reindexing. This gives positive conjugate sign. Twist \(R\)
+to obtain \(B\) by a character of order seven,
+trivial on \(13\), from the cyclic group
+\(\F_{169}^{\times}/\F_{13}^{\times}\) of order fourteen. Conjugation
+inverts the twist, so its value on the square of any conjugation
+lift is one. The sign is unchanged. The original monomial
+image has order dividing \(6\cdot13^6\), so a pro-seven inertia
+element acts on \(B\) by a primitive seventh-root scalar.
+
+Now choose an arithmetic Frobenius \(\Phi_0\) of \(D\) over \(c_0\).
+Use reciprocity with geometric uniformizers and project \(M^\times\)
+to the first unit quotient by killing \(u\) and residue roots of
+unity. The coordinate \(v\) of \(\Phi_0^2\) is fixed by \(c_0\).
+Replacing \(\Phi_0\) by \(\Phi=h\Phi_0\) with \(h\in I_M\) of
+coordinate \(w\) changes it to \(v+w+w^{13}\). Take
+\(w=(1-v)/2\). The six eigenvalues of \(B(\Phi^2)\) now have
+exponents \(2\bar\zeta^j\), \(0\le j<6\), on \(\zeta_{13}\).
+They and their pairwise ratios at distinct positions have
+order \(13\), so avoid \(\F_{29}\). The even spectrum is
+unchanged because the even action is unramified. Adjoining
+\(1\) to \(B\) gives a simple fixed line
+also after tensoring with the displayed residual even spectrum.
+The first unit quotient is a \(13\)-group, so wild inertia
+surjects onto it. An element of coordinate one gives the same
+six distinct nontrivial eigenvalues, with cyclotomic value one,
+simultaneously at the two places under the chosen identifications.
+This direct test uses neither size nor divisibility conditions on
+the auxiliary primes in the proof of \cite[Theorem~5.1.8]{Peng}.
+
+\paragraph{The local Fourier--Jacobi forms.}
+At each \(q_i\) the nonzero even lift has local member
+\(\pi_0^\vee\) with the parameter of \(\sigma_0\), by
+\cite[Theorem~4.1(iii,iv)]{GanIchino} with trivial splittings.
+Thus the even singleton calculation applies to the actual
+smaller space. The tempered Bessel theorem
+\cite[Theorem~4.2.1(1)]{Peng} gives a member \(\pi'_1\)
+of parameter \(B\oplus1\) mapping nontrivially to \(\pi_0^\vee\)
+on \(U(V_6)\), suppressing local subscripts. The larger space is
+\(V_7=V_6\perp\langle1\rangle\).
+Here \(\mu\) is unramified quadratic, so its powers \(6,7,1\)
+give the splittings above. The parameter \(B\otimes\mu\) has
+negative conjugate sign and omits \(\mu\). By the packet bijection
+\cite[Theorem~4.4(i)]{GanIchino} there are a skew six-space
+\(W'\) and a member \(\tau_1\) of that parameter with small
+lift \(\pi'_1\).
+
+Write \(\Theta\) for the big lift and \(\omega\) for the line
+oscillator. Composing the quotient onto \(\pi'_1\) with the
+Bessel map gives a nonzero element of
+\[
+ \Hom_{U(V_6)}(\Theta_{W',V_7}(\tau_1),\pi_0^\vee)
+ \simeq
+ \Hom_{U(W')}(\Theta_{V_6,W'}(\pi_0^\vee)\otimes\omega,\tau_1).
+\]
+Both sides compute maps from the larger oscillator to
+\(\pi_0^\vee\boxtimes\tau_1\) by taking one maximal isotypic
+quotient at a time \cite[\S\S5.1--5.2]{GanIchino}. The map forces the even big lift to be nonzero. It is
+irreducible by temperedness
+\cite[Theorem~4.1(v)]{GanIchino}. For this reverse direction
+multiply the Hermitian form by a nonzero trace-zero scalar
+and the skew form by its inverse, then interchange the factors.
+This gives the same oscillator with the two actions switched
+\cite[\S2.2]{IchinoTheta}. For the labels use the original forward
+correspondence \cite[Theorem~4.1(iii,iv)]{GanIchino}.
+The dual even singleton identifies \(W'\) with \(W\) locally
+and the even lift with \(\sigma_0\).
+
+The parameter of \(\tau_1\) is discrete with a single Jordan
+block of Deligne size one. The no-hole and alternating-character
+conditions of \cite[\S3.5, Corollaire]{MoeglinRenard} are empty,
+so \(\tau_1\) is supercuspidal. By \cite[Theorem~7.14]{Stevens}
+in odd residue characteristic write
+\(\tau_1=\mathrm{c\text{-}Ind}_J^{U(W)}D_J\), with \(J\)
+compact open since the center is compact. Restricting the
+nonzero map above and averaging over \(J\) exhibits \(D_J\)
+in \(\sigma_0\otimes\omega\). We will take \(\sigma_1\) on the
+pairing side, so its local member must be \(\tau_1^\vee\).
+
+\paragraph{A split test for the auxiliary transfer.}
+Choose one further good finite place \(t\) of \(F^+\), split in
+\(F\), away from \(29\) and all preceding exceptions. Write
+\(C=\GL_6(\mathcal O_t)\) and \(\kappa\) for the residue field.
+We impose a compact type forcing supercuspidality at \(t\).
+We need no specification on a central uniformizer.
+
+The spherical tempered principal series \(\sigma_{0,t}\) has
+as first congruence invariants the full finite flag module by
+Iwasawa decomposition. Its unitary inducing characters have no
+reducibility ratio. The split line oscillator contains the
+permutation module of nonzero rows over \(\kappa\), using
+indicators of primitive residue classes in the row polarization.
+The determinant characters are trivial on \(C\).
+The product therefore contains the orbit of the row \(e_6^*\)
+and the flag with lower triangular stabilizer. Their common
+stabilizer is \(H=\operatorname{diag}(B_5^-,1)\).
+
+Take a finite cuspidal representation \(D_t\) of \(\GL_6(\kappa)\),
+for example from a regular character of the degree-six extension
+by Green's construction. Its dual occurs in this orbit module.
+Indeed choose in the dual a vector \(v\) transforming by a
+nondegenerate character of the upper unitriangular group.
+To construct it, take a nonzero character space on the last
+column radical and move the character by \(\GL_5\) to entry
+\((5,6)\). Continue downwards with column \(j\), acting by
+\(\GL_{j-1}\) on the first coordinates, preserving earlier
+choices. A vector fixed by this whole column would be fixed by
+the radical of the parabolic of type \((j-1,7-j)\), since all
+later characters vanish on its other entries. Cuspidality
+therefore permits a nontrivial character at \((j-1,j)\)
+at each step. For \(1\ne h\in H\) let \(i\) be its last row
+differing from the identity. Then \(h\) normalizes the column
+\(i+1\) radical and moves its character, by the last row of
+the inverse leading \(i\)-block. Thus \(hv\perp v\) for an
+invariant Hermitian form. The sum of \(hv\) over \(H\) has
+inner product \(\|v\|^2\) with \(v\). Finite reciprocity proves
+the occurrence.
+
+Any irreducible smooth representation containing the inflated
+\(D_t\) is supercuspidal. Otherwise exactness of the compact
+type functor puts the type in a proper parabolic induction.
+By Iwasawa decomposition and compact reciprocity this would
+give a nonzero quotient of \(D_t\) trivial on the corresponding
+finite unipotent radical.
+
+\begin{lemma}[Spherical globalization at \(29\)]
+\label{lem:spherical-globalization-29}
+There exists a cuspidal \(\sigma_1\) on \(U(W)\) with nonzero
+Fourier--Jacobi period against \(\sigma_0\), with the prescribed
+dual members at \(q_1,q_2\), supercuspidal at \(t\) and spherical
+above \(29\). The definite lift
+\(\pi_1=\theta_{W,V_7}(\overline{\sigma_1})\) has a nonzero
+diagonal period with \(\pi_0\). Their base changes are
+\(\Pi_0\) for \(\pi_0\) and
+\[
+ \Pi_1=\Pi_1^\natural\boxplus1,\qquad
+ \Pi_1^\natural=\operatorname{BC}(\overline{\sigma_1})\otimes\mu^{-1}
+\]
+for \(\pi_1\). The six-block is cuspidal with parameter \(B\)
+at both \(q_i\). Both definite representations are trivial at
+infinity and spherical above \(29\).
+\end{lemma}
+
+\begin{proof}
+Let \(S\) consist of the real places, \(q_1,q_2,t\) and the
+place \(v\) above \(29\). Both quadratic subfields used to
+define \(F\) are inert at \(29\), so \(v\) splits in \(F\).
+At \(v\) use the spherical vector of \(\sigma_0\) times the
+indicator of the integral lattice in the split line oscillator.
+The splitting is unramified, the trace character has conductor
+the integers and the indicator is hyperspecial-fixed.
+At the inert places use the \(D_J\) just obtained and at \(t\)
+the inflated \(D_t^\vee\).
+
+At each real place tensor the lowest vector of \(\sigma_0\)
+with the line vacuum. In the compatible Fock models the
+seven-space vacuum is the product of the six-space and line
+vacua. Thus the line character is their quotient \(\det_1\).
+The tensor is killed by the lowering operators and generates
+the irreducible holomorphic module of lowest type
+\(\det_1^4\det_2^{-3}\) by the real calculation in
+\cite[Proposition~5.1.5(c) and p.~42]{Peng}.
+This is the local choice for \(\overline{\sigma_1}\).
+
+We give the evaluation argument since the spherical requirement
+is extra in \cite[Proposition~5.1.5]{Peng}. Choose a nonzero
+vector \(b\) in the indicated types in
+\(\sigma_{0,S}\otimes\mathcal S(L_S)\), where \(L\) is a
+rational polarization for the line oscillator. It lies in
+\(U\otimes D'\) for finite spans of its two sets of coordinates.
+As \(a,d\) vary outside \(S\), the functionals
+\[
+ u\longmapsto(u\otimes a)(1),\qquad
+ y\longmapsto\sum_{x\in L(F^+)}y(x_S)d(x^S)
+\]
+span \(U^\vee\) and \((D')^\vee\), respectively. For the
+first, outside right translations turn common vanishing into
+vanishing on the subgroup with identity \(S\)-coordinates.
+Its rational left translates are dense by weak approximation
+on the rational Cayley chart of \(U(W)\). For the second,
+given \(y\ne0\), choose a rational \(x_0\) with
+\(y((x_0)_S)\ne0\) by weak approximation. Outside \(S\) take
+compact integral cosets through \(x_0\), shrinking one finite
+coset to its point. The fixed finite supports restrict the
+sum to a single fractional-ideal lattice. Schwartz decay gives
+summable domination, so the sums tend to \(y((x_0)_S)\).
+
+The outside choices are independent. Hence a finite sum of
+products of cusp forms with theta functions detects \(b\) at
+the identity. Multiplication intertwines the diagonal action
+at \(S\). Its nonzero image retains the compact types, the
+lowest modules and hyperspecial invariance. At each \(q_i\)
+compact reciprocity gives a nonzero map out of the irreducible
+induction \(\tau_1\). Every proper constant term vanishes,
+since evaluation after translation factors through unipotent
+coinvariants there. The image is thus cuspidal. Projecting
+onto a nonzero cuspidal summand preserves the types. Take
+\(\sigma_1\) contragredient to that summand. Some product in
+the sum then pairs nontrivially, giving the Fourier--Jacobi
+period and the claimed local conditions.
+
+At \(t\) apply the full quasi-split classification. A nontrivial
+Arthur string gives proper parabolic support on the split general
+linear group, impossible for the supercuspidal just obtained.
+The parameter is therefore generic. Now \cite[\S2.3 and
+Theorem~2.6]{ChenZou} and disjointness of local packets
+identify its localizations at both \(q_i\). For
+\(\overline{\sigma_1}\) these are \(B\otimes\mu\). Their
+irreducibility excludes any global sum. This is the order of
+the argument in \cite[proof of Lemma~6.14]{ChenZou}.
+The resulting cuspidal conjugate self-dual transfer has
+argument exponents \(7,5,3,-1,-3,-5\) at the chosen embeddings,
+by the real lowest type, and the opposite exponents at their
+conjugates. They are distinct and odd, so the transfer is
+regular algebraic and tempered by \cite[Definition~2.3.2 and
+Proposition~2.3.3(1)]{LTXZZDeformation}.
+
+Express the even form in the nonzero Fourier--Jacobi period
+as a sum of reverse lifts from \(\overline{\pi_0}\). Some
+term still gives a nonzero period. The seesaw
+\cite[Lemma~5.1.4]{Peng} turns that term into a nonzero period
+on \(\pi_0\otimes\theta_{W,V_7}(\overline{\sigma_1})\).
+The target is anisotropic, so \cite[Proposition~4.4.1]{Peng}
+identifies the irreducible lift by its local members. They
+are the specified Bessel members at the \(q_i\) and trivial
+at infinity.
+
+At split unramified places use first projection for both groups.
+For the odd lift \cite[\S8.1.3, Lemma~8.4]{IchinoTheta} applies
+to the unitary inducing characters of \(\overline{\sigma_1}\).
+It twists them by \(\chi_{V_7}^{-1}\chi_W=\mu^{-1}\) and adds
+\(\chi_W=1\). For equal rank with trivial splittings the support
+is unchanged. Indeed in the split matrix polarization the action is
+\[
+ f(X)\longmapsto
+ |\det g|^{-3}|\det h|^{-3}f(h^{-1}Xg^{-t}).
+\]
+The target acts by pullback and the source Siegel Levi by a
+positive modulus in \cite[\S2.1]{LiTheta}. Partial Fourier
+transform changes these by positive Jacobians only. The Levi
+realizes every determinant, fixing both phases, and the
+displayed powers are the inverse half Jacobians. In the raw
+right variable \(g^{-t}\) the input support is
+\(\rho^\vee|\det|^{-3}\) for original support \(\rho\).
+The equal-size matrix correspondence dualizes the raw support
+\cite[\S1.3]{MossTrias}, so the left modulus restores \(\rho\).
+Conjugating the lift gives the asserted even support.
+These rules apply also at \(v\).
+
+For each definite output first apply \cite[Theorem~2.1 and
+(2.4)]{ChenZou}. At almost every split place all the roots
+just computed have modulus one. An Arthur string of length
+at least two would give two roots whose ratio is the residue
+cardinality. Thus both transfers are isobaric with unitary
+cuspidal constituents. They agree with the claimed expressions
+at almost all degree-one places of \(F/F^+\), since the other
+projection gives the conjugate-dual identity. Apply
+\cite[Theorem~A]{Ramakrishnan} to this quadratic extension.
+\end{proof}
+
+\paragraph{Fixed levels.}
+At \(v\) identify the pair with the standard
+\(\GL_7,\GL_6\) and choose compatible hyperspecial subgroups.
+Fix the other variables of a nonzero period to obtain a nonzero
+local functional. We use local multiplicity one for this split
+pair. Use opposite Whittaker characters from an additive
+character of conductor \(\mathcal O_v\). The functional is
+proportional to the Whittaker Rankin integral at \(s=1/2\), where the
+determinant exponent \(s-1/2\) vanishes. The spherical value
+is the local Rankin factor \cite[(4)]{Matringe}, finite and
+nonzero by temperedness. We can therefore retain the spherical
+vectors there.
+
+Take neat levels \(K_6,K_7\) fixing a period vector with
+\(K_6\) contained in the inverse image of \(K_7\) under the
+embedding. Use \(K_6\) also on the diagonal
+\cite[3.1.11(3)]{LTXZZ}. Shrink away from \(29\) as necessary.
+Outside a fixed finite set use compatible self-dual lattices and
+hyperspecial levels. Include all exceptions away from \(29\)
+in the fixed omissions, in particular \(q_1,q_2,t\) and both
+places of \(F\) over \(t\) in the deformation problem.
+
+On the finite definite double quotients the diagonal sum
+\(P\) is a nonzero scalar multiple of the period on these
+invariants. The full finite-adelic Hecke actions are defined
+over \(\Q\) and closed under adjoints. Their finite-dimensional
+images are semisimple, so the isotypic projections are defined
+over a number field after splitting these algebras. Thus we
+can take a vector with algebraic coordinates detected by \(P\).
+Fix a sufficiently large coefficient ring of integers
+\(\mathcal O\) at \(29\), uniformizer \(\varpi\), fraction
+field \(K\) and \(A_i=\mathcal O/(\varpi^i)\). Clearing
+denominators gives a fixed integral period vector \(f\) with
+\(P(f)\ne0\), before any choice of raising prime or precision.

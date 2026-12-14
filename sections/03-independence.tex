@@ -1,12 +1,12 @@
 \section{Independence at three primes}\label{sec:independence}
 
-This section proves the lower bound: the classes \(\cl(A)\) and
-\(\cl(B)\) are independent modulo seven.  The tool is a linear
-functional \(\lambda_p\) on Abel--Jacobi classes, defined at a good
-prime \(p\) by intersection with two graphs of Frobenius.
-Theorem~\ref{thm:graph-functional} says that \(\lambda_p\) is a
-functional of the global class and computes it, for a Fano cycle, from
-the lines fixed by the maps \(hF\) with \(h\in A_5\).  Its proof
+We prove that \(\cl(A)\) and \(\cl(B)\) are independent modulo
+seven. At a good prime \(p\), intersecting with two Frobenius
+graphs gives a functional \(\lambda_p\) on reduced cycles.
+Theorem~\ref{thm:graph-functional} shows that it factors through
+\(\Lambda_p\) on global Abel--Jacobi classes and computes its
+value for a Fano cycle from the lines fixed by the maps \(hF\)
+with \(h\in A_5\).  Its proof
 occupies Section~\ref{subsec:graph-proof}.  On a first reading one may
 retain the statement and formula~\eqref{eq:detector}, and pass to the
 three measured rows in Section~\ref{subsec:rows}.
@@ -252,13 +252,21 @@ polarizations, hence have the same degree, and \(\deg N=4\).
 
 The map \(L\mapsto D_1(L)+D_2(L)\) from \(S_s\) to the symmetric square
 \(D^{(2)}\) has degree four.  Indeed two general lines \(M_1,M_2\) of
-\(D\) are skew and span a hyperplane whose section of \(X_s\) is a
-smooth cubic surface.  A line \(L\) with \(\{D_1(L),D_2(L)\}=\{M_1,M_2\}\)
+\(D\) lie in distinct planes through \(\ell_0\) and meet \(\ell_0\)
+in distinct points, so they are skew. Their two points on \(Q_0\)
+span a general secant. Thus their span is a general hyperplane
+through \(\ell_0\). Its section is smooth by Bertini off \(\ell_0\),
+and the tangent hyperplanes along \(\ell_0\) form at most a curve
+in the dual plane. A line \(L\) with \(\{D_1(L),D_2(L)\}=\{M_1,M_2\}\)
 is a common transversal of \(M_1\) and \(M_2\) on that surface.  Two
 skew lines on a smooth cubic surface have five common transversals,
 which are mutually disjoint.  One of them is \(\ell_0\), which meets
-every line of \(D\).  The other four do not meet \(\ell_0\), and they
-are the preimages.  Since \(D^{(2)}\to J(D)\) is birational, the map
+every line of \(D\). The other four are disjoint from \(\ell_0\)
+and project onto the secant. None passes through the node of
+either residual pair of lines. At such a node the two lines
+span the tangent plane to the cubic surface, whose third line
+is \(\ell_0\). Hence each of the four transversals recovers the
+two selected lifts. Since \(D^{(2)}\to J(D)\) is birational, the map
 \((f_{45},f')\colon S_s\to R_z\times R'\), where
 \(f'=\rho'(D_1)+\rho'(D_2)\), has degree \(4\cdot4=16\).
 
@@ -796,8 +804,8 @@ rows with nonzero minor force \(a\equiv b\equiv0\) modulo seven.
 \end{proof}
 
 \begin{remark}[The two zeros]\label{rem:zeros}
-A different choice of \(G_p\) multiplies a row by a unit, so only the
-rank of the matrix has a meaning.  The entries of \(A\) at \(23\) and
+A different choice of \(G_p\) multiplies a row by a unit,
+preserving both its zeros and the independence of each pair.  The entries of \(A\) at \(23\) and
 of \(B\) at \(97\) are zero.  The minor of the rows \((97,653)\) does
 not involve the first, and the minor of the rows \((23,653)\) does not
 involve the second; writing \(a\) and \(b\) for these two entries, all
