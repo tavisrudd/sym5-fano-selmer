@@ -6,7 +6,7 @@ Tavis Rudd — December 2026.
 
 ## Read the paper
 
-[**Open the paper (PDF) →**](sym5_fano_selmer.pdf) · [Visual guide (PDF)](visual_proof/selmer_visual_proof.pdf) · [Related papers](#related-papers)
+[**Open the paper (PDF) →**](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf) · [Visual guide (PDF)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · [Related papers](#related-papers)
 
 Let `E` be the elliptic curve `y^2 = x^3 - x^2 - 77x + 289` over the
 rationals (conductor 176, Cremona label 176c2). The Bloch–Kato conjecture
@@ -18,7 +18,7 @@ and prove that nothing else is there, when its rank is greater than one?
 
 ## Visual companion
 
-[**Can two cycles fill the whole lattice?**](visual_proof/selmer_visual_proof.pdf) · Eight plates
+[**Can two cycles fill the whole lattice?**](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · Eight plates
 
 On the cover each point is a possible relation between two cycles
 modulo seven. Follow the three tests through the proof of an integral
@@ -26,18 +26,18 @@ basis, then see where an additional hypothesis enters the argument
 for a double zero. The guide uses the paper’s certified computations
 as inputs.
 
-[![Cover. On the grid of coefficient pairs modulo seven, the three sets missed at 23, 97 and 653 meet only at the origin.](visual_proof/pages/page-1.png)](visual_proof/selmer_visual_proof.pdf)
+[![Cover. On the grid of coefficient pairs modulo seven, the three sets missed at 23, 97 and 653 meet only at the origin.](visual_proof/pages/page-1.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf)
 
 <p>
 <a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
-<a href="#user-content-proof-plate-1"><img src="visual_proof/pages/page-2.png" width="110" alt="Go to proof plate 1"></a>
-<a href="#user-content-proof-plate-2"><img src="visual_proof/pages/page-3.png" width="110" alt="Go to proof plate 2"></a>
-<a href="#user-content-proof-plate-3"><img src="visual_proof/pages/page-4.png" width="110" alt="Go to proof plate 3"></a>
-<a href="#user-content-proof-plate-4"><img src="visual_proof/pages/page-5.png" width="110" alt="Go to proof plate 4"></a>
-<a href="#user-content-proof-plate-5"><img src="visual_proof/pages/page-6.png" width="110" alt="Go to proof plate 5"></a>
-<a href="#user-content-proof-plate-6"><img src="visual_proof/pages/page-7.png" width="110" alt="Go to proof plate 6"></a>
-<a href="#user-content-proof-plate-7"><img src="visual_proof/pages/page-8.png" width="110" alt="Go to proof plate 7"></a>
-<a href="#user-content-proof-plate-8"><img src="visual_proof/pages/page-9.png" width="110" alt="Go to proof plate 8"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=2"><img src="visual_proof/pages/page-2.png" width="110" alt="Go to proof plate 1"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=3"><img src="visual_proof/pages/page-3.png" width="110" alt="Go to proof plate 2"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=4"><img src="visual_proof/pages/page-4.png" width="110" alt="Go to proof plate 3"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=5"><img src="visual_proof/pages/page-5.png" width="110" alt="Go to proof plate 4"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=6"><img src="visual_proof/pages/page-6.png" width="110" alt="Go to proof plate 5"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=7"><img src="visual_proof/pages/page-7.png" width="110" alt="Go to proof plate 6"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=8"><img src="visual_proof/pages/page-8.png" width="110" alt="Go to proof plate 7"></a>
+<a href="https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=9"><img src="visual_proof/pages/page-9.png" width="110" alt="Go to proof plate 8"></a>
 </p>
 
 <details>
@@ -45,35 +45,35 @@ as inputs.
 
 <a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 1. Five marked edges give five elliptic coordinates. Swapping two degree-one factors cancels the permutation sign.](visual_proof/pages/page-2.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 1. Five marked edges give five elliptic coordinates. Swapping two degree-one factors cancels the permutation sign.](visual_proof/pages/page-2.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=2)
 
 <a id="proof-plate-2" name="proof-plate-2"></a><a name="user-content-proof-plate-2"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 2. Two Frobenius graphs leave the fifth coordinate. The three measured rows vanish on the axes and diagonal of the coefficient plane.](visual_proof/pages/page-3.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 2. Two Frobenius graphs leave the fifth coordinate. The three measured rows vanish on the axes and diagonal of the coefficient plane.](visual_proof/pages/page-3.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=3)
 
 <a id="proof-plate-3" name="proof-plate-3"></a><a name="user-content-proof-plate-3"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 3. Eight line embeddings each extend six ways. Two independent tests on four unit classes leave a plane.](visual_proof/pages/page-4.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 3. Eight line embeddings each extend six ways. Two independent tests on four unit classes leave a plane.](visual_proof/pages/page-4.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=4)
 
 <a id="proof-plate-4" name="proof-plate-4"></a><a name="user-content-proof-plate-4"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 4. The certified interval about one is narrower than the denominator bound allows for any other rational. The two rank bounds meet.](visual_proof/pages/page-5.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 4. The certified interval about one is narrower than the denominator bound allows for any other rational. The two rank bounds meet.](visual_proof/pages/page-5.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=5)
 
 <a id="proof-plate-5" name="proof-plate-5"></a><a name="user-content-proof-plate-5"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 5. At 71 the extra tensor vanishes modulo 29. Restriction preserves the nonzero class, forcing a central zero under hypothesis (P).](visual_proof/pages/page-6.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 5. At 71 the extra tensor vanishes modulo 29. Restriction preserves the nonzero class, forcing a central zero under hypothesis (P).](visual_proof/pages/page-6.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=6)
 
 <a id="proof-plate-6" name="proof-plate-6"></a><a name="user-content-proof-plate-6"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 6. Under (D), pulling the odd test back to the even graph leaves one component. The Frobenius sizes permit only the inertia step from one to p squared.](visual_proof/pages/page-7.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 6. Under (D), pulling the odd test back to the even graph leaves one component. The Frobenius sizes permit only the inertia step from one to p squared.](visual_proof/pages/page-7.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=7)
 
 <a id="proof-plate-7" name="proof-plate-7"></a><a name="user-content-proof-plate-7"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 7. Under (D), cancelling the extra precision leaves a positive exponent in one local pairing. All other terms vanish, contrary to reciprocity.](visual_proof/pages/page-8.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 7. Under (D), cancelling the extra precision leaves a positive exponent in one local pairing. All other terms vanish, contrary to reciprocity.](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=8)
 
 <a id="proof-plate-8" name="proof-plate-8"></a><a name="user-content-proof-plate-8"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 8. Three strictly positive twist intervals isolate the rational zero under (P) or (D). Symmetry and the derivative give order two.](visual_proof/pages/page-9.png)](visual_proof/selmer_visual_proof.pdf)
+[![Plate 8. Three strictly positive twist intervals isolate the rational zero under (P) or (D). Symmetry and the derivative give order two.](visual_proof/pages/page-9.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=9)
 
 </details>
 
@@ -229,7 +229,7 @@ Run `make visual-update` to regenerate them after editing the
 
 ## Files
 
-- [Manuscript PDF](sym5_fano_selmer.pdf) and
+- [Manuscript PDF](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf) and
   [LaTeX source](sym5_fano_selmer.tex), with sections in
   [`sections/`](sections/) and the bibliography in `refs.bib`.
 - [`verification/`](verification/) contains the computational supplement:
