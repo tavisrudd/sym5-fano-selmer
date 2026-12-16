@@ -1,6 +1,6 @@
 # Claim audit
 
-Of 60 claims, 47 are absent, 11 are fragments, 0 are conditional deductions
+Of 62 claims, 49 are absent, 11 are fragments, 0 are conditional deductions
 and 2 are complete. Of 125 reviewer terminals, 7 are auxiliary results.
 
 Run `python3 -B lean/verification/review_claim.py lem:models --types`

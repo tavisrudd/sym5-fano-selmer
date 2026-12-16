@@ -1,0 +1,12 @@
+971 202 0 932667 552
+971 202 1 942842 626
+971 202 2 942842 388
+971 202 3 956676 335
+971 -202 0 932667 552
+971 -202 1 942842 569
+971 -202 2 942842 331
+971 -202 3 956676 335
+71 26 all fixed-locus and incidence sums agree
+71 -26 all fixed-locus and incidence sums agree
+71 29 all fixed-locus and incidence sums agree
+71 -29 all fixed-locus and incidence sums agree

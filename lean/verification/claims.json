@@ -665,6 +665,16 @@
       "statement_digest": "1044204b73887a5a2a99a2a0f11f80865329ae116a0e3640a0af1c16f2bb4d99"
     },
     {
+      "manuscript_label": "thm:saturated-29",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Classes of A and B in the 29-adic integral Selmer group.",
+      "hypotheses": "The two good specializations at 71 and 971 with the marked graph transport.",
+      "conclusion": "A and B span a saturated free summand of rank two.",
+      "cautions": "This gives no upper bound at 29. The graph rows are computed outside Lean.",
+      "statement_digest": "04c8b46ca36c38d239ed228695ab197e98d3cd6994d82f7e45804ef2af2b7b12"
+    },
+    {
       "manuscript_label": "lem:elliptic-image-29",
       "coverage": "absent",
       "declarations": [],
@@ -793,6 +803,16 @@
       "conclusion": "There is a totally real abelian tail Ω with independent cyclic fields of degree 29ʲ for every j ≥ 1. For d = 3, −11, −33 and each continuous finite-order character of Gal(Ω/ℚ), the twisted central order and rational 29-adic Selmer dimension both vanish. For each finite k in Ω the untwisted integral finite Selmer groups over k and kF₀ are isomorphic by restriction, and the two untwisted analytic orders agree.",
       "cautions": "Use compatible complex and 29-adic realizations over a field containing the character values. No upper bound for the untwisted rank at 29 follows.",
       "statement_digest": "55076698fa1949ba389dea6d1072d1ff219f00f44d80d78bca2593d429fdb43d"
+    },
+    {
+      "manuscript_label": "thm:quadratic-transfer",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Normalized fifth symmetric power over an imaginary quadratic field M.",
+      "hypotheses": "Non-CM elliptic curve over the rationals, good at 29 with full mod-29 image, M unramified at 29, both central values nonzero.",
+      "conclusion": "The rational and integral Bloch–Kato groups over M at 29 vanish.",
+      "cautions": "No vanishing claim for the torsion quotient. The cyclic extension and weight comparisons are external to Lean.",
+      "statement_digest": "72c660742625512004391d6781901b159f540d27f68e758b6958730fd912d23a"
     }
   ],
   "machinery": [

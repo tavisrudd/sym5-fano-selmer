@@ -13,8 +13,16 @@ rationals (conductor 176, Cremona label 176c2). We prove that the central order
 of the symmetric fifth power L-function and the seven-adic Bloch–Kato
 Selmer dimension are both two. Two Fano surfaces give an integral
 basis. A specialization of one cycle at 71 supplies the 29-adic class
-used to prove the central zero by reciprocity. The proof is
+used to prove the central zero by reciprocity. Adding the test at 971
+gives a saturated rank-two summand at 29. The proof is
 computer-assisted and assumes no Riemann hypothesis.
+
+For any non-CM elliptic curve over the rationals with good reduction
+and full residual image at 29, we also prove a transfer theorem.
+Over an imaginary quadratic field unramified at 29, nonvanishing
+of the two central values for the curve and its quadratic twist
+forces both the rational and integral 29-adic Selmer groups of the
+normalized fifth power to vanish.
 
 ## Visual companion
 

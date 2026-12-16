@@ -6,6 +6,9 @@ folder accompanies the current manuscript. The DOI 10.5281/zenodo.24802771
 resolves to the latest released version. Each released version has its
 own DOI and version label.
 
+The [two-prime test at 29](detectors29/README.md) includes a separate
+manifest and replay for the two independent classes.
+
 This folder contains every program, input and compact output on which a
 computer-assisted statement of the article rests, together with the controls
 in Appendix A. `SHA256SUMS` lists the SHA-256 hash of every file in the

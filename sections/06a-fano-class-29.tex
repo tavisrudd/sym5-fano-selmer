@@ -1,7 +1,7 @@
 \subsection{A nonzero class at 29}\label{subsec:fano-29}
 
 Set \(F^+=\Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and
-\(T_{29}=\Sym^5 T_{29}(E)(-2)\). We shall use the class of a single
+\(T_{29}=\Sym^5 T_{29}(E)(-2)\). For the central zero we need only one
 surface. Its nonzero reduction is what lets us test the
 ramification of the graph at arbitrarily high precision.
 
@@ -145,3 +145,64 @@ cohomology into rational cohomology, even though the rational local
 group at \(71\) is zero. Corestriction after restriction to \(F\)
 is multiplication by four.
 \uses{def:cycles-AB,prop:sym5-projector,lem:calibration}\end{proof}
+
+\paragraph{The second direction.}
+At \(71\) the same test kills \(B\). Changing the prime separates
+the cycles without changing the coefficient lattice.
+
+\begin{theorem}[Saturation at 29; computer-assisted]\label{thm:saturated-29}\coverage{absent}\uses{thm:fano-class-29,prop:reciprocal-pair,lem:detector,thm:graph-functional}\imports{arith-neron,analytic-niziol,analytic-fano}\evidence{two-markings-29}
+The classes of \(A,B\) span a saturated free summand of rank two
+in \(H^1_f(\Q,T_{29})\).
+\end{theorem}
+
+\begin{proof}
+The integral construction and crystalline argument of
+Theorem~\ref{thm:fano-class-29} apply also to \(B\). At \(q=71,971\)
+the markings of \(z,w\) are \((\pm29,\pm26)\) and
+\((\pm370,\pm202)\), respectively. The smoothness and discriminant
+tests above pass at all eight markings. Both root curves and \(E\)
+have group order \(n=87,957\), respectively, with \(v_{29}(n)=1\).
+The eigenvalues \(1,q\) are distinct modulo \(29\) and only \(i=2\)
+among \(0,\ldots,5\) gives \(q^{i-2}=1\bmod29\).
+Thus we again have a single graph coordinate. The central projection
+applies since \(29\nmid60\) and the deleted permutation representation
+is absolutely simple by double transitivity and semisimplicity.
+
+Use the five raw logarithms \(r\) of Lemma~\ref{lem:detector},
+now reduced modulo \(29\). Put \(d=3q^2+4q+3\) and \(t=5q^2+6q+5\).
+The root graph logarithm including the factor eight is
+\[
+ d^{-1}H^t r,\qquad
+ H=(0,(q-1)^2,t,-t,-14q^2-20q-14)^t .
+\]
+Indeed, repeat the preceding minor calculation with the five
+slots weighted by \(H\). The difference on inserting the central
+projector vanishes in all \(300\) coordinates. The sum over the
+sixty conjugates is \(480d\) times the oriented graph tensor
+\((q-1)^2D/10\), by polynomial expansion in all \(100\) exterior
+coordinates (\path{detectors29/pencil.gp}). Dividing by \(60d\)
+accounts for the cup scale and inverse surface together.
+Here \(d\equiv11,9\), respectively.
+
+With the lexicographically first generators of order \(n\) in
+the root charts, the logs for \(z,w\) are \(8,0\) at \(71\) and
+\(28,6\) at \(971\), the same for either sign. Lift each exponent
+to be zero modulo \(n/29\). Transport by \(9\kappa_0\phi_z\)
+for \(A\) and \(\kappa_0\kappa_w\) for \(B\), then take the
+half-trace. In the order-\(29\) generators \((0,17)\) and
+\((187,62)\) of the target subgroups, the rows are
+\[
+ \begin{array}{c|rr}
+ q&A&B\\ \hline
+ 71&3&0\\
+ 971&6&4
+ \end{array}
+ \qquad \det=12\bmod29.
+\]
+Both rows factor through global reduction by the specialization
+argument above. Thus the classes are independent modulo \(29\)
+in the integral Selmer group. This group is finitely generated
+by finiteness of cohomology with restricted ramification and
+torsion-free by the invariant calculation at \(5\). The two
+classes therefore extend to a basis.
+\uses{lem:smoothness,lem:arithmetic-diagonal,lem:calibration}\end{proof}

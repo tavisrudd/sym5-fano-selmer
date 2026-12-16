@@ -731,8 +731,8 @@
     },
     "analytic-allen": {
       "citation": "AllenAdjoint",
-      "pinpoint": "Theorem A(1)",
-      "used": "Adjoint Selmer vanishing.",
+      "pinpoint": "Theorem A(1), §2.1.1 and Theorem 2.1.2(2),(3)",
+      "used": "Adjoint Selmer vanishing and labelled weights of the rank-six representation and the twisting character.",
       "conventions": [
         {
           "aspect": "hypothesis",

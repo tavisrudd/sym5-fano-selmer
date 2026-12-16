@@ -1,0 +1,6 @@
+input minor -10 output minor 7680
+raw projection and diagonal form pass, all 300 + 100 coordinates
+23 mod 7 unit row [0, 4, 1, 6, 1]~
+97 mod 7 unit row [0, 2, 2, 5, 3]~
+71 mod 29 unit row [0, 28, 0, 0, 28]~
+971 mod 29 unit row [0, 10, 8, 21, 15]~

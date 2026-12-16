@@ -143,6 +143,14 @@
         "cd verification && set -o pipefail && sage -python selmer_29_incidence.py 42 | cmp - selmer_29_incidence_42.json",
         "cd verification && set -o pipefail && sage -python selmer_29.py | cmp - selmer_29.json"
       ]
+    },
+    "two-markings-29": {
+      "role": "Fixed lines, marked sums, graph identities and elliptic transport for both cycles at 71 and 971.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "bash verification/detectors29/check.sh --full"
+      ]
     }
   }
 }

@@ -161,6 +161,21 @@ in Section~\ref{subsec:rational-factor}; the local factors and signs
 of the twists enter the calculation before ball integration.
 
 
+\emph{The second class at 29.}
+For Theorem~\ref{thm:saturated-29}, \path{detectors29/star.py}
+uses the four representatives of Lemma~\ref{lem:detector}.
+For each marking the fixed-line counts in that order are
+\[
+ (6027,5042,5042,4116),\qquad
+ (932667,942842,942842,956676).
+\]
+The program compares the counts with the trace formula, recovers
+the graph by linear algebra independently of the polynomial row
+and checks the transport on the elliptic curves.
+The separate Sage calculation in \path{detectors29/replay.py}
+checks all markings at \(71\) and the two \(w\)-markings at \(971\).
+The latter check only needs the indicated slot in each class.
+
 \emph{Fixed lines.}  For a marked cubic over \(\F_p\) and
 \(h\in A_5\), the lines fixed by \(hF\) are the \(\F_p\)-rational lines
 of the twisted form of the cubic in which the coordinates are permuted
