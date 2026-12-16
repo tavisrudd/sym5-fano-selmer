@@ -35,7 +35,7 @@ piece of \(T\) has character
  T^+=\mathrm{Fil}^3T,\qquad V^+=T^+\otimes\Q_7 .
 \]
 
-\begin{proposition}[Local conditions]\label{prop:local-conditions}
+\begin{proposition}[Local conditions]\label{prop:local-conditions}\coverage{absent}\imports{arith-bk-dimension,arith-dainobu}
 \begin{enumerate}
 \item Let \(E'\) be an elliptic curve over \(\Q\),
   \(T'=\Sym^5T_7(E')(-2)\) and \(V'=T'\otimes\Q_7\).  For every prime
@@ -117,32 +117,28 @@ invariant coset has a representative \(v\in V^{I}\), and the cocycle
 \(g\mapsto gv-v\) vanishes on \(I\).
 \end{proof}
 
-\begin{corollary}\label{cor:cycles-in-selmer}
+\begin{corollary}\label{cor:cycles-in-selmer}\coverage{absent}\uses{prop:reciprocal-pair}\imports{arith-cycle-finite}
 \(\cl(A)\) and \(\cl(B)\) lie in \(\Sel(T)\).
 \end{corollary}
 
 \begin{proof}
 By Proposition~\ref{prop:local-conditions}(1) the conditions at
 \(p\ne7\) are empty, and \(H^1(\mathbf R,V)=0\).  At \(7\) we use
-\cite[Theorem~3.2]{Niziol}, whose hypotheses are: \(\mathcal X\) is a
-smooth projective scheme over a complete discrete valuation ring \(\mathcal
-V\) whose fraction field \(L\) has characteristic zero and whose residue
-field is perfect of characteristic \(p\).  Its conclusion is that the
-cycle class map on cycles of codimension \(i\) on \(\mathcal X_L\) that
-are homologically trivial, with rational coefficients, takes values in
-\(H^1_f(G_L,H^{2i-1}(\mathcal X_{\overline L},\Q_p(i)))\).  We apply it
-with \(\mathcal V=\Z_7\), \(\mathcal X\) the fifth power of the abelian
-scheme over \(\Z_7\) with generic fibre \(E\), which exists because
-\(E\) has good reduction at \(7\), and \(i=3\).  The restriction of
-\(\cl(A)\) to \(G_{\Q_7}\) is the class of \(A\) over \(\Q_7\), and
-\(A\) is homologically trivial, so this restriction lies in \(H^1_f\)
-of \(H^5(\overline{E}{}^5,\Q_7(3))\).  The correspondence \(\Pi\) is
-defined over \(\Z_7\) and \(\Pi A=A\); since \(H^1_f\) is functorial for
-maps of crystalline representations, the class lies in
-\(H^1_f(\Q_7,\Pi H^5)=H^1_f(\Q_7,V)\).  The same holds for \(B\).
-\end{proof}
+\cite[Theorem~3.2]{Niziol} on the fifth power of the abelian
+scheme over \(\Z_7\) with generic fibre \(E\), which exists by
+good reduction. This model is smooth and projective over a
+complete discrete valuation ring of mixed characteristic
+with perfect residue field. Take the closure of a representative
+of \(A\) and apply the relative projector \(\Pi\) with rational
+coefficients. It kills geometric degree six and preserves \(A\)
+on the generic fibre. Thus the theorem for codimension three
+puts the restriction of \(\cl(A)\) in the finite part of
+\(H^1(\Q_7,H^5(\overline{E}{}^5,\Q_7(3)))\). By functoriality
+for the crystalline summand cut out by \(\Pi\), it lies in
+\(H^1_f(\Q_7,V)\). The same holds for \(B\).
+\uses{prop:local-conditions,prop:reciprocal-pair,prop:sym5-projector}\end{proof}
 
-\begin{lemma}[Freeness and reduction]\label{lem:torsion-free}
+\begin{lemma}[Freeness and reduction]\label{lem:torsion-free}\coverage{absent}\uses{prop:image}
 \(H^1(\Q,T)\) is a free \(\Z_7\)-module of finite rank and
 \(\Sel(T)\) is a saturated submodule, free of rank
 \(\dim_{\Q_7}H^1_f(\Q,V)\).  The natural maps
@@ -164,7 +160,7 @@ Proposition~\ref{prop:image}), which acts on \(T/7T\) by \(-1\).  Hence
 \(H^1(G_{\Q,\Sigma},T)\) is finitely generated.  \(\Sel(T)\) is the
 kernel of a map to a \(\Q_7\)-vector space, so it is saturated, and its
 reduction injects.
-\end{proof}
+\uses{prop:local-conditions}\end{proof}
 
 As an independent check of the first step,
 \(\det(1-\Frob_5\mid T)=10044/125\equiv1\pmod7\), which also excludes
@@ -172,7 +168,7 @@ invariants in \(V/T\).
 
 \subsection{The residual representation}\label{subsec:residual}
 
-\begin{proposition}[Image modulo seven]\label{prop:image}
+\begin{proposition}[Image modulo seven]\label{prop:image}\coverage{absent}
 The Galois group \(G_\Q\) acts on \(E[7]\) through all of
 \(\GL_2(\F_7)\).
 \end{proposition}
@@ -227,7 +223,7 @@ Let \(\mathcal I\) be the space of functions
 \(\ell\) identifies \(\mathcal I\) with the representation of \(G_\Q\)
 induced from the character \(\eta^{-5}\varepsilon^3=\chi\) of \(G_K\).
 
-\begin{proposition}[Induced module]\label{prop:induced}
+\begin{proposition}[Induced module]\label{prop:induced}\coverage{absent}\uses{prop:image}
 There is an exact sequence of \(\kk[G_\Q]\)-modules
 \[
  0\longrightarrow T/7T\xrightarrow{\ \mathrm{ev}\ }\mathcal I
@@ -257,7 +253,7 @@ dimensions are \(6\), \(8\) and \(2\).
 The sequence uses \(5=7-2\): the same statement holds for
 \(\Sym^{p-2}\) of the representation on \(p\)-torsion.
 
-\begin{corollary}[Kummer description]\label{cor:kummer}
+\begin{corollary}[Kummer description]\label{cor:kummer}\coverage{absent}\uses{prop:induced}
 The map \(\mathrm{ev}\), Shapiro's lemma and Kummer theory give an
 injection
 \[
@@ -276,7 +272,7 @@ degree of \(M/K\) is prime to seven, so restriction identifies
 \(H^1(K,\mu_7\otimes\theta^{-1})\) with the \(\Delta\)-invariants of
 \(H^1(M,\mu_7)\otimes\theta^{-1}=M^\times/M^{\times7}\otimes\theta^{-1}\),
 that is, with the \(\theta\)-part of \(M^\times/M^{\times7}\).
-\end{proof}
+\uses{prop:induced,prop:image}\end{proof}
 
 \subsection{The fields and the Kummer space}\label{subsec:kummer}
 
@@ -322,7 +318,7 @@ Section~\ref{subsec:class-group}, where \(\sigma^2-\sigma+1=0\), the
 projector reduces modulo seven to \(e_\theta=(\sigma-3)/2=4\sigma+2\), so
 that \([u]_\theta\) is the class of \(\sigma(u)^4u^2\).
 
-\begin{proposition}[The Kummer space]\label{prop:kummer-space}
+\begin{proposition}[The Kummer space]\label{prop:kummer-space}\coverage{absent}\uses{cor:kummer}\evidence{arith-fields}
 \begin{enumerate}
 \item The image of \(\Sel(T)\otimes\kk\) in \(\mathcal K\) lies in
   \(\mathcal K_0\).
@@ -368,7 +364,7 @@ stabilizer has order two.  The field \(M\) contains no primitive
 seventh root of unity, since \(\varepsilon\) is surjective on the
 kernel of \(\theta\).  Hence the \(\theta\)-part of
 \(\mathcal O_M^\times/7\) has dimension four.
-\end{proof}
+\uses{lem:torsion-free,cor:kummer,prop:local-conditions,prop:image}\end{proof}
 
 \subsection{Two necessary conditions on the units}\label{subsec:two-rows}
 
@@ -384,7 +380,7 @@ neither trivial nor \(\varepsilon\), so
 \]
 be the localization.
 
-\begin{lemma}[Ordinary condition]\label{lem:ordinary}
+\begin{lemma}[Ordinary condition]\label{lem:ordinary}\coverage{absent}\uses{cor:kummer}
 \(\mathrm{loc}_7\) vanishes on the image of \(\Sel(T)\otimes\kk\).
 \end{lemma}
 
@@ -401,7 +397,7 @@ evaluation is zero on \(\mathrm{Fil}^1(T/7T)\), in particular on
 \(T^+/7T^+\).  By Proposition~\ref{prop:local-conditions}(2) the
 restriction to \(\Q_7\) of a class of \(\Sel(T)\) comes from
 \(H^1(\Q_7,T^+)\).
-\end{proof}
+\uses{prop:local-conditions,prop:induced,cor:kummer}\end{proof}
 
 In terms of \(M\): the prime \(\mathfrak P\) of \(M\) above \(v_1\) is
 the only prime above \(v_1\), so it is stable under \(\Delta\) and
@@ -465,7 +461,7 @@ carries no local Selmer condition; it is the place at which the global
 condition \(\mathrm m_*=0\) is measured.
 
 \begin{proposition}[Four units and two equations; computer-assisted]
-\label{prop:unit-kernel}
+\label{prop:unit-kernel}\coverage{fragment}\lean{UnitKernel.Coordinates,UnitKernel.rows,UnitKernel.rows_surjective,UnitKernel.mem_ker_rows_iff,UnitKernel.finrank_ker_rows,UnitIndex.directLogs,UnitIndex.direct_det,UnitIndex.span_of_logs}\uses{prop:kummer-space,cor:kummer}\evidence{arith-fields,arith-units}
 There are four units \(u_1,\dots,u_4\) of \(M\), with norm one to
 \(M_2\) and to \(M_3\), whose projections
 \([u_1]_\theta,\dots,[u_4]_\theta\) form a basis of
@@ -502,7 +498,7 @@ evaluated on \(-[u]_\theta\) instead of \([u]_\theta\) changes sign, which
 changes no kernel and no rank.  The minor of the first two units is
 \(0\cdot4-2\cdot4\equiv6\), and the two kernel vectors are the exponent
 vectors \((1,0,6,1)\) and \((0,1,3,0)\).
-\end{proof}
+\uses{prop:kummer-space}\end{proof}
 
 The first coordinate of \(\mathrm{mom}\) vanishes on all of
 \(\mathcal K_{\mathrm u}\).  This is consistent with the following
@@ -512,7 +508,7 @@ moments of unramified classes lie in a relaxed Selmer group of that
 twist, which has dimension at most one if its Tate--Shafarevich group
 has no seven-torsion.
 
-\begin{corollary}\label{cor:two-plus-delta}
+\begin{corollary}\label{cor:two-plus-delta}\coverage{fragment}\lean{UnitKernel.finrank_ker_eq_two_add,UnitKernel.finrank_le_two_add}\uses{prop:kummer-space,prop:unit-kernel}
 Let \(\delta=\dim_{\kk}\Cl(M)[7]^{(\theta)}\).  The common kernel of
 \(\mathrm{loc}_7\) and \(\mathrm{mom}_2\) on \(\mathcal K_0\) has
 dimension \(2+\delta\) and contains the image of
@@ -528,7 +524,7 @@ kernel on \(\mathcal K_{\mathrm u}\).  The inclusion is
 Proposition~\ref{prop:kummer-space}(1), Lemma~\ref{lem:ordinary} and
 Corollary~\ref{cor:kummer}, and the rank bound follows from
 Lemma~\ref{lem:torsion-free}.
-\end{proof}
+\uses{prop:unit-kernel,prop:kummer-space,lem:ordinary,cor:kummer,lem:torsion-free}\end{proof}
 
 \subsection{The class-group contribution}\label{subsec:class-group}
 
@@ -604,7 +600,7 @@ unity as eigenvalue.  Indeed \(\sigma^2-\sigma+1\) annihilates
 \]
 with the units of Proposition~\ref{prop:unit-kernel}.
 
-\begin{lemma}\label{lem:index-prime}
+\begin{lemma}\label{lem:index-prime}\coverage{fragment}\lean{UnitIndex.inverseLogs,UnitIndex.inverse_det,UnitIndex.projections,UnitIndex.full_image,UnitIndex.finite_coprime,UnitIndex.index_of_logs}\uses{prop:unit-kernel}\evidence{arith-units}
 The index \([\mathcal C:\mathcal G]\) is finite and prime to seven.
 \end{lemma}
 
@@ -624,9 +620,9 @@ values \(\theta(\sigma)\) and \(\theta^{-1}(\sigma)\) are distinct
 modulo seven, so the \(\Z_7\)-span of \(u_j\) and \(\sigma u_j\)
 contains both projections of \(u_j\).  Hence
 \(\mathcal G\otimes\Z_7=\mathcal C\otimes\Z_7\).
-\end{proof}
+\uses{prop:unit-kernel,prop:kummer-space}\end{proof}
 
-\begin{lemma}[Integrality]\label{lem:integrality}
+\begin{lemma}[Integrality]\label{lem:integrality}\coverage{absent}\uses{prop:image}\evidence{arith-fields}
 The number
 \[
  N=12^4\,h_{\mathrm{rel}}/d_\Upsilon
@@ -638,73 +634,60 @@ is a positive integer, \(d_\Upsilon\) is divisible only by \(2\) and
 \end{lemma}
 
 \begin{proof}
-Let \(\ell\) be a prime not dividing six.  The characters of \(\Delta\)
-need not be defined over \(\Z_\ell\), so we split by the factors of
-\(x^6-1\) instead.  Over \(\Z_\ell\) the four polynomials \(x-1\),
-\(x+1\), \(x^2+x+1\), \(x^2-x+1\) are pairwise comaximal, since their
-pairwise resultants are \(1\), \(2\), \(3\) or \(4\) up to sign; hence
-\[
- \Z_\ell[\Delta]=\Z_\ell[x]/(x^6-1)\cong
- \Z_\ell\times\Z_\ell\times\Z_\ell[x]/(x^2+x+1)\times
- \Z_\ell[x]/(x^2-x+1),
-\]
-with \(\sigma\mapsto x\), and every \(\Z_\ell[\Delta]\)-module is the
-direct sum of its four components.  Call the last one the
-\emph{faithful component}; it is the part on which \(\sigma\) satisfies
-\(\sigma^2-\sigma+1=0\).  For a subgroup \(\Delta'\) of \(\Delta\),
-extension of ideals and the norm identify the \(\Delta'\)-invariants of
-\(\Cl(M)\otimes\Z_\ell\) with the class group of the fixed field
-tensored with \(\Z_\ell\), because \(|\Delta'|\) is a unit.  The
-invariants of \(\Delta\), \(\langle\sigma^2\rangle\) and
-\(\langle\sigma^3\rangle\) are the components for the factors \(x-1\);
-\(x-1,x+1\); and \(x-1,x^2+x+1\).  Inclusion and exclusion over the four
-fields \(K,M_2,M_3,M\) therefore leaves in the \(\ell\)-part of
-\(h_{\mathrm{rel}}\) exactly the order of the faithful component of
-\(\Cl(M)\otimes\Z_\ell\).  In the same way \(\mathcal C\otimes\Z_\ell\)
-is the faithful component of \(\Upsilon\otimes\Z_\ell\) and
-\(\Upsilon_{\mathrm{sub}}\otimes\Z_\ell\) the sum of the other three,
-so \(\Upsilon_{\mathrm{sub}}+\mathcal C\) equals \(\Upsilon\) after
-tensoring with \(\Z_\ell\).  For \(\ell=7\), which is \(1\) modulo
-three, \(x^2-x+1=(x-[5])(x-[3])\) over \(\Z_7\).
-The faithful component is the sum of the
-parts on which \(\sigma\) acts by \([5]\) and \([3]\), that
-is, of the \(\theta\)- and \(\theta^{-1}\)-parts, because
-\(\theta(\sigma)=5\).  This gives the last two assertions and
-shows that \(N\) is integral at \(\ell\).
+At each prime \(\ell\) split off just one subgroup of
+\(\Delta\) by averaging. Write \(\Delta=H\times H'\), with
+\(H=\langle t\rangle\) of order \(h=2\) for \(\ell\ne3\)
+and \(h=3\) for \(\ell=3\). Take \(t=\sigma^{6/h}\). Thus \(|H'|\) is always a unit
+in \(\Z_\ell\). Put \(F=M^H\) and
+\(e=1-|H'|^{-1}\sum_{g\in H'}g\). Use a subscript \(\ell\)
+for tensoring with \(\Z_\ell\) on groups and for the
+\(\ell\)-part of a positive rational number.
 
-Let \(\ell\in\{2,3\}\), let \(H=\langle t\rangle\subset\Delta\) have
-order \(\ell\), let \(H'\) be the complementary subgroup, and
-\(F=M^H\).  Work with \(\Z_\ell\)-coefficients and the idempotent
-\(e=1-|H'|^{-1}\sum_{g\in H'}g\).  By the previous argument applied to
-\(H'\), the \(\ell\)-part of \(h_{\mathrm{rel}}\) is
-\(\#e\Cl(M)_\ell/\#e\Cl(F)_\ell\).  Put
-\(\mathcal U=e(\mathcal O_M^\times\otimes\Z_\ell)\); the idempotent
-kills \(\pm1\).  Then \(\mathcal U^H\) consists of units of \(F\), the
-kernel of \(1+t+\dots+t^{\ell-1}\) on \(\mathcal U\) is
-\(\mathcal C_\ell=\mathcal C\otimes\Z_\ell\), and the \(\ell\)-part of
-\(d_\Upsilon\) is \([\mathcal U:\mathcal U^H+\mathcal C_\ell]\).
-
-The kernel of the extension map
-\(j\colon e\Cl(F)_\ell\to e\Cl(M)_\ell\) injects into
-\(H^1(H,\mathcal U)\): if the extension of an ideal \(\mathfrak a\) of
-\(F\) is generated by \(x\), then \(g\mapsto g(x)/x\) is a cocycle with
-values in units, and if it is a coboundary then \(x\) can be changed by
-a unit to an element of \(F\), so \(\mathfrak a\) is principal.  Now
-\(H^1(H,\mathcal U)=\mathcal C_\ell/(t-1)\mathcal U\), and \(t-1\)
-identifies \(\mathcal U/(\mathcal U^H+\mathcal C_\ell)\) with
-\((t-1)\mathcal U/(t-1)\mathcal C_\ell\).  Therefore
+Extension and norm identify the class groups of \(M^{H'}\)
+and \(K=F^{H'}\) at \(\ell\) with the \(H'\)-invariants for
+\(M\) and \(F\), respectively. Cancelling these invariants gives
 \[
- [\mathcal U:\mathcal U^H+\mathcal C_\ell]\cdot\#H^1(H,\mathcal U)
- =[\mathcal C_\ell:(t-1)\mathcal C_\ell].
+ (h_{\mathrm{rel}})_\ell
+ =\frac{\# e\Cl(M)_\ell}{\# e\Cl(F)_\ell}
+ =\frac{\#\operatorname{coker}j}{\#\ker j},
+ \qquad j\colon e\Cl(F)_\ell\to e\Cl(M)_\ell
 \]
-On \(\mathcal C\otimes\Q\), of dimension eight, \(\sigma\) has
-eigenvalues \(\xi,\overline\xi\), each four times.  The right side is
-\(|1-\xi^3|^{8}=2^8\) for \(t=\sigma^3\) and \(|1-\xi^2|^{8}=3^4\) for
-\(t=\sigma^2\).  Multiplying the \(\ell\)-part of
-\(h_{\mathrm{rel}}/d_\Upsilon\) by this index gives
-\(\#\operatorname{coker}j\cdot\#H^1(H,\mathcal U)/\#\ker j\), an
-integer.  Since \(2^8\cdot3^4=12^4\), the number \(N\) is integral at
-\(2\) and \(3\).
+for extension of ideals. On units put
+\(\mathcal U=e(\mathcal O_M^\times\otimes\Z_\ell)\).
+The projector kills \(\{\pm1\}\) and the units from \(M^{H'}\).
+The other subfield supplies \(\mathcal U^H\) after projection,
+and \(\mathcal C_\ell\) is the kernel of the \(H\)-norm on
+\(\mathcal U\). Consequently
+\[
+ (d_\Upsilon)_\ell=[\mathcal U:\mathcal U^H+\mathcal C_\ell],
+ \qquad H^1(H,\mathcal U)=\mathcal C_\ell/(t-1)\mathcal U .
+\]
+Multiplication by \(t-1\) identifies the first quotient with
+\((t-1)\mathcal U/(t-1)\mathcal C_\ell\). Hence
+\[
+ (d_\Upsilon)_\ell\,\#H^1(H,\mathcal U)
+ =[\mathcal C_\ell:(t-1)\mathcal C_\ell]=(12^4)_\ell .
+\]
+Indeed the rational determinant in absolute value is
+\(|1-\xi^3|^8=2^8\) for \(t=\sigma^3\) and
+\(|1-\xi^2|^8=3^4\) for \(t=\sigma^2\), and \(12^4=2^8 3^4\).
+
+Finally \(\ker j\) injects into \(H^1(H,\mathcal U)\).
+Before taking the \(\ell\)-part and applying \(e\), send an
+ideal that becomes principal with generator \(x\) to the unit
+cocycle \(g\mapsto g(x)/x\). A coboundary allows us to multiply
+\(x\) by a unit to obtain a generator in \(F\). This construction
+is \(H'\)-equivariant. Thus
+\[
+ N_\ell=\#\operatorname{coker}j\,
+           \frac{\#H^1(H,\mathcal U)}{\#\ker j}
+\]
+is integral. At seven we can also average over \(H\).
+The cohomology vanishes and extension identifies the source
+with the \(H\)-invariants. The cokernel therefore consists
+of the characters nontrivial on both factors, precisely
+\(\theta,\theta^{-1}\) since \(\Z_7\) contains the sixth
+roots of unity.
 \end{proof}
 
 \emph{The regulator.}  On a free orbit of archimedean places of \(M\),
@@ -718,7 +701,7 @@ vanish.  Put \(\zeta=a-\xi b\) for each of the four free orbits; then
 \(u_1,\dots,u_4\).  The covolume of \(\mathcal G\) in the coordinates
 \((a,b)\) of the four orbits is \(|\det\Omega|^2\).
 
-\begin{proposition}[Class-number identity]\label{prop:class-number}
+\begin{proposition}[Class-number identity]\label{prop:class-number}\coverage{absent}\uses{prop:unit-kernel,lem:integrality}\evidence{arith-fields,arith-regulator,arith-character}
 Let \(q_\psi=2^{16}\,7^9\,11^6\) and
 \(\mathcal H=|L_K(1,\psi)|^2\).  Then
 \[
@@ -822,9 +805,9 @@ decimal places.  It gives
  |\det\Omega|^2=1882169407600798.95521339629\ldots ,
 \]
 an enclosure of width less than \(10^{-300}\).
-\end{proof}
+\uses{lem:integrality,lem:index-prime,prop:unit-kernel}\end{proof}
 
-\begin{lemma}[A larger subgroup; computer-assisted]\label{lem:overgroup}
+\begin{lemma}[A larger subgroup; computer-assisted]\label{lem:overgroup}\coverage{absent}\uses{prop:unit-kernel}\evidence{arith-overgroup}
 There is a subgroup \(\mathcal G'\) with
 \(\mathcal G\subset\mathcal G'\subset\mathcal C\), generated by eight
 explicit units, such that \([\mathcal G':\mathcal G]=290709=81\cdot3589\).
@@ -836,7 +819,7 @@ units, checks that they are relative units, and verifies the eight
 product identities that express the generators of \(\mathcal G\) in
 them.  The exponent matrix has determinant \(\pm290709\), and the
 generators of \(\mathcal G\) are independent.
-\end{proof}
+\uses{lem:index-prime,prop:unit-kernel}\end{proof}
 
 Put
 \[
@@ -858,7 +841,7 @@ an ellipsoid in dimension \(48\).  The enumeration is carried out in
 integer arithmetic with rounded coefficients; the next lemma records the
 one-sided inequalities that make it complete.
 
-\begin{lemma}[Directed Fincke--Pohst enumeration]\label{lem:directed-fp}
+\begin{lemma}[Directed Fincke--Pohst enumeration]\label{lem:directed-fp}\coverage{complete}\lean{EllipsoidBox.radius,EllipsoidBox.coordinate_sq,EllipsoidBox.mem_box,DirectedRounding.shifted,DirectedRounding.excess,DirectedRounding.charge,DirectedRounding.excess_le,DirectedRounding.charge_le,DirectedRounding.suffix_bound,DescendingSearch.extend,DescendingSearch.candidates,DescendingSearch.suffix_reached,DescendingSearch.reached,DirectedEnumeration.passes,DirectedEnumeration.enumeration,DirectedEnumeration.charge_suffix,DirectedEnumeration.passes_suffix,DirectedEnumeration.reaches_ellipsoid,RealLevel.width,RealLevel.spent,RealLevel.search,RealLevel.spent_iff,RealLevel.spent_suffix,RealLevel.reaches_ellipsoid}
 Let \(Q(y)=\sum_{i=1}^n d_i\big(y_i+\sum_{j>i}u_{ij}y_j\big)^2\) be a
 positive definite quadratic form on \(\Q^n\), with \(d_i>0\) and
 \(u_{ij}\) rational, and let \(R>0\).  Put
@@ -911,7 +894,7 @@ it is squared, and each diagonal entry is rounded down.  The
 enumeration may visit points outside the ellipsoid, but it omits none
 inside it.
 
-\begin{lemma}[Index bound; computer-assisted]\label{lem:packing}
+\begin{lemma}[Index bound; computer-assisted]\label{lem:packing}\coverage{fragment}\lean{SignedSearch.allowed,SignedSearch.either_sign,SignedSearch.spent_neg,SignedSearch.representatives,SignedSearch.reflected,SignedSearch.representative_mem,SignedSearch.reflected_mem,SignedSearch.reflected_of_bounds,SignedSearch.norm_test_neg,PackingEstimate.value,PackingEstimate.error_le,PackingEstimate.absolute_error,PackingEstimate.corrected,PackingEstimate.corrected_le,PackingEstimate.index_bound,PackingSearch.reduced_bound}\uses{lem:overgroup}\evidence{arith-packing,arith-regulator}
 \([\mathcal C:\mathcal G']\le22{,}776{,}299\).
 \end{lemma}
 
@@ -1006,14 +989,14 @@ This gives
 and with \(|\det\Omega|^2\) from the proof of
 Proposition~\ref{prop:class-number} the bound is
 \(22776299.1126\ldots\), whose integer part is the assertion.
-\end{proof}
+\uses{lem:directed-fp,lem:overgroup,prop:class-number}\end{proof}
 
 The enclosure of \(|L_K(1,\psi)|^2\) rests on two elementary estimates,
 which the analytic order in Section~\ref{sec:analytic} also uses.  The
 first is the error of the trapezoidal rule for a function holomorphic
 in a strip.
 
-\begin{lemma}[Trapezoidal rule]\label{lem:trapezoid}
+\begin{lemma}[Trapezoidal rule]\label{lem:trapezoid}\coverage{absent}\imports{arith-trapezoid}
 Let \(x_0\in\mathbf R\) and \(a,h>0\).  Let \(H\) be holomorphic on a
 neighbourhood of the strip \(|\Re w-x_0|\le a\), tending to zero
 uniformly in it as \(|\Im w|\to\infty\), and put
@@ -1044,7 +1027,7 @@ about eighteen times weaker than the one below at
 \(X=4\cdot10^8\), and would not give the separation of
 Corollary~\ref{cor:delta-zero}.
 
-\begin{lemma}[Prime tail]\label{lem:prime-tail}
+\begin{lemma}[Prime tail]\label{lem:prime-tail}\coverage{absent}\imports{arith-prime-count}\evidence{arith-character}
 For \(X\ge60184\) and \(s>1\),
 \[
  \sum_{p>X}p^{-s}\le\Big(\frac{s}{(s-1)(\log X-1.1)}
@@ -1073,7 +1056,7 @@ The certificate also sums \(p^{-7}\) over the exact prime counts
 bound of the lemma, and is used only as a check.
 
 \begin{proposition}[Certified Hecke value; computer-assisted]
-\label{prop:hecke-value}
+\label{prop:hecke-value}\coverage{absent}\uses{prop:image}\imports{arith-hecke-fe,arith-hecke-growth}\evidence{arith-character,arith-hecke}
 \[
  0.859331516026<|L_K(1,\psi)|^2<0.859331530319 .
 \]
@@ -1342,9 +1325,9 @@ quadratures share the prime data but use different weights and
 meshes.}
 \label{tab:hecke-budget}
 \end{table}
-\end{proof}
+\uses{lem:trapezoid,lem:prime-tail}\end{proof}
 
-\begin{corollary}\label{cor:delta-zero}
+\begin{corollary}\label{cor:delta-zero}\coverage{fragment}\lean{RationalSeparation.eq_of_gap,RationalSeparation.endpoint_bounds,RationalSeparation.index_eq_of_enclosure,RationalSeparation.index_eq_of_real_bounds,SelmerBasis.defect_eq_zero}\uses{lem:integrality,lem:overgroup}\evidence{arith-packing,arith-regulator}
 \(N=[\mathcal C:\mathcal G']\), the integer \(N\) is prime to seven,
 and \(\Cl(M)[7]^{(\theta)}=\Cl(M)[7]^{(\theta^{-1})}=0\).
 \end{corollary}
@@ -1364,9 +1347,9 @@ denominator at most \(22{,}776{,}299\), so it is \(1\) or differs from
 \([\mathcal C:\mathcal G]\) and is prime to seven by
 Lemma~\ref{lem:index-prime}.  Lemma~\ref{lem:integrality} gives the
 vanishing.
-\end{proof}
+\uses{prop:hecke-value,prop:class-number,lem:overgroup,lem:packing,lem:index-prime,lem:integrality}\end{proof}
 
-\begin{theorem}[Upper bound; computer-assisted]\label{thm:upper-bound}
+\begin{theorem}[Upper bound; computer-assisted]\label{thm:upper-bound}\coverage{fragment}\lean{SelmerBasis.residual_bound,SelmerBasis.unit_plane}\uses{cor:kummer,prop:unit-kernel}
 The image of \(\Sel(T)\otimes\kk\) in \(\mathcal K\) is contained in
 the two-dimensional common kernel of \(\mathrm{loc}_7\) and
 \(\mathrm{mom}_2\) on \(\mathcal K_{\mathrm u}\).  In particular
@@ -1379,7 +1362,7 @@ The proof assumes no Riemann hypothesis.
 \begin{proof}
 Corollary~\ref{cor:two-plus-delta} with \(\delta=0\) from
 Corollary~\ref{cor:delta-zero}.
-\end{proof}
+\uses{cor:two-plus-delta,cor:delta-zero,lem:torsion-free}\end{proof}
 
 \begin{remark}[Why one \(L\)-value suffices]\label{rem:why-hecke}
 A direct computation of the class group of a field of degree \(48\)

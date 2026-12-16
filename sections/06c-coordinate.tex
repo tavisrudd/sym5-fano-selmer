@@ -1,208 +1,132 @@
-\subsubsection{The detected global coordinate}\label{subsubsec:coordinate}
+\subsubsection{The global coefficient map}\label{subsubsec:coordinate}
 
-Since \(L\ge m>a\), Lemma~\ref{lem:test-boundary} with
-\(H=1\) gives \(d\ne0\). Let \(S\) be the image on \(A\)
-of the integral split algebra outside \(\Sigma(p)\). It is
-finite flat over \(\mathcal O\), local with residue field
-\(\kappa\) by the chosen localization and reduced by rational
-semisimplicity. Theorem~\ref{thm:actual-packet-comparison}(1)
-and Lemma~\ref{lem:trace-lattice} give
+\begin{proof}[Proof of Proposition~\ref{prop:integral-reciprocity}]
+Recall \(C_w=U/xU\), \(Z=b_5-q\) and the class \(d\)
+obtained by restricting the contracted graph to inertia.
+The Frobenius action puts \(d\) in \(C_w[Z]\). Although
+\(C_w\) may have torsion,
 \[
-        A=V\otimes_S U,\qquad V=r_S^{e_6}(3).
+                         C_w[Z]\cap ZC_w=0 .
 \]
-Every field factor of \(S[1/\varpi]\) occurs in \(A[1/\varpi]\).
-The multiplicity module \(U\) is free over \(\mathcal O\).
+Indeed \(Z^2v\in xU\) implies \(Z^3v=0\) since \(Zx=0\).
+Thus \(Zv=0\) on \(U\), by reducedness of the rational
+algebra \(S[1/29]\) and torsion-freeness of \(U\).
 
-\paragraph{The only possible inertia entry.}
-Set \(q=p^2\). On the even model the terms contributing to
-degree five on the first page of the weight spectral sequence
-are as follows, by \cite[5.2.7, 5.9.1 and Lemma~5.9.3(1)]{LTXZZ}.
+Let \(P_m=U/(J,\varpi^m)U\). The root \(b_5\) specializes
+modulo \(J\) to the target root near \(q\), by Hensel
+uniqueness. Its difference from \(q\) on the target has
+valuation \(m\). Therefore \(P_m=C_w/(J,Z)C_w\).
+For the operator of Lemma~\ref{lem:fixed-annihilator}
+we have \(sJC_w=0\). If \(\varpi^k d\) dies in \(P_m\),
+then \(\varpi^k sd\) belongs to the zero intersection above.
+Apply Lemma~\ref{lem:test-boundary} to \(\varpi^k\) times
+that operator, of target value \(\varpi^{k+h_0}\).
+This gives \(k+h_0\ge m-a'\).
+
+In particular the image of \(d\) has annihilator contained
+in \((\varpi^{m-a'-h_0})\). On its cyclic span in \(P_m\)
+send this image to \(\varpi^{h_0}P(g_0\otimes f_1)\)
+in \(A_m\). This map extends to an \(A_m\)-linear
+\(\lambda:P_m\to A_m\). Indeed a map from an ideal
+\((\varpi^i)\) to \(A_m\) sends its generator to a
+multiple of that generator, hence extends by multiplication.
+Adjoin generators one by one using this ideal test.
+The extension takes place after descent to \(P_m\).
+
+Compose the generic projection of Lemma~\ref{lem:trace-lattice}
+with
 \[
-\begin{array}{c|c|c}
-(i,j)&E_1^{i,j}&\text{arithmetic roots or absolute values}\\ \hline
-(-1,6)&H^4(X_{0,\dagger})(2)&1\\
-(0,5)&H^5(X_{0,\circ}\sqcup X_{0,\bullet})(3)&|\lambda|=p\\
-(1,4)&H^4(X_{0,\dagger})(3)&q
-\end{array}
+ V\otimes_S U\longrightarrow T_m\otimes_{A_m}P_m
+             \xrightarrow{1\otimes\lambda}T_m .
 \]
-The outer entries use the intersection calculation in
-Section~\ref{subsubsec:boundary}. The middle one follows
-from smooth proper purity, taking a power returning the
-auxiliary indices first. The filtration confines the roots
-on each characteristic-zero factor of \(V\) to this list.
+The first arrow uses the common representation modulo \(J\);
+it only requires \(P_m\) to be killed by \(J\) and
+\(\varpi^m\). In the six-translate basis the first column
+generates the chosen primary line. Hence on the singular
+coordinate the map is exactly the quotient followed by
+\(\lambda\) up to choice of generator. Push out the contracted
+graph class by this global map.
 
-The reduction of \(V\) is unramified at \(w\), with roots
-\(1,24,7,25,23,20\), the first two equal to \(1,q\) modulo
-\(29\). Inertia therefore acts through a pro-\(29\) group,
-hence through the \(29\)-primary tame quotient. Take a
-generator \(\tau\). On each field factor conjugation by
-\(\Phi\) permutes its eigenvalues by raising to \(q\), so
-they are roots of unity of \(29\)-power order by reduction.
-A nontrivial orbit has length at least
-\(\operatorname{ord}_{29}(q)=7>6\).
-Consequently \(N=\log V(\tau)\) is nilpotent and
-\(\Phi N\Phi^{-1}=qN\). It takes a generalized eigenspace
-for \(\lambda\) to that for \(q\lambda\). The table allows
-only \(1\to q\), whence \(N^2=0\) and \(V(\tau)-1=N\).
+\emph{Away from \(29,w\).}
+At a good place the even cohomology \(A\) is unramified
+and pure of weight \(-1\) by
+Theorem~\ref{thm:actual-packet-comparison}, including at the
+other place above \(p\). The inertia restriction of the
+contracted integral class lies in the Frobenius invariants
+of \(A(-1)\), zero by purity and torsion-freeness.
+This remains unramified under pushout.
 
-Over \(S\), Hensel factorization splits off free lines at the
-simple residual roots \(1,q\). In these bases \(V(\tau)-1\)
-has just one possible entry \(x\), from the first line to
-the second. Indeed the other entries vanish on every field
-factor and \(S\) embeds in their product. The same argument
-gives
-\[
-             xZ=0,\qquad Z=\det(q-V(\Phi)).
-\]
-Here \(x\) may vanish on some factors. Modulo \(x\) the
-representation \(r_S\) is unramified at \(w\), in either
-orientation since \(w\) is inert. At the other place over
-\(p\) this follows already from the hyperspecial level and
-smooth proper reduction \cite[Remark~5.2.8]{LTXZZ}. Thus
-\(r_S\bmod x\) is unramified outside the fixed set.
+\emph{At \(29\).}
+On the product of the two generic varieties apply the
+rational Hecke projector to the selected localization.
+The joint Hecke image on degrees eleven and twelve is
+finite dimensional. Its localization idempotent acts as
+identity on the selected degree eleven and as zero on
+degree twelve by concentration and K\"unneth. Represent
+it by a finite linear combination of Hecke correspondences.
+The projected graph has zero geometric class and gives
+the same localized arithmetic edge.
 
-\paragraph{Specialization at precision \(m\).}
-We have \(H^1(I_w,A)=(A/(\tau-1)A)(-1)\) by the procyclic
-calculation. On the summand with residual Frobenius root one
-this is \(C=U/xU\) in the chosen basis of the second line,
-by right exactness. Frobenius on it acts by the root on that
-line divided by \(q\). On the complement \(\Phi-1\) is
-invertible. Thus \(d\in C\) and \(Zd=0\), since \(d\) itself
-is fixed. We shall use
-\[
-                        C[Z]\cap ZC=0 .
-\]
-Indeed if \(Z\bar v\in C[Z]\), lift \(\bar v\) to \(v\in U\).
-Then \(Z^2v\in xU\), so \(Z^3v=0\). On each field factor
-\(Z\) acts by a scalar. Hence \(Zv=0\) rationally and then
-integrally by torsion-freeness of \(U\).
+Pull it back to the product of the two smooth projective
+covers constructed in the split polynomial proof at \(29\).
+On generic fibres these maps are finite \'etale, by the
+product with the finite torus set and refinement of neat
+levels. Apply \cite[Theorem~3.2]{Niziol} to the closure on
+the smooth projective model in codimension six. For coefficients
+in \(K\), the relations among this finite list of geometric
+cycle classes are obtained from rational Betti relations
+by comparison, so one may apply the theorem to rational
+linear combinations individually. Specialization of their
+zero classes also vanishes by smooth proper comparison at
+an auxiliary prime. Rational trace divided by the covering
+degree descends the finite condition on the generic fibre.
+Contraction by the Galois-invariant odd functional preserves
+it. All division by degrees is confined to this rational test.
 
-Take \(J\) and the operator with image \(s\) of
-Lemma~\ref{lem:fixed-annihilator}. Put \(P_m=U/(J,\varpi^m)U\).
-Modulo \(J\) the traces agree with those of the target on split
-Frobenius elements, hence everywhere by density and closedness.
-Lemma~\ref{lem:trace-lattice} identifies the two representations
-over \(S/J\). In particular \(x\in J\). The target extends from
-\(\Q\) and the elliptic pairing identifies its twist with
-the dual twist in our convention. We obtain a global map
-\[
- A\longrightarrow V\otimes_S P_m\simeq T_m^D\otimes_{A_m}P_m .
-\]
-On the indicated inertia summand the map is \(C\to P_m\)
-up to an invertible change of basis. Also \(Z\) modulo \(J\)
-equals the target determinant. For the three Satake pairs
-that determinant is
-\(\prod_i(q^2-pq\mu_i+p^2)=-p^9\prod_i x_i\).
-It has valuation \(L\) by \eqref{eq:incidence-value}.
-Since \(sJC=0\), we have \(ZsC=\varpi^LsC\).
+The existing integral extension is now a lattice in a
+crystalline extension with weights in \([-3,2]\).
+A pushout to \(T_m\) is a quotient of the direct sum of
+this extension and \(T_m\). Reduction at every finite depth
+preserves that surjection, giving exactly the lattice
+subquotient condition of \cite[\S2.2]{LTXZZ}.
+\proves{prop:integral-reciprocity}\uses{lem:odd-functional,lem:test-boundary,lem:trace-lattice,lem:fixed-annihilator,thm:actual-packet-comparison}\end{proof}
 
-If \(\varpi^k d\) dies in \(P_m\), it belongs to
-\(JC+\varpi^m C\). Multiplying by \(\varpi^{L-m}s\) gives
-\[
-                 \varpi^{k+L-m}sd\in C[Z]\cap ZsC=0 .
-\]
-Lemma~\ref{lem:test-boundary} applied to the corresponding
-operator of period value \(\varpi^{k+L-m+h_0}\) gives
-\(k+L-m+h_0\ge L-a\). Thus the exponent of the image is at
-least \(m-a-h_0\). Choose a cyclic summand of \(P_m\) attaining
-that exponent and embed it in \(A_m\) by
-\(A_i\ni t\mapsto\varpi^{m-i}t\). The multiplicity module
-has trivial Galois action. This yields a single global
-coefficient map \(A\to T_m^D\). Denote the image of \(b_0\)
-by \(c_m\). Since \(T_m^D\) is unramified at \(w\), the
-embedding preserves the exponent on inertia and hence in
-\(H^1_s(F_w,T_m^D)\).
-
-\subsubsection{Local conditions and reciprocity}
+\subsubsection{The single nonzero invariant}
 \label{subsubsec:local-conditions}
 
-At a good place away from \(29,w\), including the other place
-over \(p\), \(A\) is unramified and pure of weight \(-1\).
-The restriction of \(b_0\) to inertia lies in the Frobenius
-invariants of \(A(-1)\), zero by purity and torsion-freeness.
-This unramified condition is preserved by the even coefficient
-map. The class \(z\) is unramified here too, so the pairing
-is zero. At the remaining fixed places away from \(29\) we
-killed the localization of \(z\) before choosing \(p\).
+Choose \(b\ge0\) such that \(29^b z\) vanishes at all
+fixed exceptional places away from \(29\). Such a choice
+precedes \(n\). After passage to good reduction the arithmetic
+roots on \(T_{29}\) have absolute value the square root
+of the residue cardinality. After passage to split
+multiplicative reduction the invariant line is the fifth
+Tate line with root the cube of that cardinality. Thus there
+are no rational invariants. Self-duality, local duality and
+Euler characteristic give zero rational \(H^1\), so the
+finitely many integral localizations are torsion.
 
-\paragraph{At the coefficient places.}
-We show that the rational extension for \(b_0\) is de Rham
-by realizing it inside the cohomology of an open variety.
-Work over a completion above \(29\). Let \(X\) be the smooth
-generic product and use geometric \(K\)-cohomology with twist
-six. In the joint commutative away Hecke image on degrees
-eleven and twelve choose the idempotent for the selected
-degree-eleven localization. Concentration and the Artin
-decomposition make it zero on degree twelve. Represent it by
-a finite \(K\)-linear combination of algebraic correspondences
-over the ground field. The image of the graph class has
-support on a union \(Y\) of images of graphs at common
-refinements, of codimension at least six since the projections
-of levels are finite. Its geometric supported class \(\zeta\)
-is Galois invariant and has zero ambient image.
-
-For \(W=X\setminus Y\), purity on a smooth stratification
-gives \(H_Y^{11}(\bar X)=0\), hence
+Take \(en>a'+h_0+eb\). By the unramified and singular
+local duality pairing, evaluation of the class of
+Proposition~\ref{prop:integral-reciprocity} against
+\(29^b z\) gives an invariant of valuation
+\(a'+h_0+eb\) modulo \(\varpi^{en}\).
+Indeed the unramified coordinate of \(z\) is primitive
+and the two extreme lines pair perfectly by the Weil pairing.
+Choose an additive character of \(A_m\) detecting this
+value. Use it globally, composing the coefficient pairing
+with \(T[n]\) to obtain a map
 \[
- 0\longrightarrow H^{11}(\bar X)\longrightarrow H^{11}(\bar W)
- \xrightarrow{\partial}
- \ker\big(H_Y^{12}(\bar X)\to H^{12}(\bar X)\big)\longrightarrow0 .
+ T_m\longrightarrow
+     \Hom_{\Z_{29}}(T[n],\Q_{29}/\Z_{29})(1).
 \]
-Pull back along \(1\mapsto\zeta\) from \(K\). This gives
-the arithmetic edge up to sign. Indeed write the first two
-Galois columns of the supported cocycle as \(a,h\), with
-\(da=0\), \(dh=\delta_G a\). For an ambient primitive
-\(dr=a\) the edge is \(h-\delta_G r\). On the open set
-\(r\) lifts \(\zeta\) and its Galois coboundary comes from
-\(\delta_G r-h\) in ambient cohomology.
-
-The middle term of the pullback is a subrepresentation of
-\(H^{11}(\bar W)\oplus K\), hence de Rham by the comparison
-\(\rho_{\rm dR}\) of \cite[Theorem~4.3]{NekovarNiziol}.
-Project onto \(A\otimes B\) over \(K\), then apply
-\(1\otimes\ell\). These pushouts are quotients of direct
-sums with de Rham targets. Since the operator acts as one
-on the selected summand, this proves the assertion for
-\(b_0\).
-
-By \cite[Proposition~2.3.3(2b)]{LTXZZDeformation} the even
-realizations are crystalline with weights in \([-3,2]\)
-after twist. Purity excludes a fixed vector of crystalline
-Frobenius on the dual twist. The Bloch--Kato dimension formulas
-give \(H_g^1=H_f^1\). The completion is unramified at \(29\),
-so \cite[Lemma~2.2.6]{LTXZZ} gives the integral finite condition.
-The same lemma applies to the finite class \(z\) on its
-lattice. For the pushout by \(A\to T_m^D\), reduce the extension
-of \(\Z_{29}\) modulo each power of \(29\). The new middle
-term is a quotient of the direct sum of the old middle term
-and the target after reduction. These are quotients between
-stable crystalline lattices in the same interval. The property
-is closed under finite sums and quotients by taking inverse
-images, so \cite[Definitions~2.2.4--5]{LTXZZ} apply even if
-the final coordinate does not lift in characteristic zero.
-The same argument reduces \(z\) to \(T_m\).
-
-For each additive character \(u:A_m\to\Q_{29}/\Z_{29}\),
-postcompose the \(A_m\)-dual with \(u\) to map \(T_m^D\)
-to the ordinary Pontryagin dual twist of \(T_m\). The same
-pushout argument preserves the finite condition. The dual
-interval is again \([-3,2]\). Apply \cite[Lemma~2.2.7]{LTXZZ}
-over \(\Z_{29}\), where the different is the unit ideal and
-\(5\le(29-2)/2\). The finite classes pair to zero. By
-naturality the local invariant in \(A_m\) vanishes after
-every \(u\), hence vanishes.
-
-\paragraph{The remaining summand.}
-At \(w\) the unramified line of \(T_m\) pairs perfectly with
-the singular line of \(T_m^D\). Indeed these are Frobenius
-coinvariants and the invariants of the dual, since the tame
-twist cancels the Tate twist. The simple fixed line is split
-at the chosen precision. Evaluation on a generator of inertia
-and on Frobenius gives this pairing up to a unit. Thus the
-local invariant has exponent at least \(m-a-h_0-c>0\)
-by \eqref{eq:fixed-cost}. There are no real places of \(F\).
-Global reciprocity for the cup product in \(A_m(1)\) now
-contradicts vanishing at all the other places. Equivalently
-one can apply ordinary reciprocity after each additive
-character of \(A_m\). This proves
-Proposition~\ref{prop:integral-reciprocity}.
+The Tate twist here is applied to the scalar pairing after
+taking the additive character on its untwisted coefficients.
+This avoids any choice of trace-dual integral basis.
+The target identifies with \(T[n]\). At \(29\) both
+extensions satisfy the finite condition by the same
+lattice and pushout argument. Hence the local invariant
+vanishes by \cite[Lemma~2.2.7]{LTXZZ} over \(\Z_{29}\),
+with unramified base and interval of width five. Elsewhere
+outside \(w\) the two classes are unramified or the
+localization of \(29^b z\) is zero. This contradicts
+global reciprocity. We conclude that \(L(1/2,\Pi_0)=0\).

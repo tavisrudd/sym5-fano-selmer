@@ -2,8 +2,8 @@
 
 The second derivative can be bounded independently of central vanishing.
 We first give that calculation. We then detect a Fano class at \(29\),
-give two conditional arguments for vanishing over a biquadratic
-field, and identify the factor that must then vanish.
+prove vanishing over a biquadratic field by reciprocity
+and isolate the rational zero.
 
 Let \(L(s)=L(\Sym^5E,s)\) be the \(L\)-function of the symmetric fifth
 power of \(H^1(E)\), in the arithmetic normalization, with Dirichlet
@@ -34,7 +34,7 @@ The root number \(w_v\) is the local constant of
 Since \(\sigma_v\) has dimension two and trivial determinant,
 \(\sigma_v\cong\sigma_v^\vee\) and \(V_v\cong V_v^\vee\).
 
-\begin{lemma}[Local factors]\label{lem:sym5-local}
+\begin{lemma}[Local factors]\label{lem:sym5-local}\coverage{absent}\imports{analytic-tate}
 \begin{enumerate}
 \item At \(11\) the Euler factor of \(L\) is \((1-11^{-s})^{-1}\),
   \(a(V_{11})=5\) and \(w_{11}=-1\).
@@ -141,11 +141,11 @@ not depend on the twist \cite[(3.4.5)]{Tate}.  So
 \end{proof}
 
 Two computational checks of the local calculation are recorded in
-Section~\ref{sec:computational-checks}.
+Appendix~\ref{sec:computational-checks}.
 
 \subsection{Continuation and functional equation}
 
-\begin{lemma}\label{lem:sym5-analytic}
+\begin{lemma}\label{lem:sym5-analytic}\coverage{absent}\uses{lem:sym5-local}\imports{analytic-automorphy,analytic-carayol,analytic-henniart,analytic-cogdell,analytic-jpss,analytic-standard}
 The function
 \(\Lambda(s)=N_5^{s/2}\,\Gamma_\C(s)\Gamma_\C(s-1)\Gamma_\C(s-2)\,L(s)\)
 extends to an entire function, bounded in every vertical strip of
@@ -215,7 +215,7 @@ Lemma~\ref{lem:sym5-local}, \(\varepsilon(s,\Pi\times1)
 Since \(L(s,\Pi\times1)=\Gamma_\C(s+\tfrac52)\Gamma_\C(s+\tfrac32)
 \Gamma_\C(s+\tfrac12)L(s+\tfrac52)\), the substitution
 \(s\mapsto s-\tfrac52\) gives the lemma.
-\end{proof}
+\uses{lem:sym5-local}\end{proof}
 
 \subsection{The central derivative}
 
@@ -226,7 +226,7 @@ Put
  Q=\frac{\sqrt{N_5}}{(2\pi)^3}.
 \]
 
-\begin{lemma}[Central derivative; computer-assisted]\label{lem:central-derivative}
+\begin{lemma}[Central derivative; computer-assisted]\label{lem:central-derivative}\coverage{absent}\uses{lem:sym5-analytic}\evidence{analytic-derivative}
 One has \(40.146611<L''(3)<40.146971\).
 \end{lemma}
 \begin{proof}
@@ -303,7 +303,7 @@ From the rounded entries of the table alone one obtains the wider
 interval \(40.146577<L''(3)<40.147006\), which suffices.  Since \(\Phi\)
 is even, \(L\) vanishes to even order at \(s=3\), and \(L''(3)\ne0\)
 excludes order four or more.
-\end{proof}
+\uses{lem:sym5-analytic,lem:sym5-local,lem:trapezoid}\end{proof}
 
 \begin{table}[ht]
 \centering
@@ -335,7 +335,7 @@ of \(\Phi(0)=2L(3)\) is that of \(L(3)\), rounded outward.}
 \begin{proof}[Proof of Theorem~\ref{thm:analytic-order}]
 The completed function is even about its centre. Its archimedean
 factor is nonzero there. Since \(L''(3)>0\), the order is either
-zero or two. We now assume (P) or (D).
+zero or two.
 Write \(L_\delta(s)=L(\Sym^5 E^{(\delta)},s)\). All four factors are
 holomorphic at \(3\) by the same automorphy and functional-equation
 theorems as in Lemma~\ref{lem:sym5-analytic}. The regular representation
@@ -345,9 +345,9 @@ Artin formalism, including the factors on inertia invariants, gives
 \[
  L(\Sym^5 E/F,s)= L_1(s)L_3(s)L_{-11}(s)L_{-33}(s).
 \]
-The left side vanishes at \(3\) under (P) by
-Section~\ref{subsec:conditional-zero}, or under (D) by
-Proposition~\ref{prop:integral-reciprocity}. The companion
+The left side vanishes at \(3\) by
+Section~\ref{subsubsec:local-conditions} and the good-factor
+comparison in Section~\ref{subsec:conditional-zero}. The companion
 factors satisfy the following strict bounds.
 \[
 \begin{array}{r|r|r|c}
@@ -376,4 +376,4 @@ excludes order four or higher. In fact \(L''(3)=[z^2]\Phi\) now gives
              20.073395 < L''(3)/2! < 20.0733965 .
 \]
 The dimension assertion follows from Theorem~\ref{thm:selmer-basis}.
-\end{proof}
+\proves{thm:analytic-order}\uses{lem:sym5-analytic,lem:central-derivative,thm:fano-class-29,lem:elliptic-image-29,lem:spectral-square,prop:integral-reciprocity,thm:selmer-basis}\end{proof}

@@ -1,192 +1,551 @@
 \subsubsection{An integral test on the vertices}\label{subsubsec:vertex-test}
 
-Let \(A,B\) be the localized geometric middle lattices of the
-raised even and odd varieties, respectively \(H^5(3)\) and
-\(H^6(3)\), at the split residual characters outside \(\Sigma(p)\).
-Here is the precise level convention. Use the indefinite
-uniformization datum of \cite[Definition~5.2.6 and
-Notation~5.10.1]{LTXZZ} and the lattice chain of Notation~5.10.13
-there. This is the primed local construction in
-\cite[Setup~3.7.2]{Peng}. Keep the self-dual lattice stabilizers
-at the other place over \(p\). Away from \(p\), transport the
-fixed neat pair \(K_6^p,K_7^p\) by the indicated isometries.
-The inclusion on the diagonal makes this an object of the
-paired category of \cite[Definition~3.1.11(3)]{LTXZZ}.
-Neatness can be imposed at a fixed split place away from
-\(p,29\). Shrinking there or at \(t\) retains the fixed period
-vector and changes the diagonal sum only by a nonzero index.
-All this precedes the choice of the cost \(a\).
+We need a row on the even components that kills vertical
+classes modulo \(\varpi^m\) and still sees the period.
+There are two issues. A clean intersection determines
+the precise power of \(\varpi\). To test arbitrary vertical
+classes it suffices to bound the image of three numerical
+functionals. We do this with marked flags and just the
+spherical representation of \(g_0\).
 
-In particular we do not impose the additional hyperspecial
-condition on the even level at old omitted places in
-\cite[Setup~3.7.2]{Peng}. Theorem~5.2.5 of \cite{LTXZZ}
-applies to every neat prime-to-\(p\) level. Its Lemma~5.2.7
-compares the generic cohomology there. The graph of
-\S5.10, the product of Notation~5.11.1 and the geometric
-reciprocity calculation of Theorem~5.11.5 are functorial
-on the paired category. We use these constructions directly.
-Write \(\mathcal X_0,\mathcal X_1\) for the two regular
-strictly semistable models over the strict henselian trait.
-Their relative dimensions are five and six. They are projective
-by \cite[Theorem~5.2.5(1) and Remark~5.2.8]{LTXZZ}, since
-the generic varieties are proper and quasi-projective.
-Write \(\iota:\mathcal X_0\to\mathcal X_1\) for the morphism
-in (5.21) there. Its restrictions to the two components and
-their intersection are given by (5.22), and (5.23) identifies
-the generic map.
-The product in \cite[Notation~5.11.1(1)]{LTXZZ}
-is over the finite étale scheme \(T_p(W_0,K_0^p)\) of
-Definition~3.5.4 there. At neat auxiliary level this is a
-torsor for \(T_0(\mathbf A^{\infty,p})/(T_0(\Z_{(p)})K_0^p)\)
-by the action and stabilizer in that definition. Over the strict
-henselian trait all complexes split into families indexed by the
-points of the torsor. The group permutes these indices freely and
-transitively. Taking its invariants is exact on these families
-by evaluation at one index and translation back to the family.
-This uses no division by its order and makes no transitivity
-assertion about the components within a fibre. Retain the
-whole invariant family for Galois descent.
-
-Traces sum over components at one index as in
-\cite[Definition~3.5.8]{LTXZZ}. On factor \(j\) denote the
-two unions of smooth components by \(X_{j,\circ},X_{j,\bullet}\)
-and their intersection by \(X_{j,\dagger}\). On the even
-factor use bullet minus circle for the restriction difference
-\(\partial\) and the same signs for Gysin \(\partial_!\).
-All special-fibre groups are geometric.
-
-\paragraph{The scalar at the raising place.}
-Write \(\alpha_i^{\pm1}\), \(1\le i\le3\), for the unitary
-even Satake pairs at \(w^+\), and put
+Suppress the even subscript on incidence operators. Put
+\[
+ P=T^{\bullet\circ},\qquad C=T^{\circ\bullet},\qquad
+ I^\circ=CP,\qquad \lambda(f)=\langle f,g_0\rangle.
+\]
+For degree-six classes with twist three define
+\[
+ J_{g_0}(z_\circ,z_\bullet)
+  =\lambda\big(I^\circ\operatorname{inc}_{\circ}^*z_\circ
+                    +u C\operatorname{inc}_{\bullet}^*z_\bullet\big)
+\]
+by \cite[Constructions~5.8.3 and~5.11.7]{LTXZZ}.
+Write \(\alpha_i^{\pm1}\) for the three pairs of normalized
+even parameters at \(w^+\), and put
 \(\mu_i=\alpha_i+\alpha_i^{-1}\), \(x_i=\mu_i-p-p^{-1}\).
-Use \(I^\circ=T^{\circ\bullet}T^{\bullet\circ}\).
-In the notation of \cite[Appendix B]{LTXZZ} set
-\[
- A'_d=\prod_{i=1}^d(p^{2i-1}+1),\quad
- R^\epsilon=\sum_{d=1}^3\frac{1-(-p)^d}{p+1} A'_d
-                  T^\epsilon_{6;3-d},\quad
- g=(p+1)R^\circ-I^\circ,\qquad \epsilon=\circ,\bullet .
-\]
-For clarity we derive the coefficients. In
-\cite[Theorem~5.7.8 and Proposition~5.8.8]{LTXZZ} there are \(A'_d\)
-components, with excess degree
-\(1-p+\cdots+(-p)^{d-1}\) on each. In fact the Frobenius
-pullback of the hyperplane kernel has Chern classes
-\((-pH)^j\), and tensoring with \(\mathcal O(1)\) gives the
-stated top coefficient. Thus the second factor of \(A'_d\)
-for \(d\ge2\) is \(p^3+1\) for either color. We use this
-factor in place of the printed \(p+3\) and \(q+3\) on
-pp.~82--83 and~157 of \cite{LTXZZ}. This also follows
-on the spherical side. The expansions of \(I^\circ\) and of
-\(p^9\prod_i x_i\) in \cite[Lemmas~B.2.4 and B.3.2]{LTXZZ}
-have coefficients \(A'_d\) and \((-p)^d A'_d\), respectively,
-including \(d=0\). Subtraction gives
+The arithmetic roots on the target are \(p\alpha_i^{\pm1}\).
+Thus the scalar to be detected satisfies
 \begin{equation}\label{eq:incidence-value}
- \phi_0(g)=-p^9\prod_i x_i,\qquad
- L=v_\varpi(\phi_0(g)),\qquad m\le L<\infty .
+ G=-p^9\prod_i x_i=\det(q-\Phi\mid T_{29}),\qquad
+ L=v_\varpi(G)=m.
 \end{equation}
-Indeed one pair is \(p,p^{-1}\) modulo \(\varpi^m\) by
-the choice of place. Temperedness excludes equality in
-characteristic zero. The intertwining in the proof of
-\cite[Lemma~B.3.6]{LTXZZ} holds for each summand separately.
+Indeed each pair gives \(q^2-pq\mu_i+p^2=-p^3x_i\),
+and the prime choice gives the exact valuation.
 
-On degree-six classes with twist three on the two even
-components use the row
-\[
- J_{g_0}(v_\circ,v_\bullet)=\lambda\big(
- I^\circ\operatorname{inc}_{\circ}^*v_\circ
- +uT^{\circ\bullet}\operatorname{inc}_{\bullet}^*v_\bullet\big),
- \quad \lambda(d)=\langle d,g_0\rangle,\quad u=p+1 .
-\]
-These are the even incidence maps of
-\cite[Construction~5.11.7]{LTXZZ}.
-
-\begin{lemma}\label{lem:vertex-scalar}
-For integral degree-four classes \(v\) of twist two on the
-even components in the indicated localization,
-\(J_{g_0}\partial_!\partial v\in\varpi^L\mathcal O\).
+\begin{lemma}\label{lem:vertex-scalar}\coverage{absent}\uses{lem:spherical-globalization-29}\imports{analytic-models,analytic-incidence}
+For every pair \(v\) of integral degree-four classes with
+twist two on the even components,
+\(J_{g_0}\partial_!\partial v\in G\mathcal O\).
 \end{lemma}
 
 \begin{proof}
-It suffices to identify an integral-valued row by testing
-on the exact split character \(\phi_0\) in characteristic zero.
-We will exhibit the denominator in that identity.
-
-Let \(V_4\) denote
-degree four, twisted by two, on the even bullet. Use the line
-bundle \(\mathcal L\) chosen on p.~111 of \cite{LTXZZ} and put
+On a circle component \(\PP^5\) let \(\xi\) denote the hyperplane
+class. Its intersection with the bullet is the degree-\(u\)
+Fermat fourfold. On the bullet let \(Z=X_{0,\dagger}\)
+be this boundary divisor, and let \(\mathcal N\) be the Lie
+line of \cite[(5.19)]{LTXZZ}. Thus on each fourfold
 \[
- \begin{split}
+ c_1(\mathcal O(Z)|_Z)=-u\xi,\qquad c_1(\mathcal N|_Z)=\xi.
+\]
+The first sign follows from the principal total fibre and the
+circle normal degree \(u\). Write
+\(\mathcal L=\mathcal O(2Z)\otimes\mathcal N^{\otimes u}\).
+On \(V_4=H^4(X_{0,\bullet},\mathcal O(2))\) use
+\[
+ \begin{aligned}
  j&=(\operatorname{inc}_{\dagger!},
-       \operatorname{inc}_{\bullet!}T^{\bullet\circ}):D_0^2\to V_4,\\
- (L_1,L_2)^t&=(\operatorname{inc}_\dagger^*,
-      T^{\circ\bullet}\operatorname{inc}_\bullet^*)^t
-      \Theta_{\mathcal L}:V_4\to D_0^2.
- \end{split}
+         \operatorname{inc}_{\bullet!}P):D_0^2\longrightarrow V_4,\\
+ (L_1,L_2)^t&=(\operatorname{inc}_{\dagger}^*,
+          C\operatorname{inc}_{\bullet}^*)^t
+                \Theta_{\mathcal L}:V_4\longrightarrow D_0^2,\\
+ t_{\rm row}(v)&=J_{g_0}\partial_!\partial(0,v),
+ \end{aligned}
 \]
-Write \(u=p+1\), and let \(I,R,T,G\) be the values of
-\(I^\circ,R^\circ,T^\circ,g\) at \(\phi_0\). By Theorem~\ref{thm:actual-packet-comparison}(3)
-these spherical values apply to the entire definite
-part at this exact split character.
-By \cite[Propositions~5.8.8--9, pp.~111--112]{LTXZZ},
-on this part of \(D_0^2\) we have
+where \(\Theta_{\mathcal L}\) cups with \(c_1(\mathcal L)\).
+Here is the linear algebra that reduces the proof to two
+calculations. Write \(I\) for the eigenvalue of \(I^\circ\)
+on the test. We shall prove that the row on circle inputs
+vanishes and that for units \(I,D\) the three rows on the
+two test columns satisfy
 \[
- \binom{L_1}{L_2}j =
- \begin{pmatrix} u^3&-uI\\ -uI&I(2R+uT)\end{pmatrix},
- \qquad \det=u^2 I\,D,\quad D=G+u(R+uT).
+ \begin{pmatrix}\lambda L_1\\ \lambda L_2\\t_{\rm row}\end{pmatrix}
+       j(f,f')=
+ \begin{pmatrix}
+     u^3&-uI\\
+     -uI&I(D+I)/u\\
+     0&IG
+ \end{pmatrix}
+ \binom{\lambda(f)}{\lambda(f')}.
 \]
-For the Lie term of the lower-right entry, the component with
-index \(j\) has dimension \(d=3-j\) by Lemma~5.7.4 there.
-The excess class in (5.20) is \(c_{d-1}\) in place of
-the printed \(c_{r-1}\), since we also
-integrate \(c_1\) of the Lie line. This gives \(d^\bullet_{d,p}\)
-by Proposition~A.2.4(2) there with rank \(2d\).
-
-Both \(I=p^9\prod_i(\mu_i+2)\) and \(D\) are units. Indeed
-\(G\equiv0\), exactly one \(x_i\) reduces to zero and
+The second calculation, with marked flags, bounds the joint
+rank of the three rows on \emph{all} of \(V_4\) by two over
+the fraction field. The upper minor has determinant \(u^2ID\),
+a unit. Thus the two columns span the joint image over that
+field. Multiplying the top two rows by \((I,u^2)\) gives
+\((0,uID)\), so the forced relation is
 \[
- R+uT=-(p^{10}-p^8)\sum_j\prod_{i\ne j}x_i
+ t_{\rm row}(v)=G\,\frac{I\lambda(L_1v)+u^2\lambda(L_2v)}{uD}.
 \]
-by \cite[Proposition~B.3.5]{LTXZZ}. With our \(A'_d\) the
-coefficient on the left is \(d_{d,p}-(-p)^d A'_d\) by
-Notation~1.3.1 there, as required by Lemma~B.3.4.
+This proves the required divisibility once the two calculations
+are in hand. The unit denominator is essential for this last step.
 
-We check that \(j\) spans the rational \(\phi_0\)-part of
-\(V_4\). Restriction embeds \(V_4\) into intersection degree
-four. Indeed the middle term \(E_2^{0,4}\) vanishes by
-concentration and \cite[Lemma~5.9.3(2)]{LTXZZ}. A boundary
-supported on the bullet alone must vanish, since Gysin
-from intersection degree two to circle degree four multiplies
-the hyperplane generator by \(u\). The intersection has one
-copy of \(D_0\) and a primitive summand, semisimple for the
-away spherical algebra in characteristic zero. At \(\phi_0\)
-the latter contributes at most one further copy in dimension.
-Indeed in \cite[Proposition~5.6.4 and (5.13)]{LTXZZ}
-use the same global multiplicities and away invariants for
-the two counts. Theorem~\ref{thm:actual-packet-comparison}(3)
-gives the original hyperspecial member. It is a subquotient
-of unramified principal series. Restriction of the latter
-to the hyperspecial group is induction from its integral
-Borel by Iwasawa decomposition. For the inflated primitive
-type \(\Omega_6\), or its dual, Borel invariants are those
-for the residue Borel. Thus compact reciprocity and
-\cite[Proposition~C.2.1(2)]{LTXZZ} bound the multiplicity
-by one, also in the subquotient by exactness. The spherical
-line itself has dimension one. This proves the assertion by the determinant above.
-
-Put \(t=J_{g_0}\partial_!\partial\). In
-\cite[Lemma~5.9.3(7)]{LTXZZ} multiply the three rows by
-\((I^\circ,0,uT^{\circ\bullet})\) and precompose the last
-column with \(T^{\bullet\circ}\). The first two entries
-give \(uI-uI\) and \(u^2I-u^2I\). The last gives
-\(-I^2+uIR=IG\). Thus \(t\) vanishes on the circle and
-\(tj=(0,IG\lambda)\). Hence on \(V_4\)
+\paragraph{Two intersection products.}
+For the separate insertions \(Z,\mathcal N\) the incidence
+matrices of \cite[Definition~5.8.7]{LTXZZ}, before multiplying
+the second row and column by \(C,P\), are
 \[
- t(v)=G\,\frac{I\lambda(L_1v)+u^2\lambda(L_2v)}{uD}.
+       \begin{pmatrix}u^3&-uC\\ -uP&R^\bullet\end{pmatrix},
+ \qquad
+       \begin{pmatrix}-u^2&C\\ P&T^\bullet\end{pmatrix}.
 \]
-Indeed the rows agree on \(j\) by multiplication, and both
-kill every other rational away character. Equality in the
-fraction field suffices since the values are integral.
-This proves divisibility by \(G\) without an integral
-projection to the exact eigenspace.
-\end{proof}
+Indeed \(\operatorname{inc}_{\dagger!}\) pushes \(\xi\)
+from the fourfold, so the first entry uses the normal
+class \(-u\xi\) and \(\int_Z\xi^4=u\) on each component.
+The bullet incidence pushes from the marked threefolds of
+\cite[Theorem~5.4.4]{LTXZZ}. On each incident pair
+the intersection is a linear plane by Theorem~5.5.3 and
+Construction~5.5.5 there, giving the off-diagonal entries.
+For the lower right entries use the scheme intersections
+and tangent cokernels of Theorems~5.7.7 and~5.7.8 there.
+We derive both coefficients, since a component count in
+Proposition~5.8.8 and an index in (5.20) affect this row.
+
+Write \(U_j^\epsilon\), \(\epsilon=\circ,\bullet\), for the
+same-color correspondence of \cite[Notation~B.2.1]{LTXZZ}
+with elementary divisors \((1^j,0^{6-2j},(-1)^j)\)
+in exponent notation. With \(d=3-j\) put
+\[
+ R^\epsilon=\sum_{d=1}^3 R_d U_{3-d}^\epsilon,\qquad
+ T^\epsilon=\sum_{d=1}^3 T_d U_{3-d}^\epsilon,\qquad
+ A_d=\prod_{i=1}^d(1+p^{2i-1}),\quad
+ b_d=\sum_{i=0}^{d-1}(-p)^i .
+\]
+Compute per marked point of the relative position
+correspondence. For \(Z\), passing to the \(2d\)-space
+of \cite[Lemma~5.7.4]{LTXZZ} gives a choice of a maximal
+isotropic \(d\)-plane and a \(\PP^{d-1}\) over each such choice.
+In an orthonormal frame the equation on the plane \(H\)
+is \(F_p(H)=H^{\perp_{\rm dot}}\) with \(F_p\) the
+\(p\)-power map. This implies \(F_p^2(H)=H\) also on test
+schemes. The Grassmann charts of the fixed locus have
+equations \(z^{p^2}=z\), so the choices are reduced.
+There are \(A_d\) choices. Indeed the number \(Z_n\)
+of vectors of norm zero, including zero, satisfies
+\[
+ Z_0=1,\qquad Z_n=Z_{n-1}+(p+1)(p^{2n-2}-Z_{n-1})
+\]
+by counting the last coordinate. Thus
+\(Z_{2d}-1=(p^{2d}-1)(p^{2d-1}+1)\).
+Count pairs of a line and a maximum containing it by
+passing to the orthogonal quotient of the line. The
+number of maxima grows by \(p^{2d-1}+1\) at each step.
+The excess bundle on each \(\PP^{d-1}\) is the Frobenius
+pullback of the hyperplane kernel tensored with
+\(\mathcal O(1)\). Before tensoring its total Chern class
+is \(1/(1+pH')\) for hyperplane class \(H'\).
+Its top degree after tensoring is \(b_d\). Hence
+\(R_d=A_db_d\), with second factor \(p^3+1\) in \(A_d\)
+for \(d\ge2\), in place of the printed \(p+3\).
+
+For \(\mathcal N\) the intersection is the smooth
+\(d\)-fold of \cite[Definition~A.2.1 and Proposition~A.2.2]{LTXZZ}.
+Write \(B'\subset A'\) for the universal flag of ranks
+\(d-1,d\) in the \(2d\)-space and \(Y=A'/B'\).
+The equations say that the pairing on \(F_p^*A'\otimes A'\)
+factors through \(F_p^*Y\otimes Y\). This is the zero scheme
+of the induced section of
+\[
+  \mathcal Q=
+   \big((F_p^*A')^\vee\otimes(A')^\vee\big)\big/
+   \big((F_p^*Y)^\vee\otimes Y^\vee\big).
+\]
+The section is regular by smoothness and the dimension
+\(d^2+d-1\) of the flag variety, since the rank is \(d^2-1\).
+For the right orthogonal \((A')^a\) the Lie line is
+\(\mathcal N=(A')^a/B'\) and the excess bundle is
+\(\mathcal E=F_p^*B'\otimes\mathcal N\) by
+\cite[Theorems~5.4.4(5) and~5.7.7]{LTXZZ}.
+We must therefore integrate \(c_{d-1}(\mathcal E)c_1(\mathcal N)\),
+using \(d-1=3-j-1\) in place of the constant index in (5.20).
+
+Here is the degree computation. Write \(z_i\) for the Chern
+roots of \((A')^\vee\), \(z_d=c_1(Y^\vee)\), and \(e_i\)
+for their elementary functions. Put \(w_0=1-p\).
+Taking determinants in the orthogonal sequence gives
+\(\ell_0=c_1(\mathcal N)=w_0e_1-z_d\).
+After multiplication by \(c_{d^2-1}(\mathcal Q)\)
+the flag integrand is
+\[
+ u^{d-1} P_d \ell_0\prod_{i<d}z_i(\ell_0-pz_i),
+ \qquad P_d=\prod_{i<k}(pz_i+z_k)(pz_k+z_i).
+\]
+In the projective bundle of lines \(Y^\vee\subset(A')^\vee\)
+the summand at \(z_d=z_k\) has denominator
+\(\prod_{i\ne k}(z_i-z_k)\). Together with the other roots
+in the numerator these give the Lagrange weights at zero.
+The Lie factor at \(z=z_k\) is the value of
+\[
+ f(z)=\sum_{h=0}^{d-1}(-p)^h(w_0 e_1-z)^{d-h}
+                       \sum_{a=0}^h(-z)^a e_{h-a}.
+\]
+Its leading coefficient is \((-1)^db_d\). Interpolate the
+remainder modulo \(\prod_i(z-z_i)\) to obtain
+\[
+ T_d=u^{d-1}\int_{\operatorname{Gr}(d,2d)}
+            P_d\big(f(0)-b_d e_d\big).
+\]
+For \(v_0=p+p^{-1}\), \(a_0=w_0(w_0-p)\),
+\(b_0=w_0^2(w_0-p)\) this gives
+\[
+ \begin{aligned}
+ T_1&=-p,\\
+ T_2&=u\big(p a_0+(p^2-p+1)(a_0-w_0)\big),\\
+ T_3&=u^2p^3\big((v_0-1)b_0+
+              (v_0^2-v_0)(2b_0+p^2w_0)\\
+    &\hspace{48mm}+(v_0^3-2v_0^2+1)(b_0+p^2w_0-b_3)\big).
+ \end{aligned}
+\]
+Indeed in the Schur orders \(2,11\) and \(3,21,111\)
+the coefficients of \(f(0)-b_de_d\) are the second
+factors of the respective dot products, using complementary
+partitions in the \(d\times d\) square. For the last line,
+\(P_3/p^3=\prod_{i<k}(z_i^2+v_0 z_i z_k+z_k^2)\)
+has monomial coefficients \(1,v_0,v_0,v_0^2+v_0,v_0^3+2\)
+at \(420,411,330,321,222\). Multiply by the Vandermonde
+and extract \(540,531,432\) for the three complementary
+Schur coefficients.
+
+\paragraph{The spherical values.}
+Use the Hermitian lattice model of
+\cite[Appendix~B.2]{LTXZZ}, with form \(h\).
+Circle lattices \(M\) satisfy \(M^\vee=M\), bullet lattices
+\(\Lambda\) satisfy \(\Lambda^\vee=p\Lambda\), and incidence
+means \(p\Lambda\subset M\subset\Lambda\).
+We have
+\[
+ I^\circ=\sum_{d=0}^3 A_d U_{3-d}^\circ,\qquad
+ C U_j^\bullet=U_j^\circ C .
+\]
+For the first identity an intermediate \(\Lambda/M\)
+is a maximal isotropic in \(p^{-1}M/M\) containing
+\((M+M')/M\) for the second circle \(M'\). The latter
+space is isotropic of dimension \(j\) in position \(j\).
+The remaining containment follows by duality. Counting
+in its orthogonal quotient gives \(A_{3-j}\) possibilities.
+
+For the second identity take any cross pair \(M,\Lambda\).
+In a simultaneous hyperbolic basis the lattices are standard
+and of exponents \((-m_i,m_i-1)\) on the pairs, respectively.
+Indeed take the least \(m_0\) with
+\(\Lambda\subset p^{-m_0}M\). Then \(m_0\ge1\) and
+\(p^{m_0-1}M\subset\Lambda\) by duality.
+Choose primitive \(e\in M\) with \(p^{-m_0}e\in\Lambda\).
+Its norm is divisible by \(p^{2m_0-1}\).
+Choose \(f\in M\) pairing to one with it. Adding a multiple
+of \(e\) to \(f\) makes \(f\) isotropic by Hensel's lemma,
+since the linear coefficient is two. Rescale to restore
+the pairing. Subtracting half the norm of \(e\) times \(f\)
+makes \(e\) isotropic while preserving membership.
+The plane splits off both lattices by unimodularity for
+\(h\) and \(ph\), respectively. Induct on the complement.
+The similitude \(g e_i=p^{m_i-1}f_i,\ g f_i=p^{-m_i} e_i\)
+takes \(M\) to \(\Lambda\) and \(\Lambda\) to \(p^{-1}M\).
+The involution sending circles to their \(g\)-images and
+bullets to their \(pg\)-images swaps the endpoints, preserving
+incidence and same-color positions. Reverse the two steps of
+a path and apply this involution to obtain the intertwining.
+
+Let \(I,R_{\rm row},T_{\rm row}\) denote the values of
+\(I^\circ,R^\circ,T^\circ\) under \(\phi_0\).
+The following polynomial computes all three. Put
+\(S_j=\phi_0(U_j^\circ)\). By \cite[Lemmas~B.1.3(1)
+and~B.2.6]{LTXZZ}, using Gaussian binomials,
+\[
+ \begin{aligned}
+ \mathcal H(X)&=p^9\prod_i(\mu_i+X+X^{-1})
+           =\sum_{d=0}^3 C_d(X) S_{3-d},\\
+ C_d(X)&=\sum_{k=-d}^d p^{k^2}
+     {\genfrac{[}{]}{0pt}{}{2d}{d-k}}_{\!-p} X^k .
+ \end{aligned}
+\]
+Indeed exterior index \(3-|k|\) gives the power
+\(p^{9-(3-|k|)(3+|k|)}\).
+With \(R_0=T_0=0\) direct expansion gives
+\[
+ C_d(1)=A_d,\qquad C_d(-p)=(-p)^d A_d,\qquad
+ (X C_d')(-p)=R_d+uT_d.
+\]
+For explicit verification set \(g_i={\genfrac{[}{]}{0pt}{}{2d}{i}}_{\!-p}\),
+\(h_k=(-1)^k k(p^{k^2+k}-p^{k^2-k})\).
+The first two values add to \(g_d\) the sum of
+\(g_{d-k}p^{k^2}\) times \(2\) or
+\((-1)^k(p^k+p^{-k})\) for \(1\le k\le d\).
+The derivatives for \(d=1,2,3\) are
+\(h_1,\ g_1 h_1+h_2,\ g_2 h_1+g_1 h_2+h_3\).
+Substituting
+\[
+ g_1=(1-p^{2d})/u,\qquad
+ g_2=g_1(1+p^{2d-1})/(1-p^2),\qquad
+ g_3=g_2(1-p^{2d-2})/(1+p^3)
+\]
+where needed gives the two products, and subtracting
+\(A_db_d\) from the derivatives and dividing by \(u\)
+gives the three flag degrees above. These are identities
+before specialization.
+
+Consequently
+\[
+ \begin{aligned}
+ I&=\mathcal H(1)=p^9\prod_i(\mu_i+2),\\
+ uR_{\rm row}-I&=-\mathcal H(-p)=G,\\
+ R_{\rm row}+uT_{\rm row}
+   &=(X\mathcal H')(-p)
+          =(p^8-p^{10})\sum_j\prod_{i\ne j}x_i .
+ \end{aligned}
+\]
+Both \(I\) and \(D=G+u(R_{\rm row}+uT_{\rm row})\)
+are units. The residual parameters \(a^{\pm5},a^{\pm3},
+a^{\pm1}\) avoid \(-1\) and exactly one pair is
+\(p,p^{-1}\) on reduction. Thus exactly one \(x_i\)
+vanishes there, and \(p^2-1\) is a unit.
+
+\paragraph{The three rows on the two columns.}
+The row on a circle input \(f\xi^2\) is zero. Indeed
+the circle term gives \(uI^\circ f\) before pairing and
+the bullet term gives \(-uCPf\) by integration on the
+marked planes. For a bullet input \(v\), let
+\(d_M=\int_{Z_M}\xi^2 v\), where \(Z_M\) is the fourfold
+at \(M\), and let \(s_\Lambda\) sum the integrals of \(v\)
+over the marked planes incident with \(\Lambda\). Pull
+back along the marked maps in all such integrals.
+The bullet-minus-circle convention gives
+\[
+ t_{\rm row}(v)=\lambda(-I^\circ d+u C s),\qquad L_1v=-u d .
+\]
+Indeed the circle term uses minus the Gysin of the
+restriction, the bullet term uses cup product with \(Z\),
+and \(\mathcal L\) restricts with class \(-u\xi\) on \(Z\).
+The lower row of the \(Z\)-matrix above gives \(s\) on
+the columns. Combining these identities with the two
+matrices and the intertwining gives the promised matrix,
+since \(D+I=u(2R_{\rm row}+uT_{\rm row})\).
+Here the same-color correspondences are symmetric, so only
+the character of the one test \(g_0\) is evaluated.
+
+\paragraph{A relation on the marked threefold.}
+We next bound the dimension of the joint image on arbitrary
+\(v\). Work in characteristic zero on cohomology and keep
+each incidence marked, even if two endpoints have the same
+image in the level quotient.
+At \(\Lambda\) let \(\psi=ph\), with duality denoted by
+\(\#\), so \(\Lambda^\#=\Lambda\).
+The adjacent \(M\)'s correspond to rational maximal isotropic
+\(U=M/p\Lambda\) in \(\Lambda/p\Lambda\) for \(\psi\).
+Rational here means over \(\F_q\).
+On the marked threefold \(Y_\Lambda\) of
+\cite[Theorem~5.4.4]{LTXZZ} use the flag \(B'\subset A'\)
+above with \(d=3\), and put \(e=c_1(\det(A')^\vee)\),
+\(z=c_1((A'/B')^\vee)\). We need two families of divisors.
+
+The plane \(D_U\) has \(A'=U\) and arbitrary hyperplane
+\(B'\subset U\). The induced pairing on \(A'/B'\)
+vanishes along the sum of these planes, of class \(uz\).
+Indeed isotropy makes \(A'\) rational by applying the
+orthogonal operation twice. Fix a rational \(B'\subset U\)
+and vary \(A'/B'\) on the projective line of the binary
+space \((B')^\perp/B'\). This gives \(u\) simple zeros,
+so each plane occurs once. The planes are disjoint and
+their normal class is \(-u\) times the hyperplane class,
+since \(A'/B'\) restricts to \(\mathcal O(1)\).
+This is the pullback of \(Z\) by
+\cite[Theorem~5.5.3]{LTXZZ}.
+
+For a rational isotropic line \(l\), let \(E_l\) be the locus
+\(l\subset B'\). The cross pairings force \(A'\subset l^\perp\).
+Passage to \(l^\perp/l\) identifies \(E_l\) with the smooth
+irreducible surface of \cite[Proposition~A.2.2]{LTXZZ}
+in dimension four. Its intersection with \(D_U\) is empty
+unless \(l\subset U\), in which case it is the reduced line
+of hyperplanes containing \(l\).
+
+For every rational maximum \(U_0\) one has
+\[
+ e=u\sum_{l\subset U_0}[E_l]+\sum_U n(U,U_0)[D_U],
+ \qquad n(U,U_0)=\#\PP(U\cap U_0)(\F_q),
+\]
+with only rational lines in the sum. Take the determinant
+of \(A'\to(\Lambda/p\Lambda)/U_0\), nonzero at an opposite
+maximum. Off the planes, \(S=A'\cap U_0\) lies in \(B'\)
+since the induced pairing on the quotient line is nonzero.
+Both \(S\) and its \(p^2\)-Frobenius image lie in
+\(U_0\cap(A')^a\) by the two cross vanishings.
+This last space has dimension \(\dim S\) by orthogonal
+duality. Thus \(S\) is rational, so the only possible
+components are the indicated surfaces and planes.
+
+Write their coefficients as \(m_l,a_U\), respectively.
+Restriction to a line in \(D_U\) gives
+\(u a_U=\sum_{l\subset U\cap U_0}m_l\), since \(e\)
+has degree zero there. For each \(l\subset U_0\) choose
+a Witt basis starting with \(l\) in \(U_0\). Fix \(B'\)
+spanned by the last two opposite vectors and vary \(A'/B'\)
+on the binary projective line. This curve misses all
+surfaces in the sum. The sole plane it meets with possibly
+nonzero coefficient is \(U=B'+l\), once transversely.
+The degree of \(e\) is one on the curve. Hence \(a_U=1\)
+for this plane and \(m_l=u\), proving the identity.
+
+\paragraph{Sums on marked lattices.}
+Write \(a_{\Lambda,M}=\int_{D_{M/p\Lambda}}v\),
+\(g_\Lambda=\int_{Y_\Lambda}e\,v\), and
+\(b_{\Lambda,l}=\int_{E_l}v\).
+Then \(s_\Lambda=\sum_{M\sim\Lambda}a_{\Lambda,M}\), and
+\[
+              L_2v=C\big(s+u(1-p)g\big).
+\]
+Indeed the restriction of \(c_1(\mathcal L)\) to \(Y_\Lambda\)
+is \(2uz+u((1-p)e-z)=uz+u(1-p)e\).
+
+On the circle side the plane at \((\Lambda,M)\) is linear
+in \(Z_M\). More precisely the map \(M/pM\to M/p\Lambda\)
+has maximal isotropic kernel \(p\Lambda/pM\), and the plane
+parametrizes the hyperplanes containing this kernel
+\cite[Theorem~5.5.3, p.~70, and Construction~5.5.5]{LTXZZ}.
+Identify rational hyperplanes with lines by Hermitian duality.
+For every rational isotropic two-space \(R_0\), the section
+by \(\PP(R_0^\perp)\) is the union of the \(u\) planes
+through \(\PP(R_0)\), each once, by the split binary
+Hermitian equation on the quotient. Thus
+\[
+          \sum_{\text{planes through }\PP(R_0)}
+                        a_{\Lambda,M}=d_M.
+\]
+
+On the bullet side \(b_{\Lambda,l}\) depends only on the mark
+\[
+             N=N(\Lambda,l)=\{x\in\Lambda:\bar x\in l^\perp\}.
+\]
+In fact \(N^\#=\Lambda+p^{-1}\widetilde l\) for a lift
+\(\widetilde l\), and \(p\psi\) induces a split binary form
+on \(N^\#/N\). The \(u\) intermediate self-dual lattices for
+\(\psi\) are the bullets at this mark. Two distinct ones
+\(\Lambda,\Lambda'\) intersect in \(N\), of additive index
+\(p^2\) in each. To compare the surfaces, use the Hom
+lattice of \cite[Constructions~4.4.2 and~5.4.6]{LTXZZ}.
+In a common rational frame the elementary divisors of
+the change are \((-1,0,0,0,0,1)\), position \(j=1\)
+in Definition~5.7.1 there. The image of \(p\phi^{-1}\)
+in (5.14), where \(\phi\) marks the quasi-isogeny, is
+\[
+        (p\Lambda'+p\Lambda)/p\Lambda=pN^\#/p\Lambda=l
+\]
+up to the common tensor line. The corresponding kernel is
+its perpendicular by Lemma~5.7.3(4) there. The marked
+fibre product of Definition~5.7.6 and Theorem~5.7.7(1)
+there is the flag surface in \(l^\perp/l\). Taking inverse
+images of its flag gives \(E_l\) on \(Y_\Lambda\).
+Exchanging the two factors gives the corresponding surface
+on \(Y_{\Lambda'}\), with the same map to the bullet.
+Thus the integrals agree with no degree factor. Write
+\(b_N\) for their common value. Pairing the divisor identity
+with \(v\) gives, for every \(U_0\),
+\[
+ g_\Lambda
+  =u\sum_{l\subset U_0} b_{N(\Lambda,l)}
+      +\sum_{M\sim\Lambda}n(M/p\Lambda,U_0)a_{\Lambda,M}.
+\]
+
+\paragraph{Projection to the one spherical representation.}
+The numbers \(d,a,g,b\) are functions on the corresponding
+marked definite sets. We now use right translations on
+\emph{these functions}. There is no need for an action
+at \(w^+\) on the class \(v\).
+Freeze the level elsewhere. For the rank bound embed the field
+generated by the finitely many coefficients in \(\C\). Vanishing
+of minors descends, and we transport no integral structure.
+The definite tower has finite-dimensional invariants at each
+compact open, with inner product given by counting up to a
+level volume. The vector \(\overline{g_0}\) represents the
+linear counting functional \(\lambda\) for the Hermitian
+product linear in the first variable, up to that volume.
+It generates one copy
+of its spherical local representation \(\pi\), since
+in its isotypic component it is a multiplicity vector
+times a generator of the spherical line.
+Orthogonal projection to this copy commutes with translations
+and preserves \(\lambda\) at circle level. The two flag
+identities hold after projection. Indeed translate each
+fixed local configuration through all adelic arguments,
+so its terms are fixed right translates of the marked
+functions. These are coset sums with their actual counts,
+since the levels are neat.
+
+Embed \(\pi\) in normalized unramified principal series with
+unitary inducing character \(\chi\), by temperedness of the
+given spherical parameters. A spherical subquotient suffices,
+since submodules in a unitary admissible representation
+split on smooth vectors by orthogonal projection on the
+finite-dimensional spaces of compact invariants.
+Use \(f(bg)=\delta_{\mathcal B}^{1/2}(b)\chi(b)f(g)\)
+for the upper triangular Borel \(\mathcal B\) in Witt order
+\(e_1,e_2,e_3,f_3,f_2,f_1\), with form \(h\) at a circle
+and \(\psi\) at a bullet. We may change Borel model between
+the two calculations. By Iwasawa decomposition and reduction
+of the integral Borel, the latter acting without a character,
+it suffices at either vertex to calculate on finite Borel
+orbits. Reduction is onto on the diagonal and root subgroups.
+
+At a circle the projected \(d\) has one value, and the
+projected \(a\) has eight cells by finite Bruhat decomposition
+on maximal isotropics. Each cell has a coordinate representative
+choosing one vector from each pair. Hold two choices fixed.
+The remaining positive line is fixed, while the other
+\(p\) lines in the binary plane form one orbit under
+upper trace-zero translations. The plane relation gives
+\(a_++p a_-=d\) on every edge of the cube. Since the cube
+is connected, the projected \(d,a\) have at most two
+independent coordinates.
+
+It remains to show that the projection of \(g\) vanishes
+when those of \(d,a\) do. In that case the sum of projected
+\(b\)'s over lines in any maximum at a bullet is independent
+of the maximum. Start with \(l=\langle e_1\rangle\) and write
+\(b_{+j},b_{-j}\) for the values at Witt permutations taking
+\(e_1\) to \(e_j,f_j\), respectively. The finite Borel
+orbits on isotropic lines are given by the last nonzero
+position. The mark \(N\) with first pair \((e_1,p f_1)\)
+is fixed by the reflection exchanging \(e_1,p f_1\)
+and fixing the other pairs. Move its diagonal part to
+the left in the induced model. If \(\lambda_j(p^{-1})\)
+scales \(e_j,f_j\) by \(p^{-1},p\), this gives
+\[
+           b_{+j}=p^{2(3-j)+1}
+                 \chi(\lambda_j(p^{-1}))b_{-j}.
+\]
+The modulus square root gets \(p^2\) from each later
+pair and \(p\) from the long root, with earlier pairs
+cancelling. Indeed the relative roots \(e_i\pm e_k\)
+for \(i<k\) have multiplicity two and \(2e_i\) has
+multiplicity one.
+
+Compare the all-positive maximum with the one replacing
+\(e_j\) by \(f_j\), successively for \(j=3,2,1\).
+A coordinate maximum has \(p^{2(i-1)}\) lines ending at
+its \(i\)-th chosen position. After the already vanishing
+terms of index greater than \(j\) are removed, equality
+of the two sums gives
+\[
+                    p^{2(j-1)} b_{+j}=p^4 b_{-j}.
+\]
+The ratio of absolute values required by this equation
+differs by a factor \(p\) from the reflection formula,
+since \(\chi\) is unitary. Both entries vanish at each
+step, and then the projected spherical \(g\) vanishes
+at the identity and hence everywhere.
+
+The three scalar outputs use only the projections of
+\(d,a,g\). Their joint image therefore has dimension at
+most two. This proves the rank bound required at the start
+of the proof. The resulting row identity holds integrally
+since both sides have values in \(\mathcal O\).
+\uses{lem:spherical-globalization-29}\end{proof}

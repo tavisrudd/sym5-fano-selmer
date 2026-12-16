@@ -1,333 +1,461 @@
-\subsubsection{A fixed denominator for the even character}
-At each raised level we need a split Hecke operator that isolates
-the even period character after we kill the new inertia. We bound
-its cost before choosing the raising prime. Once the ramification
-is confined to a fixed set, arbitrarily deep congruences in the
-cotangent spaces would give a single nonzero adjoint Selmer class.
-Newton and Thorne's vanishing theorem rules this out.
+\subsubsection{Recovering the six-dimensional part}
+\label{subsubsec:detected}
 
-Write \(K=\operatorname{Frac}(\mathcal O)\), \(A_j=\mathcal O/(\varpi^j)\)
-and \(\kappa=A_1\). Let \(\rho=\rho_{\Pi_0,29}\) be the untwisted
-representation of \(G_F\) on the lattice
+The split polynomial bounds the degree of a minimal polynomial.
+It need not count multiplicities. We need only the constituents
+whose reduction at \(\Phi\) contains the root \(q\), since
+evaluation on tame inertia divides the Frobenius action by \(q\).
+The two extreme roots of the symmetric power determine these
+constituents.
+
+Write \(A\) for the even localized integral \(H^5(3)\) as
+above and \(D_0^{\rm res}=T[1]\). Decompose rationally under
+the split spherical operators. This action is semisimple by
+the orthogonal automorphic decomposition on the compact
+quotient, since the spherical algebra is commutative and closed
+under adjoints. Use Betti comparison and extend scalars to split
+the algebra. For one simultaneous eigenspace \(W\) and every
+\(g\in G_F\) there is a monic integral polynomial \(f_g\)
+of degree six with
 \[
- T_\rho=\Sym^5 H^1_{\mathrm{et}}(E_{\overline{\Q}},\Z_{29})
-            \otimes_{\Z_{29}}\mathcal O .
+ f_g(W(g))=0,\qquad
+ \bar f_g(X)=\det(X-D_0^{\rm res}(g)).
 \]
-Its reduction \(\bar\rho\) is absolutely irreducible by the image
-calculation in Theorem~\ref{thm:actual-packet-comparison}.
-Fix a finite set \(\Sigma\) of finite places of \(F^+\) containing those
-above \(29\), the ramification of \(F/F^+\) and all fixed exceptional
-places, including \(t\). Omit the moving prime from \(\Sigma\).
-By split operators we mean integral spherical operators at places
-split in \(F/F^+\) outside the omissions, allowing either choice of
-place upstairs. Denote the period character of \(\Pi_0\) on this
-abstract \(\mathcal O\)-algebra by \(\phi_0\). Further finite
-omissions will be allowed.
+Indeed take the split polynomial of
+Theorem~\ref{thm:actual-packet-comparison} at good geometric
+Frobenius elements, multiplying coefficient \(i\) by
+\(P^{-3i}\) for the twist. The residual polynomial is prescribed
+by localization. Absolute degree-one places over completely
+split primes suffice for Chebotarev by taking normal closures.
+Use compactness of the coefficient tuples to pass to every \(g\).
 
-We use the split Satake identification with the coefficients of
-the untwisted Frobenius polynomials, including the inverse of the
-constant coefficient. Indeed for residue cardinality \(q\) the
-minuscule generators on \(\GL_6\) have eigenvalues
-\(q^{i(6-i)/2}e_i(\alpha)\), \(1\le i\le6\), with \(e_i\) elementary
-symmetric and \(\alpha\) the normalized roots. Passing to geometric
-Frobenius roots \(q^{5/2}\alpha\) multiplies these eigenvalues by
-\(q^{i(i-1)/2}\), a unit. The opposite split identification replaces
-the normalized roots by their inverses. We allow both, using the
-place for \(\rho\) when taking its trace and the conjugate place
-for \(\rho^c\). Write \(e_6\in\{1,c\}\) for the orientation in
-the cohomological comparison, so \(r^{e_6}\) denotes \(r\) or
-its conjugate.
-
-\begin{lemma}[Descent by traces]\label{lem:trace-lattice}
-Let \(S\) be a finite flat reduced local \(\mathcal O\)-algebra
-with residue field \(\kappa\). Suppose its characteristic-zero
-points carry six-dimensional Galois representations lifting
-\(\bar\rho\) after scalar extension, with joint traces of split
-Frobenius elements in \(S\) outside a finite set. They descend to
-a free representation \(r_S\) of \(G_F\) over \(S\).
-Over any local coefficient quotient two free lifts of \(\bar\rho\)
-with equal traces are conjugate.
-
-Suppose an \(\mathcal O\)-free finite lattice \(A\) with commuting
-\(S\)- and \(G_F\)-actions is rationally a sum of the corresponding
-representations in orientation \(e_6\), twisted by \(3\), with
-the indicated \(S\)-characters. Then
-\[
-             A\simeq V\otimes_S U,\qquad
-             V=r_S^{e_6}(3),\qquad U=e_{11}A
-\]
-for matrix units on \(V\), with \(G_F\) acting on the first factor.
+\begin{lemma}[The extreme roots]\label{lem:spectral-reconstruction}\coverage{absent}\uses{lem:elliptic-image-29,thm:actual-packet-comparison}
+Each \(W\) containing either residual root \(1,q\) at \(\Phi\)
+is a sum of copies of a six-dimensional system with reduction
+\(T[1]\), together with a summand missing both residual roots.
 \end{lemma}
 
 \begin{proof}
-Use stable lattices over finite splitting fields and let \(r(g)\)
-be the tuple of matrices. The split Frobenius classes are dense
-up to conjugacy in \(G_F\), since the absolute degree-one places
-of \(F\) suffice by Chebotarev. The joint traces therefore lie in
-the closed submodule \(S\) for every \(g\).
+Let \(G\) be the algebraic closure of the image on \(W\)
+in the Zariski topology over an algebraic closure of the
+coefficient field. The minors expressing dependence of
+\(1,g,\ldots,g^6\) vanish on \(G\). Thus any element has
+at most six eigenvalues, and if there are six it is semisimple.
+On residual semisimplification the action factors through
+the residual elliptic image. Indeed its kernel acts by
+unipotents, forming a finite normal \(29\)-group on reduction.
+An elliptic scalar acts by that scalar, by centrality and
+the residual polynomial. The same polynomial condition passes
+to stable subquotients and to restrictions.
 
-By absolute irreducibility choose \(36\) elements \(g_i\) whose
-residual matrices form a basis of \(M_6(\kappa)\). The matrix
-\((\Tr r(g_i g_j))_{i,j}\) is invertible over \(S\) by the perfect
-residual trace pairing. Thus the tuples \(r(g_i)\) give a basis
-on each field factor. Pairing \(r(g)\) with them gives its
-coordinates in \(S\), continuously in \(g\). This applies also
-to products, so their \(S\)-span \(\mathcal E\) is a free algebra
-of rank \(36\) reducing to \(M_6(\kappa)\).
-Lift a rank-one idempotent to \(e\in\mathcal E\), for instance by
-iterating \(a\mapsto3a^2-2a^3\) from any lift, which squares the
-idempotence defect up to a polynomial factor. The summand
-\(\mathcal E e\) is free of rank six since it is projective over
-the local ring and has this rank on reduction. Left multiplication
-identifies \(\mathcal E\)
-with \(\operatorname{End}_S(\mathcal E e)\) by reduction and
-Nakayama's lemma. This gives \(r_S\) with the prescribed
-specializations.
+\emph{The connected image.}
+The preimage \(\Gamma_0\) of \(G^\circ\) in \(G_F\) still
+maps onto a group containing \(\SL_2(\F_{29})\) on \(E[29]\).
+To prove this, pass to the reductive quotient, which acts
+faithfully on the semisimplification and has the same
+components. The kernel on the successive constituents is
+unipotent, giving this faithfulness. For a maximal torus
+\(T_0\) of the identity component the finite group
+\(N(T_0)/T_0\) surjects onto the components. Its action on
+the torus permutes at most six weights, which together
+are faithful.
 
-For two free lifts, the same pairing gives identical coordinates
-for every group matrix and product, even over a nonreduced ring.
-The resulting matrix algebra isomorphism is inner. Choose a
-generator in the image of the first diagonal matrix unit and
-transport it by the images of the \(e_{i1}\) to obtain a basis.
-For equal residual matrices a scalar adjustment makes the
-conjugator reduce to the identity by Schur's lemma.
+Suppose a subgroup of this finite group surjects onto
+\(C_{29}\rtimes C_7\) with faithful action. A Sylow
+\(29\)-subgroup of the inverse image of \(C_{29}\) maps
+onto \(C_{29}\), and its normalizer maps onto \(C_7\) by
+Sylow conjugacy. Its preimage \(M\) in the torus normalizer
+centralizes the torus by the weight bound. Thus \(M\)
+is nilpotent. If nonabelian it has a nontrivial central
+commutator \([x,y]\) in the last lower central term.
+This commutator has \(29\)-power order since a \(29\)-power
+of \(x\) is central. On a nontrivial eigenspace conjugation
+by \(y\) would make the eigenvalues of \(x\) occur in
+orbits of length at least \(29\), impossible.
 
-Finally \(S[G_F]\) surjects onto \(\operatorname{End}_S(V)\)
-by the same residual basis argument. Its kernel annihilates
-\(A\) after inverting \(\varpi\), hence integrally. The matrix
-units give the asserted factorization, without any flatness
-condition on \(U\) over \(S\).
-\end{proof}
+Thus \(M\) is abelian and diagonalizable since every element
+has a positive power in the torus. It has at most six distinct
+characters on our space. Among seven, each pair agreeing on
+the torus collides on at most \(1/29\) of the components of
+\(M\), and \(\binom72<29\). On a remaining component a
+generic translate separates the other pairs. This would give
+seven eigenvalues. The normalizer therefore acts on \(M\)
+through permutations of at most six letters by faithfulness,
+contrary to the required action of order seven. This excludes
+the stated quotient. If the claimed elliptic image failed,
+its intersection with \(\SL_2\) would be central by normality,
+simplicity of \(\operatorname{PSL}_2(\F_{29})\) and perfectness.
+The upper unipotents and a diagonal of order seven would then
+give exactly such a section of the component group.
 
-For the even systems of (D) we use two consequences of
-\cite[Notation~2.3.1 and Proposition~2.3.3(2b,c)]{LTXZZDeformation}.
-For \(\chi=\varepsilon_{29}^{-5}\), with \(\varepsilon_{29}\)
-cyclotomic, their untwisted traces satisfy
+\emph{Six weights.}
+The elliptic matrix of \(\Phi\) reduces to
+\(a^5\operatorname{diag}(a,a^{-1})\).
+Lift this determinant-one diagonal to the commutator subgroup
+of \(\Gamma_0\) by perfectness. By the scalar action, one
+simple connected constituent \(L\) has on reduction at this
+lift an eigenvalue \(a^{\pm5}\). Here and below one may take
+lattices on successive quotients, since characteristic
+polynomials multiply.
+
+Restrict the residual semisimplification of \(L\) to the
+elliptic \(\SL_2\). Its only possible diagonal exponents are
+\(\pm5,\pm3,\pm1\). By the Weyl element take a vector \(v\)
+of exponent five. Upper and lower unipotents \(U(x),V(y)\)
+act by polynomials of degree at most five in the parameter,
+by the binomial formula since the sixth power of the difference
+from identity is zero. Their degree \(j\) coefficients shift
+weights by \(2j,-2j\) respectively. Thus \(U(x)v=v\).
+For \(1+xy\ne0\), triangular factorization gives
 \[
-             t(g^c)=\chi(g)t(g^{-1}).
+ U(x)V(y)v=(1+xy)^5 V(y/(1+xy))v.
 \]
-At the places above \(29\) the representations are crystalline of
-weights in \([0,5]\), since the transfers are unramified there and
-the coefficient weight is zero. We take \(\Q_{29}(1)\) to have
-weight \(-1\). The fixed system \(\rho\) satisfies the same
-conditions by the elliptic pairing and good reduction.
-In the application \(x\) will be the sole possible nonzero
-entry of a tame inertia generator minus the identity.
+Project at \(x=1\) to exponent five. The right side gives
+\((1+y)^5v\), while coefficient \(j\) on the left passes
+through weight \(5-2j\). Interpolation at the \(28\) allowed
+values proves that all six weights occur.
 
-\begin{lemma}[Fixed annihilator]\label{lem:fixed-annihilator}
-There is an integer \(h_0\ge0\) with the following property.
-Let \(S\) be a split Hecke image as in Lemma~\ref{lem:trace-lattice}
-with the Frobenius normalization and the two conditions above.
-Suppose \(x\) is in its maximal ideal and \(r_S\bmod x\) is
-unramified outside the places over \(\Sigma\). Put
+The semisimple part of the chosen lift in a connected Levi
+quotient therefore separates six weights on \(L\). These
+exhaust the weights of \(W\), by the bound at a generic
+torus element. None restricts trivially to the derived
+torus since the lift is a commutator product and the six
+residual eigenvalues exclude one. The weights on \(L\)
+have multiplicity one. Indeed on the simply connected cover
+of its effective derived group the numbers of distinct
+weights multiply across simple factors. A nonzero Weyl orbit
+in rank \(r\) spans with barycentre zero and has at least
+\(r+1\) elements. In a product the numbers must be two and
+three, each multiplicity free by rank one or a single highest
+orbit. For one simple factor any repeated weight would lie
+outside the highest orbit, forcing \(2(r+1)\le6\).
+Rank one is multiplicity free. In rank two the highest
+orbit would be a triangle, with faithful Weyl action of
+type \(A_2\). Its highest weight is on a wall, giving a
+symmetric power of the standard or dual with monomial basis.
+Thus \(\dim L=6\).
+
+The unipotent radical is trivial. A torus-fixed direction
+\(X\) in its Lie algebra would make \(t_0\exp X\) have six
+eigenvalues for generic \(t_0\) in the torus, hence be
+semisimple, forcing \(X=0\). Yet all weights of that Lie
+algebra are differences of weights of \(L\), hence in the
+root lattice. Every nonzero module with these weights has
+weight zero. Its highest weight is a nonnegative integral
+sum of simple roots by positivity of the inverse Cartan
+matrix on each factor. While the sum is nonzero its squared
+norm gives a simple root with positive coefficient and
+positive pairing. The root string lowers by that root.
+Iteration reaches zero. This proves the assertion and gives
+complete reducibility, also across the finite component group.
+
+\emph{Multiplicity and descent.}
+Every conjugate of \(L\) has the same six weights and hence
+the same highest weight. On its isotype \(L\otimes M'\)
+each \(g\in G_F\) acts by \(A_g\otimes B_g\), by innerness
+on the matrix algebra spanned by \(\Gamma_0\) on \(L\).
+The projective action on \(M'\) factors through the components.
+It remains to exclude a nontrivial action on this multiplicity
+space and to identify the residual determinant character.
+
+For each component and each elliptic determinant occurring
+there, start with a representative \(g\) of that determinant.
+Multiply by a lift in \(\Gamma_0\) of an element of
+\(\SL_2(\F_{29})\) to obtain \(h\) with the same determinant
+and split diagonal reduction of ratio order \(14\) or \(28\),
+according as the determinant is a square or a nonsquare.
+The polynomial \(\bar f_h\) has six simple roots, a scalar
+times six consecutive powers of that ratio.
+
+Each eigenline of \(B_h\) gives a six-dimensional representation
+of the subgroup generated by \(h\) and \(\Gamma_0\), by tensoring
+the line with \(L\). Restrict a stable lattice to \(\Gamma_0\).
+Its semisimplified reduction is that of \(L\), independently
+of the lattice by Brauer--Nesbitt. On the elliptic \(\SL_2\)
+this is the symmetric fifth. Indeed the
+six coefficients of \(V(y)v\) above have distinct weights and
+span. Addition gives the lower action and the triangular
+factorization gives the upper action by interpolation. These
+are the matrices on the coefficients of \((e_1+y e_2)^5\).
+This module is simple since the two unipotents connect all six
+weight spaces. Thus even before semisimplification the reduction
+is simple, and by Schur differs from \(T[1]\) at most by a
+determinant character on this subgroup.
+
+The six distinct residual eigenvalues at \(h\) must therefore
+exhaust the roots of \(\bar f_h\). A scalar preserving these
+roots fixes the unique one whose predecessor is absent, so
+the character is trivial at \(h\). Moreover each eigenline
+gives exactly the six roots of \(f_h\), by simple lifting.
+For two eigenvalues of \(B_h\) their ratio scales one such
+spectrum onto the other. Again it reduces to one, and simple
+lifting forces it to be one. Since \(B_h\) has finite projective
+order, it is scalar. Thus the entire projective action is trivial.
+We obtain copies of one six-dimensional system. Its reduction
+agrees with \(T[1]\) on \(\SL_2\), so again differs at most
+by a determinant character. The test above forces this character
+to be trivial at every determinant.
+Any complement seeing an extreme would give the same highest
+weight and already belong to this isotype.
+\uses{lem:elliptic-image-29,thm:actual-packet-comparison}\end{proof}
+
+\paragraph{The trace algebra.}
+Call these six-dimensional systems \(D_\lambda\).
+Retain the split primes at which each has simple spectrum
+at all labels, omitting the finitely many exceptions to the
+polynomial at this level. They are dense up to conjugacy
+in \(G_F\). Indeed in every component we arranged a residual
+ratio of order fourteen or twenty-eight. Thus the discriminant
+is generically nonzero there. Every open subgroup has Zariski
+closure containing the identity component, so the simple
+locus is open dense in the profinite topology. Intersect
+these loci for the finitely many systems and their field
+conjugates and apply Chebotarev.
+
+At each retained place the six roots exhaust the polynomial.
+Consequently \(P^{-3}U_1\) gives the trace at geometric
+Frobenius. Let \(S\) be the integral image of these operators
+on the \(D_\lambda\) and \(S^+\subset S\times\mathcal O\)
+their joint image with the target \(\phi_0\) on
+\(T_{\mathcal O}=T_{29}\otimes\mathcal O\).
+Use the label dual to the counting action when passing to
+the adjoint. The normalized elliptic multiset is invariant
+under inversion. These are finite local algebras by common
+residual character and completeness. The joint traces at
+every Galois element belong to \(S^+\) by density and
+closedness. At conjugate labels the normalized roots invert.
+Since geometric Frobenius after twist has scaling
+\(P^{-1/2}\), for the joint trace we have
 \[
- J=(T_S-\phi_0(T):T\text{ a split operator})\subset S,
+ t(g^c)=\varepsilon(g)t(g^{-1}),
 \]
-where \(T_S\) denotes the image of \(T\) in \(S\).
-There is an integral split operator of period value \(\varpi^{h_0}\)
-whose image \(s\in S\) satisfies
-\[
-                 sJ\subset xS,\qquad sJ(U/xU)=0 .
-\]
-The operator may depend on the level and the finite omissions.
+where \(\varepsilon\) is cyclotomic and \(c\) is complex
+conjugation. This equality extends by continuity. We use
+arithmetic Frobenius at the moving place.
+
+If no system is retained then \(\Phi-q\) is invertible on
+\(A\). Inertia acts through the pro-\(29\) tame quotient:
+all residual inertia elements are unipotent by the polynomial
+and good reduction of \(E\), and the congruence kernel is
+pro-\(29\). Thus the Frobenius-fixed part of \(H^1(I_w,A)\)
+is zero, since the inverse polynomial of \(\Phi-q\)
+descends to tame coinvariants. This contradicts
+Lemma~\ref{lem:test-boundary} for the identity operator
+when \(m>a'\). Henceforth take \(m>a'\).
+
+\begin{lemma}[Six translates]\label{lem:trace-lattice}\coverage{absent}\uses{lem:spectral-reconstruction,lem:elliptic-image-29}
+The joint representation descends to a free rank-six module
+\(V^+\) over \(S^+\). With \(V=V^+\otimes_{S^+}S\)
+there is an integral equivariant summand
+\(V\otimes_S U\subset A\) whose complement has no fixed
+inertia cohomology in degree one. Here \(U\) is the
+\(\Phi\)-primary part of \(A\) at residual root \(q\).
 \end{lemma}
 
 \begin{proof}
-\emph{The fixed adjoint.}
-Let \(M=\operatorname{End}_{\mathcal O}(T_\rho)\), with \(G_F\)
-acting by conjugation. Choose a complex conjugation \(\gamma\)
-lifting \(c\) and let \(C\) be its matrix on the extension
-of \(T_\rho\) from \(\Q\). The alternating form \(J_{\rm alt}\)
-induced by the elliptic pairing is perfect since \(5!\) is a unit.
-As \(C^2=1\) and \(C^tJ_{\rm alt}C=-J_{\rm alt}\), we have
+By Hensel factorization on the product of the characteristic
+polynomials on \(A\) and \(T_{\mathcal O}\), choose a single
+polynomial projector \(P_q=P_q(\Phi)\) at the residual
+root \(q\). It has rank one on each \(D_\lambda\) and the
+target, and kills the rational complement. Write
+\(c_g=\Tr(P_qg)\in S^+\), a linear combination of joint
+traces. On the line \(P_qgP_q=c_gP_q\). The action of
+the chosen operators on \(U=P_qA\) factors through \(S\)
+by torsion-freeness.
+
+Lift the residual elliptic matrices
 \[
- P=J_{\rm alt}C=P^t,\qquad B=P^{-1},\qquad
- \rho(g)^tP\rho(g^c)=\chi(g)P .
+ \begin{pmatrix}1&i\\0&1\end{pmatrix},\quad
+ \begin{pmatrix}1&0\\j&1\end{pmatrix}
+ \qquad(0\le i,j\le5)
 \]
-The adjoint of \cite[\S1]{NewtonThorneAdjoint} extends the action
-to \(G_{F^+}\) by \(\gamma X=-BX^tB^{-1}\), including sign
-\(-1\) on scalars. The regular algebraic conjugate self-dual
-cuspidal \(\Pi_0\) has automorphic polarizing character
-\(\delta_{F/F^+}^6=1\), for the quadratic character of \(F/F^+\),
-and Galois multiplier \(\chi\).
-
-We check the enormous image condition of
-\cite[Definition~2.27]{NewtonThorneAdjoint} by exhibiting
-eigenprojectors that span \(M\). The residual elliptic image
-still contains \(\SL_2(\F_{29})\) over \(F(\mu_{29^\infty})\),
-since that group is perfect and the field is abelian over \(\Q\).
-Lift \(\operatorname{diag}(b,b^{-1})\) there for a generator
-\(b\) of \(\F_{29}^\times\). On \(T_\rho\) the six residual
-eigenvalues have exponents \(5,3,1,-1,-3,-5\) modulo \(28\).
-They lift to distinct roots in \(\mathcal O\) with unit
-differences, so the projector for the lift of \(b^5\) is integral.
-Its conjugates reduce to
+to \(g_i,h_j\in G_F\), using the identity at zero.
+The residual \(q\)-line is the first pure power. Put
+\(C=(c_{g_i h_j})\), \(C(g)=(c_{g_i g h_j})\).
+On reduction \(C=((1+ij)^5)\) has determinant
 \[
-             v^5\otimes f^5/f(v)^5,\qquad f(v)\ne0 ,
+ \prod_{k=0}^5\binom5k\left(\prod_{j=1}^5j!\right)^2
+       =(5!)^6
 \]
-where \(v\) is a binary vector over \(\F_{29}\) and \(f\) a linear
-form. Indeed one can choose a determinant-one basis on the
-lines \(\langle v\rangle\) and \(\ker f\). For each \(v\) choose
-six distinct forms with \(f(v)=1\). Their fifth powers are
-a basis of the dual by Vandermonde. Choose \(v\) on six distinct
-lines as well. Their fifth powers form a basis by the same
-calculation since the binomial coefficients are units.
-The resulting \(36\) projectors span by reduction and Nakayama's
-lemma. Their trace pairings thus detect every nonzero matrix,
-in particular a nonzero vector of each simple submodule.
-By \cite[Theorem~5.2]{NewtonThorneAdjoint},
+by the Vandermonde formula. Thus the translates by \(h_j\)
+of a generator of each line form a basis. In these bases
+\(V^+(g)=C^{-1}C(g)\), giving the asserted representation
+by the embedding of \(S^+\) in the product. The same
+formula proves that two free lifts over a local Artin
+coefficient ring with identical traces are conjugate:
+use a common projector from the product polynomial and
+the same six lifts.
+
+On the actual lattice let \(H:U^6\to A\) sum the translates
+by \(h_j\) and put \(B_*(v)=(P_qg_i v)_i\). Then
+\(B_*H=C\) and \(HC^{-1}B_*\) is an integral idempotent.
+Rationally it is identity on all the selected copies
+and zero on their complement, so it commutes with Galois
+and split Hecke by torsion-freeness. Since \(B_*gH=C(g)\),
+\(H\) identifies its image with \(V\otimes_S U\).
+The complement misses \(q\) on reduction and the same
+tame coinvariant argument applies.
+\uses{lem:spectral-reconstruction,lem:elliptic-image-29}\end{proof}
+
+\paragraph{A single inertia entry.}
+On \(V\) split \(\Phi\) into Hensel lines of eigenvalues
+\(b_i\equiv y^i\). For a tame generator write its matrix
+\(1+X\) with entries of \(X\) in the maximal ideal.
+The tame relation is
 \[
-                       H^1_f(F^+,M\otimes_{\mathcal O}K)=0 .
+ (b_i/b_j-q)X_{ij}=\sum_{k=2}^q\binom qk(X^k)_{ij}.
 \]
-
-\emph{A finite algebra at each level.}
-Put \(Q=S/(x)\) and write \(G=G_{F,\Sigma}\) for the Galois
-group unramified outside the places over \(\Sigma\). Both
-\(r_Q=r_S\bmod x\) and \(\rho\) factor through \(G\). In
-\(Q\times\mathcal O\) let \(D\) be the \(\mathcal O\)-algebra
-generated by the joint traces
+Every coefficient on the left except at \((5,0)\) is a
+unit. Every monomial on the right includes one of those
+other entries. Nakayama applied to their ideal gives
+\(X=xE_{50}\). Since \(\Phi\) is the square of a lift
+over \(F^+\), its conjugate by \(c\) is conjugate to it
+in \(G_F\). Apply the trace identity to its first six
+powers. Newton identities and the residual labels give
+\(b_i b_{5-i}=q\), whence
 \[
- t(g)=(\Tr r_Q(g),\Tr\rho(g)),\qquad g\in G.
+  0=(b_5-qb_0)x=(1+b_0)(b_5-q)x,\qquad Zx=0,\quad Z=b_5-q.
 \]
-Write \(\theta:D\to\mathcal O\) for the second projection and
-\(I=\ker\theta\). The algebra \(D\) is finite over \(\mathcal O\),
-hence closed. The two residues agree. An element of nonzero
-residue has an inverse in \(D\) by a geometric series after
-scalar normalization, so \(D\) is local. The trace symmetry
-holds in \(D\) since it holds on each characteristic-zero
-factor of the reduced \(S\) before taking the quotient.
+The residual-one summand of \(H^1(I_w,A)\) is therefore
+\(C_w=U/xU\), with Frobenius \(b_5/q\). It contains the
+fixed class \(d\) of Lemma~\ref{lem:test-boundary}.
 
-The joint image of the split algebra on \(Q\) and the period
-is exactly \(D\). It contains every \(t(g)\) by split Chebotarev
-and closedness, even with the extra finite omissions. Conversely
-the split generators belong to \(D\) by the Satake formula
-and Newton identities applied to \(t(g^i)\), since \(6!\)
-is a unit and the determinants are invertible in \(D\).
-The trace pairing proof of Lemma~\ref{lem:trace-lattice}
-also gives a free lift \(r_D\) over \(D\) of rank six.
-Indeed the same \(36\) matrices form a basis on both factors
-by reduction, even if \(Q\) has nilpotents. Their trace Gram
-determinant is a unit in \(D\), so their \(D\)-span is again
-a free algebra to which the idempotent argument applies.
-Choose the basis to give \(\rho\) exactly under \(\theta\).
+\subsubsection{A denominator independent of the level}
+\label{subsubsec:denominator}
 
-At a place above \(29\), every continuous local specialization
-of \(r_D\) to a ring of finite cardinality is, over \(\Z_{29}\),
-a quotient of two stable lattices in a crystalline representation
-of weights in \([0,5]\). Indeed this holds modulo \(\varpi^k\)
-on each factor, using \(S^6\) as a lattice in the sum of the
-rational systems before passing to \(Q\). By compactness the
-kernel of the specialization contains the common kernel of the
-two projections modulo \(\varpi^k\) for some \(k\). Modulo that
-common kernel the free representation embeds in the sum of
-the two reductions. Pass to the image ring and then to the
-finite target ring by tensoring. The latter module is a quotient
-of finitely many copies over the image ring. The lattice
-condition survives finite sums, submodules and quotients by
-taking inverse images between lattices.
-
-\emph{A uniform bound.}
-Let \(L_D=I/I^2\). Any \(\mathcal O\)-linear map
-\(\lambda:L_D\to A_j\) gives the specialization
+Let \(J\subset S\) be generated by the differences of the
+retained operators from \(\phi_0\). It is the image of the
+kernel of \(S^+\to\mathcal O\), by polynomial subtraction.
+Modulo \(J\) the representation \(V\) is the target, by
+the common bases, so \(x\in J\). Put
 \[
- D\longrightarrow A_j[\epsilon]/(\epsilon^2),\qquad
- d\longmapsto\theta(d)+\epsilon\lambda(d-\theta(d)),
+ D_*=\operatorname{im}(S^+\to(S/xS)\times\mathcal O),
+ \qquad \theta:D_*\to\mathcal O,\qquad I=\ker\theta .
 \]
-using the scalar section and reducing the constant term.
-The resulting representation is \((1+\epsilon z(g))\rho(g)\)
-for \(z\in Z^1(G,M/\varpi^jM)\), with
+The free representation over \(D_*\) obtained from \(V^+\)
+is unramified outside a fixed set \(\Sigma\) containing
+\(2,3,11,t,29\). Indeed killing \(x\) removes inertia at
+\(w\), and Theorem~\ref{thm:actual-packet-comparison}
+handles all other good places, including the sibling.
+Untwist by three for the rest of this subsection.
+
+\begin{lemma}[Fixed annihilator]\label{lem:fixed-annihilator}\coverage{absent}\uses{lem:trace-lattice,lem:elliptic-image-29,thm:actual-packet-comparison}\imports{analytic-allen,analytic-finite-local,analytic-base-change}
+There exists \(h_0\) independent of \(n,w\) and a retained
+split operator of value \(\varpi^{h_0}\) at \(\phi_0\)
+whose image \(s\in S\) satisfies \(sJ\subset xS\).
+\end{lemma}
+
+\begin{proof}
+Write \(\rho\) for the fixed representation on
+\(W_0=\Sym^5 H^1(E_{\overline\Q},\Z_{29})\) and
+\(M=\operatorname{End}_{\Z_{29}}W_0\). If \(J_0\) is its
+alternating form, put \(B=\rho(c)J_0^{-1}\). Then \(B\)
+is symmetric and
+\(\rho(g)^{\rm t}B^{-1}\rho(g^c)=
+\varepsilon(g)^{-5} B^{-1}\).
+Extend the conjugation action on \(M\) by
+\(cX=-BX^{\rm t}B^{-1}\), including the scalar direction.
+
+\emph{A fixed finite group.}
+In \(H^1(G_{F,\Sigma},M/29^j)\) take the \(c\)-invariant
+classes whose extensions of \(\Z_{29}\) at every place above
+\(29\) are torsion crystalline on every finite reduction
+in \([-5,5]\), as in \cite[Definitions~2.2.4--5]{LTXZZ}.
+Write \(D_j\) for this group. The transition by multiplication
+by \(29\) is injective because invariants at every exponent
+are scalars and lift, by residual absolute irreducibility
+and Nakayama on the span of the matrices. The image of
+\(D_i\) in \(D_j\), \(i\le j\), is exactly the subgroup
+killed by \(29^i\). Indeed multiplication factors through
+reduction and inclusion, and the coefficient exact sequence
+identifies the kernel of reduction to depth \(j-i\).
+For the local condition take the inverse image of a section
+of the split quotient by \(M/29^i\). Its reduction at depth
+\(l\) is a quotient of its image in the old reduction at
+depth \(l+j\), as seen in a module splitting lifting the
+chosen section. Lattice subquotients are closed under these
+operations and under the converse finite pushout.
+
+Each group is finite by Hermite--Minkowski applied to the
+finite affine actions. Unbounded exponent would give classes
+of exact order \(29^j\) at arbitrarily large depths \(j\)
+and hence, by finite branching under reduction, a compatible
+system nonzero modulo \(29\). The inverse limit gives an
+integral class since the invariants are finite. It survives
+rationally by lifting of scalar invariants. Its local
+extension is crystalline by \cite[Lemma~2.2.6]{LTXZZ},
+since the base is unramified and the interval has width ten.
+It descends to \(F^+\) by inflation--restriction and is
+de Rham there, also at inert places by restriction and
+corestriction on de Rham period coefficients.
+
+This contradicts \cite[Theorem~A(1)]{AllenAdjoint}.
+Indeed \(\Pi_0\) is regular algebraic polarizable cuspidal
+in the normalization \(|\det|^{-5/2}\), the multiplier
+\(\varepsilon^{-5}\) is totally odd and \(B\) gives the
+indicated adjoint action. The field \(F\) omits \(\mu_{29}\)
+by unramifiedness. Residual absolute irreducibility over
+\(F(\mu_{29})\) and \(29>2(6+1)\) give adequacy by the
+bound following that theorem. The geometric condition there
+only tests at \(29\). Thus \(D_\infty=\varinjlim D_j\)
+has bounded exponent, hence equals a finite term.
+
+\emph{The cotangent space.}
+Set \(L_*=I/I^2\). Every \(\mathcal O\)-linear map
+\(\lambda:L_*\to\mathcal O/29^j\) gives a specialization
 \[
-          \Tr(z(g)\rho(g))=\lambda(t(g)-\theta(t(g))).
+ b\longmapsto\theta(b)+\epsilon\lambda(b-\theta(b)),
+        \qquad \epsilon^2=0
 \]
-The trace differences span \(L_D\) over \(\mathcal O\).
-Thus \(z\) determines \(\lambda\), and a surjective \(\lambda\)
-has nonzero trace variation modulo \(\varpi\).
+over \(\mathcal O/29^j\). Write the resulting representation
+as \((1+\epsilon z_\lambda(g))\rho(g)\).
+The derivative of trace recovers \(\lambda\), since
+trace differences generate \(L_*\) and coboundaries have
+zero trace derivative. The identity on traces after
+untwisting has multiplier \(\varepsilon^{-5}\).
+The conjugate-dual lift with this multiplier has the same
+traces, so the six-translate argument identifies the lifts.
+The conjugator modulo \(\epsilon\) centralizes \(\rho\),
+hence is scalar and can be normalized to one. Thus the
+cocycle class is \(c\)-invariant at finite level.
 
-For each fixed \(j\) this set of continuous cocycles is finite.
-A cocycle together with the fixed residual action modulo
-\(\varpi^j\) gives a homomorphism to a fixed finite semidirect
-product. Its kernel cuts out an extension of bounded degree
-unramified outside a fixed set. Local discriminants are bounded
-in bounded degree, so Hermite--Minkowski applies. This is where
-we need to have killed the moving inertia.
-
-If no common power of \(\varpi\) killed the \(L_D\), elementary
-divisors would give surjections to \(A_j\) for arbitrarily
-large \(j\), allowing the level to vary. By successive extraction
-the associated cocycles stabilize modulo every fixed power.
-Their limit is a continuous \(z:G\to M\) with nonzero trace
-variation modulo \(\varpi\).
-
-We show that this limit contradicts the fixed adjoint vanishing.
-Over \(K[\epsilon]/(\epsilon^2)\) write \(r=(1+\epsilon z)\rho\).
-The representation
+At \(29\) the free joint representation before passage
+to \(D_*\) is a lattice in a sum of crystalline representations
+of weights in \([0,5]\), by Theorem~\ref{thm:actual-packet-comparison}
+and good reduction of \(E\). Here one takes all conjugate
+coefficient embeddings, or embeds the joint lattice into the
+product of the chosen lattices by the common bases.
+Every finite specialization is a subquotient of a finite
+sum of reductions of this lattice. Indeed the kernel contains
+a power of \(29\), and tensoring with the finite algebra
+gives a quotient of finitely many copies. Pull back the
+quotient of the self-extension along the unit of
+\(\mathcal O\) and project the submodule to each
+\(\Z_{29}\)-basis coordinate. Tensor with \(W_0^\vee\)
+and pull back along the invariant identity in the quotient.
+This gives exactly the corresponding coordinate of
+\(z_\lambda\), with interval \([-5,5]\). Tensoring a
+lattice presentation with the free dual lattice is exact.
+All finite reductions in the pullback from \(\Z_{29}\)
+are subquotients after adding a trivial cyclic module of
+sufficient order. Hence
 \[
-                 g\longmapsto B\chi(g)r(g^c)^{-t}B^{-1}
+ \Hom_{\mathcal O}(L_*,\mathcal O/29^j)
+       \hookrightarrow D_j\otimes_{\Z_{29}}\mathcal O .
 \]
-has constant term \(\rho\) and the same traces as \(r\) by
-the trace symmetry at \(g^{-1}\). The trace pairing argument
-over the dual numbers gives conjugacy by a matrix reducing to
-the identity modulo \(\epsilon\). Thus \(z(g)\) and
-\(-Bz(g^c)^tB^{-1}\) are cohomologous. After inflation to \(G_F\)
-the rational class descends uniquely to \(G_{F^+}\) by
-restriction to the index-two subgroup in characteristic zero.
+Taking \(j\) large excludes a free summand and bounds
+the length of \(L_*\) by
+\(h_0=e\,\operatorname{length}_{\Z_{29}} D_\infty\).
 
-At \(29\) the place of \(F^+=\Q(\sqrt3)\) is unramified quadratic
-and splits in \(F=F^+(\sqrt{-11})\). Indeed \(3\) is a nonsquare
-modulo \(29\) and \(-11\) becomes a square in the quadratic
-residue field. For each \(n\) the integral self-extension
-defined by \(z\) modulo \(29^n\) comes from a stabilized
-specialization above at precision at least \(n v_\varpi(29)\).
-Forget the dual numbers and the coefficient action and use a
-common Tate twist to align weight conventions if necessary.
-By \cite[Proposition~6]{Breuil99} the rational extension is
-crystalline, since \(5\le29-2\) and the lattice condition
-holds at every precision. Crystalline periods give an exact
-sequence over \(F_v\otimes_{\Q_{29}}K\) at each \(v\mid29\)
-of \(F\). It splits over this product of fields, hence over
-\(B_{\rm cris}\) by comparison. This gives the finite condition.
-
-Away from \(29\) pass locally over \(F\) to good or split
-multiplicative reduction. In the good case \(M(1)[1/29]\)
-has no fixed vector by purity. In the multiplicative case
-the inertia logarithm \(N\) on \(T_\rho[1/29]\) has one
-Jordan block of size six. Its centralizer has basis
-\(1,N,\ldots,N^5\). Arithmetic Frobenius conjugates \(N\)
-to \(qN\) for residue cardinality \(q\), so after twisting
-by one its eigenvalues on the centralizer are \(q,\ldots,q^6\).
-Again there are no fixed vectors, hence none over the original
-place. By trace self-duality, local duality and the Euler
-characteristic formula, \(H^1\) for \(M[1/29]\) has dimension
-\(\dim H^0\). The unramified subgroup has this same dimension
-by taking the cokernel of Frobenius minus identity on inertia
-invariants. Thus every class is unramified, and this condition
-descends to \(F^+\) by restriction and corestriction on inertia.
-
-The descended class is therefore zero. A rational coboundary
-has identically zero trace variation by cyclicity of trace,
-contrary to the surviving variation modulo \(\varpi\).
-We have proved that some fixed \(\varpi^e\), \(e\ge1\),
-kills every \(L_D\). Counting the maps at this precision gives
+Lift elementary generators of \(L_*\) of lengths \(a_i\)
+to \(y_i\in I\). They generate \(I\) by Nakayama. Write
+\(\varpi^{a_i}y_i=\sum H_{ij}y_j\) with entries in \(I\).
+The adjugate identity gives
 \[
- |\kappa|^{\operatorname{length}_{\mathcal O}L_D}
- =|\Hom_{\mathcal O}(L_D,A_e)|
- \le |Z^1(G,M/\varpi^e M)|.
+ u=\varpi^{h_0-\sum a_i}
+       \det(\operatorname{diag}(\varpi^{a_i})-H),
+ \qquad uI=0,\qquad \theta(u)=\varpi^{h_0}.
 \]
-Choose \(h_0\) bounding these lengths.
-
-\emph{An integral operator.}
-Lift elementary generators of \(L_D\) of lengths \(a_i\)
-to elements \(y_i\) of \(I\). They generate \(I\) by Nakayama's
-lemma. Write \(\varpi^{a_i}y_i=\sum_j H_{ij}y_j\) with
-\(H_{ij}\in I\). By the adjugate identity,
-\[
- u=\varpi^{h_0-\sum_i a_i}
-       \det\bigl(\operatorname{diag}(\varpi^{a_i})-H\bigr),
- \qquad uI=0,\qquad \theta(u)=\varpi^{h_0},
-\]
-including the empty determinant. Realize \(u\) by a split
-operator and take its image \(s\) on \(S\) before reducing
-modulo \(x\). Each joint split value minus its period value
-lies in \(I\), so \(sJ\subset xS\). This does not require
-\(\phi_0\) to factor through \(S\).
-\end{proof}
+Realize \(u\) by a retained operator. Its image \(s\)
+before quotient by \(x\) has the required property.
+\uses{lem:trace-lattice,lem:elliptic-image-29,thm:actual-packet-comparison}\end{proof}

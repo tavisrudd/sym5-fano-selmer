@@ -1,0 +1,148 @@
+{
+  "schema": "sym5-fano-selmer-evidence-v1",
+  "evidence": {
+    "arith-models": {
+      "role": "Exact reciprocal-model identities and the special rational coordinate changes.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python reciprocal_pair.py | cmp - reciprocal_pair.json'"
+      ]
+    },
+    "arith-detector": {
+      "role": "Conjugacy and orbit calculations, ranks of the detector systems over F₇, two coefficient rows and the residue-two relation.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python source_orbits.py | cmp - source_orbits.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python detector_rows.py | cmp - detector_rows.json'"
+      ]
+    },
+    "arith-incidence": {
+      "role": "Reduced members and fixed-line calculations at 23 and 97, with the transverse chord comparison. On the rescaled w model at 23 the raw logarithms have the opposite sign from those for the root generator.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python twist_target.py | cmp - twist_target.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python twist_fixed_lines.py | cmp - twist_fixed_lines.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python rational_pair_97.py | cmp - rational_pair_97.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python rational_pair_chords.py'"
+      ]
+    },
+    "arith-marked": {
+      "role": "K1 fixed-line sums for all twelve markings, including w at 97 and both sources at 653. The second chord evaluation runs at both signs at 23 and 97 and one sign per source at 653.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; for a in \"23 z 9\" \"23 z -9\" \"23 w 3\" \"23 w -3\"; do set -- $a; sage -python k1_marked_sums.py \"$1\" \"$2\" \"$3\" --enumerator k1 --chords --cross-check | cmp - \"marked-sums-k1/$1-$2-$3.json\"; done'",
+        "bash -e -o pipefail -c 'cd verification; for a in \"97 z 38\" \"97 z -38\" \"97 w 39\" \"97 w -39\"; do set -- $a; sage -python k1_marked_sums.py \"$1\" \"$2\" \"$3\" --enumerator batched --chords --cross-check | cmp - \"marked-sums-k1/$1-$2-$3.json\"; done'",
+        "bash -e -o pipefail -c 'cd verification; for a in \"653 z 51 --chords\" \"653 z -51\" \"653 w 231 --chords\" \"653 w -231\"; do set -- $a; sage -python k1_marked_sums.py \"$1\" \"$2\" \"$3\" --enumerator k1 $4 | cmp - \"marked-sums-k1/$1-$2-$3.json\"; done'",
+        "bash -e -o pipefail -c 'cd verification; sage -python k1_independence_row.py | cmp - k1_independence_row.json'"
+      ]
+    },
+    "arith-transport": {
+      "role": "Exact verification of the seven-torsion points of logarithm one on the root curves and their images under the six specified transports.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python transport_table.py | cmp - transport_table.json'"
+      ]
+    },
+    "arith-fields": {
+      "role": "Descent fields and their explicit models, including the unconditional class number of K by bnfcertify. Intermediate class-group outputs conditional on GRH play no role.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python selmer_descent_fields.py | cmp - selmer_descent_fields.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python descent_models.py | cmp - descent_models.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python selmer_descent_rows.py | cmp - selmer_descent_rows.json'"
+      ]
+    },
+    "arith-units": {
+      "role": "Marked residue fields and four unit witnesses, their norms, logarithms for the two faithful projections and the ordinary and moment rows.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python residue_markings.py | cmp - residue_markings.json'",
+        "bash -e -o pipefail -c 'cd verification; sage -python selmer_unit_basis.py | cmp - selmer_unit_basis.json'"
+      ]
+    },
+    "arith-regulator": {
+      "role": "Discriminant of M, exact regulator constant and enclosure of the squared modulus of the logarithmic determinant with 4096-bit balls.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python selmer_relative_regulator.py | cmp - selmer_relative_regulator.json'"
+      ]
+    },
+    "arith-overgroup": {
+      "role": "Eight relative units and the exponent identities giving index 290709. The smoothed prime sums in the output are excluded.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python hecke_value_estimate.py | cmp - hecke_value_estimate.json'"
+      ]
+    },
+    "arith-packing": {
+      "role": "Directed integer enumeration, norm filters, volume comparison giving the upper bound 22,776,299 and outward-rounded interval for H₀.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python hecke_unit_separation.py | cmp - hecke_unit_separation.json'"
+      ]
+    },
+    "arith-character": {
+      "role": "Identification of the primitive ray character, exact Gauss sum for its root number and the Euler tail bound.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; sage -python hecke_ray_character.py | cmp - hecke_ray_character.json'"
+      ]
+    },
+    "arith-hecke": {
+      "role": "Finite-product quadrature with regenerated prime stream and moment table. The archived output gives the interval and separate error budgets for c = 10 and 11.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "(cd verification && sha256sum -c SHA256SUMS)",
+        "bash -e -o pipefail -c 'cd verification; work=$(mktemp -d); cc -O3 -std=c11 hecke_prime_stream.c -lpari -o \"$work/hecke-prime-stream\"; c++ -O3 -std=c++17 hecke_prime_moments.cpp -lgmpxx -lgmp -o \"$work/hecke-prime-moments\"; sage -python hecke_value_integral.py --stream \"$work/hecke-prime-stream\" --collector \"$work/hecke-prime-moments\" --jobs 20 | cmp - hecke_value_integral.json'"
+      ]
+    },
+    "analytic-local": {
+      "role": "Exact arithmetic checks at 2, 3, 5, 11, 13 and 23 used for the 29-adic image, torsion, local and admissibility tests. The representation-theoretic deductions are in the text.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification && set -o pipefail && sage -python admissibility_29.py | cmp - admissibility_29.json"
+      ]
+    },
+    "analytic-derivative": {
+      "role": "Rigorous ball arithmetic for the central Taylor coefficients with 320000 terms. The contour justification and bounds for omitted terms are given in the manuscript. No exact zero is certified.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification && set -o pipefail && sage -python central_derivative.py | cmp - central_derivative.json"
+      ]
+    },
+    "analytic-twists": {
+      "role": "Rigorous enclosures excluding zero for twists 3, −11 and −33 using the central-derivative routines and the specified conductors, signs and cutoffs. This checks the three companion factors only.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification && set -o pipefail && sage -python cm_transfer.py | cmp - cm_transfer.json"
+      ]
+    },
+    "analytic-traces": {
+      "role": "Exact smoothness checks at 71, two marked line counts, graph contraction and transport to (20,32). The two line enumerations share the marked edge maps. The global cohomology argument is separate.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification && set -o pipefail && gp -fq graph-two-traces-71.gp < /dev/null | cmp - graph-two-traces-71.out",
+        "cd verification && set -o pipefail && sage -python - <<'PY'\nfrom runpy import run_path\nfrom sage.all import GF\npencil = run_path(\"elliptic-factor.py\")\ncubic, _ = pencil[\"cubic_identity\"]()\nfield = GF(71)\nfor marking in (29, 42):\n    pencil[\"check_smooth\"](cubic, field, field(6) / (field(marking) - 1))\nPY",
+        "cd verification && set -o pipefail && sage -python recount-two-traces-71.py | cmp - recount-two-traces-71.json",
+        "cd verification && set -o pipefail && sage -python selmer_29_incidence.py 29 | cmp - selmer_29_incidence_29.json",
+        "cd verification && set -o pipefail && sage -python selmer_29_incidence.py 42 | cmp - selmer_29_incidence_42.json",
+        "cd verification && set -o pipefail && sage -python selmer_29.py | cmp - selmer_29.json"
+      ]
+    }
+  }
+}

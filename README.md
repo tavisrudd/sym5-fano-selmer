@@ -6,15 +6,15 @@ Tavis Rudd — December 2026.
 
 ## Read the paper
 
-[**Open the paper (PDF) →**](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf) · [Visual guide (PDF)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · [Related papers](#related-papers)
+[**Open the paper (PDF) →**](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf) · [Proof map (pp. 3–4)](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf#page=3) · [Visual guide (PDF)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · [Related papers](#related-papers)
 
 Let `E` be the elliptic curve `y^2 = x^3 - x^2 - 77x + 289` over the
-rationals (conductor 176, Cremona label 176c2). The Bloch–Kato conjecture
-predicts that the rank of the Selmer group of the symmetric fifth power of
-`E` equals the order of vanishing of `L(Sym^5 E, s)` at its central point, and
-the Beilinson–Bloch conjecture predicts that algebraic cycles on `E^5` account
-for that group. Can one write down cycles that span the whole Selmer group,
-and prove that nothing else is there, when its rank is greater than one?
+rationals (conductor 176, Cremona label 176c2). We prove that the central order
+of the symmetric fifth power L-function and the seven-adic Bloch–Kato
+Selmer dimension are both two. Two Fano surfaces give an integral
+basis. A specialization of one cycle at 71 supplies the 29-adic class
+used to prove the central zero by reciprocity. The proof is
+computer-assisted and assumes no Riemann hypothesis.
 
 ## Visual companion
 
@@ -22,9 +22,10 @@ and prove that nothing else is there, when its rank is greater than one?
 
 On the cover each point is a possible relation between two cycles
 modulo seven. Follow the three tests through the proof of an integral
-basis, then see where an additional hypothesis enters the argument
-for a double zero. The guide uses the paper’s certified computations
-as inputs.
+basis on plates 1–4. Plates 5–7 follow a class detected at 71 and
+a graph on unitary varieties to a single nonzero term in a sum
+that must vanish. Plate 8 explains why the resulting zero lies in
+the rational factor and has order exactly two.
 
 [![Cover. On the grid of coefficient pairs modulo seven, the three sets missed at 23, 97 and 653 meet only at the origin.](visual_proof/pages/page-1.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf)
 
@@ -61,19 +62,19 @@ as inputs.
 
 <a id="proof-plate-5" name="proof-plate-5"></a><a name="user-content-proof-plate-5"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 5. At 71 the extra tensor vanishes modulo 29. Restriction preserves the nonzero class, forcing a central zero under hypothesis (P).](visual_proof/pages/page-6.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=6)
+[![Plate 5. At 71 a Fano class survives modulo 29. A hypothetical nonzero central value supplies a nonzero period.](visual_proof/pages/page-6.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=6)
 
 <a id="proof-plate-6" name="proof-plate-6"></a><a name="user-content-proof-plate-6"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 6. Under (D), pulling the odd test back to the even graph leaves one component. The Frobenius sizes permit only the inertia step from one to p squared.](visual_proof/pages/page-7.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=7)
+[![Plate 6. The graph meets one component in the test. The two rows of Frobenius exponents overlap only at five, isolating the inertia coordinate.](visual_proof/pages/page-7.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=7)
 
 <a id="proof-plate-7" name="proof-plate-7"></a><a name="user-content-proof-plate-7"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 7. Under (D), cancelling the extra precision leaves a positive exponent in one local pairing. All other terms vanish, contrary to reciprocity.](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=8)
+[![Plate 7. The precision exceeds the three fixed costs. Only the term at the moving place survives, contradicting global reciprocity.](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=8)
 
 <a id="proof-plate-8" name="proof-plate-8"></a><a name="user-content-proof-plate-8"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 8. Three strictly positive twist intervals isolate the rational zero under (P) or (D). Symmetry and the derivative give order two.](visual_proof/pages/page-9.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=9)
+[![Plate 8. Three positive twist intervals force the rational factor to vanish. Symmetry and the second derivative give order two.](visual_proof/pages/page-9.png)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf#page=9)
 
 </details>
 
@@ -91,8 +92,7 @@ seven-adic Tate module of `E`.
    `T ⊗ Q_7` has dimension two.
 2. **Analytic order.** `L(Sym^5 E, s)` is entire, its completed form is
    invariant under `s ↦ 6 - s`, and `40.146611 < L''(Sym^5 E, 3) < 40.146971`.
-   The order at `s = 3` is zero or two. Under either set of hypotheses
-   (P) or (D) in the paper it is exactly two.
+   The order at the central point is exactly two.
 3. **Independence modulo algebraic equivalence.** No nontrivial rational
    combination of `A` and `B` is algebraically equivalent to zero, over the
    algebraic closure of the rationals or over the complex numbers.
@@ -138,22 +138,20 @@ forces that rational to equal one.
 
 **Analytic order.** The first Fano cycle gives a nonzero 29-adic class
 detected at 71. It remains nonzero after adjoining the square roots of
-3 and −11. We give two conditional arguments for central vanishing over
-this field. Route (P) verifies admissibility at 29 and assumes Peng's
-fixed-prime theorem, including its cohomological comparison. Route (D)
-assumes the specified unitary classification, theta and period results,
-local compatibility and geometric inputs. A nonzero central value would
-give a Shimura diagonal pairing nontrivially with this class at one prime
-and trivially everywhere else. Pulling an incidence class back along
-the diagonal reduces the local test to one intersection number on
-the rank-six variety. Global reciprocity rules out such a pairing.
-On either route three nonzero twist values locate the zero on the rational
-factor. Its sign and second derivative then give order two.
-The seven-adic Selmer basis is independent of both assumptions.
+3 and −11. A nonzero central value over this field would supply a
+definite period. We recover it from a graph at an auxiliary prime,
+with a loss of precision bounded independently of the prime.
+At high enough precision the graph would pair nontrivially with the
+Fano class at just one place, contradicting reciprocity. Three
+nonzero quadratic twists isolate the rational zero.
+
+The same argument gives 29-adic Selmer rank zero for the twists by
+3, −11 and −33 over every finite layer of one common infinite
+abelian extension. It leaves the untwisted 29-adic upper bound open.
 
 ## Related papers
 
-**Frobenius ratios and geometric classes.** The local construction in Section 6.6
+**Frobenius ratios and geometric classes.** The local construction in Section 6
 chooses Frobenius eigenvalues while controlling their ratios.
 [Forced Frobenius Ratios in Conjugate-Orthogonal Weil Representations](https://github.com/tavisrudd/frobenius-avoidance)
 treats the general obstruction to those choices. We give the calculation
@@ -182,8 +180,8 @@ classes over the algebraic closure.
 uses the same cycles. Its enclosure of their height determinant depends
 on identifying the integral source and the mixed and diagonal arithmetic
 frames. Comparing that enclosure with the independently computed second
-derivative leaves the exact ratio open. Interpreting the quadratic Taylor
-coefficient as the leading term uses (P) or (D) here.
+derivative leaves the exact ratio open. The double zero makes the quadratic Taylor
+coefficient the leading term.
 [A Second Leading-Term Comparison](https://github.com/tavisrudd/sym5-fano-second-fibre)
 carries out the comparison at a different fibre under its own local
 and height assumptions.
@@ -195,14 +193,14 @@ local conditions, the Kummer description and the class-number identity are
 proved in the text, with classical results imported by citation. The theorems
 also rest on exact computations (fixed-line sums, units and their residues,
 an index bound by lattice enumeration) and on rigorous ball-arithmetic bounds
-(the octic Hecke `L`-value, three twist values and the central derivative). Section 7 of the
+(the octic Hecke `L`-value, three twist values and the central derivative). Appendix A of the
 manuscript says, for every computation, whether it produces a result or
 verifies a witness, what is exact and what is a rigorous bound. It also
 describes four controls that reach the decisive numbers by a second route: a
 third independence row, a comparison of the cycles with the descent, an
 evaluation of the Hecke value by a separate program (not rigorous), and a
-direct intersection without cohomology in an analogous setting. No result is
-formalized in a proof assistant.
+direct intersection without cohomology in an analogous setting. The [claim audit](lean/verification/README.md) records the scope of
+the Lean proofs. The analytic order proof has no formal coverage.
 
 ## Verification
 

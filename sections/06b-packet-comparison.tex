@@ -1,193 +1,90 @@
-\subsection{Two routes to a central zero}\label{subsec:conditional-zero}
+\subsection{A central zero from one class}\label{subsec:conditional-zero}
 
-Set \(F^+=\Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and
-\(T_{29}=\Sym^5 T_{29}(E)(-2)\). By
-Theorem~\ref{thm:fano-class-29} we have a finite class \(z\)
-over \(\Q\) with nonzero image in rational cohomology.
-Restriction to \(F\) preserves finiteness and corestriction
-back multiplies by four. Thus
-\[
-              H^1_f(F,T_{29}[1/29])\ne0.
-\]
-Symmetric-power automorphy and base change as in
-\cite[proof of Corollary~5.1.9]{Peng} give the relevant
-cuspidal \(\Pi_0\) with strong coefficient field \(\Q\).
-The curve is modular and its multiplicative reduction at
-\(11\) excludes complex multiplication. The Steinberg parameter
-there remains indecomposable after taking the fifth symmetric
-power and restricting to a finite extension. In particular
-the base change cannot split as a proper isobaric sum.
-With the normalization of \cite[(3.1)]{Peng},
-\[
- \rho_{\Pi_0,29}(3)\simeq T_{29}[1/29]|_{G_F},\qquad
- L(1/2,\Pi_0)=L(\Sym^5 E/F,3).
-\]
+Set \(F^+=\Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\),
+\(T_{29}=\Sym^5 T_{29}(E)(-2)\) and \(T[n]=T_{29}/29^n\).
+We use arithmetic Frobenius on the Tate module.
+The Weil pairing identifies \(T_{29}\) with
+\((\Sym^5 H^1(E_{\overline\Q},\Z_{29}))(3)\)
+and pairs it perfectly with itself into \(\Z_{29}(1)\),
+since \(5!\) is a unit. Write \(z\) for the integral class of
+Theorem~\ref{thm:fano-class-29}, restricted to \(F\).
 
-Here are the alternative assumptions for our analytic result.
-Both routes concern this single central value. Both use
-mod-\(29\) concentration from \cite[Theorem~1.5]{YangZhu}
-for the compact rank-six levels, by the split-prime test below.
-\begin{enumerate}
-\item[(P)] Assume the fixed-prime implication of
-\cite[Theorem B and Theorem~5.1.8]{Peng}, including the unitary
-classification inputs and Hypothesis~3.2.3 there in ranks six
-and seven, also for the almost cuspidal odd transfer. We use
-the twist \(r=3\) of Theorem B for the \(n\) in the display of
-Theorem~5.1.8. The comparison invoked at the end of its proof
-is part of this assumption.
-\item[(D)] Alternatively assume the following inputs in the
-forms specified at their use sites.
-\begin{enumerate}
-\item For the definite period in Section~\ref{subsec:packet-comparison},
-use quasi-split classification and generic packets on pure inner
-forms, local theta and Bessel compatibility, the doubling identities,
-Siegel--Weil and the global theta and period results there.
-\item At the fixed and raised levels in
-Section~\ref{subsec:two-cohomological-comparisons}, assume
-weak transfer and the generic packet identifications used
-there, including the definite rank-six member at the
-raising place. Use the Galois realizations of the cuspidal
-blocks with crystalline compatibility and purity at \(29\),
-mod-\(29\) concentration also in rank seven and the split
-Weil subquotient theorem in characteristic zero.
-\item In Section~\ref{subsec:integral-reciprocity} use the
-regular projective semistable models of the two factors,
-the paired morphism, integral strata, spectral sequences
-and incidence correspondences of \cite[\S5]{LTXZZ}.
-Use de Rham comparison for smooth opens and the finite
-local conditions and duality of \cite[\S2.2]{LTXZZ}.
-\end{enumerate}
-We deduce the needed comparison from containment of Frobenius
-spectra and the Hodge numbers, then prove reciprocity on
-one class. This route does not assume Hypothesis~3.2.3.
-\end{enumerate}
-Under (P) it remains to check admissibility at the very prime
-where we detected \(z\). An assertion for all but finitely
-many primes would leave this question open. We give the
-check first. Readers using (P) can then pass directly to
-Section~\ref{subsec:rational-factor}. The intervening
-argument proves the implication under (D).
+Suppose that the central value over \(F\) is nonzero. It gives
+a nonzero period on a pair of definite unitary groups.
+We shall compare it with the class of a graph on a pair of
+indefinite unitary varieties. The comparison costs a fixed power
+of \(29\). At a suitable place the period measures the ramification
+of the graph, while \(z\) detects this ramification by local duality.
+Increasing the congruence precision beyond the fixed loss gives a
+single nonzero local invariant, contrary to global reciprocity.
+Proposition~\ref{prop:integral-reciprocity} states the precise
+comparison. Section~\ref{subsubsec:local-conditions} computes
+the final pairing.
 
-\begin{lemma}[Rigidity of the even system at \(29\)]\label{lem:even-rigidity-29}
-The even residual polarized representation is rigid for
-\((\Sigma^{\Pi_0}_+,\varnothing)\) in the sense of
-\cite[Definition~3.6.1]{Peng}. Its restriction to
-\(G_{F(\mu_{29})}\) is absolutely irreducible.
+\begin{lemma}[The elliptic image]\label{lem:elliptic-image-29}\coverage{absent}\uses{thm:fano-class-29}
+The image on \(T_{29}(E)\) over \(F\) is \(\GL_2(\Z_{29})\).
+The restriction of \(T[1]\) to \(G_{F(\mu_{29})}\) is absolutely
+irreducible. The reduction of \(z\) in \(H^1(F,T[n])\) has
+order \(29^n\) for every \(n\ge1\).
 \end{lemma}
 
 \begin{proof}
-The even system is regular crystalline at \(29\), with a Hodge--Tate
-interval of width five over the unramified quadratic completions.
-It is therefore regular Fontaine--Laffaille there. It is unramified
-outside \(\Sigma^{\Pi_0}_+\) and the places over \(29\).
-The residual elliptic image contains \(\SL_2(\F_{29})\), by the
-transvection at \(11\) and irreducible Frobenius at \(5\).
-Commutators preserve this subgroup on restriction to
-\(F(\mu_{29})\), and the restricted highest weight five gives absolute
-irreducibility of its symmetric fifth. For minimal rigidity use
-the inequalities in \cite[proof of Proposition 4.1.1]{LTXZZDeformation}.
-At the places of \(F\) over \(2,3,11\) the residue sizes are \(4,3,11\)
-and have respective orders \(14,28,28\) modulo \(29\), all exceeding
-six. At \(11\) reduction stays split multiplicative with Tate
-valuation six. At \(3\) the elliptic trace is \(-1\) and the residual
-root ratio has order \(30\), so no power can equal the residue size
-of order \(28\). At \(2\) the positive valuation of the
-\(j\)-invariant gives potentially good supersingular reduction.
-The inertia image on the \(3\)-adic elliptic Tate module injects
-into \(\SL_2(\F_3)\), since the determinant is unramified and the
-principal congruence subgroup has no torsion. In the quotient
-by the kernel of inertia, a lift of a topological generator of
-residue Galois splits off that procyclic quotient. Hence good
-reduction is attained over a totally ramified extension of degree
-at most \(24\). Over the unchanged residue field \(\F_4\), the
-supersingular traces can only be \(-4,-2,0,2,4\), giving root
-ratios of orders \(1,2,3\), so their powers miss the residue
-size of order \(14\). The auxiliary extensions have degree less
-than \(29\), and \(\prod_{i=1}^6(q^i-1)\) is a unit at \(29\)
-for each of the three residue sizes \(q\). These local tests give
-minimal ramification at every place in \(\Sigma^{\Pi_0}_+\).
-\end{proof}
+At \(3\) the trace is \(-1\) by counting on the displayed model.
+The discriminant \(-11\) is nonsquare modulo \(29\), so
+the residual representation over \(\Q\) preserves no line.
+The Tate parameter at \(11\) has valuation three and gives
+the full upper unipotent subgroup by tame inertia. A conjugate
+has a different residual fixed line. In the integral basis formed
+by generators of the two fixed lines we have both elementary
+subgroups, which generate \(\SL_2(\Z_{29})\). This group is
+perfect, as commutation with \(\operatorname{diag}(2,1/2)\)
+already gives each elementary subgroup. Thus it survives
+abelian restriction. The determinant stays surjective since
+\(F\) is unramified at \(29\) and the cyclotomic extension
+of \(29\)-power conductor totally ramified there. The fifth
+symmetric power is absolutely irreducible on \(\SL_2(\F_{29})\)
+by the distinct diagonal weights and the upper and lower
+translations on polynomials of degree five.
 
-The place \(29\) of the strong coefficient field \(\mathbf Q\)
-is admissible for \(\Pi_0\) in the sense of
-\cite[Definition~5.1.6]{Peng}. The order, fixed line, forbidden root and cyclotomic tests at 13
-verify the inert-element clause of \((\Lambda4)\). The remaining
-admissibility conditions have separate inputs. The tests below use
-\(F_{\mathrm{rflx}}=F\) and \(F_{\mathrm{rflx},+}=F^+\), since
-\(F/\mathbf Q\) is Galois.
+The reduction detected at \(71\) remains nonzero over \(F\)
+by corestriction, since the degree is four. The inclusion
+\(T[1]\to T[n]\) induces an injection on \(H^1\) by vanishing
+of invariants of the quotient. Thus multiplication by
+\(29^{n-1}\) on the indicated class is nonzero.
+\uses{thm:fano-class-29}\end{proof}
 
-\begin{table}[htbp]
-\centering\small
-\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.76\linewidth}@{}}
-\toprule
-Condition & Witness at \(29\) \\
-\midrule
-\((\Lambda1)\) & \(29\ge 4\cdot3+2\). \\
-\((\Lambda2)\) & The omitted places \(\Sigma^{\Pi_0}_+\) lie over \(2,3,11\). \\
-\((\Lambda3)\) & The residual symmetric fifth is absolutely irreducible.
-The fifth symmetric power of the Weil pairing, with twist \((-2)\),
-gives the perfect lattice pairing into \(\Z_{29}(1)\). \\
-\((\Lambda4\text{-}1)\) & The elliptic image over \(F\) contains \(-I\) on
-\(E[29]\), which acts by \(-1\) on the residual twisted fifth power. \\
-\((\Lambda4\text{-}2)\) & The inert Frobenius class at \(13\) has cyclotomic
-residue \(13\). Its square has simple root \(1\) and omits \(-13\) on
-the twisted fifth power. \\
-\((\Lambda5)\) & The even representation is rigid for
-\((\Sigma^{\Pi_0}_+,\varnothing)\) by Lemma~\ref{lem:even-rigidity-29}.
-The residual symmetric fifth remains absolutely irreducible over
-\(F(\mu_{29})\). \\
-\((\Lambda6)\) & The split Frobenius test at \(23\) below gives cohomological
-genericity for every standard indefinite form and level in the
-definition, with any finite enlargement of the omitted set. \\
-\bottomrule
-\end{tabular}
-\caption{Fixed-prime witnesses for admissibility of the even system.}
-\label{tab:peng-admissibility}
-\end{table}
+\paragraph{Base change.}
+Let \(\Pi_0\) be the unitary base change of the symmetric
+fifth to \(F\). We give details since we need the factors
+at a specified prime, \(29\). Start with the cuspidal
+representation over \(\Q\) of \cite[Theorem~A]{NewtonThorne}.
+Apply cyclic base change successively through \(F^+\)
+and \(F\) \cite[III, Theorems~4.2(a) and~5.1]{ACBase}.
+At each step choose a good Frobenius outside the step subgroup
+acting trivially on \(E[29]\). The image lemma and Chebotarev
+allow this outside the finitely many exceptions to weak lifting.
+The unnormalized trace of the fifth power is \(6\) modulo
+\(29\), hence nonzero in characteristic zero. The nontrivial
+quadratic twist changes its sign, excluding self-twist and
+giving a cuspidal lift. At every prime outside \(2,3,11\)
+use the diagonal lift in the split case and norm pullback of
+the unramified inducing characters otherwise
+\cite[I, Theorem~6.2 and pp.~52--53]{ACBase}.
+At the complex places the doubled arguments are
+\(5,3,1,-1,-3,-5\) by restriction of Weil parameters.
+The lift is conjugate self-dual by strong multiplicity one.
+It is tempered everywhere by
+\cite[Proposition~2.3.3(1)]{LTXZZDeformation}.
+Its Galois representation with the \(|\det|^{-5/2}\)
+normalization is \(\Sym^5 H^1(E_{\overline\Q},\Q_{29})|_{G_F}\)
+by comparison at good places, Chebotarev and semisimplicity.
 
-For the scalar condition, the transvection at \(11\) and its conjugate
-by Frobenius at \(5\) have different fixed lines. In the basis
-of these lines their powers generate
-\(\SL_2(\F_{29})\), which is perfect and survives the abelian base
-changes to \(F\) and \(F(\mu_{29})\). In fact \(-I\) lifts to a scalar
-in the integral image. Take successive \(29\)-power iterates
-of a lift in the compact image. Their negatives tend to the
-identity in the principal congruence subgroup. The pairing is
-perfect since
-\(5!\) is a unit. For \((\Lambda4\text{-}2)\), the Frobenius
-at \(13\) lies over a split place of \(F^+/\mathbf Q\) inert in
-\(F/F^+\). Its polarized residual image has order prime to \(29\):
-its square acts on the rank-six lattice with the six distinct roots
-\(24,7,25,23,20,1\), and the scalar component has prime-to-\(29\)
-order. The squared image is the operator \(h_\gamma\) of
-\cite[Notation~2.6.2]{LTXZZ}. These roots and \(13^2\ne1\) modulo
-\(29\) verify all four conditions of \cite[Lemma~2.3.4]{Peng}.
-
-For \((\Lambda6)\), \(23\) splits completely in \(F\).
-The count \(\#E(\F_{23})=21\) gives residual roots \(15,17\)
-at \(29\). The powers of their ratio \(6\) with exponents
-\(\pm1,\ldots,\pm5\) give
-\(\{4,5,6,7,9,13,16,20,22,25\}\).
-They miss both \(1\) and \(23^{\pm1}\). By Chebotarev in
-\(F\Q(E[29])\), realize this same class at two different
-rational primes outside all omissions. At the first prime
-both split factors satisfy the genericity test of
-\cite[Example~1.3]{YangZhu}. At the second, principal
-congruence refinement makes the level neat away from the first
-if needed. Its index is prime to \(29\), since \(23\) has order
-seven modulo \(29\) and the factors have rank six.
-Pullback on the finite étale cover of neat levels is injective
-modulo \(29\) by trace. The compact real factor gives properness
-and the associated unitary similitude datum gives abelian type,
-as detailed in Section~\ref{subsec:two-cohomological-comparisons}.
-The Coxeter number is six. Thus \cite[Theorem~1.5]{YangZhu}
-applied to ordinary and compactly supported cohomology gives
-concentration in degree five. This argument works for every
-finite enlargement and every level required in
-\cite[Definition~3.2.5]{Peng}.
-
-Under (P), nonvanishing of \(L(1/2,\Pi_0)\) would now force
-\(H_f^1(F,T_{29}[1/29])=0\), contradicting restriction of \(z\).
+In particular the orders of \(L(s,\Pi_0)\) at \(1/2\)
+and \(L(\Sym^5E/F,s)\) at \(3\) agree. At good primes
+this follows by raising each root to the residue degree.
+The finitely many omitted factors are regular and nonzero
+there by temperedness on the automorphic side and the
+potentially good and Tate descriptions on the elliptic side.
 
 \input{sections/06b-period}
 \input{sections/06b-packets}

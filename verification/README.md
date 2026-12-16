@@ -8,8 +8,8 @@ own DOI and version label.
 
 This folder contains every program, input and compact output on which a
 computer-assisted statement of the article rests, together with the controls
-of its Section 7. `SHA256SUMS` lists the SHA-256 hash of every file in the
-folder except itself; check it with `sha256sum -c SHA256SUMS`. Section 7 of
+in Appendix A. `SHA256SUMS` lists the SHA-256 hash of every file in the
+folder except itself; check it with `sha256sum -c SHA256SUMS`. Appendix A of
 the article says what each computation proves; this file says how to replay
 it.
 
@@ -59,7 +59,7 @@ Statement labels are those of the LaTeX source of the article.
 | Program                                  | Statement                                    | Kind                                  | Replay time  |
 |------------------------------------------|----------------------------------------------|---------------------------------------|--------------|
 | `reciprocal_pair.py`                     | `lem:models`                                 | verifier of identities; exact         | 5 s          |
-| `frobenius-intersection.py`              | evaluation in `lem:calibration`              | producer; exact                       | 6 s          |
+| `frobenius-intersection.py`              | optional edge comparison at s = 3              | producer; exact                       | 6 s          |
 | `source_orbits.py`, `detector_rows.py`   | `lem:detector`                               | producer; exact over F_7              | 3 s          |
 | `twist_target.py`, `twist_fixed_lines.py` | fixed lines at 23                           | producer; exact, Lefschetz count      | 47 s         |
 | `rational_pair_97.py`                    | `lem:smoothness`; entries at 23 and 97       | producer; exact, Lefschetz count      | 169 s        |

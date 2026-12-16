@@ -2,13 +2,10 @@
 
 Set \(F^+=\Q(\sqrt3)\), \(F=F^+(\sqrt{-11})\), and
 \(T_{29}=\Sym^5 T_{29}(E)(-2)\). We shall use the class of a single
-surface. Under (D) of Section~\ref{subsec:conditional-zero},
-a nonzero central value over \(F\) would produce a unitary period.
-The reciprocity law would then give a second global class pairing
-nontrivially with the first at just one place. Detecting the first
-class over \(\Q\) requires neither analytic hypothesis.
+surface. Its nonzero reduction is what lets us test the
+ramification of the graph at arbitrarily high precision.
 
-\begin{theorem}[The class at 29; computer-assisted]\label{thm:fano-class-29}
+\begin{theorem}[The class at 29; computer-assisted]\label{thm:fano-class-29}\coverage{absent}\uses{def:cycles-AB,thm:graph-functional,lem:smoothness,lem:fano-cohomology,lem:arithmetic-diagonal}\imports{arith-neron,analytic-niziol,analytic-fano}\evidence{analytic-traces,analytic-local}
 The cycle \(A\) of Definition~\ref{def:cycles-AB} has a class
 \(z\in H^1_f(\Q,T_{29})\). At \(71\) its mod-\(29\) graph functional
 is the Kummer class of \((20,32)\in E(\F_{71})\), of order \(29\).
@@ -147,4 +144,4 @@ in \((T_{29}\otimes\Q_{29})/T_{29}\) would give one of order
 cohomology into rational cohomology, even though the rational local
 group at \(71\) is zero. Corestriction after restriction to \(F\)
 is multiplication by four.
-\end{proof}
+\uses{def:cycles-AB,prop:sym5-projector,lem:calibration}\end{proof}

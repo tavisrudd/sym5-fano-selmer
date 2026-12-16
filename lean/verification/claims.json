@@ -1,0 +1,835 @@
+{
+  "schema": "sym5-fano-selmer-lean-claims-v1",
+  "reviewer_module": "TavisRudd.Papers.Sym5FanoSelmer.PaperInterface",
+  "reviewer_modules": [
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.ResidualPair",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.IntegralPair",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.SevenAdic",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.RationalSeparation",
+    "TavisRudd.Papers.Sym5FanoSelmer.Enumeration.EllipsoidBox",
+    "TavisRudd.Papers.Sym5FanoSelmer.Enumeration.DirectedRounding",
+    "TavisRudd.Papers.Sym5FanoSelmer.Enumeration.DescendingSearch",
+    "TavisRudd.Papers.Sym5FanoSelmer.Enumeration.DirectedEnumeration",
+    "TavisRudd.Papers.Sym5FanoSelmer.Enumeration.RealLevel",
+    "TavisRudd.Papers.Sym5FanoSelmer.Enumeration.SignedSearch",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.DetectorRows",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.UnitKernel",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.UnitIndex",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.ReciprocalModels",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.SelmerBasis",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.PackingEstimate",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.PackingSearch",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.SelmerComparison"
+  ],
+  "axiom_audit_module": "TavisRudd.Papers.Sym5FanoSelmer.Verification.AxiomAudit",
+  "terminal_namespace": "TavisRudd.Papers.Sym5FanoSelmer",
+  "claims": [
+    {
+      "manuscript_label": "thm:selmer-basis",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.IntegralPair.spans_of_independent_image",
+        "TavisRudd.Papers.Sym5FanoSelmer.IntegralPair.basis_of_residual_pair",
+        "TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.Reduction",
+        "TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.residueScalars",
+        "TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.finrank_reduction",
+        "TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.basis_of_reduction",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.reduced",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.rational_dimension",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.basis_of_detector_and_index_data",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.basis_of_detector_and_unit_logs",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_classes",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_detectors"
+      ],
+      "objects": "Two elements of a finite free seven-adic module S and their images in its residue tensor. The intended module is the integral Selmer lattice for 176c2.",
+      "hypotheses": "For the section 5 argument take a finite free submodule S of an ambient ℤ₇-module H. Supply membership of the ordered pair in S, independence in the reduction of H, the upper bound two on the dimension of the reduction of S, and a linear equivalence from the rational extension of S to a space D. The detector variant derives independence from the two ambient rows. The separate criteria for an abstract lattice require the following inputs. Two evaluations give the rows at 23 and 97. The residue tensor embeds in the kernel of the forms extending the unit rows. The dimension defect is bounded by the seven-adic valuation of the numerator. Supply the ratio identity, denominator bound and two enclosures. The first criterion assumes the positive denominator divides an index prime to seven. The second derives positivity and coprimality for the quotient by a subgroup with lifts of both projected tables and their translates, under the reduction and evaluation hypotheses of lem:index-prime.",
+      "conclusion": "The seven-adic étale Abel–Jacobi classes of A and B form a basis of Sel(T) over ℤ₇. In particular H¹_f(ℚ,V) has dimension two over ℚ₇.",
+      "cautions": "Lean does not construct the Selmer lattice or the Abel–Jacobi classes, show membership or freeness, identify the scalar extension with rational Selmer cohomology, or verify the arithmetic inputs. The passage from the inverse image in H¹(G_{ℚ,Σ},T) to an ambient submodule in H¹(ℚ,T) also requires an external identification.",
+      "statement_digest": "c21a2122cc99aa17c0676415ee8f11612c46e745807475183331d4d0e7202ffe",
+      "terminal_digest": "179f19b9674b980748e68da2f1ae3f109935d22c454194f302d34a25ed6c5697",
+      "proof_route": "Section 5 cites injectivity on the entire reduction. Lean tensors the inclusion and pulls back independence of just the two images. It then lifts the basis and transports dimension along the given comparison. The separate criterion using unit logs applies the log calculation directly to the larger denominator subgroup, avoiding the intermediate divisibility argument.",
+      "lean_conclusion": "The ordered basis of S maps to the original pair in H, and D has dimension two over ℚ₇. The separate lattice criteria give a basis and dimension two for the scalar extension itself."
+    },
+    {
+      "manuscript_label": "thm:analytic-order",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Symmetric fifth of 176c2 at three.",
+      "hypotheses": "Use the functional equation, derivative enclosure, companion certificates and direct integral reciprocity.",
+      "conclusion": "Entire with symmetric completion, second derivative in (40.146611,40.146971) and exact order two, equal to the seven-adic rank.",
+      "cautions": "The lower bound at 29 obstructs a nonzero value over F. Three other factors must be separated.",
+      "statement_digest": "f50481bdd399bfa8167632c955904352ef7db3e0107bce5992a3a35ef0878ffe"
+    },
+    {
+      "manuscript_label": "lem:marking-swap",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The marked cubic pencil on the sum-zero hyperplane, with s = (t+6)/t.",
+      "hypotheses": "The six-coordinate permutation is induced by an element of PGL₂(F₅) outside PSL₂(F₅).",
+      "conclusion": "The permutation identifies X_s with X_{−s}.",
+      "cautions": "The two orbits of triples are interchanged. This concerns the cubic, without identifying the edge maps.",
+      "statement_digest": "f74b7de9fa5edfd527d8c7c184db27bac596f2c5d0429ff3482858e1147f5448"
+    },
+    {
+      "manuscript_label": "lem:models",
+      "coverage": "complete",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.root",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.quotient",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.multiplier",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.reciprocal_coefficients",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.target",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.scale",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.reciprocal_specialization",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.targetChange",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.reciprocalChange",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.quotient_to_target",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.reciprocal_to_quotient",
+        "TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.elliptic_models"
+      ],
+      "objects": "The models E_z and R_{729/z}, the fixed curve E and the maps κ₀ and κ_w.",
+      "hypotheses": "For the equation identity take any field with z ≠ 0, 5. For the two isomorphisms take z = −11 and w = −729/11 over ℚ.",
+      "conclusion": "κ₀ identifies E_{−11} with E. The reciprocal equation scales the linear and constant coefficients by δ² and δ³, where δ = 9(5z−729)/(z²(z−5)). At −11, δ = (−21/11)² and κ_w identifies R_w with E_z.",
+      "cautions": "The isomorphisms are invertible Weierstrass substitutions. Solving for the new coordinates gives the stated maps, with c = −21/11 fixing the ordinate sign. The lemma gives no general square root. The degree-three isogeny and any functorial action on cohomology are outside this claim.",
+      "statement_digest": "2f7ae468fad4fe7424b3f970fdbfe4f51b32bebd90bedad1edb88cadfad03ebe",
+      "terminal_digest": "2b315ea1a94ac8e4335ea2dcb436ac5d02a7e1bb6614aba882abe2342c0c7314",
+      "proof_route": "Lean verifies the two changes in the group of Weierstrass transformations and proves the twist identity symbolically. The paper gives an external rational-function check.",
+      "lean_conclusion": "κ₀ identifies E_{−11} with E. The reciprocal equation scales the linear and constant coefficients by δ² and δ³, where δ = 9(5z−729)/(z²(z−5)). At −11, δ = (−21/11)² and κ_w identifies R_w with E_z."
+    },
+    {
+      "manuscript_label": "def:edge-maps",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The Fano surface S_s and elliptic quotient ρ of the incidence curve D.",
+      "hypotheses": "Work on the smooth member with the incidence pair defined on a dense open and with nonsingular quotient R_z.",
+      "conclusion": "Extend the sum of the two quotient points to f₄₅ and put fᵢⱼ = f₄₅ ∘ g⁻¹ for g carrying (4,5) to (i,j).",
+      "cautions": "The ordering of the labels and the quotient sign matter. The stabilizer of the ordered pair must preserve the sum.",
+      "statement_digest": "59aad2e8b1455a376e3d67b3f6130f515562589cc6c46f38c9de1856af13f055"
+    },
+    {
+      "manuscript_label": "prop:edge-maps",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The A₅ action, edge maps and the multiplicity space U_ℓ of W in H¹ of S_s.",
+      "hypotheses": "Characteristic zero, smooth X_s and nonsingular D and R_z. For the cohomological conclusions require nonconstant f₄₅.",
+      "conclusion": "The maps are equivariant and antisymmetric. Pullback has the form (eᵢ−eⱼ) ⊗ υ with υ an isomorphism. Triangle sums are constant two-torsion and the five edges to label 5 induce an Albanese isogeny.",
+      "cautions": "The isomorphism on cohomology uses rational ℓ-adic coefficients. Only two-torsion is asserted for the triangle constants.",
+      "statement_digest": "a2e5f3b75b5eaa139dc11e3286245695069d2edacaca68e1f565552756fc2550"
+    },
+    {
+      "manuscript_label": "def:projector",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The degree-one correspondence π₁ and permutations of the factors of R⁵.",
+      "hypotheses": "Use the origin of the elliptic curve R and coefficients in ℤ[1/120].",
+      "conclusion": "Π is the signed permutation average after π₁ on every factor.",
+      "cautions": "The signs are those of the permutations before passage to graded cohomology.",
+      "statement_digest": "d13e20d7f2cc226ebedc77eae4f049325a667d5056349b98224483e4daa988d8"
+    },
+    {
+      "manuscript_label": "prop:sym5-projector",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The correspondence Π on R⁵ and its action on geometric and continuous étale cohomology.",
+      "hypotheses": "The prime ℓ is at least seven and differs from the field characteristic. Cycles have codimension three and coefficients in ℤ localized at ℓ.",
+      "conclusion": "Π is self-transpose and idempotent, kills geometric degrees other than five and selects Sym⁵T_ℓ(R)(−2) in H⁵(3), with inversion acting by −1. A projected cycle is homologically trivial and has continuous class in H¹ of this lattice.",
+      "cautions": "Odd cohomological degree cancels the alternating sign. The H¹ identification uses continuous cohomology and the projected Hochschild–Serre sequence.",
+      "statement_digest": "29f2c02a2c7bd1e661a7181a0b5924da92aa5d9f8a965118c561c2ead67ad60e"
+    },
+    {
+      "manuscript_label": "def:fano-cycle",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The base-line translation f♭ of the five edge maps and the fundamental cycle of S_s.",
+      "hypotheses": "The member satisfies the smoothness and field conditions for the edge maps.",
+      "conclusion": "Z_s is the Π-projection of the pushforward by f♭ minus its image under inversion, of codimension three on R_z⁵ over ℤ[1/120].",
+      "cautions": "The subtraction occurs before taking the class. Translation by the base-line value fixes the normalization.",
+      "statement_digest": "78f8be699b1a66d968a33782c336153970b4ea80b0d1e6a5721a552973f7abe8"
+    },
+    {
+      "manuscript_label": "def:cycles-AB",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The roots of z = −11 and w = −729/11 in ℚ(√−11) and their four Fano cycles.",
+      "hypotheses": "Use the two conjugate markings of each root curve, with good reductions at 23 and the given rational maps to E.",
+      "conclusion": "Average the conjugates first. A is pushed forward by the fifth power of κ₀ ∘ φ_z, B by the fifth power of κ₀ ∘ κ_w.",
+      "cautions": "The two maps have different degrees. Half-traces and the projector use coefficients in ℤ localized at seven.",
+      "statement_digest": "e187595fde8a4628a9ec08c2125b42995f0bb2d07d141ed14edf392d3506a092"
+    },
+    {
+      "manuscript_label": "prop:reciprocal-pair",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "A and B on E⁵ over ℚ and the lattice T = Sym⁵T₇(E)(−2).",
+      "hypotheses": "Use the two specified pushforwards of conjugate half-traces.",
+      "conclusion": "Both cycles are homologically trivial and fixed by Π as cycle classes. Their Abel–Jacobi classes belong to H¹(ℚ,T). The only denominators come from 5! and two.",
+      "cautions": "These operations are integral at seven. Local Selmer membership requires a separate argument.",
+      "statement_digest": "ec00218ca7590c86a5233ed4f503366a94990f258db84daa431bb653c8d450f8"
+    },
+    {
+      "manuscript_label": "def:graph-functional",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "An elliptic curve R over F_p and a codimension-three cycle on R⁵ with coefficients in ℤ localized at seven.",
+      "hypotheses": "Exclude 2,3,5,7,11. Require p ≠ 1 modulo seven and exactly one factor of seven in the group order.",
+      "conclusion": "Intersect with the graphs of p-power Frobenius on factor pairs (1,2) and (3,4), push to factor five and sum the points in R(F_p)[7] to define λ_p.",
+      "cautions": "Each graph is ordered (P,F(P)). The definition on cycles does not by itself factor through cohomology.",
+      "statement_digest": "d2205501323758d5132e4f885da622a2fd604c56f639d8355c608ff239d315b9"
+    },
+    {
+      "manuscript_label": "thm:graph-functional",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The global lattice Sym⁵T₇(E′)(−2), graph contraction λ_p and twisted fixed-line sums on the reduced Fano surface.",
+      "hypotheses": "At an allowed prime require good eligible reduction and Π-fixed cycles with seven-integral coefficients. Transport uses eligible curves and an isogeny of degree prime to seven. Evaluation needs an integral marking with residue field F_p, smooth cubic, nonsingular D and eligible nonsingular root curve, and a solution of the stated linear system on ℒ.",
+      "conclusion": "Λ_p factors through reduction of global H¹ modulo seven and agrees on classes with λ_p of the reduced cycles. Transport multiplies the image by the squared degree. The logarithm for a Fano cycle is eight times the κ-weighted sum of the b_{g,i}.",
+      "cautions": "The detector solution is a hypothesis. The fixed lines use hF. The Néron extension gives specialized morphisms. The cited incidence comparison in the smoothness lemma covers only the twelve tabulated markings. The general identification with the reduced chord formula requires a separate justification.",
+      "statement_digest": "f42b90a76703a1991a3115ca72ac12a1bbffd95b526f1139a1478f2f847f9607"
+    },
+    {
+      "manuscript_label": "lem:calibration",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The intersection of the pullbacks of the origin under f₄₅ and f₂₃ on S_s.",
+      "hypotheses": "Characteristic zero, smooth cubic and nonsingular D and R_z.",
+      "conclusion": "The intersection degree is 16. In particular f₄₅ is nonconstant.",
+      "cautions": "The common image modulo two is used only to compare the two integral pairings. The optional edge values at s = 3 play no role in the proof.",
+      "statement_digest": "41b49c93e3eda09c21027f25f082e82fec880bf39b6342bbe27c53591f795a3a"
+    },
+    {
+      "manuscript_label": "lem:fano-cohomology",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The pullbacks xᵢ,yᵢ of the normalized Frobenius eigenbasis, and the form I₀ on exterior squares.",
+      "hypotheses": "Use the smooth specialization of the marked member and eligible reduction, with F₇ coefficients and the normalized integral of x∪y equal to one.",
+      "conclusion": "The ten pullbacks form a basis of geometric H¹. Cup product identifies its exterior square with H². Fourfold integrals equal 4I₀ and I₀ is nondegenerate.",
+      "cautions": "The scale comes from 16 = 4γ². The integral index two disappears at seven, and the comparison uses smooth proper base change.",
+      "statement_digest": "1545a112d86a2246ea488bccb786489e92f441c00336cc23560dc56fbb13a53e"
+    },
+    {
+      "manuscript_label": "lem:arithmetic-diagonal",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The diagonal on S × S projected by 1 × c and the tensor δ′ formed from the inverse cup matrix.",
+      "hypotheses": "Use the arithmetic lifts of xᵢ,yᵢ, the idempotent c and Gram matrix 4I₀ over F₇ in the eligible reduction setting.",
+      "conclusion": "The projected diagonal δ equals δ′ in H⁴(S × S,F₇(2)) over the finite field.",
+      "cautions": "Geometric equality alone leaves a Hochschild–Serre ambiguity. The idempotent and diagonal A₅ invariants remove it.",
+      "statement_digest": "6f6bcf1688a5648c3f9f77a733b327a21a11e5c29b87dd17ee06604c543fdeff"
+    },
+    {
+      "manuscript_label": "lem:smoothness",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The two signs of the z and w markings at 23, 97 and 653.",
+      "hypotheses": "Use the respective root pairs ±9 and ±3, ±38 and ±39, ±51 and ±231.",
+      "conclusion": "Each reduced cubic is smooth, its D and root curve are nonsingular and the incidence formula is defined on a nonempty open where it agrees with chord evaluation.",
+      "cautions": "The check concerns only the listed markings. The K1 chord comparison at 653 runs for one sign per source.",
+      "statement_digest": "6454fbf91b9b09fad987ea131cc4a4adde019cc11635507fe028acc70cefaf8d"
+    },
+    {
+      "manuscript_label": "lem:detector",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.Five",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.Markings",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.h2",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.h6",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.relation",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.dot",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.detector_invariant",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.satisfiesRelation",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.relation_checks"
+      ],
+      "objects": "The linear forms on ℒ and five raw logarithms for the four specified nonidentity conjugacy classes of A₅.",
+      "hypotheses": "Use the fixed-line setting and the class representatives in the stated order, with p congruent to two or six modulo seven.",
+      "conclusion": "The target is in the span of dimension two or three respectively. The centralizer shapes reduce the logarithm to eight times the pairing with (5,5,2,0,1) or (0,2,2,5,3). For residue two the relation (1,3,3,3,0) annihilates the raw vector and accounts for the row ambiguity.",
+      "cautions": "Lean checks the eight residue-two inputs and invariance under changes along the relation vector, using the detector coefficients as data. This does not establish the span, centralizer shapes or the relation for arbitrary members.",
+      "statement_digest": "c8d6913acf212b08369f4713bb72d92ab318b083da58b3dc645665aecd2ce0b2",
+      "terminal_digest": "0b2ad3dbff317dbf2de97a01e89f9f0490a050839f3b26c29098bf2e08f4b44c",
+      "proof_route": "Lean takes the coefficients as data and checks descent along the specified relation. The geometric construction of the detector precedes that calculation.",
+      "lean_conclusion": "The eight given residue-two vectors satisfy the relation. Adding a multiple of the relation to the detector row preserves its value on the relation kernel."
+    },
+    {
+      "manuscript_label": "prop:independence",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.z23",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.w23",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.z97",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.w97",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.z653",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.w653",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.marked",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.marked_values",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.rootLog",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.half_sums",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.transport",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.row23",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.row97",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.row653",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.row23_eq",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.row97_eq",
+        "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.row653_eq",
+        "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.three_minors"
+      ],
+      "objects": "The values of Λ_p on the two specified classes in source order A,B at 23, 97 and 653.",
+      "hypotheses": "Use the first affine generators of order seven in lexicographic order, respectively (0,6), (10,15), (42,103).",
+      "conclusion": "The pairs are (O,(0,6)), ((60,2),O), ((262,644),(262,9)). Their logarithms are (0,1), (3,0), (5,2) and their pairwise minors in that order are 4,2,6 modulo seven.",
+      "cautions": "The two markings are averaged on each root curve. Lean computes the six transported logarithms from the twelve raw vectors and the supplied multipliers (9μ for z and μ for w). It checks the three minors separately on the resulting numerical pairs. It does not verify the enumerations, reductions, discrete logarithms or isogeny multipliers.",
+      "statement_digest": "75f6f8e79257bfa98f2a987ebed1acf036d8ef80ca2e2cc8d9f4df62c37624e3",
+      "terminal_digest": "730ed05dd7b75c2beb333f2411e0af53dcd1c54bfe416ce8a8525defe674e9cc",
+      "proof_route": "Lean starts at the twelve tabulated vectors, then applies the two linear forms, averages and transport factors. It does not enumerate lines or compute discrete logarithms.",
+      "lean_conclusion": "From the twelve supplied vectors and the multipliers, the transported logarithms are (0,1), (3,0) and (5,2). The three minors are 4, 2 and 6 in the field of seven elements."
+    },
+    {
+      "manuscript_label": "cor:independence",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.independent_of_minor",
+        "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.independent_of_two_rows",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.independent_of_transport"
+      ],
+      "objects": "The reductions of cl(A) and cl(B) in H¹(ℚ,T) ⊗ F₇.",
+      "hypotheses": "Use two graph evaluations with an invertible minor on the classes.",
+      "conclusion": "The two reduced classes are linearly independent.",
+      "cautions": "This proves a lower bound. A basis in the integral Selmer lattice also needs membership and the upper bound. Lean works in an arbitrary vector space over the field of seven elements with given evaluation maps and values. It does not construct the cohomology classes or these maps.",
+      "statement_digest": "2bc568ff5de500171da97468d3366c10ffa5d95eaa8f94c1da6e74ee3376f612",
+      "terminal_digest": "c5bbd0e8cfdfd8284becd636bd3ceb4c3acba2365e7b7f9e52b902e1fca84fcb",
+      "proof_route": "The first two rows suffice. The third prime supplies a separate check of the lower bound.",
+      "lean_conclusion": "An ordered pair with the specified two evaluation rows is linearly independent over the field of seven elements."
+    },
+    {
+      "manuscript_label": "prop:local-conditions",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Local H¹ of the twisted fifth symmetric power, its integral lattice, ordinary filtration and reduction.",
+      "hypotheses": "Away from seven use any elliptic curve over ℚ, with good reduction for integral unramifiedness. The remaining statements use the fixed E and T.",
+      "conclusion": "Away from seven rational H¹ vanishes and at good primes integral classes are unramified, giving the global restriction to Σ. At seven the finite part is three-dimensional and comes injectively from V⁺, with integral lifts from T⁺. At two residual H¹ vanishes. At eleven integral H¹ is unramified cyclic of order seven.",
+      "cautions": "Rational vanishing away from seven does not imply integral vanishing. The ordinary comparison at seven uses the graded characters of this curve.",
+      "statement_digest": "6605c20c4a48f38f79ec12cec0ea2ea0e4f5151fe02e9f5f76ae91ccd7a07b41"
+    },
+    {
+      "manuscript_label": "cor:cycles-in-selmer",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The two seven-adic cycle classes in H¹(ℚ,T).",
+      "hypotheses": "The projected cycles are homologically trivial and E has good reduction at seven.",
+      "conclusion": "Both cl(A) and cl(B) lie in Sel(T).",
+      "cautions": "At seven the finite condition is checked after rationalizing on the smooth projective model, then applying the crystalline projector. Sel(T) is the inverse image of that condition.",
+      "statement_digest": "773982d6fb640b73b2e63a1751b7c5de1586365e8d6e24ce08c2e34a70759ea9"
+    },
+    {
+      "manuscript_label": "lem:torsion-free",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Global H¹ of T and its integral Selmer submodule.",
+      "hypotheses": "Use finite ramification and absence of invariants in T/7T for the fixed curve.",
+      "conclusion": "Global H¹ is finite free over ℤ₇. Sel(T) is saturated, free of rank dim H¹_f(ℚ,V), and the maps of its reduction into reduced global H¹ and onward to H¹(ℚ,T/7T) are injective.",
+      "cautions": "The last injection need not be surjective. The proof also cites the full image calculation as an alternative source of −1.",
+      "statement_digest": "14e65fb353d78447c445808fb9adfd301708fcb92d0a80b288435897b3ebdca3"
+    },
+    {
+      "manuscript_label": "prop:image",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The Galois representation on the seven-torsion of E.",
+      "hypotheses": "Frobenius at three has irreducible characteristic polynomial modulo seven. Inertia at eleven supplies a transvection and the determinant is cyclotomic.",
+      "conclusion": "The image equals GL₂(F₇).",
+      "cautions": "The transvection argument uses two different axes over the prime field.",
+      "statement_digest": "0a2f0f38f6cc730646291e14cb8dbc95a84430539d32660d6a152d5bd1dc9fda"
+    },
+    {
+      "manuscript_label": "prop:induced",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The twisted space ℐ of degree-five homogeneous functions on nonzero E[7], evaluation and the vector moment m.",
+      "hypotheses": "Use the Weil pairing for evaluation and twist the function action by ε³.",
+      "conclusion": "The sequence from T/7T through ℐ to E[7] ⊗ ε³ is exact, with injective evaluation and surjective moment f ↦ ∑ f(v)v.",
+      "cautions": "The sum runs over all nonzero vectors. Evaluating at a line generator gives the inducing character χ = η ε³.",
+      "statement_digest": "adcf54f95c4a99d0a53736ac6b34e02b21d85013b06dbe6bd7dee8d1b9b7fee1"
+    },
+    {
+      "manuscript_label": "cor:kummer",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The octic line field K, cyclic sextic extension M/K and θ = ε/χ.",
+      "hypotheses": "Use the induced representation and irreducible moment target. The extension M/K has degree prime to seven.",
+      "conclusion": "Evaluation embeds H¹(ℚ,T/7T) in the θ-part of Mˣ/Mˣ⁷ via Shapiro and Kummer. Its image is the kernel of the induced moment map.",
+      "cautions": "The twist μ₇ ⊗ θ⁻¹ yields the θ-eigenspace. Vanishing of one local moment is weaker than this global condition.",
+      "statement_digest": "375ff70a208eca1c9d71c228462b44ef094be99b733a15923778a318989e1ff6"
+    },
+    {
+      "manuscript_label": "prop:kummer-space",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The θ-part 𝒦₀ with all valuations divisible by seven, its unit subspace 𝒦ᵤ and the class group of M.",
+      "hypotheses": "Use the specified local conditions, the line field and θ-eigenspace of the degree-48 field M.",
+      "conclusion": "The reduced Selmer image lies in 𝒦₀. Its ambient space 𝒦₀ is an extension of Cl(M)[7]^(θ) by the four-dimensional 𝒦ᵤ.",
+      "cautions": "Valuations over seven vanish modulo seven by the decomposition-group action. The exact sequence alone does not rule out a class-group contribution.",
+      "statement_digest": "20ec77cf6f13cb4baeafaeec461e60d0ca7ec5d2017d91a5b556f1d21eebd5e5"
+    },
+    {
+      "manuscript_label": "lem:ordinary",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The component loc₇ of the Kummer description at the place corresponding to E[7]⁰.",
+      "hypotheses": "Take the reduction of an integral Selmer class, whose restriction at seven lifts from T⁺.",
+      "conclusion": "The functional loc₇ vanishes on the reduced Selmer image.",
+      "cautions": "Evaluation at a generator of the connected line kills the first filtration step. The choice of scalar coordinate on the local line does not change the kernel.",
+      "statement_digest": "3252838087e679201d5744f1de16919b8da50f1e5b481d1a55bb2dfb38843952"
+    },
+    {
+      "manuscript_label": "prop:unit-kernel",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.Coordinates",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.rows",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.rows_surjective",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.mem_ker_rows_iff",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.finrank_ker_rows",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.directLogs",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.direct_det",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.span_of_logs"
+      ],
+      "objects": "The four relative units u₁,…,u₄, loc₇ and the moment at 65731 in the specified torsion basis.",
+      "hypotheses": "Use θ(σ) = 5 and the given marked places and local coordinates. The representatives used to evaluate the forms are the negatives of the projected classes.",
+      "conclusion": "The units have norm one to both intermediate fields and their projections form a basis of 𝒦ᵤ. The two nonzero rows (0,2,4,4) and (4,4,1,4) are independent with kernel basis (1,0,6,1), (0,1,3,0). The first moment coordinate vanishes.",
+      "cautions": "Lean verifies the first log determinant, spanning from linear evaluations in dimension four, joint surjectivity and the exact kernel of the two local rows on four coordinates. Both rows use negative projected units. Common negation preserves the kernel. Norm conditions, dimensions, arithmetic evaluations and the first moment coordinate remain external.",
+      "statement_digest": "cbd2c7a55d9a917dc4a5bca0c8775d3cd3dbe3b46ad2032350256d263441c078",
+      "terminal_digest": "f1b285ca62d3acbd8555039676d6dc1487ec9d1e35c0e0b4da442826bb3a7812",
+      "proof_route": "A nonzero determinant gives spanning in a supplied four-dimensional space. Direct elimination gives the kernel plane in the coordinates of the negative projections.",
+      "lean_conclusion": "The first log matrix has nonzero determinant. The given evaluations imply spanning in dimension four. The two local rows are jointly surjective with common kernel spanned by (1,0,6,1) and (0,1,3,0)."
+    },
+    {
+      "manuscript_label": "cor:two-plus-delta",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.finrank_ker_eq_two_add",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitKernel.finrank_le_two_add"
+      ],
+      "objects": "The common kernel of loc₇ and mom₂ on 𝒦₀ and δ = dim Cl(M)[7]^(θ).",
+      "hypotheses": "The two functionals are jointly surjective on 𝒦ᵤ and vanish on the reduced Selmer image.",
+      "conclusion": "The common kernel has dimension 2 + δ and contains that image. Thus rank Sel(T) ≤ 2 + δ.",
+      "cautions": "Lean takes a linear embedding of the four unit directions with the specified restriction and quotient dimension, and an injection into the joint kernel. Arithmetic identifications are inputs. Control of the unit kernel alone leaves δ undetermined.",
+      "statement_digest": "34e548d328995e0be965054bb1382c695e3cbff0214a300e33357be37824f72d",
+      "terminal_digest": "edee8f473b3e466d7b522b1f65c9e5317a71d01f4a171311300b700fadc09543",
+      "proof_route": "Rank-nullity is applied to an ambient vector space with a four-dimensional subspace and an abstract injection into the common kernel.",
+      "lean_conclusion": "A space injecting into the common kernel has dimension at most 2 + δ under the stated restriction and quotient hypotheses."
+    },
+    {
+      "manuscript_label": "lem:index-prime",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.inverseLogs",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.inverse_det",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.projections",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.full_image",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.finite_coprime",
+        "TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.index_of_logs"
+      ],
+      "objects": "The relative units 𝒞 of M and subgroup 𝒢 generated by uⱼ and σuⱼ.",
+      "hypotheses": "The paper uses the relative units modulo signs, with θ(σ) = 5 and θ⁻¹(σ) = 3. Lean assumes a finitely generated abelian group, a reduction with kernel contained in seven times the group, two four-dimensional spaces, linear evaluations giving both tables and subgroup lifts of the paired classes and translates.",
+      "conclusion": "The index [𝒞:𝒢] is finite and prime to seven.",
+      "cautions": "The literal determinants 3 and 4, projector 2 + 4σ, full residual image and finite prime-to-seven index follow in Lean. Both tables use negative projections. The arithmetic groups, reduction, dimensions, actions, lifts and logarithm evaluations remain external.",
+      "statement_digest": "4a6d473d6bdc130a6525e0f843a62ab3394d8f963d678153ff2c6492af7e9843",
+      "terminal_digest": "21e693a024db91c6ad9d59b4fca630efb4d3515c9453009a6adaf646cc8f391b",
+      "proof_route": "The paper works over the seven-adic integers. Lean works on the quotient of a finitely generated abelian group and uses an annihilator congruent to one modulo seven to prove finiteness before invoking Cauchy’s theorem.",
+      "lean_conclusion": "Given the reduction data, lifts and translates, the log matrices imply full residual image and the subgroup has finite index prime to seven."
+    },
+    {
+      "manuscript_label": "lem:integrality",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The relative class number h_rel = h_M h_K/(h_{M₂}h_{M₃}) and the subfield and relative unit index d_Υ.",
+      "hypotheses": "Use the cyclic degree-six extension M/K with the indicated unit ranks and norm kernels.",
+      "conclusion": "N = 12⁴ h_rel/d_Υ is a positive integer. The possible prime divisors of d_Υ are two and three. The seven-adic valuation of N is the sum of the lengths of the θ and θ⁻¹ parts of the seven-primary class group.",
+      "cautions": "Splitting the group ring by cyclotomic factors away from six does not treat two and three. Their denominators are controlled separately by the factor 12⁴.",
+      "statement_digest": "dc7a3d762468284644d4210677408967f958b9e253e3e39950091b79d6562d46"
+    },
+    {
+      "manuscript_label": "prop:class-number",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The primitive faithful character ψ = ι ∘ θ⁻¹, the logarithmic matrix Ω of the four units and q_ψ = 2¹⁶·7⁹·11⁶.",
+      "hypotheses": "Use arithmetic Frobenius, ι(3) = exp(πi/3), the specified field signatures and regulator weights and the finite index of 𝒢 in 𝒞.",
+      "conclusion": "The squared modulus of L_K(1,ψ) equals (4π)⁸ |det Ω|² N divided by q_ψ [𝒞:𝒢].",
+      "cautions": "Complex places carry weight two. The exact regulator factor 256·12⁴ and the ball enclosure of |det Ω|² play distinct roles.",
+      "statement_digest": "d35703baea8dcd7c17b253690febcb9a8a30881cdc3a573cb5695a8a869e79f1"
+    },
+    {
+      "manuscript_label": "lem:overgroup",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The rank-eight relative unit lattice 𝒞 and the subgroup 𝒢 generated by four units and their σ-images.",
+      "hypotheses": "Use the eight displayed unit witnesses and the expressions of the old generators in them.",
+      "conclusion": "They generate an intermediate subgroup 𝒢′ with [𝒢′:𝒢] = 290709 = 81·3589.",
+      "cautions": "This determines the enlargement factor, leaving [𝒞:𝒢′] to be bounded. No conditional estimates of prime sums are used.",
+      "statement_digest": "672ac87482ee5d985109a86bf49290e95ad96b2e72719acbf122ccc0cc65058c"
+    },
+    {
+      "manuscript_label": "lem:directed-fp",
+      "coverage": "complete",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.EllipsoidBox.radius",
+        "TavisRudd.Papers.Sym5FanoSelmer.EllipsoidBox.coordinate_sq",
+        "TavisRudd.Papers.Sym5FanoSelmer.EllipsoidBox.mem_box",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.shifted",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.excess",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.charge",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.excess_le",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.charge_le",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.suffix_bound",
+        "TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.extend",
+        "TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.candidates",
+        "TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.suffix_reached",
+        "TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.reached",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.passes",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.enumeration",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.charge_suffix",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.passes_suffix",
+        "TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.reaches_ellipsoid",
+        "TavisRudd.Papers.Sym5FanoSelmer.RealLevel.width",
+        "TavisRudd.Papers.Sym5FanoSelmer.RealLevel.spent",
+        "TavisRudd.Papers.Sym5FanoSelmer.RealLevel.search",
+        "TavisRudd.Papers.Sym5FanoSelmer.RealLevel.spent_iff",
+        "TavisRudd.Papers.Sym5FanoSelmer.RealLevel.spent_suffix",
+        "TavisRudd.Papers.Sym5FanoSelmer.RealLevel.reaches_ellipsoid"
+      ],
+      "objects": "A rational positive definite quadratic form in triangular coordinates and the descending integer enumeration.",
+      "hypotheses": "Use R > 0, inverse-Gram coordinate bounds Lᵢ, integer scales S,V ≥ 1, rounded slopes with error at most 1/2, δᵢ ≥ (∑_{j>i} Lⱼ)/2 and positive integer weights d′ᵢ ≤ Vdᵢ.",
+      "conclusion": "Every integer vector with Q(y) ≤ R lies in the box and satisfies every partial cost inequality ∑_{j≥i} κⱼ(y) ≤ RVS². Thus the pruned recursion reaches every such vector.",
+      "cautions": "The proof checks the inverse-Gram box, one-sided rounding and the executable descending recursion. At a real cutoff, supplying the integer part of the total budget preserves all ties. The proof assumes the Gram expansion on integer inputs. Survivors may lie outside the ellipsoid. Application to a particular finite-precision program requires separate verification.",
+      "statement_digest": "cc090e83cf9010238616a2d67a2304056b96efae6674e98ba0d4d9a05b07cc4c",
+      "terminal_digest": "48b58c3a9847775c5a5f2518afef09842fa0c2bf36795281020b66bef7572cc1",
+      "proof_route": "Lean completes the square using an inverse Gram column and tracks a reachable suffix by induction. At a real cutoff it first estimates the attained rational value, then floors the total budget exactly.",
+      "lean_conclusion": "Every integer vector with Q(y) ≤ R lies in the box and satisfies every partial cost inequality ∑_{j≥i} κⱼ(y) ≤ RVS². Thus the pruned recursion reaches every such vector."
+    },
+    {
+      "manuscript_label": "lem:packing",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.allowed",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.either_sign",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.spent_neg",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.representatives",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.reflected",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.representative_mem",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.reflected_mem",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.reflected_of_bounds",
+        "TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.norm_test_neg",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.value",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.error_le",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.absolute_error",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.corrected",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.corrected_le",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.index_bound",
+        "TavisRudd.Papers.Sym5FanoSelmer.PackingSearch.reduced_bound"
+      ],
+      "objects": "The index of the eight-generator subgroup 𝒢′ in the relative units 𝒞.",
+      "hypotheses": "Use the degree-48 integral model, directed enumeration at trace threshold 707 and the relative logarithmic covolume.",
+      "conclusion": "The index [𝒞:𝒢′] is at most 22,776,299.",
+      "cautions": "Lean checks the error allowance 25, transfers the level across a supplied integral equivalence, verifies sign pruning and invariance of norm-test products, and bounds the integer index from the packing inequality, volume lower bound and squared determinant upper endpoint. The actual matrices, rounded inputs, positive definiteness, executable implementation, overflow bounds, visit count, reconstruction of ±1, volume and geometric packing inequality remain external.",
+      "statement_digest": "634a6afffffa61408d97703efc7dcfee845495e1f4811e8def48373b076b710c",
+      "proof_route": "A direct two-variable inequality replaces the Gershgorin estimate. The integer search is specified by sets of partial vectors. A separate calculation uses an upper bound for the squared determinant rounded up to the next integer.",
+      "terminal_digest": "aa0fcd460fa13ecab33f38e47670afe57af9d8d9cbb7829d57ff400255156af6",
+      "lean_conclusion": "The correction of 25 suffices under the entrywise error bound. The coordinate and sign reductions preserve the required search. The assumed packing and numerical inequalities imply the integer bound 22,776,299."
+    },
+    {
+      "manuscript_label": "lem:trapezoid",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Vertical contour integration at x₀, mesh h and strip half-width a.",
+      "hypotheses": "Take h,a > 0. Require holomorphy on a neighbourhood of the closed strip, uniform decay at both ends and finite normalized boundary integrals J₊ and J₋.",
+      "conclusion": "The absolute error of the infinite trapezoidal sum is bounded by (J₊ + J₋)/(exp(2πa/h) − 1).",
+      "cautions": "The two boundary norms are kept separate. The estimate excludes truncation of the infinite sum.",
+      "statement_digest": "75d8a2a8d68d592c6786c35d0e86535243f809f08760bc4e334073212637c0e9"
+    },
+    {
+      "manuscript_label": "lem:prime-tail",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The sum of p^(−s) over rational primes strictly above X.",
+      "hypotheses": "X ≥ 60184 and real s > 1.",
+      "conclusion": "The upper bound is X^(1−s) times the difference s/((s−1)(log X−1.1)) − 1/(log X−1). At X = 4·10⁸ and s = 7 it is below 2.2446·10⁻⁵⁴.",
+      "cautions": "Partial summation uses the lower estimate for π(X) at the subtracted endpoint and the upper estimate inside the integral.",
+      "statement_digest": "4fd04dd8e259054957b5adb194d14dd5aea4d5ec860314db1c412cc37c127a13"
+    },
+    {
+      "manuscript_label": "prop:hecke-value",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The squared modulus of the octic Hecke value L_K(1,ψ).",
+      "hypotheses": "Use the primitive order-six character with arithmetic Frobenius, conductor norm 200704 and opposite parities at the real places.",
+      "conclusion": "The squared modulus lies strictly between 0.859331516026 and 0.859331530319.",
+      "cautions": "The enclosure combines Euler-product tails, contour quadrature, finite-product evaluation and ball rounding. A separate numerical approximation cannot certify these error bounds.",
+      "statement_digest": "e7226a20ce8f412f4fcf53278f42512e10c54e44a82b6969c5be969dea9cafe4"
+    },
+    {
+      "manuscript_label": "cor:delta-zero",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.eq_of_gap",
+        "TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.endpoint_bounds",
+        "TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.index_eq_of_enclosure",
+        "TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.index_eq_of_real_bounds",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.defect_eq_zero"
+      ],
+      "objects": "The integer N, the index [𝒞:𝒢′] and the faithful class-group components.",
+      "hypotheses": "Use the identity ℋ/H₀ = N/[𝒞:𝒢′], the certified enclosures and the denominator bound 22,776,299.",
+      "conclusion": "N equals [𝒞:𝒢′], is prime to seven and both θ and θ⁻¹ components of Cl(M)[7] vanish.",
+      "cautions": "Lean derives equality of the two integers from the real enclosures and forces any defect bounded by the numerator valuation to vanish. The identity of the ratio, divisibility, prime-to-seven input for [𝒞:𝒢], enclosures and comparison with class-group lengths are assumed.",
+      "statement_digest": "2fe92d019736ef3308c62889886811735fc4db68ec46d5eb5275c95351cc0e7f",
+      "terminal_digest": "35c39c4ffaa4cf1ab13d73bbf0ef4374fb43d76463bec3fbe4ae286918c1a6da",
+      "proof_route": "The proof compares two integers by a strict gap and uses a one-sided bound on the dimension defect. It does not compute either ideal class group.",
+      "lean_conclusion": "The two integers coincide under the ratio and separation hypotheses. A defect bounded by the seven-adic valuation of that numerator is zero when the denominator is prime to seven."
+    },
+    {
+      "manuscript_label": "thm:upper-bound",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.residual_bound",
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.unit_plane"
+      ],
+      "objects": "The integral Selmer lattice of T, its residual image in 𝒦 and the rational finite cohomology of V.",
+      "hypotheses": "Use the Kummer injection, the two necessary equations and vanishing of the θ-part of Cl(M)[7].",
+      "conclusion": "The reduced Selmer image lies in the two-dimensional unit kernel of loc₇ and mom₂. The rational Selmer dimension equals the integral rank and is at most two.",
+      "cautions": "Lean derives the dimension bound for an abstract injection into the kernel of the specified forms when the quotient dimension vanishes. Identifying the injection, arithmetic kernel and rational Selmer group requires the Kummer and lattice comparisons.",
+      "statement_digest": "e3de6da6086107927ae08218b41595e0c68b53c688c54f86e89e131ff6778593",
+      "terminal_digest": "7d488876a8bac8cbdc05e7a5afa3172e482609fcbba7c093acc9ca17fe2ab909",
+      "proof_route": "The linear injection and zero quotient dimension are supplied to a rank-nullity argument. The arithmetic construction of the injection remains separate.",
+      "lean_conclusion": "The abstract injection bounds the source dimension by two. For zero quotient dimension the joint kernel is the image of the unit plane."
+    },
+    {
+      "manuscript_label": "cor:cycles-units",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.image_spans_unit_plane"
+      ],
+      "objects": "The image of the ordered pair in a joint kernel and the plane in four negative projected unit coordinates.",
+      "hypotheses": "A linear injection carries the reduced pair into the kernel. The two detector evaluations are supplied, the forms restrict to the given rows and the four unit coordinates embed with codimension zero.",
+      "conclusion": "The image spans the plane generated by the coordinate vectors (1,0,6,1) and (0,1,3,0) after applying the coordinate map.",
+      "cautions": "The sign change on both generators preserves their span. No particular image is identified with either generator. The arithmetic injection and its interpretation are inputs.",
+      "statement_digest": "1ef63ce3a4105d0bdfa9a7146b98fcaaa158c6c24baf859c6ce85f9aea8bf3eb",
+      "terminal_digest": "3fe66ad1699ffa130fbd5f0d757a75bcf70acc84dbbeb9b1d740c7c2f7904b4f",
+      "proof_route": "The image of the reduced basis fills the two-dimensional plane by equality of dimensions. This gives equality of spans without fixing the two individual images.",
+      "lean_conclusion": "With the given linear maps and dimension hypotheses, the two images span the specified plane. This does not assign an individual generator to either class."
+    },
+    {
+      "manuscript_label": "prop:griffiths",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The two rational Fano cycles on the fifth power of the elliptic curve 176c2.",
+      "hypotheses": "An algebraic equivalence over an algebraic closure or over the complex numbers is tested by correspondences from curves and by specialization.",
+      "conclusion": "No nontrivial rational linear combination of the two cycles is algebraically equivalent to zero over either field.",
+      "cautions": "The argument uses residual independence and torsion-freeness. It does not require the upper bound. Neither the Hodge comparison nor specialization is formalized here.",
+      "statement_digest": "7c6644cbaa294ceacffe986263eb9698bb4c532041784a0e3e6bff20abaa8f0a"
+    },
+    {
+      "manuscript_label": "lem:sym5-local",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The unitary fifth symmetric power Vᵥ and motivic Euler factors of 176c2.",
+      "hypotheses": "Use the quadratic character χ of ℚ₂(i), unramified ν with ν(2)=i and self-dual measures.",
+      "conclusion": "At 11 the factor is (1−11⁻ˢ)⁻¹, conductor exponent 5 and sign −1. At 2 the decomposition is two σ₂ plus χν and χν⁻¹, giving factor 1, exponent 12 and sign −1. At infinity the three Γℂ factors have shifts 0, −1, −2 and sign +1. The conductor is 659664896 and global sign +1.",
+      "cautions": "Root numbers use the unitary shift and the extra half twist in the local constant.",
+      "statement_digest": "a3c6c2a45b62a972f0d04890c68704c4a70865925d05e90a91444ea67f3dccc1"
+    },
+    {
+      "manuscript_label": "lem:sym5-analytic",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The completion Λ of the motivic symmetric-fifth L-function.",
+      "hypotheses": "Use N₅ and the product of Γℂ(s−j) for j=0,1,2 from the local calculation.",
+      "conclusion": "Λ is entire, bounded on every finite-width vertical strip and invariant under s ↦ 6−s.",
+      "cautions": "The Rankin–Selberg variable differs by 5/2. The manuscript cites elliptic modularity through Newton–Thorne and the Gelbart–Shahidi strip bound through Cogdell, with a separate standard L-function argument.",
+      "statement_digest": "7dc70fccd217e346a3fac715d9f56b5239985c12e3913ebfc2f6a0214278c2c8"
+    },
+    {
+      "manuscript_label": "lem:central-derivative",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The uncompleted second derivative L″(3).",
+      "hypotheses": "Use the completed functional equation and the explicit coefficient, discretization and truncation bounds.",
+      "conclusion": "40.146611 < L″(3) < 40.146971.",
+      "cautions": "A small central value is bounded separately. This estimate does not force a zero.",
+      "statement_digest": "e37c1925ead88f3a99f346f805500b39ca65b0476b54a3ce90e15e357e3b82d0"
+    },
+    {
+      "manuscript_label": "thm:fano-class-29",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Cycle A, its class z for Sym⁵ T₂₉(E)(−2) and the graph evaluation at 71.",
+      "hypotheses": "Apply the integral projector at 29 and use the two marked specializations at 71.",
+      "conclusion": "The class z belongs to H¹_f(ℚ,T₂₉). Its mod-29 graph evaluation is the Kummer class of (20,32) of order 29 and its rational restriction to F is nonzero.",
+      "cautions": "The smoothness list does not include 71. The test is rerun there and the graph argument adapted at 29. Rational nonvanishing uses Frobenius at 5 and corestriction from F.",
+      "statement_digest": "1044204b73887a5a2a99a2a0f11f80865329ae116a0e3640a0af1c16f2bb4d99"
+    },
+    {
+      "manuscript_label": "lem:elliptic-image-29",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Tate module over the biquadratic field and its normalized fifth power.",
+      "hypotheses": "Use the trace −1 at 3, the Tate parameter of valuation three at 11 and the nonzero reduction at 71.",
+      "conclusion": "The image on T₂₉(E) over F is GL₂(ℤ₂₉). T[1] remains absolutely irreducible over F(μ₂₉). The class z has order 29ⁿ in H¹(F,T[n]) for every n ≥ 1.",
+      "cautions": "The cohomology assertion concerns the Fano class.",
+      "statement_digest": "020e6f70e771fcd9f2843f96e60f61ab0355cf9396668fdf4297b7d039f89928"
+    },
+    {
+      "manuscript_label": "lem:spectral-reconstruction",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Rational even summand W at the auxiliary Frobenius.",
+      "hypotheses": "One of the two extreme roots occurs residually.",
+      "conclusion": "Copies of a six-dimensional lift with a complement missing both roots.",
+      "cautions": "Only the indicated roots are tested.",
+      "statement_digest": "d93c1da41320ea344898b06aac67874e3c6a6bf71411a7780a158e52003568e7"
+    },
+    {
+      "manuscript_label": "thm:actual-packet-comparison",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Localized cohomology in both ranks.",
+      "hypotheses": "Specified levels and residual characters with finite omissions.",
+      "conclusion": "In both ranks localized integral cohomology is free in degree d and zero otherwise, also after enlarging omissions finitely. The split Hecke polynomial annihilates geometric Frobenius on untwisted rational cohomology at almost all completely split primes. Above 29 the weights are crystalline in [0,d]. Unramifiedness and purity of weight d hold outside 2,3,11,29,t,p and at the other place over p.",
+      "cautions": "Polynomial annihilation does not identify every automorphic summand.",
+      "statement_digest": "996f4dc7708d2b714a29b67b2858b281e55e0fc875184ce8bc98ae14def232bd"
+    },
+    {
+      "manuscript_label": "lem:spherical-globalization-29",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Definite unitary groups in ranks six and seven.",
+      "hypotheses": "Nonzero central value over F and the stated base change.",
+      "conclusion": "A positive definite six-space and two representations trivial at infinity have nonzero diagonal period at neat levels with K₇ ∩ H₆ = K₆. Their parameters almost everywhere are Π₀ and (Ξ ⊗ μ⁻¹) ⊞ 1, with Ξ conjugate self-dual cuspidal on GL₆ and doubled coordinates 7,5,3,−1,−3,−5. Some t > 1000 splits completely in F, has scalar Frobenius of order seven on E[29] and supplies tame inertia of order t⁶−1 in the six-block at each place over t.",
+      "cautions": "The levels are hyperspecial outside B in rank six and outside B and the places above t in rank seven.",
+      "statement_digest": "c5a53b5096e30192c574bd789dfd1611e6da91d15fb6373b126821fbe69e4ccc"
+    },
+    {
+      "manuscript_label": "lem:test-boundary",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Contracted graph and split Hecke operators.",
+      "hypotheses": "The integral operator away from the omitted set kills the contracted class.",
+      "conclusion": "The scalar has valuation at least m − a′.",
+      "cautions": "Use the arithmetic restriction of the model class.",
+      "statement_digest": "ee0e51cf4d207c52f15e16848221dc8e61a096837ef7d193ab439dbe19ed878f"
+    },
+    {
+      "manuscript_label": "lem:trace-lattice",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Joint trace algebra and integral even lattice.",
+      "hypotheses": "Extreme root reconstruction and the specified primary part.",
+      "conclusion": "Free rank-six descent and equivariant summand with complement invisible in fixed inertia cohomology.",
+      "cautions": "Trace descent precedes extension to the acting algebra.",
+      "statement_digest": "7e2a3c633bd2e2f974da68091b545c019c06964d3db651f8fbbff174a87a8d2b"
+    },
+    {
+      "manuscript_label": "lem:fixed-annihilator",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Split operator and augmentation ideal J.",
+      "hypotheses": "Joint trace lattice and vanishing of the adjoint tangent space.",
+      "conclusion": "An operator of fixed valuation h₀ sends J into xS.",
+      "cautions": "The bound must be independent of auxiliary place and depth.",
+      "statement_digest": "db90b9534ba4243e5ffec69d22c56796e93f627f64bbb6e0e2359ab4670ef3f4"
+    },
+    {
+      "manuscript_label": "lem:vertex-scalar",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Even incidence diagram and vertex pairing.",
+      "hypotheses": "Integral degree-four component classes with twist two.",
+      "conclusion": "The tested composite is divisible by G.",
+      "cautions": "Integral divisibility is needed before taking any limits.",
+      "statement_digest": "e3bf9e0c672bd850554b15fd18fe6dd1cbed42e61aeb0201f644374f1ec28220"
+    },
+    {
+      "manuscript_label": "prop:integral-reciprocity",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Graph class in the finite even representation.",
+      "hypotheses": "Nonzero central value over F and m greater than the period valuation plus the fixed loss.",
+      "conclusion": "The graph class in H¹(F,Tₘ) has singular coordinate at w equal up to a unit to the period times the uniformizer to a fixed power h₀ independent of n and w. It is unramified outside w and a fixed finite set and satisfies the torsion crystalline condition in [−3,2] at 29.",
+      "cautions": "A nonzero coordinate alone would not suffice.",
+      "statement_digest": "52f19133759b1252a986902f5a57755cb9adc75d613490ad12737d4e3c27a603"
+    },
+    {
+      "manuscript_label": "thm:sha-seven",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The discrete Bloch–Kato Selmer quotient at seven for V/T.",
+      "hypotheses": "Use the local finite conditions, residual descent with δ=0 and the integral rank-two Selmer basis.",
+      "conclusion": "The quotient by the image of the rational Selmer group is zero.",
+      "cautions": "Divisibility of the rank-two image gives exactness on seven-torsion. The result is independent of the analytic order and height comparison.",
+      "statement_digest": "a1252f64285545f178fa30506642514b3b5f935cb88e44cdba8e18a285ad0c33"
+    },
+    {
+      "manuscript_label": "lem:spectral-square",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Finite group of matrices in dimension six in characteristic 29.",
+      "hypotheses": "Contains the specified diagonal and cycle and is stable under the polarized involution.",
+      "conclusion": "A scaled coset square has simple spectrum avoiding the prime field.",
+      "cautions": "The scalar is fixed before choosing the element.",
+      "statement_digest": "a41ad3b73fb0b8e3e090c64bd05ec42ef9930d94da55ef830d35eac2c6fbf37e"
+    },
+    {
+      "manuscript_label": "lem:odd-functional",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Adjoint localized odd incidence class.",
+      "hypotheses": "Definite period data and middle-degree comparison.",
+      "conclusion": "Galois invariance and an integral equivariant test functional.",
+      "cautions": "Use the whole finite representation before collecting projections.",
+      "statement_digest": "c550797189c7af19ee930fbcf140c6653ee613453f259e782a3104e51c86289e"
+    },
+    {
+      "manuscript_label": "cor:companion-rank",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Three companion twists and a common totally real abelian tail.",
+      "hypotheses": "Certified nonvanishing, continuation and reciprocity over the indicated base fields.",
+      "conclusion": "There is a totally real abelian tail Ω with independent cyclic fields of degree 29ʲ for every j ≥ 1. For d = 3, −11, −33 and each continuous finite-order character of Gal(Ω/ℚ), the twisted central order and rational 29-adic Selmer dimension both vanish. For each finite k in Ω the untwisted integral finite Selmer groups over k and kF₀ are isomorphic by restriction, and the two untwisted analytic orders agree.",
+      "cautions": "Use compatible complex and 29-adic realizations over a field containing the character values. No upper bound for the untwisted rank at 29 follows.",
+      "statement_digest": "55076698fa1949ba389dea6d1072d1ff219f00f44d80d78bca2593d429fdb43d"
+    }
+  ],
+  "machinery": [
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.rescale_minor_iff",
+      "reason": "Changes of the two logarithm generators preserve the rank test in the remark on the two zeros.",
+      "terminal_digest": "56329ee3b337eee6193db4dbf6b05f045dbe2e75c2fd0edaed83b7f88c57589b"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.change_columns_iff",
+      "reason": "This is a general change-of-basis test for the detector calculation.",
+      "terminal_digest": "35219d3dee62a329293ff618c137da113f04879863ccaeee3c381d28e1e7a76f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.proportional_minor",
+      "reason": "Proportional rows provide a negative control for the minor test.",
+      "terminal_digest": "014c92dd833e643be78b97de3626275d3350cc46a40117e4de40634d42a4c88a"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.simultaneous_vanishing",
+      "reason": "This checks all replacements in the remark on the two zeros, outside the theorem inventory.",
+      "terminal_digest": "73c908d8dc0a9fa06a9f2d55a0fa7e65686c452b46e9a65243776ec8341aacc9"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.family_minors",
+      "reason": "These are separate examples on two other fibres, outside the 176c2 calculation.",
+      "terminal_digest": "2b999f2013371a134e40bc95019f271933347d3ec0fefbb86909c741f4a08975"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.changed_transport",
+      "reason": "An altered transport multiplier gives a control for the distinction between exact evaluation and rank.",
+      "terminal_digest": "07d2c708e3ec9550a0793cd8b8040009c0047792d740c9b9f0ee4d87fd759f10"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.boundary_example",
+      "reason": "This example tests strictness at the separation threshold.",
+      "terminal_digest": "cd9b206f3a86b12f309e2cff2060a7ff63982c10829d5c20c0ddfa601b4a880d"
+    }
+  ]
+}

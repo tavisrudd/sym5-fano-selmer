@@ -1,0 +1,193 @@
+\subsection{The three companion twists}\label{subsec:companion-application}
+
+The three nonzero values used to isolate the rational zero
+also give a rank-zero application at the fixed prime \(29\).
+Here the input is nonvanishing. The proof uses neither the
+seven-descent nor the graph count at \(71\).
+
+Write \(V_{29}=T_{29}[1/29]\), \(F_0=\Q(\sqrt3,\sqrt{-11})\)
+and \(\chi_d\) for the character of the square class \(d\).
+We use the common sequence of cyclic fields of
+\emph{Universal Continuation of Nonvanishing for Odd Symmetric
+Power \(L\)-Functions} \cite[Theorem~1.1]{RuddContinuation}.
+A tail means the compositum after removing finitely many
+initial fields.
+
+\begin{corollary}[Companion ranks]\label{cor:companion-rank}\coverage{absent}\uses{thm:analytic-order,prop:integral-reciprocity,lem:elliptic-image-29,lem:spectral-square,lem:spherical-globalization-29}\imports{analytic-continuation,analytic-base-change,analytic-allen,analytic-hamann-lee,analytic-models}\evidence{analytic-twists}
+There is a totally real abelian tail \(\Omega/\Q\) containing
+independent cyclic fields of degree \(29^j\) for every
+\(j\ge1\) such that, for \(d=3,-11,-33\) and every continuous
+finite-order character \(\psi\) of its Galois group,
+\[
+ \ord_{s=3}L(\Sym^5 E\otimes\chi_d\psi,s)
+       =\dim H^1_f(\Q,V_{29}\otimes\chi_d\psi)=0 .
+\]
+Use compatible complex and \(29\)-adic realizations and take
+dimension over a coefficient field containing the values.
+For each finite \(k\subset\Omega\), restriction induces
+\[
+       H^1_f(k,T_{29})\ \simeq\ H^1_f(kF_0,T_{29}).
+\]
+The analytic orders of the untwisted base changes to these
+two fields also agree.
+\end{corollary}
+
+\begin{proof}
+Choose the tail for the single curve \(E\) past the three
+thresholds given by the central values in
+Section~\ref{subsec:rational-factor}, and past the thresholds
+for complete splitting of \(2,3,11,29\). The cited theorem
+gives the analytic nonvanishings. Its allowed degrees include
+the powers of \(29\) by Lemma~\ref{lem:elliptic-image-29}.
+All finite layers have odd degree.
+
+\emph{One curve and two CM extensions.}
+For \(k\ne\Q\) put \(r=[k:\Q]\), \(E'=E^{(3)}\), and
+take \(M=\Q(\sqrt{-11})\) and \(\Q(\sqrt{-33})\) in turn.
+Write \(F'=kM\). The symmetric fifth of \(E'\) over \(F'\)
+has nonzero central value. Indeed its rational factors are
+indexed by characters of \(k\) multiplied by \(\chi_3\) or
+by \(\chi_3\chi_M\), the latter being \(\chi_{-33}\) or
+\(\chi_{-11}\). We detail the field changes required to use
+Proposition~\ref{prop:integral-reciprocity}.
+
+The elliptic image over \(kF_0\) remains full. The special
+linear subgroup survives abelian restriction and the determinant
+is unrestricted by unramifiedness at \(29\). The twist
+disappears over this field. In successive cyclic base changes
+of prime degree to \(F'\) the same Frobenius argument as in
+Section~\ref{subsec:conditional-zero} excludes self-twists:
+the trace is nonzero in characteristic zero, where every
+nontrivial character of a prime step changes it. This also
+works at a step of degree \(29\). The final CM lift is regular
+algebraic conjugate self-dual cuspidal and tempered as before.
+At good places factor the Euler product by the regular
+character of the abelian group. Omitted CM factors are regular
+and nonzero by temperedness, and the rational twists have
+this property by the elliptic local parameters, also after
+finite-order twisting.
+
+\emph{The period and the level.}
+Use the same splitting character construction with \(M\)
+in place of the original imaginary quadratic subfield.
+Here is a version independent of the class group. At ramified
+finite primes extend the quadratic character on rational units
+to the units of \(M\) by passing to a finite quotient and
+extending characters of subgroups. Use trivial unit characters
+elsewhere. Their product \(\epsilon\) takes value \(-1\)
+on \(-1\) by the infinite sign. Thus
+\(buz\mapsto\epsilon(u)z/|z|\) on
+\(M^\times\widehat{\mathcal O}_M^\times\C^\times\)
+is well defined since the only units are the two signs.
+Extend over the finite ideal class quotient by taking roots.
+On rational ideles this is the required quadratic character,
+by the units, infinity and triviality on rational scalars.
+Pull back by the norm from \(F'\). The exponent is one at
+each selected embedding.
+
+Enlarge the fixed set away from \(29\) by all ramification
+and by representatives of the ideal classes of \(F'\)
+prime to \(29\), so the principal corrections in the period
+proof still apply. In the first descent take all \(r\)
+real indices. Each cochain degree is at most nine and the
+ordinary lower bound is \(9r\) by \cite[Theorem~5.2]{HamannLee}.
+Indeed the common-similitude product with the \(M\)-line
+has \(r\) split factors, the same coroot tests in each,
+and rationally simple adjoint by transitivity on the
+absolutely simple factors, as required for Remark~1.16 there.
+Thus every degree is nine. Use the same real vacuum at each
+embedding, and the second index separately at each place.
+Choose \(t\) completely split in \(kF_0\) with elliptic
+scalar of order seven and impose the primitive type at every
+place above \(t\). The local construction takes the tensor
+of the finitely many prescribed types. At \(29\) the
+quadratic field \(M\) is inert in the first case and split
+in the second. The splitting character is unramified and
+the self-dual lattice indicators are fixed by the paired
+hyperspecials in either case. All period costs may depend
+on \(k,M\).
+
+\emph{The graph and the denominator.}
+For the indefinite groups take the \(M\)-line in the PEL
+product. The multiplicities are \((N-1,1)\) once, \((N,0)\)
+at the other \(r-1\) selected pairs and \((1,0)\) on the
+line. The reflex field is \(F'\). The finite torus inclusion
+uses constants and no division by \(r\). Generic ordinariness
+and the split polynomial proof use only one one-dimensional
+factor. Every additional pair takes the full selected kernel
+in both paths. Tame generators at the places over \(t\)
+still give distinct roots in every split factor by transport.
+At \(29\) the group scheme splits into the same product after
+unramified scalar extension, so reductivity descends also
+in the inert case.
+
+A degree-one raising place lies over a prime split in \(k\),
+and the real reflex completion is of degree one. The other
+places above that prime keep good reduction by
+\cite[Remark~5.2.8]{LTXZZ}. At all other primes outside the
+fixed support apply the local good model proof of
+Theorem~\ref{thm:actual-packet-comparison}. Thus the support
+is uniform in depth. At every additional compact real place
+the trivial type again forces signature \((3,3)\) in the
+odd functional argument. Such a place contributes one to
+the ratio of determinant characters, leaving the parity
+test unchanged. The incidence calculation is at the single
+modified place and its dimensions are unchanged.
+The fixed adjoint argument applies over \(k\) since
+\(F'\) is unramified at \(29\), the residual special linear
+image persists over \(F'(\mu_{29})\), and the multiplier
+is still totally odd. At an inert coefficient place
+restriction and corestriction on de Rham coefficients
+multiply by two, giving the required descended local test.
+
+\emph{Testing an arbitrary class.}
+If \(H^1_f(F',V_{29}\otimes\chi_3)\ne0\), take an integral
+class primitive modulo \(29\). Indeed rational cocycles have
+bounded image, integral cohomology is torsion-free by absence
+of residual invariants and separated by its description as
+the inverse limit of finite-coefficient cohomology.
+Project onto a sign \(\eta=\pm1\) for \(F'/k\) retaining
+primitivity. Over \(k\) this gives a cocycle with the
+corresponding quadratic sign twist by inflation--restriction.
+In the prime prescription on \(E'\) multiply both elliptic
+roots by \(\eta\). The resulting sign on the fifth power
+cancels the coefficient sign. Thus the last line is still
+fixed modulo \(29^n\), and both extreme valuations are
+\(en\). At \(t\) the class is unramified, so the tame
+generator survives and the same power of Frobenius gives
+the six-cycle in the affine kernel. This proves the required
+local primitivity by Lemma~\ref{lem:spectral-square} and
+the preceding translation argument.
+
+Kill the finitely many exceptional integral localizations
+away from \(29\) by one \(29^b\), using the potential good
+or Tate calculation. The class is unramified at the other
+good places, since inertia homomorphisms there are torsion-free.
+At \(29\) use its finite condition and the lattice argument.
+The prescribed coordinate in Proposition~\ref{prop:integral-reciprocity}
+pairs with the multiplied class with valuation exactly
+\(a'+h_0+eb<en\) once \(n\) is large. Choose the additive
+character only now. Global reciprocity gives the same
+contradiction. This proves vanishing over both \(F'\).
+
+\emph{Descent.}
+Quadratic restriction over \(k\) now kills the three
+companion Selmer groups, and restriction to a larger layer
+does the same for \(k=\Q\). Every \(\psi\) becomes trivial
+in some finite layer, giving the assertion over \(\Q\)
+by rational restriction and corestriction. Over \(kF_0/k\)
+the four character idempotents are integral at \(29\).
+The rational local conditions descend by restriction and
+corestriction on inertia or on crystalline period coefficients.
+The three nontrivial rational summands vanish, and the integral
+cohomology is torsion-free by the residual image. Invariants
+descend integrally by inflation--restriction. Finally factor
+the two base-change \(L\)-functions by Artin formalism on
+the elliptic Weil--Deligne parameters, including inertia
+invariants at bad places. All extra factors are precisely
+the nonvanishing rational twists already considered.
+\uses{thm:analytic-order,prop:integral-reciprocity,lem:elliptic-image-29,lem:spectral-square,lem:spherical-globalization-29}\end{proof}
+
+The equality compares each real layer with its biquadratic
+enlargement. It gives no bound of two for the untwisted
+\(29\)-adic rank in the real layers.

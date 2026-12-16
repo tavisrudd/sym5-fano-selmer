@@ -44,7 +44,7 @@ labelled \(0,\dots,5\) in the order \((\infty,0,1,4,2,3)\) of points of
 \(\mathcal P\), and \(e_0,\dots,e_5\) is the corresponding basis of
 \(\Q^{\mathcal P}\).
 
-\begin{lemma}\label{lem:marking-swap}
+\begin{lemma}\label{lem:marking-swap}\coverage{absent}
 Let \(\gamma\in\operatorname{PGL}_2(\F_5)\) lie outside
 \(\operatorname{PSL}_2(\F_5)\).  The coordinate permutation \(\gamma\)
 maps \(X_s\) isomorphically to \(X_{-s}\).
@@ -111,7 +111,7 @@ of degree three with this kernel, normalized so that it pulls back
 \(dx/y\) to \(dx/y\).
 
 \begin{lemma}[Identities between the models; computer-assisted]
-\label{lem:models}
+\label{lem:models}\coverage{complete}\lean{ReciprocalModels.root,ReciprocalModels.quotient,ReciprocalModels.multiplier,ReciprocalModels.reciprocal_coefficients,ReciprocalModels.target,ReciprocalModels.scale,ReciprocalModels.reciprocal_specialization,ReciprocalModels.targetChange,ReciprocalModels.reciprocalChange,ReciprocalModels.quotient_to_target,ReciprocalModels.reciprocal_to_quotient,ReciprocalModels.elliptic_models}\evidence{arith-models}
 \begin{enumerate}
 \item The curve \(E_{-11}\) is isomorphic to \(E\) over \(\Q\) by
   \(\kappa_0\colon(x,y)\mapsto((x+192)/24^2,\,y/24^3)\).
@@ -127,7 +127,7 @@ of degree three with this kernel, normalized so that it pulls back
 \begin{proof}
 Both statements are identities between rational functions of \(z\) or
 between rational numbers.  They are verified by the certificate
-\texttt{reciprocal\_pair} of Section~\ref{sec:computational-checks}.
+\texttt{reciprocal\_pair} of Appendix~\ref{sec:computational-checks}.
 \end{proof}
 
 In particular \(R_{-11}\) is \(3\)-isogenous to \(E\), and \(R_w\) is
@@ -188,7 +188,7 @@ residual conic, hence, for general \(L\), in a point of exactly one of
 the two lines over that point of \(Q_0\).  This gives two points
 \(D_1(L),D_2(L)\) of \(D\).
 
-\begin{definition}[Edge maps]\label{def:edge-maps}
+\begin{definition}[Edge maps]\label{def:edge-maps}\coverage{absent}\imports{arith-fano-scheme}
 The map \(f_{45}\colon S_s\to R_z\) is the morphism extending
 \(L\mapsto\rho(D_1(L))+\rho(D_2(L))\); a rational map from a smooth
 variety to an abelian variety is a morphism.  For labels \(i\ne j\)
@@ -207,7 +207,7 @@ and they act on \(D\) by \((u,r)\mapsto(u,-r)\) and
  f_{45}\circ\iota=f_{45}\circ\kappa=-f_{45}.
 \end{equation}
 
-\begin{proposition}[Edge maps]\label{prop:edge-maps}
+\begin{proposition}[Edge maps]\label{prop:edge-maps}\coverage{absent}\uses{def:edge-maps}\imports{arith-fano-scheme,arith-pencil}
 Let \(k\) be a field of characteristic zero and \(s\in k\) such that
 \(X_s\) is smooth and \(D\) and \(R_z\) are nonsingular.
 \begin{enumerate}
@@ -248,7 +248,7 @@ the full symmetric group; an element exchanging \(i\) and \(j\) carries
 the constant to its negative by (1).  The vectors \(e_i-e_5\),
 \(0\le i\le4\), form a basis of \(W\), so the last map is an isomorphism
 on \(H^1\) with \(\Q_\ell\)-coefficients.
-\end{proof}
+\uses{def:edge-maps}\end{proof}
 
 The hypothesis that \(f_{45}\) is not constant holds for every member
 used below, by Lemma~\ref{lem:calibration}.  We write
@@ -270,7 +270,7 @@ on \(R\times R\) has integral coefficients; it acts as the identity on
 symmetric group \(\mathfrak S_5\) act on \(R^5\) by permuting the
 factors.
 
-\begin{definition}[The projector]\label{def:projector}
+\begin{definition}[The projector]\label{def:projector}\coverage{absent}
 \[
  \Pi=\Big(\frac1{120}\sum_{\sigma\in\mathfrak S_5}\sgn(\sigma)\,
  \sigma\Big)\circ\pi_1^{\otimes5},
@@ -278,7 +278,7 @@ factors.
 a correspondence on \(R^5\) with coefficients in \(\Z[1/120]\).
 \end{definition}
 
-\begin{proposition}[The projector]\label{prop:sym5-projector}
+\begin{proposition}[The projector]\label{prop:sym5-projector}\coverage{absent}\uses{def:projector}\imports{arith-jannsen-class,arith-jannsen-hs}
 Let \(\ell\ge7\) be a prime different from the characteristic of \(k\).
 \begin{enumerate}
 \item \(\Pi\) is an idempotent with coefficients in
@@ -324,9 +324,9 @@ which is compatible with correspondences, \(\Pi\) annihilates every row
 
 (3) \([-1]^*\) is \(-1\) on \(H^1(\overline R)\), hence \((-1)^5\) on
 its fifth symmetric power.
-\end{proof}
+\uses{def:projector}\end{proof}
 
-\begin{definition}[Fano cycle of a marked member]\label{def:fano-cycle}
+\begin{definition}[Fano cycle of a marked member]\label{def:fano-cycle}\coverage{absent}\uses{def:edge-maps,prop:edge-maps,def:projector}
 Let \(s\in k\) be as in Proposition~\ref{prop:edge-maps}.  The
 \emph{Fano cycle} of \(X_s\) is
 \[
@@ -374,7 +374,7 @@ and \(Z_{s_0}\) to \(Z_{-s_0}\); note that both are cycles on the same
 variety \(R_z^5\), which is defined over \(\Q\).  The same holds for
 \(\pm r_0\) on \(R_w^5\).
 
-\begin{definition}[The cycles \(A\) and \(B\)]\label{def:cycles-AB}
+\begin{definition}[The cycles \(A\) and \(B\)]\label{def:cycles-AB}\coverage{absent}\uses{def:fano-cycle,lem:models,lem:smoothness}
 Let
 \[
  D_z=\tfrac12\big(Z_{s_0}+Z_{-s_0}\big),\qquad
@@ -390,7 +390,7 @@ cycles of codimension three on \(E^5\) over \(\Q\) with coefficients in
 \(\ZZ\).
 \end{definition}
 
-\begin{proposition}[Two rational cycles]\label{prop:reciprocal-pair}
+\begin{proposition}[Two rational cycles]\label{prop:reciprocal-pair}\coverage{absent}\uses{def:cycles-AB}
 The cycles \(A\) and \(B\) are homologically trivial, they satisfy
 \(\Pi A=A\) and \(\Pi B=B\) as cycle classes, and their seven-adic
 Abel--Jacobi classes \(\cl(A)\) and \(\cl(B)\) are elements of
@@ -407,7 +407,7 @@ under \(\Gal(k_0/\Q)\), hence defined over \(\Q\).  For a homomorphism
 \(\pi_1^{\otimes5}\) and with the permutations of the factors, hence
 with \(\Pi\).  The rest is Proposition~\ref{prop:sym5-projector} for
 \(R=E\) and \(\ell=7\).
-\end{proof}
+\uses{def:cycles-AB,prop:sym5-projector}\end{proof}
 
 At each prime used in Section~\ref{sec:independence} the two markings
 \(\pm s_0\), and likewise \(\pm r_0\), contribute equal values of the

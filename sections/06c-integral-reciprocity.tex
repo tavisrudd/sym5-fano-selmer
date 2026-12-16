@@ -1,134 +1,60 @@
 \subsection{Integral reciprocity}\label{subsec:integral-reciprocity}
 
-Assume (D). We use the odd factor of the graph twice.
-Its definite period supplies an integral linear functional.
-Pulling the class that represents this functional back along
-the graph lets us test ramification on the even variety alone.
-The same functional on generic cohomology must be invariant
-under the global Galois group. This will follow from the
-odd part of Theorem~\ref{thm:actual-packet-comparison}.
+Here is the inequality that will rule out a nonzero central
+value. Choose the period of Lemma~\ref{lem:spherical-globalization-29}
+and the place \(w\) of Section~\ref{subsec:two-cohomological-comparisons}
+at depth \(n\). Set \(m=en\), \(T_m=T_{29}\otimes A_m\).
+For a class unramified at \(w\), its pairing with another
+class sees only the latter's restriction to inertia.
+We normalize the singular coordinate by evaluation on a tame
+generator and choice of a generator of the Frobenius \(q\)-line
+modulo \(\varpi^m\). Changing either choice multiplies the
+coordinate by a unit.
 
-Extend scalars to the ring \(\mathcal O\) fixed by the period data.
-Write
+\begin{proposition}[The period and the singular coordinate]
+\label{prop:integral-reciprocity}\coverage{absent}\uses{lem:spherical-globalization-29,thm:actual-packet-comparison,lem:odd-functional,lem:trace-lattice,lem:fixed-annihilator,lem:vertex-scalar,lem:test-boundary}\imports{analytic-finite-local,analytic-niziol,analytic-pel,analytic-models}
+Suppose \(L(1/2,\Pi_0)\ne0\). There is an integer \(h_0\)
+independent of \(n,w\) such that for \(m>a'+h_0\)
+the graph gives a class in \(H^1(F,T_m)\) with singular
+coordinate at \(w\) equal, up to a unit, to
 \[
- T_m=T_{29}\otimes_{\Z_{29}}A_m,\qquad
- T_m^D=\Hom_{A_m}(T_m,A_m(1)).
+                \varpi^{h_0}P(g_0\otimes f_1).
 \]
-The exponent of an element is the least \(j\) for which
-\(\varpi^j\) kills it. Write \(H_s^1\) for local cohomology
-modulo unramified classes away from \(29\).
-
-\begin{proposition}[Integral reciprocity under (D)]\label{prop:integral-reciprocity}
-Suppose \(L(\Sym^5 E/F,3)\ne0\). After a fixed multiplication
-of the class \(z\) of Theorem~\ref{thm:fano-class-29}, there
-are constants \(a,h_0,c\) with the following property.
-For every \(m>a+h_0+c\) there are a degree-one place
-\(w^+\) of \(F^+\) inert in \(F\), its extension \(w\), and
-a class \(c_m\in H^1(F,T_m^D)\) such that the pairing
-of \(z\bmod\varpi^m\) with \(c_m\) at \(w\) has exponent
-at least \(m-a-h_0-c\). All other local pairings vanish.
-Consequently \(L(\Sym^5 E/F,3)=0\).
+It is unramified outside \(w\) and a fixed finite set and
+satisfies the torsion crystalline condition in \([-3,2]\)
+at \(29\).
 \end{proposition}
 
-There are three fixed costs. They come from evaluating a
-definite period (\(a\)), separating the even character
-(\(h_0\)) and pairing on one Frobenius line (\(c\)).
-Only the even separating operator, as distinct from its cost,
-will depend on the raised level. Write \(\Sigma\) for the fixed
-omissions and let
-\(\Sigma(p)\) include the places over the new rational prime
-\(p\) as well. We use the comparison theorem with either set of
-omissions. For a nonsplit prime above \(p\), arithmetic Frobenius
-on a Tate twist by one multiplies eigenvalues by \(p^2\).
+\emph{How much of the graph must survive?}
+Write \(a'=v_\varpi(P(g_0\otimes f_1))\). To prescribe the
+displayed coordinate, the image of the graph on inertia must
+generate a cyclic module of length at least \(m-a'-h_0\).
+In other words, any power \(\varpi^k\) killing it must satisfy
+\[
+                         k+h_0\ge m-a'.
+\]
+Mere nonvanishing would allow \(k=1\) at every depth.
+
+There are two steps. First work before projection.
+The odd incidence class gives a functional on the generic fibre
+(Section~\ref{subsec:fixed-odd-lattice}). On the model the same
+class tests split Hecke translates against the vertical components
+(Section~\ref{subsubsec:vertex-test}). If an operator kills the
+contracted graph on inertia, its value on the definite side must
+therefore be divisible by \(\varpi^{m-a'}\)
+(Lemma~\ref{lem:test-boundary}).
+
+Now pass to the elliptic lattice. The extreme Frobenius roots
+identify the required representation
+(Section~\ref{subsubsec:detected}). Lemma~\ref{lem:fixed-annihilator}
+supplies an operator of value \(\varpi^{h_0}\), with \(h_0\)
+independent of the place. Section~\ref{subsubsec:coordinate}
+shows that if \(\varpi^k\) kills the image after projection,
+then \(\varpi^k\) times this operator kills the class before
+projection. The first step gives exactly the inequality above.
 
 \input{sections/06c-odd}
-\input{sections/06c-deformation}
-
-\paragraph{A common place.}
-Multiply \(z\) to kill its localizations at the fixed bad places
-away from \(29\). Put \(V=T_{29}[1/29]\). At a potentially good place, pass to good reduction. There
-the eigenvalues on \(V\) have complex absolute value \(q^{1/2}\), where
-\(q\) is the residue cardinality. At a potentially multiplicative
-place, pass to split multiplicative reduction. There the inertia invariants
-in \(V\) form the fifth Tate line, with Frobenius \(q^3\).
-In each case the rational finite localization vanishes because
-Frobenius has no eigenvalue one on inertia invariants. Corestriction
-descends this vanishing. The integral classes at the finitely many
-fixed places are therefore torsion and one multiplier kills them.
-
-Use the avoiding lift at \(q_1\) from Section~\ref{subsec:packet-comparison}
-in the compact joint linear image over \(F^+\), including the
-polarized systems, \(T_{29}\), the cyclotomic character and the
-quadratic quotient for \(F/F^+\). Take its prime-to-\(29\) part
-\(\gamma\) in the closure of the cyclic group it generates. This part
-has finite order because the congruence kernel is pro-\(29\).
-The squared residual eigenvalues on \(T_{29}\) are
-\(24,7,25,23,20,1\), obtained by squaring
-\(13,23,5,20,22,1\) at the unsquared rational Frobenius. These come
-from the elliptic residual roots \(5,20\) in the Frobenius class
-of \(13\). The fixed line of \(\gamma^2\) thus has unsquared sign
-\(+1\) and is split integrally by the cyclic averaging projector \(P\).
-
-Let \(H\subset G_F\) be the kernel of the joint linear action. Then
-\(z(H)\) spans \(V\). Indeed the joint algebraic monodromy group over
-\(F\) is reductive on its identity component by semisimplicity.
-The Lie algebra of the compact image is an ideal in the algebraic
-Lie algebra, by Zariski density, so is reductive. Its action on \(V\)
-is absolutely irreducible. In the elliptic image, split multiplicative
-reduction at \(11\) supplies a nonzero unipotent Lie direction. The
-irreducible residual Frobenius at \(5\) conjugates it to a direction
-with a different fixed line. These generate \(\mathfrak{sl}_2\) on the
-elliptic Tate module, and restriction to the finite-index subgroup
-over \(F\) preserves the Lie algebra. Its symmetric fifth is
-absolutely irreducible in characteristic zero. The determinant on
-\(V\) is the cube of the cyclotomic character, which has open image.
-Since the derived Lie algebra acts with trace zero, some central
-Lie element acts by a nonzero scalar. Exponentiating a sufficiently
-small multiple gives a central element of an open subgroup acting by
-a scalar other than one. The central cocycle identity makes rational
-\(H^1\) of that subgroup on \(V\) vanish. Restriction and
-corestriction give the same vanishing for the whole compact image.
-Inflation--restriction now detects the nonzero class on \(H\), and
-irreducibility makes the span of its values all of \(V\).
-
-Lift \(\gamma\) to \(g\in G_{F^+}\) and translate by \(k\in H\).
-Since \(z\) is defined over \(\Q\), the projected cocycle value at
-\((kg)^2\) is \(2P(z(g)+z(k))\). Choose \(k\) with this value
-nonzero and let \(c\) be its \(\varpi\)-valuation on the fixed line.
-For the rest of the proof take
-\begin{equation}\label{eq:fixed-cost}
-                     m>a+h_0+c .
-\end{equation}
-Chebotarev in the finite joint linear and affine image gives, at
-each required precision, a degree-one \(w^+\) representing
-this class, outside any fixed finite set. Its rational prime \(p\)
-splits in \(F^+\), is inert in \(\Q(\sqrt{-11})\), and satisfies
-\(p\equiv13\pmod{29}\). Write \(w\) for the unique place
-above \(w^+\). Its arithmetic Frobenius \(\Phi\) represents
-the square. In particular \(p\) agrees modulo \(\varpi^m\)
-with the cyclotomic coordinate of \(\gamma\).
-The unramified localization of \(z\) there has valuation \(c\) for
-\(m>c\) on the simple fixed line modulo \(\varpi^m\).
-
-We record the local tests in the notation of
-\cite[Setup 3.7.2]{Peng}. The fixed exclusions give (PI1) and
-\(29\nmid p(p^2-1)\) gives (PI2). The induced CM type gives the
-unramified quadratic reflex completion in (PI3). In the unitary
-Satake convention the squared arithmetic even eigenvalues are
-\(p\) times the inverses of the normalized parameters. The fixed
-line gives the simple parameter \(p\) at full congruence precision.
-In fact the even parameters reduce to
-\(4^{\pm1},4^{\pm3},4^{\pm5}\) by dividing \(13\) by the
-six squared roots above. This verifies the hypothesis of
-Theorem~\ref{thm:actual-packet-comparison}(3).
-The odd parameter has the simple central \(+1\), with its other
-six residual roots outside \(\F_{29}\). Only \(+1\) can combine with
-the even parameters to give \(p\) in the tensor. This proves (PI4).
-For (PI5), the even parameter omits \(-1\) because the squared
-arithmetic spectrum omits \(-13\), and the odd parameter omits
-\(-13\). We take \(p\) larger than all fixed bounds on the
-residue characteristic of the models.
-
 \input{sections/06c-incidence}
 \input{sections/06c-boundary}
+\input{sections/06c-deformation}
 \input{sections/06c-coordinate}

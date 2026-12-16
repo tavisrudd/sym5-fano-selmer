@@ -1,224 +1,140 @@
 \subsubsection{Contracting the graph}\label{subsubsec:boundary}
 
-On the odd variety we need an integral class with two
-properties. Its component values must recover the definite
-period. Its generic restriction must give a functional on
-\(B\) invariant under \(G_F\). We first construct a lift
-fixed by the local Frobenius \(\Phi\). The odd packet will
-then give global invariance.
+The model class \(\kappa\) has two uses. Its geometric generic
+restriction defines the global functional of
+Lemma~\ref{lem:odd-functional}. Pulling back the actual model
+class lets us test the ramification of the contracted graph
+on the even variety alone.
 
-\paragraph{Frobenius on the intersections.}
-We need the following two spectra, with arithmetic Frobenius
-and the indicated twists:
+\paragraph{The arithmetic edge.}
+Work first with \(\Lambda=\mathcal O/\varpi^r\).
+Localize the arithmetic Hochschild--Serre sequence of the
+generic product with twist six at the two split residual
+characters outside \(\Sigma(p)\). This is exact localization
+at the abstract Hecke ideal. On the second page it takes
+Galois cohomology of the selected geometric summand, since
+the finite geometric Hecke image decomposes by equivariant
+idempotents. There is no finiteness assumption here on
+global arithmetic cohomology.
+
+Only the geometric row of degree eleven remains. Indeed
+the separate localizations are free and concentrated in
+degrees five and six by Theorem~\ref{thm:actual-packet-comparison}
+and the coefficient sequence. At one auxiliary index the
+relative product is the product of the two fibres at that
+index. K\"unneth has no Tor term on these summands and
+commutes with translation and Galois transport. Restoring
+the invariant family gives precisely
+\((A\otimes_{\mathcal O} B)\otimes_{\mathcal O}\Lambda\).
+The arithmetic graph in degree twelve thus gives a canonical
+class in degree one. Restriction and reduction commute
+with the construction. Passing to the limit and contracting
+gives
 \[
- \begin{array}{c|c}
- H^4(X_{0,\dagger})(2)&1\\
- H^5(X_{1,\dagger})(3)&-p .
- \end{array}
+ \begin{aligned}
+ b_{\rm gr}&\in H^1(F,A\otimes_{\mathcal O} B),\\
+ b&=(1\otimes\ell)_*b_{\rm gr}\in H^1(F,A),\qquad
+ d=b|_{I_w}\in H^1(I_w,A)^{\Phi=1}.
+ \end{aligned}
 \]
-We verify the field of definition here, since identifying
-a geometric hypersurface alone would allow a twist.
-By the reflex completion in (PI3) the residue field is
-\(k=\F_{p^2}\). In both ranks \(N=6,7\) the circle base of
-\cite[Definition~5.3.1]{LTXZZ} uses the self-dual lattices of
-the definite space. At one auxiliary index \(\Phi\) is
-followed by translation back to that index. The definite
-labels are fixed by Constructions~5.3.6 and~5.4.6 there.
+The degree-zero invariants at each finite stage are finite,
+so the inverse limits give continuous degree-one cohomology.
 
-For a circle label represented by \(g\), choose a projective
-\(\mathcal O_F\)-lattice \(L_g\) with completions
-\(g_v\Lambda_v^\circ\) at \(v\mid p\), taking a fixed lattice
-away from \(p\). For the auxiliary abelian variety \(A_0\)
-use \(A^\circ=A_0\otimes_{\mathcal O_F}L_g\) with away
-level \(v\mapsto(a\mapsto a\otimes g^p v)\) on rational
-Tate modules. As in the proof of
-\cite[Proposition~4.4.4]{LTXZZ}, interpret this in the
-prime-to-\(p\) quasi-isogeny category. A basis over the
-semilocal ring \(\mathcal O_F\otimes\Z_{(p)}\) gives \(A_0^N\)
-with diagonal action. The definite Hermitian matrix gives a
-quasi-polarization principal at \(p\), since it and its inverse
-are integral there. The signature is \(N\Phi_{\rm CM}\).
-The relative Hom description (5.4) gives the specified label.
-
-At the distinguished \(\mathfrak p\) the frame of
-\cite[Construction~5.6.1]{LTXZZ} sends \(x\) to
-\(a\mapsto a\otimes g_{\mathfrak p}x\).
-Changing the auxiliary representative by \(\varphi_0\)
-changes the tensor by \(\varphi_0\otimes1\), preserving this
-frame. Frobenius transports the tensor construction to the
-same one at the conjugate index. Return translation changes
-only the auxiliary away level. In the de Rham description of
-Theorem~5.3.4 there, the relevant summand of homology is the
-lattice factor tensored with a line from \(A_0\). Verschiebung
-comes from \(A_0\). Thus the pairing with inverse Verschiebung
-is a nonzero scalar times \(x^{(p)t}B_g y\), with \(B_g\)
-the reduced Hermitian matrix. Changing the line generator
-only scales the equation. The hyperplane \(\ker z^t\) contains
-its orthogonal line precisely when
-\(z^t B_g^{-1} z^{(p)}=0\). The returned frame therefore gives
-ordinary \(k\)-descent on this equation. Diagonalizing and
-using the surjective norm gives the hypersurface
-\(\sum_{i=1}^N z_i^{p+1}=0\) in \(\mathbf P^{N-1}_k\).
-
-For each nontrivial additive character of \(\F_p\) its sum
-on the norms from \(k\) is \(1-(p+1)=-p\).
-Orthogonality thus counts
-\((p^{2N}+(p-1)(-p)^N)/p\) affine zeros. Subtract one and
-divide by \(p^2-1\) for the projective count. By weak
-Lefschetz and duality only the primitive middle cohomology
-differs from projective space. Its dimension is
-\[
- b=\frac{p^N+(-1)^N p}{p+1},
-\]
-by the normal sequence, which gives Euler characteristic
-\((p+1)[t^{N-2}](1+t)^N/(1+(p+1)t)\) on a smooth lift.
-The trace formula now gives geometric trace
-\(b(-p)^{N-2}\) on this primitive part. Purity forces every
-root to equal \((-p)^{N-2}\). Inverting and twisting gives
-the two claimed spectra, including the hyperplane class in
-even dimension. Integral freeness follows from
-\cite[Lemma~5.6.2(2)]{LTXZZ}. In particular \(\Phi-1\)
-has a polynomial inverse on \(H^5(X_{1,\dagger})(3)\)
-and its stable subquotients, since \(p+1\) is a unit.
-
-\paragraph{An integral odd functional.}
-Use subscripts \(0,1\) to distinguish the two incidence
-calculations. On the odd bullet put
-\[
- \begin{split}
- K_1&=I_1^\circ\operatorname{Inc}_{1,\dagger}^*
-     +u^2T_1^{\circ\bullet}\operatorname{Inc}_{1,\bullet}^*,\\
- \kappa_\bullet&=\operatorname{Inc}_{1,\dagger!}(I_1^\circ f_1)
-     +u^2\operatorname{Inc}_{1,\bullet!}(T_1^{\bullet\circ} f_1)
-       \in H^6(X_{1,\bullet})(3).
- \end{split}
-\]
-Thus \(\kappa_\bullet\) represents \(K_1\) paired against \(f_1\).
-By \cite[Lemma~5.9.2(3)]{LTXZZ}, \(K_1\) kills Gysin from
-degree four on the intersection. The two terms give
-\(-u^2I_1^\circ+u^2T_1^{\circ\bullet}T_1^{\bullet\circ}=0\).
-Integral duality on the intersection therefore makes the
-restriction of \(\kappa_\bullet\) zero. Proper base change
-and Mayer--Vietoris give a lift of \((0,\kappa_\bullet)\)
-to \(H^6(\mathcal X_1,\mathcal O(3))\).
-Use inverse limits of the exact finite sequences here and
-below. The groups at each finite stage are finite.
-
-The component values are fixed by \(\Phi\), by the incidence
-maps over \(k\) of \cite[Construction~5.8.3]{LTXZZ} with
-their twists. The ambiguity of the lift is the image of
-\(H^5(X_{1,\dagger})(3)\). On this image \(\Phi-1\) is
-invertible. From any lift \(y\) subtract the unique element
-of the image mapping to \((\Phi-1)y\). This gives the unique
-fixed lift \(\kappa\).
-
-On the odd tower this construction intertwines the full
-prime-to-\(p\) Hecke action. Indeed use
-\cite[Definition~3.1.11(2), Definition~5.2.6 and
-Constructions~5.3.6, 5.4.6, 5.8.3]{LTXZZ}.
-At a common sublevel the two level maps are finite étale.
-Pullback commutes with incidence Gysin by base change, trace
-by proper pushforward and the projection formula. Both commute
-with the two changes at \(w^+\) and with \(\Phi\), hence with
-the fixed lift by uniqueness. The same holds on restriction
-to the generic fibre by (5.2) and Lemma~5.2.7 there. This
-argument includes the old omitted places and those over \(29\).
-
-Pair the geometric generic restriction of \(\kappa\) with
-\(B\) by cup product and trace to obtain
-\(\ell:B\to\mathcal O\). The class lies in the adjoint
-localization, and \(\ell H=\phi_1(H)\ell\) on the away
-spherical algebra. Over \(K\) it pairs only with the
-prime-to-\(p\) type dual to the lifted type of \(f_1\).
-At the other place over \(p\) the level is hyperspecial.
-Theorem~\ref{thm:actual-packet-comparison}(2) applies by
-the six residual exclusions at \(w^+\). Every contributing multiplicity line of the lifted type
-is globally trivial after the twist. Hence \(\ell\) is
-\(G_F\)-invariant over \(K\) and then over \(\mathcal O\),
-by torsion-freeness of its target.
-
-\paragraph{The two restrictions of the graph.}
-On the generic product the doubly localized geometric
-cohomology with twist six is \(A\otimes_{\mathcal O}B\) in
-degree eleven and zero otherwise by concentration and
-K\"unneth. The arithmetic graph class in degree twelve thus
-gives, by Hochschild--Serre,
-\[
- b\in H^1(F,A\otimes B),\qquad b_0=(1\otimes\ell)_*b\in H^1(F,A),
- \qquad d=b_0|_{I_w}\in H^1(I_w,A)^{\Phi=1}.
-\]
-We shall test \(d\) by restriction to the even components.
-
-\begin{lemma}\label{lem:test-boundary}
+\begin{lemma}\label{lem:test-boundary}\coverage{absent}\uses{thm:actual-packet-comparison,lem:odd-functional,lem:vertex-scalar}\imports{analytic-models,analytic-boundary}
 For any integral combination \(H\) of split Hecke operators
 outside \(\Sigma(p)\), writing \(H_S\) for its action on \(A\),
 \[
  H_Sd=0\quad\Longrightarrow\quad
-             \phi_0(H)\in\varpi^{L-a}\mathcal O .
+             v_\varpi(\phi_0(H))\ge m-a' .
 \]
 \end{lemma}
 
 \begin{proof}
-Work over the fraction field of the strict henselization.
-With finite coefficients the inertia group has
-\(29\)-cohomological dimension one. Hence the arithmetic
-cohomology in degree \(r\) is an extension of geometric
-invariants by \(H^1(I_w,H^{r-1}_{\rm geom})\). On the graph
-apply
+\textit{Restriction to the strict trait.}
+Over the fraction field of the strict henselization,
+\(I_w\) has \(29\)-cohomological dimension one and finite
+cohomology on finite \(29\)-primary modules. Indeed the
+kernel of its pro-\(29\) tame quotient has exact invariants
+on these modules, leaving the procyclic complex.
+For finite coefficients the local arithmetic groups are
+therefore finite. Use the simultaneous commutative away
+Hecke image on these groups and the restriction diagrams,
+including the adjoint action on the odd lift, to realize
+the localizations by idempotents \(e_0,e_1\).
+
+Let \(\kappa_\eta\) be the arithmetic generic restriction
+of \(\kappa\). For the two projections of the product write
 \[
- v\longmapsto \operatorname{pr}_{0!}
-       (v\cup\operatorname{pr}_1^*\kappa_\eta),
+ C_\nu(z)=\operatorname{pr}_{0!}
+    (z\cup\operatorname{pr}_1^*\nu).
 \]
-where \(\kappa_\eta\) is the arithmetic generic restriction.
-The odd relative dimension is six, so the output has degree
-six and twist three. Keep the even localization. The odd
-projector can be omitted by adjunction since \(\kappa_\eta\)
-is in the adjoint localization. By the graph formula the
-result extends to the even model as the even projection
-\(\xi\) of \(\iota^*\kappa\). Here we pull back the actual
-lift first, then project on the even restriction diagram
-using the simultaneous finite away Hecke image. The component
+Finite étale adjunction and the projection formula give
+\[
+ C_{\kappa_\eta}(e_0e_1 z)
+         =e_0 C_{e_1^*\kappa_\eta}(z)=e_0 C_{\kappa_\eta}(z),
+\]
+since equivariance of the fixed lift puts \(\kappa_\eta\)
+itself in the adjoint localization. Apply this to the
+arithmetic graph class. The smooth generic graph formula
+gives \(e_0\iota_\eta^*\kappa_\eta\). This extends to
+\[
+           \xi=e_0\iota^*\kappa\in H^6(\mathcal X_0,\mathcal O(3))
+\]
+in the limit. On the model first pull back the actual lift,
+then project in the even restriction diagram. Pullback of
+the constant coefficient complex is constant and commutes
+with restriction by composition. In particular the component
 values are the projections of
 \((0,\iota_\bullet^*\kappa_\bullet)\).
 
-On the other hand the doubly localized graph is in filtration
-one. By multiplicativity and the relative trace, its edge
-pairs only with the geometric part of \(\kappa_\eta\), since
-filtration two vanishes over this field. The result is \(d\)
-up to the ordering sign. Even geometric degree six vanishes,
-so this identifies the entire arithmetic restriction of
-\(\xi\). Passing to inverse limits gives the integral identity.
+On the other hand the doubly localized graph has filtration
+one. Cup product and relative trace preserve the base
+filtration and together change geometric degree by \(6-12\)
+and twist by \(3-6\). Filtration two vanishes over this
+field, so only the geometric part of \(\kappa_\eta\) acts
+on the edge, by \(1\otimes\ell\) reduced to finite coefficients.
+The even geometric degree six vanishes after localization.
+Hence the edge identifies the entire arithmetic restriction
+of \(\xi\) with \(d\), up to the ordering sign.
+Inverse limits are exact on the finite local systems,
+including the kernels and images in these diagrams. The
+identification thus retains torsion in \(H^1(I_w,A)\).
 
-Apply \(H\) on the even model. Pullback and trace at a common
-away level commute with restriction, Gysin and the incidences
-at \(w^+\). Thus \(H_Sd=0\) makes \(H\xi\) a class supported
-on the special fibre. By closed-support Mayer--Vietoris and
-purity it comes from the degree-four groups of the components
-with twist two. Indeed the next term is degree three on the
-intersection, zero by \cite[Lemma~5.6.2(1)]{LTXZZ}.
-The restrictions of such a class are
-\(-\partial_!\partial v\) for a pair \(v\) in these groups.
-The cross terms are transverse intersections and the diagonal
-terms have the opposite sign because the sum of the two
-divisors is principal. Lemma~\ref{lem:vertex-scalar} therefore
-makes the row on \(H\xi\) divisible by \(\varpi^L\).
+\textit{Vertical and horizontal values.}
+Apply \(H\) on the even model. Pullback and trace at a
+common away level commute with restriction, Gysin and the
+incidences at \(w^+\). If \(H_Sd=0\), localization for
+supports makes \(H\xi\) a class supported on the special
+fibre. Closed-support Mayer--Vietoris and purity give it
+from the component groups of degree four with twist two.
+The next term is degree three on the intersection, zero
+by \cite[Lemma~5.6.2(1)]{LTXZZ}. Its restrictions to the
+components are therefore \(-\partial_!\partial v\)
+for a pair \(v\) in those groups. The cross terms are
+transverse intersections and the diagonal terms have
+opposite sign because the sum of the two divisors is
+principal. By Lemma~\ref{lem:vertex-scalar} the vertex
+row on \(H\xi\) belongs to \(G\mathcal O\).
 
-The row on \(\xi\) can be evaluated before projection since
-\(g_0\) is in the adjoint localization. By adjunction it is
+The row on \(\xi\) may be evaluated before projection,
+since \(g_0\) is in the adjoint localization. By counting
+adjunction and the projection formula on the smooth bullet,
+its value is
 \[
- u\int_{X_{0,\bullet}}
- \operatorname{inc}_{0,\bullet!}(T_0^{\bullet\circ}g_0)
-          \cup\iota_\bullet^*\kappa_\bullet
- =u\,\phi_0(I_0^\circ)\phi_1(T_1^\circ)
-             \langle\delta,g_0\otimes f_1\rangle .
+ \begin{aligned}
+ &u\int_{X_{0,\bullet}}
+   \operatorname{inc}_{0,\bullet!}(T_0^{\bullet\circ}g_0)
+              \cup\iota_\bullet^*\kappa_\bullet\\
+ &\hspace{12mm}=
+     u\,\phi_0(I_0^\circ)\phi_1(T_1^\circ)
+                  \langle\delta,g_0\otimes f_1\rangle .
+ \end{aligned}
 \]
-The trace uses the auxiliary convention above. The equality
-is \cite[Theorem~5.11.5(3)]{LTXZZ} on these two vectors.
-The first spherical factor is the unit \(I\). For the odd
-roots \(1,\beta_i^{\pm1}\) the second is
-\(p^{12}\prod_i(\beta_i+\beta_i^{-1}-2)\)
-by \cite[Proposition~B.4.3(2)]{LTXZZ}. It is a unit because
-the central root is simple on reduction. Thus the value has
-valuation \(a\). Applying \(H\) multiplies it by \(\phi_0(H)\),
-proving the assertion.
-\end{proof}
+Indeed after inserting the two terms of \(\kappa_\bullet\)
+with relative factor \(u^2\), this is \(u\) times
+\cite[Theorem~5.11.5(3)]{LTXZZ}, with trace at one auxiliary
+index. Both spherical factors are units by the even and odd
+calculations above. The row has valuation \(a'\). Applying
+\(H\) multiplies it by \(\phi_0(H)\) by adjunction, so
+\eqref{eq:incidence-value} gives the claimed bound.
+\uses{thm:actual-packet-comparison,lem:odd-functional,lem:vertex-scalar}\end{proof}

@@ -1,52 +1,52 @@
 \section{Introduction}\label{sec:introduction}
 
 
-Let \(E\) be the elliptic curve
+For the elliptic curve
 \[
  E\colon y^2=x^3-x^2-77x+289
 \]
-over \(\Q\).  It has conductor \(176=2^4\cdot11\), discriminant
-\(-2^8\cdot11^3\), Cremona label 176c2, and no complex multiplication,
-since \(j(E)=-199794688/1331\) is not an integer.  Write \(T_7(E)\) for
-its seven-adic Tate module, with the Galois action on torsion points,
-and put
+over \(\Q\), the functional equation of \(L(\Sym^5 E,s)\) has
+sign \(+1\). What forces a double zero at \(s=3\) when the sign
+would allow a nonzero value? We prove vanishing using a cycle
+on \(E^5\). Together with a second cycle it gives a basis of the
+integral seven-adic Selmer lattice. This proves the rank equality
+predicted by Bloch--Kato for this symmetric power at seven.
+
+The curve \(E\) has conductor \(176=2^4\cdot11\), discriminant
+\(-2^8\cdot11^3\) and Cremona label 176c2. It has no complex
+multiplication since \(j(E)=-199794688/1331\) is not an integer.
+
+The lines on a smooth cubic threefold form a surface \(S\),
+its Fano surface. In the icosahedral pencil of
+Section~\ref{sec:fano-cycles}, incidence of lines gives five
+maps from \(S\) to the same elliptic curve \(R\). Together they
+induce an isogeny from the Albanese variety of \(S\) to \(R^5\).
+Take the difference of the surface cycle and its image under
+inversion in \(R^5\), then project to the symmetric fifth
+summand. This gives a homologically trivial cycle of
+codimension three. The parameters \(z=-11\) and
+\(w=729/z=-729/11\) give elliptic curves respectively isogenous
+and isomorphic to \(E\). Transport to \(E^5\) and average over
+the markings. The resulting cycles \(A,B\) are defined over
+\(\Q\) with coefficients in \(\ZZ\), the localization of
+\(\Z\) at seven (Definition~\ref{def:cycles-AB}).
+
+Use the covariant Tate module \(T_7(E)\) and put
 \[
  T=\Sym^5T_7(E)(-2),\qquad V=T\otimes_{\Z_7}\Q_7 .
 \]
-Then \(V\) is the symmetric-fifth summand of
-\(H^5_{\mathrm{et}}(E^5_{\overline{\Q}},\Q_7(3))\); it is isomorphic to
-its Tate dual \(V^\vee(1)\), and the centre of the functional equation of
-\(L(\Sym^5E,s)\) is \(s=3\).  Let \(\Sigma=\{2,7,11,\infty\}\) and let
-\(G_{\Q,\Sigma}\) be the Galois group of the maximal extension of \(\Q\)
-unramified outside \(\Sigma\).  The \emph{integral Selmer lattice} is
+Thus \(V\) is the symmetric fifth summand of
+\(H^5_{\mathrm{et}}(E^5_{\overline{\Q}},\Q_7(3))\) and
+\(V\simeq V^\vee(1)\). Write \(G_{\Q,\Sigma}\) for the Galois
+group over \(\Q\) unramified outside \(\Sigma=\{2,7,11,\infty\}\).
+The integral Selmer lattice is the inverse image of the
+Bloch--Kato group under change of coefficients,
 \[
  \Sel(T)=\ker\!\Big(H^1(G_{\Q,\Sigma},T)\longrightarrow
-   H^1(G_{\Q,\Sigma},V)/H^1_f(\Q,V)\Big),
+   H^1(G_{\Q,\Sigma},V)/H^1_f(\Q,V)\Big).
 \]
-the inverse image of the Bloch--Kato group \(H^1_f(\Q,V)\).  It depends
-on the lattice \(T\) and not only on \(V\).
 
-A smooth cubic threefold \(X\) has a surface \(S\) of lines, its Fano
-surface, and the Albanese variety of \(S\) is the intermediate Jacobian
-of \(X\).  For the cubics of the icosahedral pencil of
-Section~\ref{sec:fano-cycles} this abelian fivefold is isogenous to the
-fifth power of an elliptic curve, through five explicit maps
-\(S\to R\) defined by incidence of lines.  The image of \(S\) in \(R^5\),
-minus its image under inversion, projected to the symmetric fifth power
-of \(H^1(R)\), is a homologically trivial cycle of codimension three.
-Two members of the pencil, with parameters \(z=-11\) and
-\(w=729/z=-729/11\), have elliptic curves isogenous and isomorphic to
-\(E\) respectively, and give two such cycles \(A\) and \(B\) on \(E^5\),
-defined over \(\Q\) with coefficients in the localization \(\ZZ\) of
-\(\Z\) at seven (Definition~\ref{def:cycles-AB}).
-
-The functional equation has sign \(+1\). Can one of these cycles
-force the central value to vanish even though the sign allows it
-to be nonzero? We use one cycle at \(29\) for that question.
-At seven the two cycles give a basis theorem independent of
-the analytic argument.
-
-\begin{theorem}[Selmer basis; computer-assisted]\label{thm:selmer-basis}
+\begin{theorem}[Selmer basis; computer-assisted]\label{thm:selmer-basis}\coverage{fragment}\lean{IntegralPair.spans_of_independent_image,IntegralPair.basis_of_residual_pair,SevenAdic.Reduction,SevenAdic.residueScalars,SevenAdic.finrank_reduction,SevenAdic.basis_of_reduction,SelmerBasis.reduced,SelmerBasis.rational_dimension,SelmerBasis.basis_of_detector_and_index_data,SelmerBasis.basis_of_detector_and_unit_logs,SelmerComparison.basis_of_ambient_classes,SelmerComparison.basis_of_ambient_detectors}\uses{def:cycles-AB,prop:reciprocal-pair}
 The seven-adic \'etale Abel--Jacobi classes \(\cl(A)\) and \(\cl(B)\) of
 the two Fano cycles form a \(\Z_7\)-basis of the integral Selmer lattice
 \(\Sel(T)\).  In particular
@@ -57,135 +57,256 @@ The proof assumes no Riemann hypothesis.  It depends on the certified
 computations of Table~\ref{tab:computations}.
 \end{theorem}
 
-The residual descent also bounds the seven-torsion of the discrete Selmer
-group with local conditions propagated from \(V\). It implies that the
-seven-primary Bloch--Kato Shafarevich--Tate group vanishes
-(Section~\ref{subsec:leading-term-seven}).
-
-The two inequalities are proved by different means.
-
-\emph{Lower bound.}  At a prime \(p\) of good reduction, intersect the
-reduction of a cycle on \(E^5\) with the graph of Frobenius on the first
-two factors and on the next two, and push the result to the fifth
-factor.  The seven-primary part of the resulting point of \(E(\F_p)\) is
-a functional \(\lambda_p\) on reduced cycles that factors
-through a linear functional \(\Lambda_p\) on Abel--Jacobi classes
-(Theorem~\ref{thm:graph-functional}).  We do not intersect directly.
-The class of the diagonal of \(S\times S\), cut down by an idempotent of
-the group algebra of \(A_5\), is determined in the cohomology of the
-variety over \(\F_p\), and not only over \(\overline{\F}_p\), by the
-representation theory of \(A_5\); pulling it back along the graphs of
-\(hF\), for \(h\in A_5\) and \(F\) the Frobenius, turns cup products into
-sums over the lines fixed by \(hF\).  The values of
-\((\lambda_p(A),\lambda_p(B))\) at \(p=23,97,653\) are
-\((0,1)\), \((3,0)\), \((5,2)\) modulo seven, and every two of these
-rows are independent (Proposition~\ref{prop:independence}).
-
-\emph{Upper bound.}  Because \(5=7-2\), the residual representation
-\(T/7T\) is the kernel of a moment map on the representation induced
-from a character of the stabilizer of a line in \(E[7]\)
-(Proposition~\ref{prop:induced}).  Shapiro's lemma and Kummer theory
-then place the reduction of \(\Sel(T)\) inside one eigenspace of
-\(M^\times/M^{\times7}\), for a field \(M\) of degree \(48\) that is
-cyclic of degree six over the octic field \(K\) of the line.
-The image has valuations divisible by seven at every finite place.
-This restricted eigenspace has four unit directions and quotient
-the corresponding eigenspace of the seven-torsion of the class
-group of \(M\).  The local condition at seven
-and the vanishing of the moment give two independent equations on the
-units (Proposition~\ref{prop:unit-kernel}).  The class-group eigenspace
-vanishes by a rational separation argument. A relative class-number
-formula expresses a normalized form of
-\(|L_K(1,\psi)|^2\), for a Hecke character \(\psi\) of \(K\) of order
-six, as a rational number whose denominator is at most
-\(22{,}776{,}299\). The certified enclosure puts this rational
-within \(8.4\cdot10^{-9}\) of one, so it must equal one
-(Propositions~\ref{prop:class-number} and~\ref{prop:hecke-value}).
-
-\begin{theorem}[Analytic order, computer-assisted]\label{thm:analytic-order}
+\begin{theorem}[Analytic order, computer-assisted]\label{thm:analytic-order}\coverage{absent}\uses{thm:selmer-basis}\evidence{analytic-local,analytic-twists,analytic-derivative}
 The \(L\)-function \(L(\Sym^5E,s)\) is entire, its completed form is
 invariant under \(s\mapsto6-s\), and
 \[
  40.146611<L''(\Sym^5E,3)<40.146971 .
 \]
-Its order at \(s=3\) is zero or two. Assuming either (P) or (D)
-of Section~\ref{subsec:conditional-zero}, the order is two. Thus
-under either assumption
+The central order equals the Selmer dimension,
 \[
  \ord_{s=3}L(\Sym^5E,s)=\dim_{\Q_7}H^1_f(\Q,V)=2 .
 \]
 \end{theorem}
 
-The analytic equality uses a second specialization of \(A\).
-At \(71\), two twisted traces of lines recover a point of order \(29\),
-giving a nonzero rational \(29\)-adic class over
-\(F=\Q(\sqrt3,\sqrt{-11})\). Under (P) the contrapositive of
-Peng's fixed-prime theorem gives a central zero over \(F\).
-We verify admissibility at \(29\) and retain the cohomological
-comparison used in that theorem as a hypothesis.
-Under (D) we give a separate argument. A nonzero central value
-over \(F\) would give a unitary period. The associated diagonal
-cycle would pair nontrivially with the Fano class at one prime
-and trivially everywhere else, contradicting global reciprocity.
-We pull a class from the rank-seven variety back along the
-diagonal. This reduces detection of the pairing to a single
-intersection number on the rank-six variety. The point is to
-show that the class it detects survives passage to the
-symmetric fifth power at finite precision.
+\subsection*{Why two coefficient primes?}
 
-The three companion quadratic twists have
-nonzero central values, so the zero over \(F\) belongs to the rational
-factor. Its nonzero second derivative determines its multiplicity.
+\emph{At seven we can bound the whole lattice.}
+Intersect a reduced cycle with two graphs of Frobenius, one
+on each of the first two pairs of factors of \(E^5\). Push
+forward to the remaining elliptic curve and add the points.
+The seven-primary part gives a linear test on Abel--Jacobi
+classes. On \(A,B\) the tests at \(23,97,653\) give
+\[
+                 (0,1),\quad(3,0),\quad(5,2)
+                 \qquad\text{in }\F_7^2 .
+\]
+Any two rows prove independence. To compute them we use the
+\(A_5\)-action on the Fano surface. It determines the relevant
+part of the diagonal already over the finite field. This turns
+an intersection on \(E^5\) into a sum over lines fixed by
+Frobenius followed by a symmetry.
 
-\subsection*{What is proved in the text and what is computed}
+For the upper bound, the coincidence \(5=7-2\) realizes \(T/7T\)
+as the kernel of a moment map on a representation induced from
+the stabilizer of a line in \(E[7]\). Shapiro's lemma and Kummer
+theory put the residual classes in a single character space
+over a field of degree \(48\). The class-group contribution
+vanishes. Two independent equations on four unit directions
+come from the moment and the local condition at seven.
 
-Both theorems are computer-assisted.  Table~\ref{tab:computations}
-separates, for each step, the argument given in the text from the exact
-or certified computation it uses.  Section~\ref{sec:computational-checks}
-describes every computation, its toolchain and size, and four controls
-that reach the decisive numbers by a second route.
+\emph{At \(29\) one class suffices.}
+Evenness of the completed function and the derivative bound
+leave two possible orders, zero and two. To decide between
+them, apply the graph test to \(A\) at \(71\). The point
+\((20,32)\in E(\F_{71})\) has order \(29\). It detects a
+global class primitive modulo \(29\), even though rational
+local cohomology at \(71\) vanishes. The class stays primitive
+over \(F=\Q(\sqrt3,\sqrt{-11})\). A nonzero central value
+over \(F\) would yield a second class pairing with it
+nontrivially at exactly one place. Global reciprocity
+forbids this. Writing \(L_d(s)=L(\Sym^5 E^{(d)},s)\), we have
+\[
+ L(\Sym^5 E/F,s)=L_1(s)L_3(s)L_{-11}(s)L_{-33}(s).
+\]
+The last three factors are nonzero at \(3\). Hence \(L_1(3)=0\).
 
-\begin{table}[ht]
+\clearpage
+\pdfbookmark[2]{Proof map}{proof-map}
+\subsection*{Proof map}
+
+Both proofs use the cycles of Section~\ref{sec:fano-cycles}
+and the graph calculation of Section~\ref{sec:independence}.
+For the integral basis, follow the first three rows of
+Table~\ref{tab:computations} to the short proof on
+page~\pageref{sec:integral-basis}. For the analytic order, the
+descent in Section~\ref{sec:upper-bound} can be set aside.
+
+\begin{table}[!h]
 \centering
 \small
-\begin{tabular}{@{}p{0.05\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.43\textwidth}@{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}@{}}
 \toprule
-Step & Proved in the text & Computed\\
+Conclusion & Argument & Computational input\\
 \midrule
-1 & The cycles \(A\), \(B\); integrality at seven of every projector
-    (Section~\ref{sec:fano-cycles})
-  & Identities between the elliptic models; smoothness of the marked
-    cubics at \(23\), \(97\), \(653\)\\
-2 & The graph functional and its evaluation by fixed lines
-    (Theorem~\ref{thm:graph-functional})
-  & Fixed-line sums at three primes; a linear system over \(\F_7\);
-    the degree-\(16\) calibration\\
-3 & Local conditions; the induced module; four unit directions
-    (Sections~\ref{subsec:local}--\ref{subsec:kummer})
-  & Four units of \(M\); the two rows at \(7\) and \(65731\)\\
-4 & Class-number identity; packing bound
-    (Section~\ref{subsec:class-group})
-  & Unit index \(290709\); index bound \(22{,}776{,}299\)\\
-5 & Contour formula and error bounds for \(L_K(1,\psi)\)
-  & Enclosure of \(|L_K(1,\psi)|^2\) from \(21{,}336{,}326\) rational
-    primes\\
-6 & Local factors, conductor and sign of \(L(\Sym^5E,s)\); contour
-    formula and error bounds for \(L''(\Sym^5E,3)\)
-    (Section~\ref{sec:analytic})
-  & Derivative enclosure from \(320000\) Dirichlet coefficients\\
-7 & Nonzero class at \(29\), conditional vanishing over \(F\),
-    biquadratic factorization
-  & Two trace sums at \(71\), signed graph tensor, and three strict
-    twist enclosures\\
+Two cycles\newline p.~\pageref{def:cycles-AB}
+ & Project the Fano cycles and transport them to \(E^5\).
+ & Elliptic models and smooth reduction.\\
+\addlinespace
+Rank at least two\newline p.~\pageref{prop:independence}
+ & The arithmetic diagonal evaluates the two Frobenius graphs.
+ & Fixed lines and linear algebra modulo seven.\\
+\addlinespace
+Rank at most two\newline p.~\pageref{thm:upper-bound}
+ & Eliminate the relevant class-group eigenspace by a relative class-number formula.
+   Impose two equations on the units.
+ & Unit index, Hecke value enclosure and two rows on units.\\
+\midrule
+Order zero or two\newline p.~\pageref{lem:central-derivative}
+ & The completed function is even and \(L_1''(3)>0\).
+ & Derivative enclosure from \(320000\) coefficients.\\
+\addlinespace
+A zero over \(F\)\newline pp.~\pageref{prop:integral-reciprocity}, \pageref{subsubsec:local-conditions}
+ & A primitive class and a graph would violate reciprocity.
+ & Two fixed-line sums at \(71\) and the signed graph calculation.\\
+\addlinespace
+Order two over \(\Q\)\newline p.~\pageref{subsec:rational-factor}
+ & Separate the four characters of \(\Gal(F/\Q)\).
+ & Strict enclosures for the three companion values.\\
 \bottomrule
 \end{tabular}
-\caption{The steps of the two theorems.  Steps 1 to 5 prove
-Theorem~\ref{thm:selmer-basis}. Step 6 bounds the derivative.
-Step 7 uses (P) or (D) for the equality in
-Theorem~\ref{thm:analytic-order}.}
+\caption{Proof map for the integral basis and the central order.
+For the evidence and independent checks see Appendix~\ref{sec:computational-checks}, p.~\pageref{sec:computational-checks}.}
 \label{tab:computations}
 \end{table}
 
+\emph{Inside the descent.}
+The class-number calculation in Corollary~\ref{cor:delta-zero}
+requires an equality. After normalization, the squared modulus of a Hecke \(L\)-value is rational with
+denominator at most \(22{,}776{,}299\). Its certified distance
+from one is less than \(8.4\cdot10^{-9}\), forcing equality.
+
+\emph{Inside the vanishing argument.}
+The fifth row takes most of Section~\ref{sec:analytic}. On a first reading, start with
+the class at \(71\) (Theorem~\ref{thm:fano-class-29}), take the
+comparison in Proposition~\ref{prop:integral-reciprocity} on
+page~\pageref{prop:integral-reciprocity} as given, and go to
+Section~\ref{subsubsec:local-conditions} for the pairing.
+
+
+The comparison concerns a different graph. A hypothetical
+nonzero central value gives a nonzero period on two definite
+unitary groups (Lemma~\ref{lem:spherical-globalization-29}).
+A graph on two indefinite unitary varieties carries this
+period in its ramification at the chosen place. The difficulty
+is that increasing the precision changes the place and the
+cohomology in which the graph lives. Two extreme Frobenius
+roots identify the six-dimensional part we need
+(Lemma~\ref{lem:spectral-reconstruction}). A single bound
+on denominators works at every level
+(Lemma~\ref{lem:fixed-annihilator}). To see what the bound has to achieve, write
+\[
+ \underbrace{a'}_{\text{period}}+
+ \underbrace{h_0}_{\text{denominators}}+
+ \underbrace{eb}_{\text{other places}} < en .
+\]
+Here \(e\) is the ramification index of the coefficient ring
+at \(29\). The period has valuation \(a'\). Passing to the elliptic
+lattice costs \(h_0\), and multiplying the Fano class by \(29^b\)
+kills the contributions from the other exceptional places.
+The left side is the exact valuation of the remaining pairing.
+The place changes with \(n\), but the three costs are fixed.
+Thus the pairing survives modulo the \(en\)-th power of the
+maximal ideal for all sufficiently large \(n\).
+
+\emph{After the equality.}
+The descent also gives vanishing of the seven-primary
+Bloch--Kato Shafarevich--Tate group
+(Theorem~\ref{thm:sha-seven}). The reciprocity argument
+gives rank zero at \(29\) for the three companion twists
+through a common family of abelian extensions
+(Corollary~\ref{cor:companion-rank}). We leave open the
+upper bound at \(29\) for \(E\) itself and the exact leading
+coefficient formula.
+
+\clearpage
+\pdfbookmark[2]{Three calculations}{three-calculations}
+\subsection*{Three calculations behind the proof map}
+\begingroup
+\definecolor{inkblue}{HTML}{254C87}
+\definecolor{inkred}{HTML}{AD3D28}
+\definecolor{inkgold}{HTML}{86601D}
+\noindent\textbf{Which relations survive reduction?}\hfill
+\hyperref[prop:independence]{Proposition~\ref*{prop:independence}, p.~\pageref*{prop:independence}}
+
+\noindent
+A relation with coefficients \((a,b)\) on the classes of \(A,B\)
+must pass each of the three tests. The dots are all \(49\) possible
+pairs modulo seven. Each marked line is the kernel of one test.
+\begin{center}
+\begin{tikzpicture}[x=.60cm,y=.60cm,font=\small]
+\foreach \i in {0,...,6}{
+ \foreach \j in {0,...,6}{\fill[black!45] (\i,\j) circle (1.2pt);}
+ \node[below] at (\i,-.24){\i};
+ \node[left] at (-.28,\i){\i};}
+\draw[inkblue,thick] (0,0)--(6,0);
+\draw[inkgold,thick,densely dotted] (0,0)--(0,6);
+\draw[inkred,thick,dashed] (0,0)--(6,6);
+\foreach \i in {1,...,6}{
+ \draw[inkblue,thick,fill=white] (\i,0) circle (2.3pt);
+ \fill[inkgold] (0,\i) +(-.14,-.14) rectangle +(.14,.14);
+ \fill[inkred] (\i,\i) +(0,.19)--+(.19,0)--+(0,-.19)--+(-.19,0)--cycle;}
+\draw[thick,fill=white] (0,0) circle (4pt);
+\fill (0,0) circle (2pt);
+\node at (7,0){\(a\)}; \node at (0,6.85){\(b\)};
+\foreach \y/\p/\col in {5/23/inkblue,3/97/inkgold,1/653/inkred}
+ {\node[\col,anchor=east] at (12,\y){\(p=\p\)};}
+\draw[inkblue,thick,fill=white] (12.7,5) circle (2.3pt);
+\fill[inkgold] (12.7,3) +(-.14,-.14) rectangle +(.14,.14);
+\fill[inkred] (12.7,1) +(0,.19)--+(.19,0)--+(0,-.19)--+(-.19,0)--cycle;
+\node[right] at (13.5,5){\(b=0\)};
+\node[right] at (13.5,3){\(3a=0\)};
+\node[right] at (13.5,1){\(5a+2b=2(b-a)=0\)};
+\end{tikzpicture}
+\end{center}
+\noindent Omit any one test. The other two lines still meet only at \((0,0)\).
+\vfill
+
+\noindent\textbf{When does an interval give an equality?}\hfill
+\hyperref[cor:delta-zero]{Corollary~\ref*{cor:delta-zero}, p.~\pageref*{cor:delta-zero}}
+
+\noindent Write \(r=\mathcal H/H_0\) for the normalized Hecke value
+and magnify its displacement from \(1\) by setting \(t=10^9(r-1)\).
+If \(r\ne1\), its denominator forces \(|t|\ge10^9/22{,}776{,}299>43\).
+\begin{center}
+\begin{tikzpicture}[x=.117cm,y=1cm,font=\small]
+\draw[black!45] (-59,0)--(59,0);
+\foreach \s in {-1,1}{
+ \draw[inkblue,very thick,->] (43*\s,0)--(59*\s,0);
+ \draw[inkblue,thick,fill=white] (43*\s,0) circle (2pt);}
+\draw[inkred,line width=2pt] (-8.4,0)--(8.4,0);
+\foreach \x in {-8.4,8.4}{\draw[inkred,thick,fill=white] (\x,0) circle (2pt);}
+\fill (0,0) circle (2.4pt);
+\foreach \x in {-43,-8.4,0,8.4,43}{\node[below] at (\x,-.06){\(\x\)};}
+\node[inkred] at (0,.42){certified interval};
+\node[inkblue] at (-43,.42){\(t<-43\)};
+\node[inkblue] at (43,.42){\(t>43\)};
+\end{tikzpicture}
+\end{center}
+\noindent The interval \((-8.4,8.4)\) misses both rays. Only \(t=0\) remains, so \(r=1\).
+\vfill
+
+\noindent\textbf{Why can no other place cancel the term at \(w\)?}\hfill
+\hyperref[subsubsec:local-conditions]{p.~\pageref*{subsubsec:local-conditions}}
+
+\noindent Follow the valuation from the definite period to the local
+pairing at \(w\). Each arrow adds a fixed cost. The depth \(en\) can
+exceed their sum.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\foreach \x/\name/\val in {0/period/{a'},4.3/inertia of the graph/{a'+h_0},8.6/pairing at \(w\)/{a'+h_0+eb}}{
+ \node at (\x,.56){\name};
+ \node[inkblue] at (\x,0){\(\displaystyle\val\)};}
+\draw[->,thick] (.6,0)--node[above]{\(+h_0\)} (3.3,0);
+\draw[->,thick] (5.3,0)--node[above]{\(+eb\)} (7.1,0);
+\node[inkred] at (10.55,0){\(\displaystyle <en\)};
+\end{tikzpicture}
+
+\(\displaystyle
+\underbrace{0}_{\text{unramified pairs}}
++\underbrace{0}_{\text{fixed bad places}}
++\underbrace{0}_{\text{above }29}
++\underbrace{\alpha}_{w}
+=0,\qquad \alpha\ne0 .
+\)
+\end{center}
+\noindent Global reciprocity requires the sum to vanish. The one surviving
+term rules out the assumed nonzero central value over \(F\).
+\endgroup
+
+
+\clearpage
 \subsection*{Related work}
 
 The pencil of cubic threefolds is the one studied by Hartlieb, who shows
@@ -228,7 +349,11 @@ zero, and rank one when the class of a diagonal cycle is nonzero
 analytic rank zero, vanishing for all but finitely many \(\ell\) of the
 Selmer groups of odd symmetric powers of a modular non-CM elliptic curve
 over a totally real field other than \(\Q\), after base change to a CM
-quadratic extension \cite[Theorem~A]{Peng};
+quadratic extension \cite[Theorem~A]{Peng}. We use the
+period construction of that work and the integral models of
+\cite{LTXZZ}. At the specified prime \(29\) we recover the
+needed Galois summand from a split Frobenius polynomial and
+two extreme roots at the place of level raising.
 Loeffler and Zerbes treat the symmetric cube of a level-one form in
 analytic rank zero \cite{LoefflerZerbesSym3}; and Mundy constructs, under
 consequences of Arthur's conjectures, a nonzero Selmer class for the
@@ -245,6 +370,7 @@ than one of a symmetric power of an elliptic curve has been given, and
 Fano surfaces of cubic threefolds have not previously been used to
 produce cycles on powers of an elliptic curve.
 
+\clearpage
 \subsection*{Notation}
 
 The symbols below keep these meanings throughout, apart from local uses
@@ -294,4 +420,7 @@ Symbol & Meaning\\
 Cohomology of a variety or of a field is \'etale or Galois cohomology,
 continuous when the coefficients are \(\Z_7\) or \(\Q_7\).  A bar
 denotes base change to an algebraic closure.  Frobenius elements of
-Galois groups are arithmetic.
+Galois groups are arithmetic unless otherwise specified.
+In Section~\ref{sec:analytic} we use arithmetic Frobenius
+on Tate modules and geometric Frobenius in the polynomial
+on cohomology.

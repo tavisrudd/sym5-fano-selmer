@@ -16,7 +16,7 @@ Put
 \]
 These are the image conditions of \cite[\S2]{DummiganWatkins}.
 
-\begin{theorem}[Discrete Selmer quotient (computer-assisted)]\label{thm:sha-seven}
+\begin{theorem}[Discrete Selmer quotient (computer-assisted)]\label{thm:sha-seven}\coverage{absent}\uses{thm:selmer-basis,cor:delta-zero}\imports{analytic-discrete}
 \(\operatorname{Sha}^{\mathrm{BK}}_7=0\).
 \end{theorem}
 
@@ -62,7 +62,7 @@ Theorem~\ref{thm:selmer-basis}. Divisibility gives an exact sequence
 \]
 Since \(S_0[7]\) has dimension two, \((S/S_0)[7]=0\). The quotient is
 seven-primary torsion, so it vanishes.
-\end{proof}
+\uses{prop:image,prop:local-conditions,cor:kummer,prop:kummer-space,lem:ordinary,cor:delta-zero,prop:unit-kernel,thm:selmer-basis}\end{proof}
 
 For \(p\ne7\), write \(c_{p,7}\) for the order of
 \(H^1_f(\Q_p,T)/H^1_{\mathrm{ur}}(\Q_p,T)\), with the integral finite
@@ -92,8 +92,7 @@ the reverse of the two values in the printed Lemma~3.4 of
 \cite{DummiganWatkins}.
 
 Write \(L(s)=L(\Sym^5 E,s)\) for the uncompleted Euler product.
-Assuming (P) or (D), we have by
-Theorem~\ref{thm:analytic-order}, \(L^*(\mathcal M,0)=L''(3)/2!\). If \(u_+\) and
+By Theorem~\ref{thm:analytic-order} we have \(L^*(\mathcal M,0)=L''(3)/2!\). If \(u_+\) and
 \(u_-\) are the periods of a N\'eron differential on primitive integral
 conjugation eigencycles, the positive period in this Betti convention is
 \(\Omega=|u_+^6u_-^3/(2\pi i)^3|\) by
@@ -116,9 +115,7 @@ frames in that paper. With these identifications the real and
 finite contributions give
 \(R\approx1.28422088586075\times10^8\). The ratio
 \(L''(3)/(2\Omega R)\) agrees numerically with
-\(1/(2^{13}11^3)\). This comparison of the second derivative
-with the determinant makes sense even before one knows
-central vanishing. It leaves rationality and exact equality open.
+\(1/(2^{13}11^3)\). The numerical comparison leaves rationality and exact equality open.
 
 Assume the rational motivic comparison isomorphisms and the
 nondegeneracy of the height pairing \cite[\S3.2, (17)]{BurnsFlach}.

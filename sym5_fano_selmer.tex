@@ -6,7 +6,9 @@
 \usepackage{microtype}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{array,booktabs}
+\usepackage{tikz}
 \usepackage[hidelinks]{hyperref}
+\input{formal-annotations}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -68,28 +70,20 @@
 \maketitle
 
 \begin{abstract}
-Let \(E\) be the elliptic curve \(y^2=x^3-x^2-77x+289\) over \(\Q\), of
-conductor \(176\).  The Fano surfaces of lines on two cubic threefolds
-with icosahedral symmetry, whose intermediate Jacobians are isogenous to
-\(E^5\), give two homologically trivial cycles of codimension three on
-\(E^5\) over \(\Q\).  We prove that their classes form a basis over
-\(\Z_7\) of the integral Bloch--Kato Selmer lattice of
-\(\Sym^5T_7(E)(-2)\).  Independence is measured by intersecting the
-reductions of the cycles at three primes with graphs of Frobenius, and
-the intersection is computed from the lines fixed by twisted Frobenius
-maps.  The upper bound is a seven-descent in a field of degree \(48\)
-that ends in a certified value of the \(L\)-function of a Hecke
-character of an octic field.  The proof is computer-assisted and assumes
-no Riemann hypothesis.  We also give two conditional proofs that
-\(L(\Sym^5E,s)\) has a zero of order two at \(s=3\). A nonzero
-\(29\)-adic class of one of the cycles forces vanishing over a
-biquadratic field under Peng's fixed-prime theorem with its
-cohomological comparison assumed or, separately,
-under explicit hypotheses on unitary transfer, periods and Shimura
-varieties. In the second argument one intersection number on
-a single Shimura variety detects the local pairing needed for
-reciprocity. Three nonzero twist
-values isolate the rational factor, whose second derivative is positive.
+Let \(E\) be the elliptic curve \(y^2=x^3-x^2-77x+289\) over
+\(\Q\), of conductor \(176\). We prove that the central order
+of \(L(\Sym^5 E,s)\) and the dimension of the seven-adic
+Bloch--Kato Selmer group of \(\Sym^5 T_7(E)(-2)\) are both two.
+The Fano surfaces of two cubic threefolds with icosahedral
+symmetry give a basis of the integral Selmer lattice.
+Intersections with graphs of Frobenius detect independence,
+and a descent in a field of degree \(48\) gives the upper
+bound. To prove central vanishing we use one of the cycles
+at \(29\). A nonzero central value over a biquadratic field
+would yield a graph class pairing nontrivially with this
+cycle at exactly one place, contrary to reciprocity.
+Three nonzero quadratic twists isolate the rational zero.
+The proof is computer-assisted and assumes no Riemann hypothesis.
 \end{abstract}
 
 \noindent\textbf{Keywords.} Cubic threefold; Fano surface; algebraic
@@ -103,8 +97,12 @@ elliptic curve.
 \input{sections/05-integral-basis}
 \input{sections/06-analytic-order}
 \input{sections/06d-leading-term}
-\input{sections/07-computational-checks}
+\input{sections/06e-companions}
 \input{sections/08-questions}
+
+\clearpage
+\appendix
+\input{sections/07-computational-checks}
 
 \section*{AI assistance disclosure}
 

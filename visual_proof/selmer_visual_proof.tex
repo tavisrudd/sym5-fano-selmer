@@ -75,7 +75,7 @@
 \begin{minipage}{.466\linewidth}
 {\sizeat{36}{40}Can two cycles fill\\the whole lattice?\par}
 \vspace{15pt}
-{\sizeat{15}{19}A visual guide to the Selmer basis proof\\and the conditional argument for a double zero\par}
+{\sizeat{15}{19}A visual guide to the proof of a Selmer basis\\and a double zero at the centre\par}
 \vspace{32pt}
 {\sizeat{13}{16}Fano Surfaces of Cubic Threefolds and a Rank-Two\\Selmer Group for the Symmetric Fifth Power\\of an Elliptic Curve\par}
 \vspace{11pt}\mono{Tavis Rudd / December 2026}
@@ -329,8 +329,11 @@ Section 4.1 gives freeness and injective reduction into the
 ambient cohomology modulo seven. Our two classes are a basis
 after reduction. Nakayama's lemma lifts generation to $\Z_7$.
 In a free module of rank two, two generators are a basis.
+Section 6.11 applies the descent to the discrete group too.
+Its seven-torsion is already accounted for by these two
+directions, so the seven-primary Shafarevich--Tate group vanishes.
 \end{panel}
-\takeaway{For 176c2 the two cycles fill the entire seven-adic Selmer lattice. This conclusion needs no assumption about a central zero.}
+\takeaway{The two cycles fill the seven-adic Selmer lattice. Can we see the same rank in the order of a zero?}
 
 \plate{5}{A DIFFERENT PRIME}{Can a cycle force a zero when the sign is positive?}
 {To study $L(\Sym^5 E,s)$ at its centre $s=3$, keep $A$ and change the coefficient prime from seven to $29$.}
@@ -366,7 +369,8 @@ A nonzero reduction could still come from torsion. At the prime
 five the determinant of $1-\mathrm{Frob}_5$ on $T_{29}=
 \Sym^5 T_{29}(E)(-2)$ is $14$ modulo $29$. There is no fixed
 vector modulo $29$, hence no global invariant of order $29$
-in the rational lattice quotient.
+in the rational lattice quotient. Thus integral global
+cohomology injects into rational cohomology.
 \begin{fig}
 \node at (6,4.78) {$F=\Q(\sqrt3,\sqrt{-11})$};
 \node[blue] at (2.15,3.36) {$z=\cl(A)\ne0$};
@@ -376,24 +380,25 @@ in the rational lattice quotient.
 \node at (6.41,1.05) {corestrict};
 \node[blue] at (2.15,1.49) {$4z\ne0$};
 \end{fig}
-\captionline{Section 6.4 first injects integral global cohomology into rational cohomology. The trip to $F$ and back multiplies by four, so the restricted Selmer class $z_F$ cannot vanish.}
+\captionline{The round trip multiplies by four, a unit at $29$. Even modulo $29$ the restricted class survives. By \S6.5 its reduction modulo $29^n$ has order $29^n$ for every $n$.}
 \medskip
-Under hypothesis (P) of \S6.5, Peng's fixed-prime result applies
-at $29$, including the assumed cohomological comparison.
-A nonzero central value over $F$ would make this rational
-Selmer group zero. The class $z_F$ rules that out.
+Now suppose $L(\Sym^5 E/F,3)\ne0$. Section 6.6 uses theta
+lifts on unitary groups of ranks six and seven. Pair the two
+forms along the diagonal. Before the final projection this
+pairing is a positive squared norm. At least one summand
+retains a nonzero pairing. At finite level it gives a nonzero
+sum $P$ over the diagonal, the \emph{period}.
 \end{panel}
-\takeaway{Under (P) the central value over $F$ vanishes. The next two plates give the separate argument under (D).}
+\takeaway{Fix the period once. We can now choose the precision at which to compare it with the Fano class.}
 
-
-\plate{6}{THE DIRECT ARGUMENT UNDER (D)}{An intersection on one variety detects ramification}
-{Assume the unitary, period and geometric inputs (D) of \S6.5. Suppose the central value over $F$ is nonzero. Then \S6.6 gives a nonzero period.}
+\plate{6}{FROM THE PERIOD TO INERTIA}{Which part of the graph can the Fano class detect?}
+{At a place $w$ of $F$ chosen in \S6.7, the Fano class generates the unramified line. Its local pairing sees only ramification of the other class.}
 \begin{panel}
-\sub{Move the test onto the graph}{from the paper}
-At a chosen auxiliary prime the two Shimura varieties have
-models $X_0,X_1$ with two components each. On the rank-seven variety $X_1$ the period
-supplies a test $\kappa$. On the graph of $\iota:X_0\to X_1$
-the second coordinate is determined by the first.
+\sub{Pull the test back along the graph}{from the paper}
+The two definite forms give tests on the special fibres of
+two unitary Shimura varieties. On the graph of
+$\iota:X_0\to X_1$ the first coordinate determines the second.
+Pull the rank-seven test $\kappa$ back to the rank-six side.
 \begin{fig}
 \foreach \x/\name in {3.63/{X_0},9.54/{X_1}}{
  \node at (\x,4.97) {$\name$};
@@ -410,101 +415,108 @@ the second coordinate is determined by the first.
 \draw[solidline,->] (5.25,3.66)--(7.91,3.66) node[midway,above,ink] {$\iota$};
 \draw[highlight,->] (7.91,1.36)--(5.25,1.36) node[midway,above,ink] {pull back};
 \end{fig}
-\captionline{\argumentlabel{illustration}\quad Each vertical join records a common intersection. The odd bullet test restricts to zero there. The picture shows restrictions, not dimensions or distances.}
+\captionline{\argumentlabel{illustration}\quad The solid and dashed lines denote the circle and bullet parts of each special fibre. The bullet class restricts to zero on their common boundary $\dagger$, so it agrees there with the zero class on the circle.}
 \medskip
-The two values are Frobenius-fixed and agree on the intersection,
-so Mayer--Vietoris gives a lift. The ambiguity has Frobenius
-root $-p$. Since $p+1$ is a unit at 29, exactly one lift is fixed.
-Section 6.7 gives global invariance for its full Hecke type.
-After pullback only the bullet contributes to the period test.
+Section 6.9 gives a Frobenius-fixed lift of this pair.
+On the generic fibre it gives a global functional. Apply it
+to the graph class and call the restriction to inertia $d$.
+On the special fibre the rank-six test evaluates the same
+pullback on the bullet part. It recovers $P$ times a unit.
 \end{panel}\hfill
 \begin{panel}
-\sub{Which way can inertia move?}{local argument}
-Put $q=p^2$, with $p\equiv13\pmod{29}$. On the even variety
-\S6.8.5 confines the arithmetic Frobenius roots to three sizes.
-The outer roots are exactly $1$ and $q$.
+\sub{Slide the roots by five places}{local argument}
+Write $q=p^2$ for the residue size at $w$. On the
+six-dimensional part recovered in \S\S6.8--6.9, the
+Frobenius roots reduce to $1,y,\ldots,y^5$, where $y$
+has order $14$ and $q\equiv y^5\bmod29$.
 \begin{fig}
-\foreach \x/\s/\l in {1.7/1/1,6/p/{|\lambda|=p},10.3/{p^2}/q}{
- \draw[secondary!50,dashed] (\x,1.13)--(\x,3.38);
- \node at (\x,.69) {$\s$};
- \node at (\x,2.97) [fill=white] {$\l$};}
-\draw[secondary] (.62,1.38)--(11.38,1.38);
-\foreach \x in {1.7,6,10.3}\draw[secondary] (\x,1.26)--(\x,1.5);
-\foreach \x in {1.7,10.3}\okdot{(\x,2.31)}
-\draw[red,fill=white,thick] (6,2.31) circle(3pt);
-\draw[highlight,->] (1.7,3.53)--(1.7,4.14)--(10.3,4.14)--(10.3,3.53);
-\node[red,above] at (6,4.23) {multiply by $q$};
+\node[anchor=west,secondary] at (.15,4.89) {exponent of $y$};
+\foreach \i in {0,...,10}{
+ \node[secondary] at ({2.36+.88*\i},4.13) {$\i$};
+ \draw[secondary!35] ({2.36+.88*\i},3.77)--++(0,-2.44);}
+\node[anchor=west,blue] at (.15,3.19) {roots};
+\node[anchor=west,gold] at (.15,1.78) {$q$ times};
+\foreach \i in {0,...,5}{
+ \okdot{({2.36+.88*\i},3.19)}
+ \draw[gold,fill=white,line width=1pt] ({6.76+.88*\i},1.78) circle (3pt);}
+\draw[highlight,->] (2.36,2.98)--(6.32,1.94);
+\draw[red,rounded corners=5pt] (6.46,1.32) rectangle (7.06,3.65);
+\node[red] at (6.76,.69) {only overlap};
 \end{fig}
-\captionline{Horizontal position is $\log_p|\lambda|$. Multiply a root in the middle by $q$ and its size becomes $p^3$, outside the list. The middle mark may represent several roots.}
+\captionline{Multiplication by $q$ adds five to the exponent. No exponent reaches $14$. The only match takes the root $1$ to the root $q$ modulo $29$.}
 \medskip
-For the logarithm $N$ of tame inertia,
-$\Phi N\Phi^{-1}=qN$. It can only carry the $1$-space to
-the $q$-space. The residual roots $1,24$ are simple.
-So there is just one possible entry $x$, which may be zero.
+Write tame inertia as $1+X$. The tame relation multiplies
+a source root by $q$ to first order in $X$. Every other
+entry is therefore a sum of higher terms, each involving
+another entry outside the match. Nakayama's lemma kills
+all those entries. Only the move from $1$ to $q$ remains
+possible.
 \end{panel}
-\takeaway{The vertex test in \S6.8 detects an inertia class $d$. Does it survive passage to finite coefficients?}
+\takeaway{The period measures an intersection. We still have to show that the graph retains ramification at finite precision.}
 
-\plate{7}{THE DIRECT ARGUMENT UNDER (D)}{How much of the intersection survives?}
-{Choose $m>a+h_0+c$ before choosing the auxiliary prime. The incidence scalar at that prime has valuation $L\ge m$.}
+\plate{7}{GLOBAL RECIPROCITY}{How much of the period survives?}
+{Count powers of a uniformizer $\varpi$ above $29$. Write $e=v_\varpi(29)$. Choose the precision $m=en$ first, then choose $w$ for that depth.}
 \begin{panel}
-\sub{Cancel the extra precision}{local argument}
-Let $k$ be the exponent of the image of $d$ in the quotient
-at precision $m$. The argument in \S6.8.5 turns annihilation
-there into an operator killing $d$ before reduction.
+\sub{A fixed cost at every depth}{from the paper}
+If $\varpi^k d=0$, the corresponding multiple of the pullback
+comes from the special fibre. The test of \S6.9 vanishes
+there modulo $\varpi^m$. But it gives $\varpi^k P$ up to
+a unit. Hence $k+a'\ge m$, where $a'=v_\varpi(P)$.
 \begin{fig}
-\node[anchor=west] at (.3,4.98) {required valuation};
-\draw[blue,line width=1.3pt] (.53,4.37)--(10.15,4.37);
-\foreach \x/\s in {.53/0,7.49/m,10.15/L}{
- \draw[blue] (\x,4.19)--(\x,4.55);
- \node[blue,below] at (\x,4.12) {$\s$};}
-\draw[secondary,dashed] (7.49,3.45)--(7.49,1.43);
-\draw[secondary,dashed] (10.15,3.45)--(10.15,1.43);
-\foreach \x/\y/\s/\c in {.53/5.06/k/blue,5.06/6.21/{h_0}/gold,6.21/7.49/a/red,7.49/10.15/{L-m}/secondary}{
- \fill[\c!9] (\x,1.72) rectangle (\y,2.89);
- \draw[\c,line width=.9pt] (\x,1.72) rectangle (\y,2.89);
- \node at ({.5*(\x+\y)},2.31) {$\s$};}
-\node[anchor=west] at (.3,.89) {smallest total allowed by the test};
+\node[anchor=west] at (.26,4.97) {precision chosen before $w$};
+\draw[blue,line width=1.15pt] (.51,4.37)--(11.36,4.37);
+\foreach \x/\s in {.51/0,6.98/{a'+h_0+eb},11.36/m}{
+ \draw[blue] (\x,4.21)--(\x,4.53);
+ \node[blue,below] at (\x,4.14) {$\s$};}
+\draw[secondary,dashed] (6.98,3.42)--(6.98,1.14);
+\foreach \x/\y/\s/\c in {.51/2.72/{a'}/gold,2.72/4.93/{h_0}/gold,4.93/6.98/{eb}/gold,6.98/11.36/{m-a'-h_0-eb}/red}{
+ \fill[\c!8] (\x,1.65) rectangle (\y,2.92);
+ \draw[\c,line width=.9pt] (\x,1.65) rectangle (\y,2.92);
+ \node at ({.5*(\x+\y)},2.28) {$\s$};}
+\node[gold] at (3.75,.86) {fixed losses};
+\node[red] at (9.17,.86) {positive remainder};
 \end{fig}
-\captionline{\argumentlabel{illustration}\quad The lower bar shows the limiting equality. The costs are symbolic. The estimate works for every $L\ge m$.}
+\captionline{\argumentlabel{illustration}\quad The lengths are symbolic. Projecting to the elliptic lattice costs $h_0$, independent of $w$ and $n$. Multiplying the Fano class by $29^b$ costs another $eb$.}
 \medskip
-Here $k$ counts the powers of a uniformizer needed to kill
-the image. Separating the even character costs $h_0$.
-Evaluating the period costs $a$. The vertex test therefore gives
-\[
- k+(L-m)+h_0+a\ge L,\qquad k\ge m-a-h_0 .
-\]
+To keep the symmetric fifth, \S6.9 separates its Hecke
+eigenvalues at fixed cost $h_0$. The bound becomes
+$k+a'+h_0\ge m$ for the projected image of $d$.
+This lets us choose a global graph class with inertia
+coordinate $\varpi^{h_0}P$ up to a unit modulo $\varpi^m$.
+Take $m>a'+h_0+eb$.
 \end{panel}\hfill
 \begin{panel}
 \sub{One term cannot sum to zero}{local argument}
-A cyclic coordinate keeps this exponent and gives a global
-class $c_m$. At the selected place $w$, pair it with $M z_F$ for a fixed nonzero multiplier $M$.
-The loss $c$ on the fixed line includes this multiplication.
+Choose $b$ in advance so $29^b z_F$ vanishes at the fixed
+bad places away from $29$. Pair it with the graph class.
+At $w$ the unramified and ramified directions pair perfectly.
+Read the four contributions to the sum of local invariants.
 \begin{fig}
-\foreach \x/\s/\r in {1.52/{\text{other good}}/{\text{unramified}},4.46/{\text{fixed bad}}/{M z_v=0},7.36/{v\mid 29}/{\text{finite}},10.49/{w}/{\text{detected}}}{
+\foreach \x/\s/\r in {1.52/{\text{other good}}/{\text{unramified}},4.46/{\text{fixed bad}}/{29^b z_v=0},7.36/{v\mid 29}/{\text{finite}},10.49/{w}/{\text{detected}}}{
  \node at (\x,4.66) {$\s$};
  \node[secondary] at (\x,2.22) {$\r$};}
 \foreach \x in {1.52,4.46,7.36}\node[blue] at (\x,3.46) {\Large$0$};
 \foreach \x in {3,5.89,8.87}\node at (\x,3.46) {\large$+$};
 \node[red] at (10.49,3.46) {\Large$\alpha$};
 \draw[highlight] (10.49,1.8)--(10.49,1.04)--(8.67,1.04);
-\node[anchor=east] at (8.61,1.04) {exponent at least $m-a-h_0-c>0$};
+\node[anchor=east] at (8.61,1.04) {$v_\varpi(\alpha)=a'+h_0+eb<m$};
 \end{fig}
-\captionline{Here $z_v$ is the localization of $z_F$. Choose $M$ to kill all fixed bad localizations away from 29. At 29 the finite local conditions are orthogonal by \S6.8.6. Two unramified classes pair to zero. There are no real places.}
+\captionline{Here $z_v$ is the localization of $z_F$. Two unramified classes pair to zero. At $29$ the finite conditions are orthogonal by \S6.9.7. The complex places contribute zero.}
 \medskip
-Global reciprocity says these local invariants sum to zero. But the
-only surviving term has positive exponent. The assumption
-of a nonzero central value over $F$ has led to a contradiction.
+Choose one additive character detecting $\alpha$ and use it
+at every place. Global reciprocity says the sum must be
+zero. The single nonzero contribution contradicts our
+supposition that the central value over $F$ is nonzero.
 \end{panel}
-\takeaway{Under (D) the central value over $F$ vanishes too. The loss in precision stays bounded as the prime varies.}
-
+\takeaway{The central value over $F$ vanishes. The precision can grow while all three losses stay fixed.}
 
 \plate{8}{THE RATIONAL FACTOR}{Which of the four factors vanishes?}
-{Keep either hypothesis (P) or (D). The four characters of the biquadratic field give four factors. We want the one for the trivial character.}
+{The four characters of the biquadratic field give four factors. The trivial character gives the function we started with.}
 \begin{panel}
 \sub{Eliminate the three twists}{local argument}
 Write $L_\delta$ for the symmetric fifth power twisted by
 the quadratic character of $\Q(\sqrt\delta)$, with $L_1$
-untwisted. Section 6.9 gives
+untwisted. Section 6.10 gives
 \[
  0=L(\Sym^5 E/F,3)=L_1(3)L_3(3)L_{-11}(3)L_{-33}(3).
 \]
@@ -520,9 +532,10 @@ untwisted. Section 6.9 gives
 \end{fig}
 \captionline{All three certified open intervals lie strictly to the right of zero. The two ends of each interval are closer than the stroke width at this scale. Exact bounds are printed beside them.}
 \medskip
-Each of the three factors we can eliminate has sign $+1$.
-Only the nonzero enclosures let us divide by them. Hence
-the zero over $F$ belongs to $L_1$.
+We can divide by all three twists. The zero belongs to $L_1$.
+Section 6.12 also uses these three nonzero values to prove
+Selmer rank zero at $29$ for the twists, even through a
+common family of abelian extensions.
 \end{panel}\hfill
 \begin{panel}
 \sub{Reflect about the centre}{visual proof}
@@ -542,7 +555,7 @@ of $L_1$ is therefore even.
 \node[anchor=west,secondary] at (9.57,2.61) {and higher};
 \draw[highlight,->] (1.05,2.97)--(1.05,1.82);
 \node[red,anchor=west] at (.35,1.36) {excluded by};
-\node[red,anchor=west] at (.35,.83) {(P) or (D)};
+\node[red,anchor=west] at (.35,.83) {reciprocity};
 \draw[blue,thick] (4.33,3.38) circle (.29);
 \node[blue] at (4.33,2.41) {order two};
 \node[anchor=west] at (6.41,1.36) {orders $\ge4$ would give};
@@ -550,12 +563,12 @@ of $L_1$ is therefore even.
 \end{fig}
 \captionline{Read the top row as possible orders, starting at zero. Reflection excludes odd orders. A nonzero second derivative excludes every order from four on.}
 \medskip
-The unconditional estimate of Theorem 1.2 is
+Theorem 1.2 gives the certified bounds
 \[
  40.146611<L_1''(3)<40.146971 .
 \]
-This leaves zero and two. The central vanishing proved under
-either hypothesis rules out order zero.
+The derivative leaves orders zero and two. The vanishing
+of $L_1(3)$ rules out zero.
 \end{panel}
-\takeaway{The Selmer rank is two. Under (P) or (D), the order of vanishing at $s=3$ is also two.}
+\takeaway{For 176c2 the order of vanishing at $s=3$ equals the seven-adic Selmer rank. Both are two.}
 \end{document}
