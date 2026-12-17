@@ -809,10 +809,10 @@
       "coverage": "absent",
       "declarations": [],
       "objects": "Normalized fifth symmetric power over an imaginary quadratic field M.",
-      "hypotheses": "Non-CM elliptic curve over the rationals, good at 29 with full mod-29 image, M unramified at 29, both central values nonzero.",
-      "conclusion": "The rational and integral Bloch–Kato groups over M at 29 vanish.",
+      "hypotheses": "Non-CM elliptic curve over the rationals, good at ℓ with full mod-ℓ image, ℓ ≥ 29, ℓ − 1 divisible by a prime ≥ 7, (ℓ − 1)/gcd(ℓ − 1, 10) > 7, M unramified at ℓ, both central values nonzero.",
+      "conclusion": "The rational and integral Bloch–Kato groups over M at ℓ vanish.",
       "cautions": "No vanishing claim for the torsion quotient. The cyclic extension and weight comparisons are external to Lean.",
-      "statement_digest": "72c660742625512004391d6781901b159f540d27f68e758b6958730fd912d23a"
+      "statement_digest": "4a272e6f7e29a0baf95bb362eb3304ebb2966fdfeb8cee113ad771802837c9b1"
     }
   ],
   "machinery": [

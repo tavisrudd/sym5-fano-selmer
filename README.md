@@ -17,12 +17,14 @@ used to prove the central zero by reciprocity. Adding the test at 971
 gives a saturated rank-two summand at 29. The proof is
 computer-assisted and assumes no Riemann hypothesis.
 
-For any non-CM elliptic curve over the rationals with good reduction
-and full residual image at 29, we also prove a transfer theorem.
-Over an imaginary quadratic field unramified at 29, nonvanishing
-of the two central values for the curve and its quadratic twist
-forces both the rational and integral 29-adic Selmer groups of the
-normalized fifth power to vanish.
+The quadratic transfer theorem applies at primes ℓ ≥ 29 for which
+ℓ − 1 has a prime divisor ≥ 7 and (ℓ − 1)/gcd(ℓ − 1, 10) > 7.
+These include 29 and every prime congruent to 1 modulo 13.
+Take any non-CM elliptic curve over the rationals with good reduction
+and full residual image at ℓ. Over an imaginary quadratic field
+unramified at ℓ, nonvanishing of the two central values for the
+curve and its quadratic twist forces both the rational and integral
+ℓ-adic Selmer groups of the normalized fifth power to vanish.
 
 ## Visual companion
 

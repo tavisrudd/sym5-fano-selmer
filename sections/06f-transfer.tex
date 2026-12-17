@@ -1,76 +1,93 @@
-\subsection{Quadratic transfer at 29}\label{subsec:quadratic-transfer}
+\subsection{Quadratic transfer at varying primes}\label{subsec:quadratic-transfer}
 
 The comparison also applies when only two central values are
 available. We obtain the other factors by passing to a real
-cyclic field of degree \(29\). This raises a question about
+cyclic field of degree \(\ell\). This raises a question about
 the class on the other side of the comparison. Restriction
-followed by corestriction now vanishes modulo \(29\). The
+followed by corestriction now vanishes modulo \(\ell\). The
 absence of residual invariants will preserve primitivity.
+Varying the coefficient prime lets us avoid bad reduction and
+ramification in a prescribed quadratic field.
 
 \begin{theorem}[Quadratic transfer]\label{thm:quadratic-transfer}\coverage{absent}\uses{prop:integral-reciprocity,cor:companion-rank}\imports{analytic-continuation,analytic-automorphy,analytic-base-change,analytic-realization,analytic-ichino,analytic-allen,analytic-hamann-lee,analytic-models,analytic-finite-local}
+Let \(\ell\ge29\) be a prime such that \(\ell-1\) has a prime
+divisor \(r\ge7\) and
+\[
+                  \frac{\ell-1}{\gcd(\ell-1,10)}>7.
+\]
 Let \(E/\Q\) be any non-CM elliptic curve with good reduction
-at \(29\) and image \(\GL_2(\F_{29})\) on \(E[29]\).
-Let \(M\) be imaginary quadratic, unramified at \(29\), with
-character \(\chi_M\). Put \(T=\Sym^5 T_{29}(E)(-2)\)
-and \(V=T[1/29]\). If
+at \(\ell\) and image \(\GL_2(\F_{\ell})\) on \(E[\ell]\).
+Let \(M\) be imaginary quadratic, unramified at \(\ell\), with
+character \(\chi_M\). Put \(T=\Sym^5 T_{\ell}(E)(-2)\)
+and \(V=T[1/\ell]\). If
 \[
  L(\Sym^5 E,3)L(\Sym^5 E\otimes\chi_M,3)\ne0,
 \]
 then \(H^1_f(M,V)=H^1_f(M,T)=0\).
 \end{theorem}
 
+This includes \(\ell=29\), with \(r=7\), and every prime
+\(\ell\equiv1\bmod13\). Under the first condition the second
+excludes only \(71\). Indeed the quotient is divisible by \(r\),
+so failure requires \(r=7\) and \(\ell-1=14\) or \(70\).
+We draw no conclusion about the group with coefficients in \(V/T\).
+
 \begin{proof}
 We first prove \(H^1_f(\Q,V)=0\). We use the proofs of
 Proposition~\ref{prop:integral-reciprocity} and
 Corollary~\ref{cor:companion-rank}, specifying the changes
-for the new curve and fields. All fixed choices and bounds
-may depend on them.
+for the new curve, fields and coefficient prime. All fixed choices
+and bounds may depend on them. The prime \(r\) controls an auxiliary
+Frobenius. A generator \(a\) of \(\F_\ell^\times\) will instead
+control the ratios of the roots at the moving place.
+The period valuation must be fixed before choosing the depth
+and place, and the annihilator bound must be independent of both.
 
 \emph{The auxiliary field.}
 Apply \cite[Theorem~1.1]{RuddContinuation} to the single
 curve and the two seeds with exponent five and characters
-\(1,\chi_M\). The image hypothesis makes \(29\) admissible.
-Choose a totally real cyclic field \(k\) of degree \(29\)
+\(1,\chi_M\). The image hypothesis makes \(\ell\) admissible.
+Choose a totally real cyclic field \(k\) of degree \(\ell\)
 late enough for both seeds and for complete splitting of
-the primes dividing \(2\cdot29 N_E|\operatorname{disc}(M)|\),
+the primes dividing \(2\cdot\ell N_E|\operatorname{disc}(M)|\),
 where \(N_E\) is the conductor. Put \(F^+=k\), \(F=kM\).
-All \(58\) factors in the abelian factorization of
+All \(2\ell\) factors in the abelian factorization of
 \(L(\Sym^5 E/F,3)\) are nonzero.
 
 The closed commutator of the elliptic image surjects onto
-\(\SL_2(\F_{29})\). For a standard elementary nilpotent \(N\),
-a lift of \(1+N\) has \(29\)th power \(1+29N\bmod 29^2\).
-Indeed the single error terms sum to zero modulo \(29\)
-after removing a factor \(29\), being polynomials of degree
+\(\SL_2(\F_{\ell})\). For a standard elementary nilpotent \(N\),
+a lift of \(1+N\) has \(\ell\)-th power \(1+\ell N\bmod \ell^2\).
+Indeed the single error terms sum to zero modulo \(\ell\)
+after removing a factor \(\ell\), being polynomials of degree
 at most two in the insertion index. The conjugates of \(N\)
-span \(\mathfrak{sl}_2\), and further \(29\)th powers give
+span \(\mathfrak{sl}_2\), and further \(\ell\)-th powers give
 each successive congruence quotient. Thus the commutator
-contains \(\SL_2(\Z_{29})\). It survives restriction to \(F\),
+contains \(\SL_2(\Z_{\ell})\). It survives restriction to \(F\),
 and the cyclotomic determinant stays onto by unramifiedness
-at \(29\). This gives full integral image over \(F\), hence
-disjointness from the elliptic division tower at \(29\).
-The absolute irreducibility over \(F(\mu_{29})\) follows
+at \(\ell\). This gives full integral image over \(F\), hence
+disjointness from the elliptic division tower at \(\ell\).
+The absolute irreducibility over \(F(\mu_{\ell})\) follows
 as in Lemma~\ref{lem:elliptic-image-29}.
 
 In the base change of Section~\ref{subsec:conditional-zero},
-an order-\(29\) self-twist in the first step is excluded
+an order-\(\ell\) self-twist in the first step is excluded
 by the central character in rank six. In the quadratic
 step disjointness supplies an inert good Frobenius acting
-trivially on \(E[29]\), with symmetric fifth trace \(6\)
-modulo \(29\) before normalization. Thus both lifts are
+trivially on \(E[\ell]\), with symmetric fifth trace \(6\)
+modulo \(\ell\) before normalization. Thus both lifts are
 cuspidal. The complex parameters and unramified local lifts,
-including those above \(29\), give a regular algebraic
+including those above \(\ell\), give a regular algebraic
 conjugate self-dual lift \(\Pi_0\). Temperedness and
 the elliptic local parameters after finite-order twisting
 allow omission of the bad factors, so \(L(1/2,\Pi_0)\ne0\).
 
 Suppose a nonzero rational finite class exists. Its cocycle
 has bounded image, so scale it into \(T\) over \(\Q\).
-Take out the largest possible power of \(29\) in cohomology.
-Indeed if coboundary corrections into \(29^jT\) existed
+Take out the largest possible power of \(\ell\) in cohomology.
+Indeed if coboundary corrections into \(\ell^jT\) existed
 for every \(j\), the nested closed sets of correcting vectors
 in compact \(T\) would give an integral coboundary.
-Write \(z\) for the resulting class. With \(T[n]=T/29^nT\),
+Write \(z\) for the resulting class. With \(T[n]=T/\ell^nT\),
 the scalar \(-I\) gives \(T[n]^{G_F}=0\). Hence restriction
 on \(H^1(\Q,T[n])\) is injective by inflation--restriction.
 In particular \(z\) remains primitive over \(F\).
@@ -89,7 +106,7 @@ from this closed subgroup through a finite quotient, taking
 trivial unit characters elsewhere. The product with
 \(z_\infty/|z_\infty|\) now kills all global units. Extend
 over the ideal classes and pull back by \(N_{F/M}\) as before.
-The resulting \(\mu\) is unramified above \(29\). At inert
+The resulting \(\mu\) is unramified above \(\ell\). At inert
 places there it is quadratic, and at split pairs its two
 components are inverse. In the latter case use dual lattices
 and the split formula of \cite[Lemma~8.4]{IchinoTheta} on
@@ -97,24 +114,32 @@ the six unramified unitary characters, allowing repetitions.
 It twists by \(\mu^{-1}\) and adds the trivial line.
 
 Include representatives of all ideal classes of \(F\) away
-from \(29\) in the fixed support, along with ramification,
+from \(\ell\) in the fixed support, along with ramification,
 bad reduction, places above two and a neatness place.
 In Lemma~\ref{lem:spherical-globalization-29} the first
-descent has ordinary lower bound \(9\cdot29\) by
+descent has ordinary lower bound \(9\ell\) by
 \cite[Theorem~5.2]{HamannLee} as in the companion proof,
-so each real degree is nine. Choose \(t>1000\) split in
-\(F\) with elliptic scalar of order seven by disjointness.
-Then \(29\nmid t^6-1\). Keep one nonzero definite projection
+so each real degree is nine. The degree test in Assumption~1.8
+there uses the local degree one at the split testing prime.
+Choose a prime \(t>\max(1000,2(\ell+9)+1)\) split completely in
+\(F\) with elliptic scalar of order \(r\) by disjointness.
+Its determinant \(t\bmod\ell\) also has order \(r\).
+Then \(\ell\nmid t^6-1\). Keep one nonzero definite projection
 and the outside cusp data fixed. Pairing the translates
 of the reverse lift at the places above \(t\) maps onto
 the irreducible tensor of the local cusp factors, since
 the original pairing is nonzero. Thus the finite type
-construction applies at all \(29\) places simultaneously.
+construction applies at all \(\ell\) places simultaneously.
 Principalize the determinant correction off the fixed
-support and retain every place above \(29\) and \(t\)
+support and retain every place above \(\ell\) and \(t\)
 in the line multiplication. The vacuum and second real
 index apply at each embedding. This gives the period and
 the primitive inertial orbits before choosing \(n,w\).
+In particular the inertia generator on the six lines still gives
+a scalar of order \(t-1\) on raising it to \((t^6-1)/(t-1)\).
+This is the scalar used for the seven translates in the odd
+projection. Fix the coefficient ring \(\mathcal O\) with
+uniformizer \(\varpi\) and the period valuation \(a'\) now.
 
 \emph{The labelled weights.}\label{par:transfer-weights}
 For the weight exclusion in Lemma~\ref{lem:odd-functional}
@@ -146,31 +171,64 @@ Apply the prescription of
 Section~\ref{subsec:two-cohomological-comparisons} to
 \(z|_{G_k}\). On the elliptic kernel over \(F\) at depth
 \(n+1\) its translations fill \(T[n]\), by primitivity,
-the central \(-I\) argument and Nakayama. Thus translating
-the prescribed \(s\in G_k\setminus G_F\) changes the last
-coordinate at \(s^2\) by twice an arbitrary element.
+the central \(-I\) argument and Nakayama. Write \(\alpha\)
+for the Teichm\"uller lift of \(a\), \(u_n=1+\ell^n\).
+Prescribe \(s\in G_k\setminus G_F\) with elliptic matrix
+\(u_n\operatorname{diag}(\alpha^3,\alpha^2)\) modulo \(\ell^{n+1}\).
+For elliptic eigenvalues \(b,c\) the last twisted monomial has
+value \(c^3/b^2=u_n\). Thus translating \(s\) changes the last
+coordinate at \(s^2\) by twice an arbitrary element modulo \(\ell^n\).
+Choose a generator.
+
 The joint kernel is normal over \(k\), and at \(t\) the
-class is unramified. The power \(7\cdot29^j\) of Frobenius
-for large \(j\) still cycles the six lines in that kernel.
-Lemma~\ref{lem:spectral-square} therefore applies.
-The degree-one prime of \(k\) lies over a rational prime
-\(p\) split in \(k\) and inert in \(M\). The residue size
-upstairs is \(q=p^2\), so both extreme valuations are
-\(m=en\), with \(e=v_\varpi(29)\), and \(z\) generates
-the unramified line modulo \(29^n\).
+class is unramified. The power \(r\ell^j\) of Frobenius
+for large \(j\) lies in that kernel and still cycles the six
+lines since \(\gcd(r\ell,6)=1\). In the proof of
+Lemma~\ref{lem:spectral-square} the discriminant and \(\ell-1\)
+evaluations give Laurent exponents bounded by \(\ell+9\) in
+absolute value. A collision gives
+\(\sum_{i=0}^5 c_i t^i\equiv0\bmod(t^6-1)\) with
+\(|c_i|\le2(\ell+9)<t-1\). The sum must be zero in \(\Z\),
+and each digit vanishes by successive reduction modulo \(t\).
+The block and Sylow arguments still involve only six letters.
+Hence the same adjustment gives six odd roots outside \(\F_\ell\).
+
+Choose the degree-one prime of \(k\) by Chebotarev as before,
+above a rational prime \(p\) split in \(k\) and inert in \(M\).
+For arithmetic Frobenius upstairs the roots on \(T\) and the
+residue size satisfy, modulo \(\ell^{n+1}\),
+\[
+ \lambda_i\equiv u_n^2\alpha^{2i}\quad(0\le i\le5),\qquad
+ q=p^2\equiv u_n^4\alpha^{10}.
+\]
+Both extreme valuations are \(m=en\), with \(e=v_\varpi(\ell)\),
+and \(z\) generates the unramified line modulo \(\ell^n\).
+Two orders enter here. The order \((\ell-1)/2>10\) of \(a^2\)
+makes the last over the first the unique ratio \(q\) among
+the six residual roots. The order \((\ell-1)/\gcd(\ell-1,10)\)
+of \(a^{10}\) makes \(q^i-1\) a unit for \(1\le i\le7\).
+The determinant of \(s\) gives \(p\equiv a^5\bmod\ell\),
+fixing the sign of the square root of \(q\).
+The normalized even roots \(a^{\pm1},a^{\pm3},a^{\pm5}\)
+omit both signs of one and contain just one pair \(p^{\pm1}\).
 
 In Theorem~\ref{thm:actual-packet-comparison} use the
 common multiplier and \(M\)-line of the companion proof.
-The separate split genericity prime has local degrees one,
-and each matrix block passes the same coroot test, since
-the tame type occurs at every place above \(t\).
-The additional \(28\) compact pairs use full selected kernels
-in both paths of the split polynomial. At \(29\) the trace
+Choose the split genericity primes separately in the two ranks.
+Use \(\operatorname{diag}(a,a^{-1})\) in rank six and a tame
+generator at \(t\) in rank seven. The latter works in every block
+since the primitive type occurs at every place above \(t\).
+Each local degree is one. The constant functions on the finite
+torus set embed integrally without division by its size.
+At the varying completely split primes of the polynomial relation,
+each of the \(\ell-1\) compact pairs takes the full selected kernel
+twice on both paths. Thus only the distinguished factor contributes
+the branch multiplicity. At \(\ell\) the trace
 lattices give a reductive model after unramified splitting
 and hence by descent at every completion. At \(p\) the
 reflexive closure is \(F\) since \(F/\Q\) is Galois.
 Change only the chosen lattice, using the rank-one
-\(F\)-module for the auxiliary torus. The other \(28\)
+\(F\)-module for the auxiliary torus. The other \(\ell-1\)
 places have good models by \cite[Remark~5.2.8]{LTXZZ}.
 A translated invariant family is specified by its fibre
 at one torus index, so its trace counts each component
@@ -181,52 +239,66 @@ place. The determinant ratio thus has positive sign there
 and the same parity test applies at the distinguished place.
 
 \emph{A bound independent of the moving place.}
-The residual six roots still form consecutive powers of an
-element of order fourteen with a unique ratio \(q\).
-The extreme-root and six-translate arguments therefore
-give the trace lattice and the same relation \(Zx=0\).
+In the normalizer argument of Lemma~\ref{lem:spectral-reconstruction}
+use the section \(C_\ell\rtimes C_r\) given by upper translations
+and a determinant-one diagonal of order \(r\). Its action on
+translations is faithful since \(r\) is odd. The central commutator
+test uses \(\ell>6\), the collision bound uses \(21/\ell<1\),
+and \(r\) does not divide \(6!\). For the six weights interpolate
+on \(\ell-1\) nonzero values. For any prescribed determinant \(d\)
+take \(c=a^2\) if \(d\) is square and \(c=a\) otherwise.
+With \(b^2=d/c\) the diagonal \((cb,b)\) has ratio of order
+\((\ell-1)/2\) or \(\ell-1\). Among six consecutive powers only
+the first has no predecessor, so no nontrivial scalar stabilizes
+the list. This gives the same multiplicity and generic discriminant
+tests. The six-translate determinant \((5!)^6\) is a unit.
+Thus the trace lattice and unique extreme ratio give \(Zx=0\).
 Killing \(x\) leaves a fixed ramification set by the good
-models just checked. We give a reduction argument for the
+models just checked. In particular the same adjoint groups work
+for every raising place at fixed outside data. We give a reduction argument for the
 bound in Lemma~\ref{lem:fixed-annihilator}.
 Use its finite adjoint groups \(D_j\) with every place
-above \(29\) tested. Reduction preserves the conditions by
+above \(\ell\) tested. Reduction preserves the conditions by
 pushout. For some \(j_0\ge1\) the map \(D_{j_0}\to D_1\) is zero.
 Otherwise finite branching gives an integral class nonzero
-modulo \(29\), surviving rationally since scalar invariants
-lift. It is crystalline by \cite[Lemma~2.2.6]{LTXZZ} and
+modulo \(\ell\), surviving rationally since scalar invariants
+lift. It is crystalline by \cite[Lemma~2.2.6]{LTXZZ} since \(10\le\ell-2\) and
 descends to \(k\), with de Rham condition by local degree
 one or two. This contradicts \cite[Theorem~A(1)]{AllenAdjoint}
 with totally odd multiplier \(\varepsilon^{-5}\), since
-\(F\) omits \(\mu_{29}\) and the residual irreducibility
-over \(F(\mu_{29})\) gives adequacy as before.
+\(F\) omits \(\mu_{\ell}\) and the residual irreducibility
+over \(F(\mu_{\ell})\) gives adequacy as before.
 
 The injections of that proof from
-\(\Hom_{\mathcal O}(I/I^2,\mathcal O/29^j)\) into
-\(D_j\otimes_{\Z_{29}}\mathcal O\) commute with reduction
+\(\Hom_{\mathcal O}(I/I^2,\mathcal O/\ell^j)\) into
+\(D_j\otimes_{\Z_{\ell}}\mathcal O\) commute with reduction
 by construction on the specialized matrices. At \(j=1\)
 the socles bound the number of generators by
-\(d=\dim_{\F_{29}}D_1\). A free factor or one of length
-at least \(ej_0\) would project onto \(\mathcal O/29^{j_0}\)
-with nonzero reduction modulo \(29\). Thus the determinant
+\(d=\dim_{\F_{\ell}}D_1\). A free factor or one of length
+at least \(ej_0\) would project onto \(\mathcal O/\ell^{j_0}\)
+with nonzero reduction modulo \(\ell\). Thus the determinant
 argument works with \(h_0=d(ej_0-1)\).
 
 Kill the exceptional integral localizations of \(z\) away
-from \(29\) by \(29^b\) as in the companion proof. For
+from \(\ell\) by \(\ell^b\) as in the companion proof. For
 period valuation \(a'\) take \(en>a'+h_0+eb\).
 The singular coordinate of
 Proposition~\ref{prop:integral-reciprocity} pairs with
-\(29^bz\) with valuation \(a'+h_0+eb\) at \(w\).
+\(\ell^bz\) with valuation \(a'+h_0+eb\) at \(w\).
 Choose an additive character detecting this value and use it
 at all places.
-At every place above \(29\) apply
-\cite[Lemma~2.2.7]{LTXZZ} over \(\Z_{29}\) in \([-3,2]\),
-so the inverse different costs nothing. Unramified isotropy
+At every place above \(\ell\) trace divided by the covering degree
+enters only in the rational crystalline test. Push out the integral
+extensions as in Section~\ref{subsubsec:coordinate} and apply
+\cite[Lemma~2.2.7]{LTXZZ} over \(\Z_{\ell}\) in \([-3,2]\),
+where \(5\le(\ell-2)/2\).
+Over this coefficient ring the inverse different costs nothing. Unramified isotropy
 at the remaining good places leaves a single nonzero
 invariant, contrary to global reciprocity.
 
 \emph{Both eigenspaces.}
 Apply the rational result also to the quadratic twist by
-\(M\). It has good reduction at \(29\) by unramifiedness,
+\(M\). It has good reduction at \(\ell\) by unramifiedness,
 retains the special linear image on \(G_M\) and has unchanged
 determinant over \(\Q\). The two central factors exchange
 because five is odd. Restriction identifies the two rational
