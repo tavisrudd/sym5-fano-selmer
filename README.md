@@ -28,7 +28,7 @@ curve and its quadratic twist forces both the rational and integral
 
 ## Visual companion
 
-[**Can two cycles fill the whole lattice?**](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · Eight plates
+[**Two Fano cycles form a 7-adic Selmer basis**](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · Eight plates
 
 On the cover each point is a possible relation between two cycles
 modulo seven. Follow the three tests through the proof of an integral

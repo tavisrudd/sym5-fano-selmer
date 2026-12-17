@@ -5,7 +5,7 @@
 \usepackage{amsmath,stix2,plex-mono,microtype,tikz}
 \usetikzlibrary{arrows.meta,calc}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Can two cycles fill the whole lattice?},
+\hypersetup{pdftitle={Two Fano cycles form a 7-adic Selmer basis},
  pdfauthor={Tavis Rudd},pdfsubject={A visual guide to Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer Group for the Symmetric Fifth Power of an Elliptic Curve},pdflang={en}}
 \definecolor{ink}{HTML}{282820}
 \definecolor{blue}{HTML}{254C87}
@@ -73,7 +73,7 @@
 \mono{VISUAL GUIDE / SYMMETRIC FIFTH POWERS}\par
 \vfill
 \begin{minipage}{.466\linewidth}
-{\sizeat{36}{40}Can two cycles fill\\the whole lattice?\par}
+{\sizeat{36}{40}Two Fano cycles form\\a 7-adic Selmer basis\par}
 \vspace{15pt}
 {\sizeat{15}{19}A visual guide to the proof of a Selmer basis\\and a double zero at the centre\par}
 \vspace{32pt}
@@ -97,7 +97,7 @@ Can you find a second point they all miss?}
 \vfill\hr\vspace{10pt}
 \repo\hfill\mono{A visual guide in eight plates}
 
-\plate{1}{THE TWO CYCLES}{Five coordinates from a single line}
+\plate{1}{THE TWO CYCLES}{Five incidence maps send one line to five elliptic curve points}
 {Take a line on a cubic threefold. Five incidence maps turn it into a point of a product of elliptic curves. Let the line move.}
 \begin{panel}
 \sub{Choose a centre for the star}{from the paper}
@@ -160,7 +160,7 @@ the integral Selmer lattice $\Sel(T)$ for $T=\Sym^5 T_7(E)(-2)$ by \S\S2 and 4.1
 \takeaway{The geometric class disappears. How can we tell whether the two arithmetic classes are independent?}
 
 
-\plate{2}{THREE REDUCTIONS}{Which combinations does each test miss?}
+\plate{2}{THREE REDUCTIONS}{The two cycle classes are independent modulo seven}
 {Write $a\,\cl(A)+b\,\cl(B)$ with $a,b$ modulo seven. A relation must give zero at every prime where we can measure it.}
 \begin{panel}
 \sub{Pair four slots and keep the fifth}{from the paper}
@@ -214,7 +214,7 @@ Every pair of rows works.
 \end{panel}
 \takeaway{The only invisible coefficient pair is $(0,0)$. There are at least two independent classes modulo seven.}
 
-\plate{3}{THE DESCENT}{How much room is left for another class?}
+\plate{3}{THE DESCENT}{Units contribute at most two independent directions}
 {The tests see the plane spanned by the cycles. To bound the entire Selmer group we must start with all possible classes.}
 \begin{panel}
 \sub{Eight lines, six choices above each}{from the paper}
@@ -269,7 +269,7 @@ dimension exactly two.
 \takeaway{The units allow at most two directions. A third would have to come from the class group.}
 
 
-\plate{4}{THE LAST POSSIBLE CONTRIBUTION}{How many digits force equality?}
+\plate{4}{THE LAST POSSIBLE CONTRIBUTION}{The two cycles form a basis of the 7-adic Selmer lattice}
 {A rational can have a large denominator and still be easy to recognize. The trick is to measure its distance from the integer one.}
 \begin{panel}
 \sub{Find the forbidden gap}{local argument}
@@ -335,7 +335,7 @@ directions, so the seven-primary Shafarevich--Tate group vanishes.
 \end{panel}
 \takeaway{The two cycles fill the seven-adic Selmer lattice. Can we see the same rank in the order of a zero?}
 
-\plate{5}{A DIFFERENT PRIME}{Can a cycle force a zero when the sign is positive?}
+\plate{5}{A DIFFERENT PRIME}{The class of $A$ remains nonzero modulo 29 over $F$}
 {To study $L(\Sym^5 E,s)$ at its centre $s=3$, keep $A$ and change the coefficient prime from seven to $29$.}
 \begin{panel}
 \sub{Two sums at the prime 71}{local argument}
@@ -391,7 +391,7 @@ sum $P$ over the diagonal, the \emph{period}.
 \end{panel}
 \takeaway{Fix the period once. We can now choose the precision at which to compare it with the Fano class.}
 
-\plate{6}{FROM THE PERIOD TO INERTIA}{Which part of the graph can the Fano class detect?}
+\plate{6}{FROM THE PERIOD TO INERTIA}{The Fano pairing detects only ramification of the other class}
 {At a place $w$ of $F$ chosen in \S6.7, the Fano class generates the unramified line. Its local pairing sees only ramification of the other class.}
 \begin{panel}
 \sub{Pull the test back along the graph}{from the paper}
@@ -454,7 +454,7 @@ possible.
 \end{panel}
 \takeaway{The period measures an intersection. We still have to show that the graph retains ramification at finite precision.}
 
-\plate{7}{GLOBAL RECIPROCITY}{How much of the period survives?}
+\plate{7}{GLOBAL RECIPROCITY}{Global reciprocity forces the central value over $F$ to vanish}
 {Count powers of a uniformizer $\varpi$ above $29$. Write $e=v_\varpi(29)$. Choose the precision $m=en$ first, then choose $w$ for that depth.}
 \begin{panel}
 \sub{A fixed cost at every depth}{from the paper}
@@ -510,7 +510,7 @@ supposition that the central value over $F$ is nonzero.
 \end{panel}
 \takeaway{The central value over $F$ vanishes. The precision can grow while all three losses stay fixed.}
 
-\plate{8}{THE RATIONAL FACTOR}{Which of the four factors vanishes?}
+\plate{8}{THE RATIONAL FACTOR}{For 176c2 the central zero has order two, matching the Selmer rank}
 {The four characters of the biquadratic field give four factors. The trivial character gives the function we started with.}
 \begin{panel}
 \sub{Eliminate the three twists}{local argument}
