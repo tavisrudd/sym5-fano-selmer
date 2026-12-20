@@ -43,6 +43,7 @@ digraph manuscript {
   "lem:trapezoid" [fillcolor="#ffffff", tooltip="absent"];
   "lem:vertex-scalar" [fillcolor="#ffffff", tooltip="absent"];
   "prop:class-number" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:cyclic-233" [fillcolor="#ffffff", tooltip="absent"];
   "prop:edge-maps" [fillcolor="#ffffff", tooltip="absent"];
   "prop:griffiths" [fillcolor="#ffffff", tooltip="absent"];
   "prop:hecke-value" [fillcolor="#ffffff", tooltip="absent"];
@@ -131,6 +132,9 @@ digraph manuscript {
   "arith-transport" [shape=note, fillcolor="#eeeeee"];
   "arith-trapezoid" [shape=note, fillcolor="#eeeeee"];
   "arith-units" [shape=note, fillcolor="#eeeeee"];
+  "cyclic-duality" [shape=note, fillcolor="#eeeeee"];
+  "cyclic-finite" [shape=note, fillcolor="#eeeeee"];
+  "cyclic-ramification" [shape=note, fillcolor="#eeeeee"];
   "two-markings-29" [shape=note, fillcolor="#eeeeee"];
   "analytic-allen" -> "cor:companion-rank" [style=dotted];
   "analytic-allen" -> "lem:fixed-annihilator" [style=dotted];
@@ -266,6 +270,9 @@ digraph manuscript {
   "cor:kummer" -> "thm:sha-seven" [style=solid];
   "cor:kummer" -> "thm:upper-bound" [style=dashed];
   "cor:two-plus-delta" -> "thm:upper-bound" [style=solid];
+  "cyclic-duality" -> "prop:cyclic-233" [style=dotted];
+  "cyclic-finite" -> "prop:cyclic-233" [style=dotted];
+  "cyclic-ramification" -> "prop:cyclic-233" [style=dotted];
   "def:cycles-AB" -> "prop:griffiths" [style=dashed];
   "def:cycles-AB" -> "prop:independence" [style=dashed];
   "def:cycles-AB" -> "prop:reciprocal-pair" [style=dashed];
@@ -305,6 +312,8 @@ digraph manuscript {
   "lem:elliptic-image-29" -> "lem:spherical-globalization-29" [style=solid];
   "lem:elliptic-image-29" -> "lem:trace-lattice" [style=dashed];
   "lem:elliptic-image-29" -> "lem:trace-lattice" [style=solid];
+  "lem:elliptic-image-29" -> "prop:cyclic-233" [style=dashed];
+  "lem:elliptic-image-29" -> "prop:cyclic-233" [style=solid];
   "lem:elliptic-image-29" -> "thm:actual-packet-comparison" [style=dashed];
   "lem:elliptic-image-29" -> "thm:actual-packet-comparison" [style=solid];
   "lem:elliptic-image-29" -> "thm:analytic-order" [style=solid];
@@ -370,6 +379,8 @@ digraph manuscript {
   "lem:sym5-local" -> "lem:central-derivative" [style=solid];
   "lem:sym5-local" -> "lem:sym5-analytic" [style=dashed];
   "lem:sym5-local" -> "lem:sym5-analytic" [style=solid];
+  "lem:sym5-local" -> "prop:cyclic-233" [style=dashed];
+  "lem:sym5-local" -> "prop:cyclic-233" [style=solid];
   "lem:test-boundary" -> "prop:integral-reciprocity" [style=dashed];
   "lem:test-boundary" -> "prop:integral-reciprocity" [style=solid];
   "lem:test-boundary" -> "thm:quadratic-transfer" [style=solid];
@@ -461,6 +472,8 @@ digraph manuscript {
   "thm:analytic-order" -> "cor:companion-rank" [style=solid];
   "thm:fano-class-29" -> "lem:elliptic-image-29" [style=dashed];
   "thm:fano-class-29" -> "lem:elliptic-image-29" [style=solid];
+  "thm:fano-class-29" -> "prop:cyclic-233" [style=dashed];
+  "thm:fano-class-29" -> "prop:cyclic-233" [style=solid];
   "thm:fano-class-29" -> "thm:analytic-order" [style=solid];
   "thm:fano-class-29" -> "thm:saturated-29" [style=dashed];
   "thm:graph-functional" -> "cor:independence" [style=solid];
@@ -469,6 +482,8 @@ digraph manuscript {
   "thm:graph-functional" -> "prop:independence" [style=solid];
   "thm:graph-functional" -> "thm:fano-class-29" [style=dashed];
   "thm:graph-functional" -> "thm:saturated-29" [style=dashed];
+  "thm:saturated-29" -> "prop:cyclic-233" [style=dashed];
+  "thm:saturated-29" -> "prop:cyclic-233" [style=solid];
   "thm:selmer-basis" -> "cor:cycles-units" [style=solid];
   "thm:selmer-basis" -> "thm:analytic-order" [style=dashed];
   "thm:selmer-basis" -> "thm:analytic-order" [style=solid];

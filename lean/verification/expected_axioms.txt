@@ -1,8 +1,13 @@
 # Fully qualified terminal: exact kernel-reported axiom list
+TavisRudd.Papers.Sym5FanoSelmer.AnalyticOrder.order_two: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.CentralOrder.order_two: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.annihilator: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.extend: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.candidates: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.extend: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.reached: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DescendingSearch.suffix_reached: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.DetectorDepth.full: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.Five: none
 TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.Markings: none
 TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.changed_transport: propext, Quot.sound
@@ -30,6 +35,7 @@ TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.w97: propext, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.z23: propext, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.z653: propext, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.z97: propext, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.DirectOrder.order_two: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.charge_suffix: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.enumeration: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DirectedEnumeration.passes: propext, Classical.choice, Quot.sound
@@ -41,11 +47,60 @@ TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.excess: propext, Classical.choi
 TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.excess_le: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.shifted: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.DirectedRounding.suffix_bound: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Discrete.finish: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Discrete.image: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Discrete.killed: propext, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Discrete.quotient: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Discrete.upper: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.EllipsoidBox.coordinate_sq: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.EllipsoidBox.mem_box: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.EllipsoidBox.radius: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.determinant: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.fixed_zero: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.no_invariants: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.power: none
+TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.restricted: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.survives: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.graphs: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.inputs: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.correction: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.denominator: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.lifts: propext
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.numerator: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows71: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows971: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.sign: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.weights: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.IntegralPair.basis_of_residual_pair: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.IntegralPair.spans_of_independent_image: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.LatticeImage.coordinates: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.assemble: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.graphs: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.laws: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.add: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.averages: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.bits: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.charts: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.constantTerm: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.controls: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.full: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.generators: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.inv: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.kernelTest: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.linear: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.minimal: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.onChart: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.reciprocal: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.root_points: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.sub: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.target_logs: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.transport: none
+TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.velu: none
+TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.index_kills: propext
+TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.injective: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.zero: propext
+TavisRudd.Papers.Sym5FanoSelmer.OnePlace.killed: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.OnePlace.zero: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.absolute_error: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.corrected: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.corrected_le: propext, Classical.choice, Quot.sound
@@ -53,6 +108,17 @@ TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.error_le: propext, Classical.cho
 TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.index_bound: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.PackingEstimate.value: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.PackingSearch.reduced_bound: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PairExtension.extend: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PairExtension.split: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.exhaust: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.obstruction: propext, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PrimitiveCorrection.exists_primitive: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PrimitiveRestriction.survives: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.prescribe: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.quotient_baer: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.QuadraticSigns.vanish_of_two_restrictions: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.isolate: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.nonzero: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.boundary_example: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.endpoint_bounds: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.eq_of_gap: propext, Classical.choice, Quot.sound
@@ -76,6 +142,8 @@ TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.root: propext, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.scale: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.target: propext, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ReciprocalModels.targetChange: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.exclude: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.tests: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.change_columns_iff: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.family_minors: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.independent_of_minor: propext, Classical.choice, Quot.sound
@@ -84,6 +152,14 @@ TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.proportional_minor: propext, Quot.s
 TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.rescale_minor_iff: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.simultaneous_vanishing: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.ResidualPair.three_minors: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Restriction.correct: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Restriction.fixed: propext, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Restriction.injective: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Saturation.Reduction: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Saturation.independent: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Saturation.minor: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Saturation.residueScalars: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Saturation.saturated: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.basis_of_detector_and_index_data: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.basis_of_detector_and_unit_logs: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.defect_eq_zero: propext, Classical.choice, Quot.sound
@@ -95,10 +171,20 @@ TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.residual_bound: propext, Classical.c
 TavisRudd.Papers.Sym5FanoSelmer.SelmerBasis.unit_plane: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_classes: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_detectors: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.annihilates_values: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.exists_detecting: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.Reduction: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.basis_of_reduction: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.finrank_reduction: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SevenAdic.residueScalars: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.basis_and_quotient: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.indexData: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.Coordinate: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.cancel: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.count: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.divisible: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.project: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.same: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.allowed: none
 TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.either_sign: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.norm_test_neg: propext, Quot.sound
@@ -108,6 +194,14 @@ TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.reflected_of_bounds: propext, Class
 TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.representative_mem: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.representatives: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.SignedSearch.spent_neg: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.kernel_of_coordinates: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.loss: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.nilpotent_obstruction: propext, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.separate: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.TrivialRestriction.kernel: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Truncation.depth: propext, Quot.sound
+TavisRudd.Papers.Sym5FanoSelmer.Truncation.pairing_unit: propext
+TavisRudd.Papers.Sym5FanoSelmer.Truncation.survives: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.directLogs: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.direct_det: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.Sym5FanoSelmer.UnitIndex.finite_coprime: propext, Classical.choice, Quot.sound

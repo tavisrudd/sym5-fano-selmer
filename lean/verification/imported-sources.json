@@ -752,6 +752,42 @@
           "matched": "Use the three certified twists and exclude the prescribed bad places."
         }
       ]
+    },
+    "cyclic-ramification": {
+      "citation": "HattoriRamification",
+      "pinpoint": "§2.4, Theorem 2.19 and the paragraph following it, with the indexing of §2.4",
+      "used": "The Fontaine–Abrashkin bound for a torsion crystalline representation killed by p.",
+      "conventions": [
+        {
+          "aspect": "weights and numbering",
+          "requirement": "The base is absolutely unramified, weights are in [0,r] with r at most p−2, and the upper index in this source is Serre's plus one.",
+          "matched": "The base is ℚ₂₉ and the extensions have width five after an unramified coefficient twist. The subquotients are killed by 29 even for j=28. A common Tate twist and duality preserve the wild kernel. Use Serre index greater than 5/28."
+        }
+      ]
+    },
+    "cyclic-duality": {
+      "citation": "MazurRubinSystems",
+      "pinpoint": "Definition 1.1.6(iv) and Theorem 2.3.4(ii)",
+      "used": "Orthogonality of the localization images for nested Selmer structures.",
+      "conventions": [
+        {
+          "aspect": "Tate dual",
+          "requirement": "Use the two dual comparisons with complementary conditions.",
+          "matched": "The symmetrized Weil form identifies M with its Tate dual. The other conditions are self-annihilating and strict and unrestricted at 233 are complementary."
+        }
+      ]
+    },
+    "cyclic-finite": {
+      "citation": "BlochKato",
+      "pinpoint": "Proposition 3.8 and Corollary 3.8.4",
+      "used": "Local orthogonality and dimension of the finite space.",
+      "conventions": [
+        {
+          "aspect": "de Rham condition",
+          "requirement": "Count the de Rham quotient plus the invariant dimension and use Tate dual coefficients for orthogonality.",
+          "matched": "The twists at 29 are unramified and the representations crystalline. Three positive Tate weights contribute per coefficient dimension and the invariant term vanishes. Orthogonality is used on the untwisted pair."
+        }
+      ]
     }
   }
 }

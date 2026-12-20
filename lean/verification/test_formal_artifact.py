@@ -113,6 +113,15 @@ class Correspondence(unittest.TestCase):
             with self.subTest(field=field):
                 self.assertIn(expected, self.run_check({path: json.dumps(data)}))
 
+    def test_type_body_at_column_zero(self):
+        path = Path("wrapped-type")
+        for prefix in ("@", "info: X/AxiomAudit.lean:1:0: "):
+            text = (prefix + "X.first : let A :=\n  Nat;\nhave a := 0;\na = 0\n"
+                    + prefix + "X.second : True\nBuild completed successfully (2 jobs).")
+            with patch.object(Path, "read_text", return_value=text):
+                self.assertEqual(audit.observed_types(path, "X"), {
+                    "X.first": "let A := Nat; have a := 0; a = 0", "X.second": "True"})
+
     def test_elaborated_types(self):
         types = audit.expected_types()
         axioms = audit.expected_axioms()
@@ -122,6 +131,12 @@ class Correspondence(unittest.TestCase):
                 f"'{k}' does not depend on any axioms" for k, v in axioms.items()]
         rows.extend(f"@{k} : {v}" for k, v in types.items())
         self.assertEqual(self.run_check({log: "\n".join(rows)}, log), "")
+        transport = next(k for k in types if k.endswith(".DetectorRows.changed_transport"))
+        wrapped = "\n".join(rows).replace(types[transport], types[transport].replace("; ", ";\n", 1))
+        self.assertIn(";\nalt =", wrapped)
+        self.assertEqual(self.run_check({log: wrapped}, log), "")
+        self.assertIn("elaborated type mismatch",
+                      self.run_check({log: wrapped.replace(";\nalt =", ";\nalt ≠", 1)}, log))
         for diagnostic in ["error: failed", "AxiomAudit.lean:5:0: error: failed"]:
             self.assertIn("error diagnostic", self.run_check({log: "\n".join(rows + [diagnostic])}, log))
         for query in ["#check @", "#print axioms "]:

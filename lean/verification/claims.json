@@ -19,7 +19,37 @@
     "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.SelmerBasis",
     "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.PackingEstimate",
     "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.PackingSearch",
-    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.SelmerComparison"
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.SelmerComparison",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.TorsionQuotient",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.PrincipalExtension",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.CoefficientMap",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.SeparatingCharacter",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.Truncation",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.OnePlace",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.Reciprocity",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.RationalFactor",
+    "TavisRudd.Papers.Sym5FanoSelmer.Analysis.CentralOrder",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.AnalyticOrder",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.LocalConditions",
+    "TavisRudd.Papers.Sym5FanoSelmer.Cohomology.Restriction",
+    "TavisRudd.Papers.Sym5FanoSelmer.Cohomology.OddTorsion",
+    "TavisRudd.Papers.Sym5FanoSelmer.Cohomology.TrivialRestriction",
+    "TavisRudd.Papers.Sym5FanoSelmer.Topology.PrimitiveCorrection",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.QuadraticSigns",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.PrimitiveRestriction",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.PairExtension",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.GraphWeights",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.MarkedPoints",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.FrobeniusFive",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.Saturation",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.PrimaryLift",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.SevenQuotient",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.Discrete",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.LatticeImage",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.SevenComparison",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.GraphProjection",
+    "TavisRudd.Papers.Sym5FanoSelmer.Arithmetic.DetectorDepth",
+    "TavisRudd.Papers.Sym5FanoSelmer.PaperFacing.DirectOrder"
   ],
   "axiom_audit_module": "TavisRudd.Papers.Sym5FanoSelmer.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.Sym5FanoSelmer",
@@ -44,7 +74,7 @@
       "objects": "Two elements of a finite free seven-adic module S and their images in its residue tensor. The intended module is the integral Selmer lattice for 176c2.",
       "hypotheses": "For the section 5 argument take a finite free submodule S of an ambient ℤ₇-module H. Supply membership of the ordered pair in S, independence in the reduction of H, the upper bound two on the dimension of the reduction of S, and a linear equivalence from the rational extension of S to a space D. The detector variant derives independence from the two ambient rows. The separate criteria for an abstract lattice require the following inputs. Two evaluations give the rows at 23 and 97. The residue tensor embeds in the kernel of the forms extending the unit rows. The dimension defect is bounded by the seven-adic valuation of the numerator. Supply the ratio identity, denominator bound and two enclosures. The first criterion assumes the positive denominator divides an index prime to seven. The second derives positivity and coprimality for the quotient by a subgroup with lifts of both projected tables and their translates, under the reduction and evaluation hypotheses of lem:index-prime.",
       "conclusion": "The seven-adic étale Abel–Jacobi classes of A and B form a basis of Sel(T) over ℤ₇. In particular H¹_f(ℚ,V) has dimension two over ℚ₇.",
-      "cautions": "Lean does not construct the Selmer lattice or the Abel–Jacobi classes, show membership or freeness, identify the scalar extension with rational Selmer cohomology, or verify the arithmetic inputs. The passage from the inverse image in H¹(G_{ℚ,Σ},T) to an ambient submodule in H¹(ℚ,T) also requires an external identification.",
+      "cautions": "Lean does not construct the Selmer lattice or the Abel–Jacobi classes, show membership or freeness, identify the scalar extension with rational Selmer cohomology, or verify the arithmetic inputs. The passage from the inverse image in H¹(G_{ℚ,Σ},T) to an ambient submodule in H¹(ℚ,T) also requires an external identification. SevenComparison.basis_and_quotient reuses the same unit data for the discrete bound.",
       "statement_digest": "c21a2122cc99aa17c0676415ee8f11612c46e745807475183331d4d0e7202ffe",
       "terminal_digest": "179f19b9674b980748e68da2f1ae3f109935d22c454194f302d34a25ed6c5697",
       "proof_route": "Section 5 cites injectivity on the entire reduction. Lean tensors the inclusion and pulls back independence of just the two images. It then lifts the basis and transports dimension along the given comparison. The separate criterion using unit logs applies the log calculation directly to the larger denominator subgroup, avoiding the intermediate divisibility argument.",
@@ -57,7 +87,7 @@
       "objects": "Symmetric fifth of 176c2 at three.",
       "hypotheses": "Use the functional equation, derivative enclosure, companion certificates and direct integral reciprocity.",
       "conclusion": "Entire with symmetric completion, second derivative in (40.146611,40.146971) and exact order two, equal to the seven-adic rank.",
-      "cautions": "The lower bound at 29 obstructs a nonzero value over F. Three other factors must be separated.",
+      "cautions": "The lower bound at 29 obstructs a nonzero value over F. Three other factors must be separated. The auxiliary AnalyticOrder.order_two in lean/verification/README.md concerns arbitrary analytic germs under graph production, independent pairing laws, comparisons and numerical bounds. It does not identify the actual L-function or prove the rank equality. DirectOrder.order_two further derives the detector depth and prescribed coordinate from the comparisons in lean/verification/README.md.",
       "statement_digest": "f50481bdd399bfa8167632c955904352ef7db3e0107bce5992a3a35ef0878ffe"
     },
     {
@@ -661,7 +691,7 @@
       "objects": "Cycle A, its class z for Sym⁵ T₂₉(E)(−2) and the graph evaluation at 71.",
       "hypotheses": "Apply the integral projector at 29 and use the two marked specializations at 71.",
       "conclusion": "The class z belongs to H¹_f(ℚ,T₂₉). Its mod-29 graph evaluation is the Kummer class of (20,32) of order 29 and its rational restriction to F is nonzero.",
-      "cautions": "The smoothness list does not include 71. The test is rerun there and the graph argument adapted at 29. Rational nonvanishing uses Frobenius at 5 and corestriction from F.",
+      "cautions": "The smoothness list does not include 71. The test is rerun there and the graph argument adapted at 29. Rational nonvanishing uses Frobenius at 5 and corestriction from F. See lean/verification/README.md for auxiliary mod-29 detector calculations and conditional implications. Construction of the classes and geometric comparisons remain open.",
       "statement_digest": "1044204b73887a5a2a99a2a0f11f80865329ae116a0e3640a0af1c16f2bb4d99"
     },
     {
@@ -671,7 +701,7 @@
       "objects": "Classes of A and B in the 29-adic integral Selmer group.",
       "hypotheses": "The two good specializations at 71 and 971 with the marked graph transport.",
       "conclusion": "A and B span a saturated free summand of rank two.",
-      "cautions": "This gives no upper bound at 29. The graph rows are computed outside Lean.",
+      "cautions": "This gives no upper bound at 29. The graph rows are computed outside Lean. See lean/verification/README.md for auxiliary mod-29 detector calculations and conditional implications. Construction of the classes and geometric comparisons remain open.",
       "statement_digest": "04c8b46ca36c38d239ed228695ab197e98d3cd6994d82f7e45804ef2af2b7b12"
     },
     {
@@ -681,7 +711,7 @@
       "objects": "Tate module over the biquadratic field and its normalized fifth power.",
       "hypotheses": "Use the trace −1 at 3, the Tate parameter of valuation three at 11 and the nonzero reduction at 71.",
       "conclusion": "The image on T₂₉(E) over F is GL₂(ℤ₂₉). T[1] remains absolutely irreducible over F(μ₂₉). The class z has order 29ⁿ in H¹(F,T[n]) for every n ≥ 1.",
-      "cautions": "The cohomology assertion concerns the Fano class.",
+      "cautions": "The cohomology assertion concerns the Fano class. DetectorDepth.full treats only the order assertion under explicit cohomological comparisons.",
       "statement_digest": "020e6f70e771fcd9f2843f96e60f61ab0355cf9396668fdf4297b7d039f89928"
     },
     {
@@ -761,7 +791,7 @@
       "objects": "Graph class in the finite even representation.",
       "hypotheses": "Nonzero central value over F and m greater than the period valuation plus the fixed loss.",
       "conclusion": "The graph class in H¹(F,Tₘ) has singular coordinate at w equal up to a unit to the period times the uniformizer to a fixed power h₀ independent of n and w. It is unramified outside w and a fixed finite set and satisfies the torsion crystalline condition in [−3,2] at 29.",
-      "cautions": "A nonzero coordinate alone would not suffice.",
+      "cautions": "A nonzero coordinate alone would not suffice. See lean/verification/README.md for the auxiliary coefficient map after descent. The geometric class, specialization and local conditions remain open. GraphProjection.graphs derives the desired coordinate assuming the arbitrary-functional pushout rule and boundary data.",
       "statement_digest": "52f19133759b1252a986902f5a57755cb9adc75d613490ad12737d4e3c27a603"
     },
     {
@@ -771,7 +801,7 @@
       "objects": "The discrete Bloch–Kato Selmer quotient at seven for V/T.",
       "hypotheses": "Use the local finite conditions, residual descent with δ=0 and the integral rank-two Selmer basis.",
       "conclusion": "The quotient by the image of the rational Selmer group is zero.",
-      "cautions": "Divisibility of the rank-two image gives exactness on seven-torsion. The result is independent of the analytic order and height comparison.",
+      "cautions": "Divisibility of the rank-two image gives exactness on seven-torsion. The result is independent of the analytic order and height comparison. See lean/verification/README.md for the conditional discrete quotient criterion. The arithmetic comparisons, local conditions and identification of the rational image remain external. SevenComparison.basis_and_quotient derives the rational image description from the basis and an exact kernel comparison.",
       "statement_digest": "a1252f64285545f178fa30506642514b3b5f935cb88e44cdba8e18a285ad0c33"
     },
     {
@@ -811,8 +841,18 @@
       "objects": "Normalized fifth symmetric power over an imaginary quadratic field M.",
       "hypotheses": "Non-CM elliptic curve over the rationals, good at ℓ with full mod-ℓ image, ℓ ≥ 29, ℓ − 1 divisible by a prime ≥ 7, (ℓ − 1)/gcd(ℓ − 1, 10) > 7, M unramified at ℓ, both central values nonzero.",
       "conclusion": "The rational and integral Bloch–Kato groups over M at ℓ vanish.",
-      "cautions": "No vanishing claim for the torsion quotient. The cyclic extension and weight comparisons are external to Lean.",
+      "cautions": "No vanishing claim for the torsion quotient. The cyclic extension and weight comparisons are external to Lean. See lean/verification/README.md for PrimitiveRestriction.survives and QuadraticSigns.vanish_of_two_restrictions. The scalar action, arithmetic comparisons, vanishing of both source groups and lattice injection require separate proofs.",
       "statement_digest": "4a272e6f7e29a0baf95bb362eb3304ebb2966fdfeb8cee113ad771802837c9b1"
+    },
+    {
+      "manuscript_label": "prop:cyclic-233",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The discrete normalized fifth power over the degree-29 subfield of the 233rd cyclotomic field and its character twist over the rationals.",
+      "hypotheses": "Use the saturated pair at 29, discrete image conditions and a faithful order-29 character of conductor 233.",
+      "conclusion": "Twist vanishing, minimal residual dimension over the cyclic field and bijective base localization are equivalent. The strict comparison holds through length 27 and through 28 with surjective localization.",
+      "cautions": "No verification of any equivalent condition or of a rank upper bound at 29. The argument is entirely outside Lean.",
+      "statement_digest": "f4b40e922caf4fcf39b9fc8b4e766e7bfa968509f4d1f68a82824bda78a7ee07"
     }
   ],
   "machinery": [
@@ -844,12 +884,482 @@
     {
       "declaration": "TavisRudd.Papers.Sym5FanoSelmer.DetectorRows.changed_transport",
       "reason": "An altered transport multiplier gives a control for the distinction between exact evaluation and rank.",
-      "terminal_digest": "07d2c708e3ec9550a0793cd8b8040009c0047792d740c9b9f0ee4d87fd759f10"
+      "terminal_digest": "8394765c8443a61a62ebc4ee065ab475cd995373afa31f00037577c010d16829"
     },
     {
       "declaration": "TavisRudd.Papers.Sym5FanoSelmer.RationalSeparation.boundary_example",
       "reason": "This example tests strictness at the separation threshold.",
       "terminal_digest": "cd9b206f3a86b12f309e2cff2060a7ff63982c10829d5c20c0ddfa601b4a880d"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.kernel_of_coordinates",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 6–13. Injective scalar coordinates give the kernel condition. The rational decomposition is an input.",
+      "terminal_digest": "20bf4100ed955befaa581b1759c6ce585ff02503f28d9db1ed9b133236fbdf13"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.separate",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 6–13. Separation on U/xU assuming the operator identities upstairs.",
+      "terminal_digest": "3cecb8b90e8fa424b0f405ab480a52aaac6e4e4fec768a08227637d4852d7a81"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.loss",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 19–24. Convert death in the quotient to a loss estimate assuming the boundary test.",
+      "terminal_digest": "d8af8e6c270fbed52956da0c98178f76d0072c2c3a1ec00e61f92c01dc2bcfd2"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.nilpotent_obstruction",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 6–13. Negative control for separation on a square-zero block.",
+      "terminal_digest": "7160699cb348d889f14ac8ea8253cbf434636c12aa12f65fc9449dbcfe3e3851"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.quotient_baer",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 29–34. Ideal extension for any nonzero modulus over a principal ideal domain.",
+      "terminal_digest": "ae6ff90359f5c2fda37bfd289bc0213ce4005eb465612f80e24f49be1cbc747f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.prescribe",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 26–34. Annihilator containment and the ideal criterion suffice to prescribe a cyclic value.",
+      "terminal_digest": "4290c74560fb6f13c03341db37bb388c67dfd2ee9418588a35a5345578c8156c"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.annihilator",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 26–27. Pass from powers to the full annihilator in the truncated valuation ring.",
+      "terminal_digest": "12d27b1ba4bc61b7f1bbb8a9a3ac42622412c878fab551e8343a078d95d69bca"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.extend",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 19–34. Prescribe the period multiple after descent, conditional on the kernel comparison, boundary test and period divisibility.",
+      "terminal_digest": "4dd1ef9653403d894b4c42934b3c7628e011ae5e0f3be61102564c513a54ce4f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.exists_detecting",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:116–121. Separate a nonzero coefficient by one character of the whole additive group.",
+      "terminal_digest": "fe15bcc31e40c05be738b910d31db1e181f9e04c9d715835624e2aaed286cdcc"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.annihilates_values",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:116–124. The fixed exponent killing the source kills every character value.",
+      "terminal_digest": "25b2f3a8e2a2135932d8e597131de34f312b7ea80a54f60bd7c4f643aa8b3dc4"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Truncation.survives",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:108–116. The image of a power times a unit is nonzero exactly below the precision.",
+      "terminal_digest": "35a011460b91b6a4c4ff3ea89a5d264e57a7f3dbc3f9a7fe803d87fec7c7185a"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Truncation.pairing_unit",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:108–115. Multiply the prescribed coordinate, the exceptional-place multiplier and a local unit before reduction.",
+      "terminal_digest": "397484deb39b8615b4daf10452f8982896aa37d6f8176121dd12ccfda6a9db44"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Truncation.depth",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:97–109. Choose depth above a threshold after fixing all three losses.",
+      "terminal_digest": "4f62da443115511c636afd355fcac8ca900ed47429d1fede038031fc4cda0da2"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.OnePlace.killed",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:116–124. At precision en the coefficient group is killed by 29^n.",
+      "terminal_digest": "14a99534b737d5d93009bd262e43215825911a6c18bf492aef91d9f786b270cd"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.OnePlace.zero",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:116–132. The same character at every place detects a lone nonzero invariant even for character-dependent supports.",
+      "terminal_digest": "65c90c39d156533e872326dcaebd5757f5048c3fadf1d7327b3e60f91cc4b901"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.tests",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:97–132. Quantifier order for local invariants at varying places, including local comparisons and global reciprocity as assumptions.",
+      "terminal_digest": "2f6a1b3d3fac2e97f49646a60acebc768fe9a6a68af273b50eaa586cff315c2e"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.exclude",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:97–132 and 06e-companions:162–171. Fixed losses and exact period valuation contradict the tests at large depth.",
+      "terminal_digest": "e3b08e7cab0f02f80e2263f005b23f2b16152911ed6bb9e99ac18b5b28e3c800"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.nonzero",
+      "reason": "Auxiliary to thm:analytic-order, sections/06-analytic-order:350–359. A positive lower endpoint for the real part forces nonvanishing.",
+      "terminal_digest": "60154a9ba20e3b03fa47635e143e48a2dee07c6bd6a4971b132efebe8717cbdd"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.isolate",
+      "reason": "Auxiliary to thm:analytic-order, sections/06-analytic-order:342–373. The Artin product and three strict enclosures isolate the rational zero.",
+      "terminal_digest": "44bbe11da5d08f10d851aaec33553494b1de53e94b680695aa0dd305e7514ce1"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.CentralOrder.order_two",
+      "reason": "Auxiliary to thm:analytic-order, sections/06-analytic-order:336–339,372–375. Differentiate reflection of the analytic completion and remove the factor at a zero to compute the order.",
+      "terminal_digest": "20de337a9ef51b8b3c391f16dde502250e95cf7abe79c19442baa61b627eccbf"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.AnalyticOrder.order_two",
+      "reason": "Auxiliary to thm:analytic-order, sections/06-analytic-order:333–379. Combine the conditional one-place obstruction, product identity, enclosures and analytic germ. No proof of the arithmetic inputs or the Selmer rank comparison.",
+      "terminal_digest": "3d2784fb6acf51b573197b71d871426d3a065dff50bb70501401dd30fd4065d9"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.graphs",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-integral-reciprocity:15–28 and 06c-coordinate:108–115. A family of global classes with primitive test places, finite and unramified conditions and the prescribed singular coordinate.",
+      "terminal_digest": "b39d7137b1905d615260d88dee9f175e2e81f94a634ac04b4890f9ef12ea4c05"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.laws",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:97–132. Separate global sum and local evaluation rules for arbitrary classes, including exceptional thresholds uniform in depth.",
+      "terminal_digest": "57f040e2d76455d8999622fe480798a22e866e42606834c7fbcf4ad1e15e9f7d"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.assemble",
+      "reason": "Auxiliary to thm:analytic-order, sections/06c-coordinate:97–132. Take the maximum exceptional threshold, classify places and combine local evaluations with the sum formula.",
+      "terminal_digest": "992eef8bfa0942c2b81b7eb9cb80853077d2f38ba41e2a471c96d56c90feefc3"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Restriction.fixed",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. A cocycle vanishing on a normal subgroup takes values fixed by it.",
+      "terminal_digest": "e4eadd7cf39f123e4ae1d305f89b0598e3f4687d38f0452cf5ee19e54143fa45"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Restriction.correct",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. The same correcting vector works globally when the subgroup fixes only zero.",
+      "terminal_digest": "c3a124cacad8742272f792930f0ce0a5ddd07b230b4ec573f56cd7f0250fcbf5"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Restriction.injective",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. Injectivity of the abstract first cohomology restriction under the fixed vector hypothesis.",
+      "terminal_digest": "3e3d0bb6095a903c898f636fdd11d69ef83d04a3fef8e76e4ab5d530ebcae25a"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.zero",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. A self-negative element killed by an odd integer is zero.",
+      "terminal_digest": "cf62c8017cd0eada738eb8e3a18f33f65fb7ef006188c4cd826b9e57b2739410"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.injective",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. Restriction for modules killed by 29^n given an element acting by negation in the normal subgroup.",
+      "terminal_digest": "ecc774ad969cd9778e3ff062877d64de15a4f65c06343468669edf93409243cf"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.index_kills",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. Multiplication by 58 kills a class annihilated by 29.",
+      "terminal_digest": "9b0d2fe39870ac16c613bb5031edaebf2f1ee416b18692ee766b1ccf8dec3d5f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.TrivialRestriction.kernel",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. Counterexample for a trivial action with nonzero invariants.",
+      "terminal_digest": "df1b593677a8f90f07742baa3e4fda88f6627e604416f0e4e41c23806e7c1c09"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PrimitiveCorrection.exists_primitive",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. Compactness gives a maximal correction depth and continuous division for a nonprincipal integral cocycle.",
+      "terminal_digest": "493a52340a09edb2862d2448942297542ba0d07082a35bd9ea13f5cb36a1c9ed"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.QuadraticSigns.vanish_of_two_restrictions",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, Both eigenspaces. Projectors give vanishing assuming both eigenspaces are covered by zero groups and the lattice map is injective.",
+      "terminal_digest": "9fb1e80f1a18ee43d966fbc8d88abaf23532d11335b3479e6f3aa5d638ef82dd"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PrimitiveRestriction.survives",
+      "reason": "Auxiliary to thm:quadratic-transfer, sections/06f-transfer.tex, The auxiliary field at ℓ = 29. A supplied integral nonprincipal cocycle yields a continuous primitive representative with nonzero restricted reduction given an equivariant quotient and scalar action.",
+      "terminal_digest": "a46cdff41b3c129627dced05f80415df6d224ef5ba5a2badac0e73ddc22b5ae7"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PairExtension.extend",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. Two independent reductions lift to the first summand of an integral basis of the finite free module. The complement has arbitrary size.",
+      "terminal_digest": "d341b09c5634e13bf7eb987a93631cf44550f3f8aaca48feb7267f7652871c74"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PairExtension.split",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. Projection onto the span of the chosen basis vectors splits its inclusion. Over a domain with torsion-free ambient module this also gives the nonzero-scalar divisibility test for saturation.",
+      "terminal_digest": "1e08dc0da1831d54b82a9f281db0bcfb41ccab33a375c5a86e60fd4d6e00d150"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.denominator",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. Denominator of the five-slot formula.",
+      "terminal_digest": "2b593d3995fed315b735db69a4deaad0333c202ce9b48337ddf29026ad7df6ed"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.correction",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. Polynomial multiplying the residual tensor in the two-slot calculation.",
+      "terminal_digest": "4156c989ee79cf960ecd65954f0d2830806686d1ce457bfc8bc313a3a282befd"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.numerator",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. The five-slot numerator, including the vanishing first coefficient.",
+      "terminal_digest": "6bd7cc858ff3fb71518d49e8b555876596a357d1fbee889fe0fcdfbe38215e81"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.sign",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. The supplied conjugate sum and oriented normalization give opposite signs at 71. Four is the cup scale and two is the inverse-surface factor.",
+      "terminal_digest": "5421672b471986435618435a316b237441b659876fb062d53a170e390905331f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.weights",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. The two denominators and the normalized polynomial rows. The unit rows in the certificate become these rows after multiplying by eight.",
+      "terminal_digest": "9ac49709280d0a126ecf6132b8f7419634c6128dd0efc7adbd1de4c07db9e6d8"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows71",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. At 71 the two marked z rows are followed by the two w rows. The short formula uses the second and fifth slots.",
+      "terminal_digest": "c0432f9a88ac5abff0e7250174073aeba7f1e12076b988531cef571e632bbe86"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows971",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. The two signs of each marking at 971 give the same root logarithm.",
+      "terminal_digest": "8537817b82569ed9fc61f526a16db201473a04a7fa9be8fc1e126fab86f1c58e"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.lifts",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 118–137, 170–190. The primary projections kill the prime-to-29 component and act as identity modulo 29. The displayed lifts use the full root generators.",
+      "terminal_digest": "67b6707599d3a24c6891ca3e3f47b66895307a6f6844e3cef34c30cbb4a44414"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.sub",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Field subtraction on representatives at a positive prime.",
+      "terminal_digest": "d7f86c31a88933cb1eecc14035a944e47756c57b1a5c064ed533c099ba505ee5"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.inv",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Fermat inverse at a nonzero denominator in the prime field.",
+      "terminal_digest": "6ce19151f0967e788be3d6c04ea16569d4188ee11d8bae96d9a6342a68bfe0f3"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.add",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Affine chord and tangent formula for y² = x³ + b x² + a x + c. Equal abscissas with opposite ordinates give infinity.",
+      "terminal_digest": "c5c6ff698ef12e4f036cb1c9d7b2e125854a8b99bbdb237b5b55c9ce7295ccdc"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.bits",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Binary multiplication using the low bits of the scalar. Ten bits suffice for every scalar in the two certificates.",
+      "terminal_digest": "dfb3d7c82462188e169d42277af5f3e5f9eec16401303a5ac7368a22455f9ae0"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.velu",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Evaluate the degree-three Vélu formula at parameter −11 with kernel abscissa −768. The ordinate uses the derivative of the abscissa.",
+      "terminal_digest": "cb396152a60a093bdd3644b4512d997b66eb172b07d4a4fd5a7602cbc4864fed"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.reciprocal",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Transport the reciprocal chart by division by the square and cube of −21/11. Its inverse is −11/21.",
+      "terminal_digest": "9d82da783bfd753ee3548d157cb1b1589dca866c58ee01edbaaf27b2535c08ce"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.minimal",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Move from the quotient to the minimal model of 176c2.",
+      "terminal_digest": "91454dcb52790732920eee56fb6c4c174e666f8e55f4b7476ceeb43c6d5246a7"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.kernelTest",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. The nonzero 3-division abscissa satisfies the division polynomial, and the ordinate square is nonzero. The degree-three kernel therefore has two opposite finite points over the algebraic closure.",
+      "terminal_digest": "ca2ab8764608b51d016656cef8d294387e13b72afe3db0283ea1334534ea8eff"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.linear",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Linear coefficient of the Vélu quotient.",
+      "terminal_digest": "bffcba44328dc69214dfb2f637ee40eba70b8b276f4825cc876c985b5c5b8550"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.root_points",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Both root generators at each prime are tested with their own equation. The zero logarithm at 71 gives infinity.",
+      "terminal_digest": "b84542dd6b4e2f8432a814e096da1dcec61cae843fd4525b7848e83412d6ed3a"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.transport",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. The two graph contractions give a factor of nine after applying the isogeny. The reciprocal image uses the signed scale directly.",
+      "terminal_digest": "60c0f09a289b9ed001ef862a20f3a5fecaecfde13d78e0bc4ab973361f664fec"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.averages",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Since both markings have the same image, the half-trace is multiplication by 15 times two on each quotient point.",
+      "terminal_digest": "4eaac258c8a78621c9bdc6482c98d4ff5005f628cb25514b8600933c7ff1abc1"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.target_logs",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. On the minimal chart the generators are killed by 29. The first image is its generator's third multiple. At 971 the logs are six and four.",
+      "terminal_digest": "a68463f7f2ea76a14566ae8bfe962852c7bfe3a901d60750e62ef2616c9b2f43"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.controls",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Reversing the sign, omitting the degree factors or doubling the generator changes the 71 comparison, even if the determinant stays nonzero.",
+      "terminal_digest": "38388bedcb8a587492b2f0ea3123cf737ebcb8eb047cfad847c3ba28be91269b"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.onChart",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Membership in the affine chart with the specified coefficients.",
+      "terminal_digest": "d7c83cf96eea6b81a2b9e6d8ae9af3af927498cc6b02dd4fe33de8e4a75847f5"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.full",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. For a claimed root group order n, multiply by n and by n divided by each distinct prime factor. The only factors are 3, 29 and, for the second prime, 11. This tests the supplied generators.",
+      "terminal_digest": "a68bee62ebe51c67a8fff6075b4dfc61b3db8b136a4d0df7f50a33521c2a653d"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.generators",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Each generator lies on its own root chart and passes the full-order test. The nonzero projected points also satisfy their root equations.",
+      "terminal_digest": "52f01122d71bad4b0f5b55f1b01fbcf203d1f209522bba107c79c97c50cfedd6"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.constantTerm",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. The constant coefficient in the normalized Vélu quotient.",
+      "terminal_digest": "3ccffa48181665e5bf3fe3014587fc8de5f88af4ffd30e724d1624b5af9c42f1"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.charts",
+      "reason": "Auxiliary to thm:fano-class-29 and thm:saturated-29, sections/06a-fano-class-29.tex lines 130–137, 186–201. Both intermediate isogeny values and the transported values lie on the quotient equations. Target points use y² = x³ − x² − 77x + 289.",
+      "terminal_digest": "d878547c8285bc8eebf420c4ffdb694d089a0d5a497e9a09d0e53f8d558112d5"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.power",
+      "reason": "Auxiliary to thm:fano-class-29, sections/06a-fano-class-29.tex lines 135–146. Recurrence for the power sums of the roots of X² + 3X + 5.",
+      "terminal_digest": "c5fef6cf70cc3dc7b951bbb167a6724d62731990a33f60163885050a3d63a6ee"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.determinant",
+      "reason": "Auxiliary to thm:fano-class-29, sections/06a-fano-class-29.tex lines 135–146. The twisted reciprocal pairs have product five and traces s₅/25, s₃/5 and s₁. Clear the denominator 125 before reducing.",
+      "terminal_digest": "b877f71e241b0182f6089249e9bfbf613beb719252921268b9c5c713ab31e57a"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.fixed_zero",
+      "reason": "Auxiliary to thm:fano-class-29, sections/06a-fano-class-29.tex lines 135–146. The supplied Frobenius comparison precludes a nonzero fixed vector in the residual representation and hence any global invariant there.",
+      "terminal_digest": "6e697c4f18d1eb6449668075b18c77e73b741c5f362c0820b8c044080581d24c"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.no_invariants",
+      "reason": "Auxiliary to thm:fano-class-29, sections/06a-fano-class-29.tex lines 135–146. A fixed subgroup with elementwise 29-power torsion vanishes when its elements killed by 29 have a faithful comparison with fixed vectors. The subgroup may have unbounded exponent.",
+      "terminal_digest": "2d5d945138ff1e3025adcbe492ae98623f860e69d5c40a1f4d818d9575ddbd87"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.survives",
+      "reason": "Auxiliary to thm:fano-class-29, sections/06a-fano-class-29.tex lines 135–146. An element of order 29 in a group killed by 87 survives reduction modulo 29. The inputs come from the group and chart comparisons at 71.",
+      "terminal_digest": "fca864869efd1de89e77b368dadee8bba094865c5abb1ac621781446046f5b0e"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.restricted",
+      "reason": "Auxiliary to thm:fano-class-29, sections/06a-fano-class-29.tex lines 135–146. Exactness puts the kernel of rationalization in the image of the fixed torsion subgroup. A nonzero integral detector then survives restriction of the rational class when corestriction acts by four.",
+      "terminal_digest": "77e7035fce08a1d28812531e029729ccf242598b32f82f2edff4b4f9c9d39d2f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Saturation.minor",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. The transported minor survives modulo 29. Using the untransported root rows instead would give a different determinant.",
+      "terminal_digest": "37e31528e6c3c9b7070a36be454067058e6424e76217301eaa05e644d35c9073"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Saturation.Reduction",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. Reduction of the lattice by its residue tensor.",
+      "terminal_digest": "310da12ed63af7994d47667c5b1250159573d132149d59cff034c10818de0b22"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Saturation.residueScalars",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. Transport residue scalars to the field of 29 elements.",
+      "terminal_digest": "abfa326f64e3c18c4267af475d9a9d246da07d8f20fc32e142deb651bb2c4d0f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Saturation.independent",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. Any two specialization maps having the target rows certify independence in the residue tensor itself.",
+      "terminal_digest": "81bfe315f4386752df0af5203bb5462bf68221b7803dabde2107413e1514b5f8"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Saturation.saturated",
+      "reason": "Auxiliary to thm:saturated-29, sections/06a-fano-class-29.tex lines 195–207. The two specified integral elements start a basis and their span is a saturated direct summand. The comparison maps must evaluate the actual reductions of these elements in the stated order.",
+      "terminal_digest": "043f843a1e582cf259cfbc7b6795c1ea449e561b025e97d57a81b30d0929bc37"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.exhaust",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. If the elements killed by p lie in B, the same holds for every element killed by a power of p, provided multiplication by p covers B.",
+      "terminal_digest": "0bb9036031e81220484b10e23b819fa26ffc4bcab8aeea797cdaadeb4bd76a12"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.obstruction",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. In the cyclic group of order 49 its subgroup killed by seven contains seven but cannot divide it by seven internally. The class of one witnesses the failure of surjectivity on seven-torsion.",
+      "terminal_digest": "025c4a40ba9bb3570a07f0a4c21e5668e2b7a86dd51028fda36d0f5883cf76b8"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.Coordinate",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. One coordinate of the rational image modulo its integral lattice.",
+      "terminal_digest": "cdbf9d1aa81e2d0e4b5566232c800d26412c9b4ed51f20018199058f9dd1086b"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.project",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. Projection to the additive quotient.",
+      "terminal_digest": "d0c77691118a27b8a7e2f3f7aa775489d47d2e69fc54c7cdf07d7291b86ff30e"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.cancel",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. Seven times a projected fraction recovers the projected numerator.",
+      "terminal_digest": "ce019c295ed4d32e15fef98a9907060ec462ac43e69fa133a0640f44544e15c1"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.divisible",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. Dividing a representative supplies a preimage under multiplication by seven.",
+      "terminal_digest": "8701c47eee1adda3221d00544b0cd94988a9699c1914291d294eed8ff3ab972c"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.same",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. Projected sevenths agree precisely for equal residues of their numerators.",
+      "terminal_digest": "6b000ba178c65ecb94b9d7d75fe1f3a330994751d202bb68755b8769a8025e83"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.count",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. Every element killed by seven is a projected seventh with integral numerator.",
+      "terminal_digest": "57f8d5b1e94f76c69f32251dc1998781cd3d1c6d74231d1e399bfc8d48a46e98"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Discrete.killed",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 25–54. The subgroup of a discrete additive group annihilated by seven.",
+      "terminal_digest": "a35ad69c261cbb775aa6bf5a0347bfd5d2b41f6fa1984eba19b4cc78b2f8309e"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Discrete.image",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. In coordinates furnished by the rational image comparison, divide each coordinate and count its seven-torsion independently.",
+      "terminal_digest": "ea631d9a731926a01d6fef4623256d925c9df08705d3f129f59f8d36037dc13c"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Discrete.finish",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–64. At the upper bound the natural inclusion of B[7] into S[7] is bijective. Dividing in B then exhausts all of S.",
+      "terminal_digest": "f4445f89467425339d9a6d551b5509bc1db88964eb482c42c5ff17c658d4efa7"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Discrete.upper",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 25–54. Apply the two-form bound to the actual discrete seven-torsion. The injection into a finite kernel also proves finiteness, which is necessary before using its natural cardinality.",
+      "terminal_digest": "254467080ffb753251d0de3e12e43e1cb7a61a3e02bb920a7e9ff21d1ee84069"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.Discrete.quotient",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 19–64. Conditional discrete quotient criterion. The global comparison lands in residual classes A. Away from seven the local conditions give the valuation test for the Kummer map into the residual space V. At seven the ordinary condition kills the first form. For the second form it suffices that the moment vanish on the subgroup away. The basis comparison identifies the rational image B separately from the discrete group S.",
+      "terminal_digest": "48c337f5253dc3907cc4f80c4ca9dafc29db2bd16d6083fe7d65131df77f025e"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.indexData",
+      "reason": "Auxiliary to thm:selmer-basis and thm:sha-seven, sections/05-integral-basis.tex lines 3–14 and sections/06d-leading-term.tex lines 48–58. Shared numerical hypotheses for the defect bound.",
+      "terminal_digest": "aff41830e247bfc0b19138ea0328d02940bc7bcf7cdc9b09424461ff125e1257"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.LatticeImage.coordinates",
+      "reason": "Auxiliary to thm:sha-seven, sections/06d-leading-term.tex lines 56–58. In the rationalized rank-two lattice the coordinate projection has the integral kernel, identifying the range of any comparison with that same kernel.",
+      "terminal_digest": "1c38237d9884ef9d4c2c4ff20802a8abc01d52cc3da4f85c4fcacab8dfb57dcc"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.basis_and_quotient",
+      "reason": "Auxiliary to thm:selmer-basis and thm:sha-seven, sections/05-integral-basis.tex lines 3–14 and sections/06d-leading-term.tex lines 19–64. Use the same unit rows and defect estimate to construct the basis and exhaust the discrete group under explicit arithmetic comparisons.",
+      "terminal_digest": "13ad8e495afba16c86e8710566fec762327554ac8e06a32065ad3047dfb5474f"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.inputs",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 4–92. Per-depth hypotheses include descent, the boundary estimate and the local pushout rule for every functional.",
+      "terminal_digest": "7735cbcc43894f2b6b2cd8081b5e53549c926d72cc9d4ac1195dcee4a4b43376"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.graphs",
+      "reason": "Auxiliary to prop:integral-reciprocity, sections/06c-coordinate.tex lines 19–48. Apply coefficient extension before pushout to obtain the prescribed singular coordinate, with the loss fixed across depths.",
+      "terminal_digest": "d7da06a3de5f28661b2c91a0f19dcb143fad72d45caa7cd8fa518df103e93dcb"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.DetectorDepth.full",
+      "reason": "Auxiliary to lem:elliptic-image-29, sections/06b-packet-comparison.tex lines 24–29 and 49–53. Deduce full order at level n+1 from the original test at 71, degree four and compatible injective coefficient maps.",
+      "terminal_digest": "1ef43e44ff5af8bafcb174ca860bf6ae2d3203d0d801e981828275903e8a0d74"
+    },
+    {
+      "declaration": "TavisRudd.Papers.Sym5FanoSelmer.DirectOrder.order_two",
+      "reason": "Auxiliary to thm:analytic-order, sections/06-analytic-order.tex lines 335–379. Combine detector depth, graph projection, reciprocity and rational factor isolation under the specified arithmetic and analytic hypotheses.",
+      "terminal_digest": "617fbee6878e02c78a9606c81670727ad85e9ca07e6cbf493b820d1db8e44f93"
     }
   ]
 }

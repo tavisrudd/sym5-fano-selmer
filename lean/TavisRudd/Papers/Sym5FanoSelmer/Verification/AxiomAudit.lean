@@ -1,7 +1,7 @@
 import TavisRudd.Papers.Sym5FanoSelmer.PaperInterface
 
 /-!
-# Axiom dependencies of the arithmetic and linear algebra declarations
+# Axiom dependencies of the arithmetic, linear algebra, analytic and cohomological declarations
 
 Each query lists the transitive axioms of the named declaration. Numerical
 input values are definitions. The audit of a proof about these values does
@@ -139,6 +139,100 @@ not certify the geometric or arithmetic computations that supplied them.
 #print axioms TavisRudd.Papers.Sym5FanoSelmer.PackingSearch.reduced_bound
 #print axioms TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_detectors
 #print axioms TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_classes
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.kernel_of_coordinates
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.separate
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.loss
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.nilpotent_obstruction
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.quotient_baer
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.prescribe
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.annihilator
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.extend
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.exists_detecting
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.annihilates_values
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Truncation.survives
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Truncation.pairing_unit
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Truncation.depth
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.OnePlace.killed
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.OnePlace.zero
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.tests
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.exclude
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.nonzero
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.isolate
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.CentralOrder.order_two
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.graphs
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.laws
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.assemble
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.AnalyticOrder.order_two
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Restriction.fixed
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Restriction.correct
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Restriction.injective
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.zero
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.injective
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.index_kills
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.TrivialRestriction.kernel
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PrimitiveCorrection.exists_primitive
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.QuadraticSigns.vanish_of_two_restrictions
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PrimitiveRestriction.survives
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PairExtension.extend
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PairExtension.split
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.denominator
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.correction
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.numerator
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.sign
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.weights
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows71
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows971
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.lifts
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.sub
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.inv
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.add
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.bits
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.velu
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.reciprocal
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.minimal
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.kernelTest
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.linear
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.root_points
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.transport
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.averages
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.target_logs
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.controls
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.onChart
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.full
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.generators
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.constantTerm
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.charts
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.power
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.determinant
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.fixed_zero
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.no_invariants
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.survives
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.restricted
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Saturation.minor
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Saturation.Reduction
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Saturation.residueScalars
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Saturation.independent
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Saturation.saturated
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.exhaust
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.obstruction
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.Coordinate
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.project
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.cancel
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.divisible
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.same
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.count
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Discrete.killed
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Discrete.image
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Discrete.finish
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Discrete.upper
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.Discrete.quotient
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.LatticeImage.coordinates
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.indexData
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.basis_and_quotient
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.inputs
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.graphs
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.DetectorDepth.full
+#print axioms TavisRudd.Papers.Sym5FanoSelmer.DirectOrder.order_two
 
 /-!
 # Elaborated types
@@ -272,3 +366,97 @@ the comparison of source headers and definition values.
 #check @TavisRudd.Papers.Sym5FanoSelmer.PackingSearch.reduced_bound
 #check @TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_classes
 #check @TavisRudd.Papers.Sym5FanoSelmer.SelmerComparison.basis_of_ambient_detectors
+#check @TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.kernel_of_coordinates
+#check @TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.separate
+#check @TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.loss
+#check @TavisRudd.Papers.Sym5FanoSelmer.TorsionQuotient.nilpotent_obstruction
+#check @TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.quotient_baer
+#check @TavisRudd.Papers.Sym5FanoSelmer.PrincipalExtension.prescribe
+#check @TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.annihilator
+#check @TavisRudd.Papers.Sym5FanoSelmer.CoefficientMap.extend
+#check @TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.exists_detecting
+#check @TavisRudd.Papers.Sym5FanoSelmer.SeparatingCharacter.annihilates_values
+#check @TavisRudd.Papers.Sym5FanoSelmer.Truncation.survives
+#check @TavisRudd.Papers.Sym5FanoSelmer.Truncation.pairing_unit
+#check @TavisRudd.Papers.Sym5FanoSelmer.Truncation.depth
+#check @TavisRudd.Papers.Sym5FanoSelmer.OnePlace.killed
+#check @TavisRudd.Papers.Sym5FanoSelmer.OnePlace.zero
+#check @TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.tests
+#check @TavisRudd.Papers.Sym5FanoSelmer.Reciprocity.exclude
+#check @TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.nonzero
+#check @TavisRudd.Papers.Sym5FanoSelmer.RationalFactor.isolate
+#check @TavisRudd.Papers.Sym5FanoSelmer.CentralOrder.order_two
+#check @TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.graphs
+#check @TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.laws
+#check @TavisRudd.Papers.Sym5FanoSelmer.LocalConditions.assemble
+#check @TavisRudd.Papers.Sym5FanoSelmer.AnalyticOrder.order_two
+#check @TavisRudd.Papers.Sym5FanoSelmer.Restriction.fixed
+#check @TavisRudd.Papers.Sym5FanoSelmer.Restriction.correct
+#check @TavisRudd.Papers.Sym5FanoSelmer.Restriction.injective
+#check @TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.zero
+#check @TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.injective
+#check @TavisRudd.Papers.Sym5FanoSelmer.OddTorsion.index_kills
+#check @TavisRudd.Papers.Sym5FanoSelmer.TrivialRestriction.kernel
+#check @TavisRudd.Papers.Sym5FanoSelmer.PrimitiveCorrection.exists_primitive
+#check @TavisRudd.Papers.Sym5FanoSelmer.QuadraticSigns.vanish_of_two_restrictions
+#check @TavisRudd.Papers.Sym5FanoSelmer.PrimitiveRestriction.survives
+#check @TavisRudd.Papers.Sym5FanoSelmer.PairExtension.extend
+#check @TavisRudd.Papers.Sym5FanoSelmer.PairExtension.split
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.denominator
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.correction
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.numerator
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.sign
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.weights
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows71
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.rows971
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphWeights.lifts
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.sub
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.inv
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.add
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.bits
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.velu
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.reciprocal
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.minimal
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.kernelTest
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.linear
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.root_points
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.transport
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.averages
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.target_logs
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.controls
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.onChart
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.full
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.generators
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.constantTerm
+#check @TavisRudd.Papers.Sym5FanoSelmer.MarkedPoints.charts
+#check @TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.power
+#check @TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.determinant
+#check @TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.fixed_zero
+#check @TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.no_invariants
+#check @TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.survives
+#check @TavisRudd.Papers.Sym5FanoSelmer.FrobeniusFive.restricted
+#check @TavisRudd.Papers.Sym5FanoSelmer.Saturation.minor
+#check @TavisRudd.Papers.Sym5FanoSelmer.Saturation.Reduction
+#check @TavisRudd.Papers.Sym5FanoSelmer.Saturation.residueScalars
+#check @TavisRudd.Papers.Sym5FanoSelmer.Saturation.independent
+#check @TavisRudd.Papers.Sym5FanoSelmer.Saturation.saturated
+#check @TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.exhaust
+#check @TavisRudd.Papers.Sym5FanoSelmer.PrimaryLift.obstruction
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.Coordinate
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.project
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.cancel
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.divisible
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.same
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenQuotient.count
+#check @TavisRudd.Papers.Sym5FanoSelmer.Discrete.killed
+#check @TavisRudd.Papers.Sym5FanoSelmer.Discrete.image
+#check @TavisRudd.Papers.Sym5FanoSelmer.Discrete.finish
+#check @TavisRudd.Papers.Sym5FanoSelmer.Discrete.upper
+#check @TavisRudd.Papers.Sym5FanoSelmer.Discrete.quotient
+#check @TavisRudd.Papers.Sym5FanoSelmer.LatticeImage.coordinates
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.indexData
+#check @TavisRudd.Papers.Sym5FanoSelmer.SevenComparison.basis_and_quotient
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.inputs
+#check @TavisRudd.Papers.Sym5FanoSelmer.GraphProjection.graphs
+#check @TavisRudd.Papers.Sym5FanoSelmer.DetectorDepth.full
+#check @TavisRudd.Papers.Sym5FanoSelmer.DirectOrder.order_two

@@ -458,7 +458,10 @@ def observed_types(path: Path, namespace: str) -> dict[str, str]:
             if active in lines:
                 fail(f"repeated elaborated type for {active}")
             lines[active] = [first]
-        elif active and line.startswith(" "):
+        # A let/have body can resume at column zero. Preserve the whole
+        # message up to the next query, diagnostic or Lake footer.
+        elif active and not line.startswith(("info: ", "warning: ", "error: ",
+                                              "Build completed successfully", "'"+namespace+".")):
             lines[active].append(line)
         else:
             active = None

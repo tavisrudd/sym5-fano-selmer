@@ -157,7 +157,14 @@ nonzero quadratic twists isolate the rational zero.
 
 The same argument gives 29-adic Selmer rank zero for the twists by
 3, −11 and −33 over every finite layer of one common infinite
-abelian extension. It leaves the untwisted 29-adic upper bound open.
+abelian extension.
+
+**The open rank question at 29.** The two classes span a saturated
+summand. For the untwisted fifth power, the discrete Selmer group
+over the degree-29 subfield of ℚ(ζ₂₃₃) has 29-torsion of dimension
+two exactly when the discrete Selmer group of an order-29 twist
+of conductor 233 vanishes. Either condition would give a basis
+over ℤ₂₉ and zero discrete quotient over ℚ. Both remain open.
 
 ## Related papers
 
