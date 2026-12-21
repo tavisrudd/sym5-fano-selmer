@@ -1,0 +1,17 @@
+{
+  "context": "For the elliptic curve \\(y^2=x^3-x^2-77x+289\\), two calculations give the same answer. The fifth symmetric power has a double zero at the center of its L-function, and its seven-adic Selmer group has dimension two. The paper constructs a basis from the Fano surfaces of two cubic threefolds.",
+  "results": [
+    ["thm:selmer-basis", "The two cycle classes form an integral basis."],
+    ["prop:independence", "Three reductions detect independence modulo seven."],
+    ["thm:analytic-order", "The second derivative at the center is strictly positive."]
+  ],
+  "guides": [{"pdf":"visual_proof/selmer_visual_proof.pdf","text":"Visual guide"}],
+  "matters": [
+    "The dimension tells us how many independent classes to look for. The basis identifies them geometrically. Each surface parametrizes lines on a cubic threefold.",
+    "Independence gives a lower bound. A separate descent in a field of degree 48 rules out a third independent class. On the analytic side, proving vanishing at the center and bounding the second derivative are separate steps."
+  ],
+  "figure": {
+    "title": "Can the two classes satisfy a relation?",
+    "text": "Write the coefficients of a possible relation as \\(a,b\\) modulo seven. Each prime gives one linear equation from the [table of logarithms](result:prop:independence). Select any two primes and see which pairs remain."
+  }
+}

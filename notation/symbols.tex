@@ -1,0 +1,2384 @@
+% Reader notation for sym5-fano-selmer. This file is read as data.
+
+% sec:introduction
+\ReaderSymbol{paper-start}{E}
+  {Elliptic curve 176c2}
+  {Curve}
+  {The elliptic curve over $\Q$ with equation $y^2=x^3-x^2-77x+289$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\Q}
+  {Rational numbers}
+  {Field}
+  {The field of rational numbers.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{x}
+  {Affine x-coordinate}
+  {Coordinate}
+  {The horizontal coordinate in the displayed Weierstrass equation of $E$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{y}
+  {Affine y-coordinate}
+  {Coordinate}
+  {The vertical coordinate in the displayed Weierstrass equation of $E$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\Sym}
+  {Symmetric power}
+  {Operator}
+  {The degree-five symmetric power forms the representation whose Selmer group and central $L$-value are studied.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{L}
+  {L-function}
+  {Function}
+  {The $L$-function of the symmetric fifth power of $E$, in arithmetic normalization.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{s}
+  {Complex argument}
+  {Variable}
+  {The complex argument of the $L$-function, with center $s=3$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{T_7(E)}
+  {Seven-adic Tate module}
+  {Module}
+  {The inverse limit of the geometric seven-power torsion of $E$ under multiplication by seven.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{(-2)}
+  {Tate twist}
+  {Operation}
+  {The twist by the inverse square of the seven-adic cyclotomic character.}
+  {}
+  {sec:introduction}
+
+% sec:introduction
+\ReaderSymbol{sec:introduction}{\Z}
+  {Integers}
+  {Ring}
+  {The ring of integers.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Z_7}
+  {Seven-adic integers}
+  {Ring}
+  {The coefficient ring of the integral Selmer lattice.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Q_7}
+  {Seven-adic rationals}
+  {Field}
+  {The fraction field of $\Z_7$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\ZZ}
+  {Integers localized at seven}
+  {Ring}
+  {The rational numbers whose reduced denominator is prime to seven.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\F_7}
+  {Field of seven elements}
+  {Field}
+  {The residue field of $\Z_7$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{E^5}
+  {Fifth Cartesian power}
+  {Variety}
+  {The product of five copies of the elliptic curve $E$ on which the Fano cycles live.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{j(E)}
+  {j-invariant}
+  {Invariant}
+  {The $j$-invariant of $E$, equal to $-199794688/1331$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{S}
+  {Fano surface}
+  {Surface}
+  {The surface parametrizing lines on a smooth cubic threefold.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{R}
+  {Elliptic target}
+  {Curve}
+  {The common elliptic curve receiving the five maps from the Fano surface.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{z}
+  {Unmarked pencil parameter}
+  {Parameter}
+  {The pencil parameter equal to the square of the marked parameter. One of the two cycles uses $z=-11$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{w}
+  {Reciprocal pencil parameter}
+  {Parameter}
+  {The associated parameter $729/z$, equal to $-729/11$ when $z=-11$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{A}
+  {First Fano cycle}
+  {Cycle}
+  {The cycle on $E^5$ obtained from parameter $z=-11$ by transport and averaging over markings.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{B}
+  {Second Fano cycle}
+  {Cycle}
+  {The cycle on $E^5$ obtained from parameter $w=-729/11$ by transport and averaging over markings.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{T}
+  {Integral Galois representation}
+  {Module}
+  {The symmetric fifth power of $T_7(E)$ twisted by $-2$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{V}
+  {Rational Galois representation}
+  {Representation}
+  {The rationalization $T\otimes_{\Z_7}\Q_7$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Sigma}
+  {Allowed ramification}
+  {Set}
+  {The set of places $\{2,7,11,\infty\}$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{G_{\Q,\Sigma}}
+  {Restricted Galois group}
+  {Group}
+  {The Galois group of the maximal extension of $\Q$ unramified outside $\Sigma$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Sel(T)}
+  {Integral Selmer lattice}
+  {Module}
+  {The inverse image of the Bloch--Kato group under the map from integral to rational Galois cohomology.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{H^1_f}
+  {Bloch–Kato finite cohomology}
+  {Group}
+  {The subgroup of first Galois cohomology satisfying the Bloch--Kato local conditions.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{H^1}
+  {First cohomology}
+  {Group}
+  {Degree-one cohomology. With a field or Galois group as argument this denotes continuous Galois cohomology.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{H^5_{\mathrm{et}}}
+  {Fifth étale cohomology}
+  {Group}
+  {Degree-five étale cohomology. The symmetric fifth summand of the displayed twisted group is $V$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\cl}
+  {Étale Abel–Jacobi map}
+  {Map}
+  {The map taking a homologically trivial cycle to its étale Abel--Jacobi class.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\ord_{s=3}}
+  {Order of vanishing}
+  {Operator}
+  {The multiplicity of the zero of the $L$-function at the indicated argument.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{A_5}
+  {Icosahedral group}
+  {Group}
+  {The alternating group on five letters acting on the Fano surface via the icosahedral pencil.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{F}
+  {Biquadratic field}
+  {Field}
+  {The field $\Q(\sqrt3,\sqrt{-11})$ used to isolate the central zero. The notation table uses $F$ for the Frobenius endomorphism.}
+  {}
+  {sec:introduction}
+
+% subsec:pencil
+\ReaderSymbol{sec:fano-cycles}{\mathcal P}
+  {Six-point projective line}
+  {Set}
+  {The projective line over $\F_5$, with points $\infty,0,1,2,3,4$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{\PP}
+  {Projective space}
+  {Variety}
+  {The projective space of lines in a vector space.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{\F_5}
+  {Field of five elements}
+  {Field}
+  {The field over which the six-point projective line is defined.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{H}
+  {Coordinate hyperplane}
+  {Space}
+  {The hyperplane $\sum_qx_q=0$ in $\Q^{\mathcal P}$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{W_\Z}
+  {Integral coordinate lattice}
+  {Lattice}
+  {The intersection of $H$ with $\Z^{\mathcal P}$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{W}
+  {Five-dimensional representation}
+  {Representation}
+  {The hyperplane $H$ with its irreducible $A_5$-action.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{\mathcal O}
+  {Orbit of triples}
+  {Set}
+  {The orbit under $A_5$ of the unordered triple $\{\infty,0,1\}$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{p_3}
+  {Power sum cubic}
+  {Polynomial}
+  {The sum of cubes of the six coordinates.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{g_3}
+  {Orbit sum cubic}
+  {Polynomial}
+  {The sum of square-free cubic monomials attached to the triples in $\mathcal O$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{t}
+  {Pencil parameter}
+  {Parameter}
+  {The coefficient of $g_3$ in the equation $p_3+t g_3=0$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{s}
+  {Marked pencil parameter}
+  {Parameter}
+  {The parameter $(t+6)/t$ whose sign specifies the marking.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{z}
+  {Unmarked pencil parameter}
+  {Parameter}
+  {The square $s^2$ of the marked pencil parameter.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{X_s}
+  {Cubic threefold}
+  {Variety}
+  {The pencil member cut out in $\PP(H)$ by $p_3+t g_3$, written using the marked parameter $s$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{\iota}
+  {Coordinate involution}
+  {Map}
+  {The map $q\mapsto-q$ of the six-point projective line.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{\ell_0}
+  {Base line}
+  {Line}
+  {The projectivized negative eigenspace of $\iota$ in $H$, contained in every pencil member.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{S_s}
+  {Fano surface}
+  {Surface}
+  {The surface parametrizing lines on the smooth cubic threefold $X_s$.}
+  {}
+  {subsec:pencil}
+\ReaderSymbol{sec:fano-cycles}{U}
+  {Multiplicity space}
+  {Space}
+  {The two-dimensional space on which $A_5$ acts trivially in $H^1(S_s,\Q)\cong W\otimes U$.}
+  {}
+  {subsec:pencil}
+
+% subsec:local
+\ReaderSymbol{sec:upper-bound}{\varepsilon}
+  {Cyclotomic character}
+  {Character}
+  {The seven-adic cyclotomic character or its reduction modulo seven.}
+  {}
+  {subsec:local}
+\ReaderSymbol{sec:upper-bound}{\tilde\omega}
+  {Unramified quotient character}
+  {Character}
+  {The character of the ordinary Tate module quotient at seven, with Frobenius value the unit root of $X^2+2X+7$.}
+  {}
+  {subsec:local}
+\ReaderSymbol{sec:upper-bound}{\omega}
+  {Residual unramified character}
+  {Character}
+  {The reduction of $\tilde\omega$ modulo seven.}
+  {}
+  {subsec:local}
+\ReaderSymbol{sec:upper-bound}{T^+}
+  {Ordinary positive submodule}
+  {Module}
+  {The third filtration step, generated by symmetric products with at least three factors on the formal-group line.}
+  {}
+  {subsec:local}
+\ReaderSymbol{sec:upper-bound}{V^+}
+  {Rational ordinary subrepresentation}
+  {Representation}
+  {The rationalization of $T^+$.}
+  {}
+  {subsec:local}
+
+% sec:analytic
+\ReaderSymbol{sec:analytic}{L(s)}
+  {Symmetric fifth L-function}
+  {Function}
+  {The arithmetic $L$-function $L(\Sym^5 E,s)$.}
+  {}
+  {sec:analytic}
+\ReaderSymbol{subsec:sym5-local}{s}
+  {Complex argument}
+  {Variable}
+  {The complex argument of the $L$-function, with center $s=3$.}
+  {}
+  {sec:analytic}
+\ReaderSymbol{sec:analytic}{a_n}
+  {Dirichlet coefficient}
+  {Number}
+  {The coefficient of $n^{-s}$ in the Dirichlet expansion of $L(s)$.}
+  {}
+  {sec:analytic}
+
+% subsec:sym5-local
+\ReaderSymbol{sec:analytic}{\sigma_v}
+  {Normalized Weil–Deligne representation}
+  {Representation}
+  {The local representation on $H^1(E)$, normalized to have trivial determinant.}
+  {}
+  {subsec:sym5-local}
+\ReaderSymbol{sec:analytic}{V_v}
+  {Local symmetric fifth representation}
+  {Representation}
+  {The fifth symmetric power of $\sigma_v$.}
+  {}
+  {subsec:sym5-local}
+\ReaderSymbol{sec:analytic}{a(V_v)}
+  {Local conductor exponent}
+  {Invariant}
+  {The conductor exponent of the symmetric fifth representation at $v$.}
+  {}
+  {subsec:sym5-local}
+\ReaderSymbol{sec:analytic}{w_v}
+  {Local root number}
+  {Invariant}
+  {The local constant of the indicated half-twist of $V_v$ for the self-dual measure.}
+  {}
+  {subsec:sym5-local}
+\ReaderSymbol{sec:analytic}{N_5}
+  {Symmetric fifth conductor}
+  {Integer}
+  {The conductor $2^{12}\cdot11^5$ of the symmetric fifth $L$-function.}
+  {}
+  {subsec:sym5-local}
+\ReaderAlias{sec:fano-cycles}{X_s}{X_t,X_{-s}}
+\ReaderSymbol{sec:introduction}{E}
+  {Elliptic curve}
+  {Curve}
+  {The curve $176\mathrm{c}2$ in the main results. In comparisons with other work the notation can denote a curve that varies in the cited result.}
+  {}
+  {sec:introduction}
+\ReaderUse{sec:introduction}{paper-start}{\Q}
+\ReaderUse{sec:introduction}{paper-start}{\Sym}
+\ReaderSymbol{sec:introduction}{L}
+  {L-function}
+  {Function}
+  {The arithmetic $L$-function of the indicated representation or motive. The main results use the symmetric fifth power of $E$.}
+  {}
+  {sec:introduction}
+\ReaderUse{sec:introduction}{paper-start}{s}
+\ReaderUse{sec:introduction}{paper-start}{T_7(E)}
+\ReaderUse{sec:introduction}{paper-start}{x}
+\ReaderUse{sec:introduction}{paper-start}{y}
+
+% Graph detection
+\ReaderSymbol{sec:independence}{p}
+  {Reduction prime}
+  {Prime}
+  {A prime outside $\{2,3,5,7,11\}$ at which the graph test is considered.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{\kk}
+  {Coefficient field}
+  {Field}
+  {The field $\F_7$ of seven elements.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{F}
+  {Frobenius endomorphism}
+  {Map}
+  {The $p$-power Frobenius of a variety defined over $\F_p$.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{\F_p}
+  {Residue field}
+  {Field}
+  {The field with $p$ elements over which the reductions are considered.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{R}
+  {Eligible elliptic curve}
+  {Curve}
+  {An elliptic curve over $\F_p$ with exactly one factor of seven in its point count and with $p\not\equiv1\pmod7$.}
+  {}
+  {eq:eligible}
+\ReaderSymbol{sec:independence}{\log_G}
+  {Discrete logarithm}
+  {Map}
+  {Projection to the seven-primary part followed by the discrete logarithm. For a generator $G$ of the seven-primary group this is its usual coordinate. For a full-order generator $G_R$ in the transport proof, take the full discrete logarithm in base $G_R$ and reduce it modulo seven.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{\Gamma_F}
+  {Frobenius graph}
+  {Cycle}
+  {The graph of the map $P\mapsto F(P)$ in $R\times R$.}
+  {}
+  {def:graph-functional}
+\ReaderSymbol{sec:independence}{\Gamma^{12}}
+  {First graph pullback}
+  {Cycle}
+  {The pullback of $\Gamma_F$ along the projection onto the first and second factors of $R^5$.}
+  {}
+  {def:graph-functional}
+\ReaderSymbol{sec:independence}{\Gamma^{34}}
+  {Second graph pullback}
+  {Cycle}
+  {The pullback of $\Gamma_F$ along the projection onto the third and fourth factors of $R^5$.}
+  {}
+  {def:graph-functional}
+\ReaderSymbol{sec:independence}{\lambda_p}
+  {Graph functional}
+  {Map}
+  {Intersect the input cycle with both Frobenius pullbacks, push the result to the fifth factor, and sum the points in the seven-primary group.}
+  {}
+  {def:graph-functional}
+\ReaderSymbol{sec:independence}{\mathbf V}
+  {Formal homology space}
+  {Space}
+  {The sum $W_x\oplus W_y$ of two copies of the reduced coordinate representation.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{W_x}
+  {First coordinate representation}
+  {Space}
+  {The copy of $W_\Z\otimes\kk$ with basis $x_i$ corresponding to $e_i-e_5$.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{W_y}
+  {Second coordinate representation}
+  {Space}
+  {The copy of $W_\Z\otimes\kk$ with basis $y_i$ corresponding to $e_i-e_5$.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{sec:independence}{I_0}
+  {Induced symmetric form}
+  {Form}
+  {The symmetric form on $\bigwedge^2\mathbf V$ given by the displayed three products of values of the alternating form.}
+  {}
+  {eq:I0}
+
+% Residual representation and descent
+\ReaderSymbol{sec:upper-bound}{E[7]}
+  {Seven-torsion}
+  {Module}
+  {The geometric seven-torsion of $E$, a two-dimensional representation over $\F_7$.}
+  {}
+  {prop:image}
+\ReaderSymbol{sec:upper-bound}{B_0}
+  {Line stabilizer}
+  {Group}
+  {The subgroup of $\GL_2(\F_7)$ preserving the chosen line in $E[7]$.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{\eta}
+  {Line character}
+  {Character}
+  {The character giving the action of $B_0$ on the chosen line.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{\eta'}
+  {Quotient character}
+  {Character}
+  {The character $\varepsilon/\eta$ on the quotient by the chosen line.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{\chi}
+  {Inducing character}
+  {Character}
+  {The character $\eta\varepsilon^3$ of the line-stabilizer field used for the induced module.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{\theta}
+  {Kummer character}
+  {Character}
+  {The character $\varepsilon/\chi$ selecting the component of the Kummer space.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{K}
+  {Line-stabilizer field}
+  {Field}
+  {The degree-eight fixed field of the preimage of the line stabilizer in the absolute Galois group.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{M}
+  {Kummer descent field}
+  {Field}
+  {The degree-48 field fixed by the kernel of $\theta$ in the Galois group over $K$.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{\Delta}
+  {Relative Galois group}
+  {Group}
+  {The cyclic group $\Gal(M/K)$ of order six.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{M_2}
+  {Relative quadratic field}
+  {Field}
+  {The subfield of $M$ of degree two over $K$.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{M_3}
+  {Relative cubic field}
+  {Field}
+  {The subfield of $M$ of degree three over $K$.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{e_\theta}
+  {Character projector}
+  {Map}
+  {The idempotent projecting onto the submodule on which $\Delta$ acts by $\theta$.}
+  {}
+  {eq:e-theta}
+\ReaderSymbol{sec:upper-bound}{\mathcal I}
+  {Induced module}
+  {Module}
+  {The eight-dimensional space of degree-five homogeneous functions on the nonzero vectors of $E[7]$, with the stated twisted action.}
+  {}
+  {subsec:residual}
+\ReaderSymbol{sec:upper-bound}{\mathrm{ev}}
+  {Quintic evaluation}
+  {Map}
+  {Restriction of a homogeneous quintic form to the nonzero vectors of $E[7]$.}
+  {}
+  {prop:induced}
+\ReaderSymbol{sec:upper-bound}{\mathrm m}
+  {Moment map}
+  {Map}
+  {The equivariant map sending a function to its vector-weighted sum over the nonzero vectors of $E[7]$.}
+  {}
+  {prop:induced}
+\ReaderSymbol{sec:upper-bound}{\mathcal K}
+  {Kummer space}
+  {Space}
+  {The $\theta$-part of $M^\times/M^{\times7}$.}
+  {}
+  {cor:kummer}
+\ReaderSymbol{sec:upper-bound}{\mathcal K_0}
+  {Unramified Kummer space}
+  {Space}
+  {The subspace with all finite valuations divisible by seven.}
+  {}
+  {subsec:kummer}
+\ReaderSymbol{sec:upper-bound}{\mathcal K_{\mathrm u}}
+  {Kummer unit subspace}
+  {Space}
+  {The image of the units of $M$ in the $\theta$-part of the Kummer space.}
+  {}
+  {subsec:kummer}
+\ReaderSymbol{sec:upper-bound}{\mathrm{loc}_7}
+  {Ordinary localization}
+  {Map}
+  {The localization to the degree-one place $v_1$ of $K$ over seven, vanishing on classes from the integral Selmer lattice.}
+  {}
+  {subsec:two-rows}
+
+% Discrete cohomology and the cyclic test
+\ReaderSymbol{subsec:leading-term-seven}{D}
+  {Discrete Galois module}
+  {Module}
+  {The quotient $V/T$ of the rational representation by its integral lattice.}
+  {}
+  {subsec:leading-term-seven}
+\ReaderSymbol{subsec:leading-term-seven}{S}
+  {Discrete Selmer group}
+  {Group}
+  {The group $H^1_f(\Q,D)$ with local conditions given by the images of the rational finite groups.}
+  {}
+  {subsec:leading-term-seven}
+\ReaderSymbol{subsec:leading-term-seven}{\operatorname{Sha}^{\mathrm{BK}}_7}
+  {Discrete Selmer quotient}
+  {Group}
+  {The quotient of the discrete Selmer group by the image of the rational Selmer group.}
+  {}
+  {subsec:leading-term-seven}
+\ReaderSymbol{subsec:cyclic-test}{L}
+  {Cyclic auxiliary field}
+  {Field}
+  {The degree-$p$ subfield of $\Q(\zeta_q)$ for $p=29$ and $q=233$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{M}
+  {Residual representation at 29}
+  {Module}
+  {The mod-$p$ quotient $T/pT$ for $p=29$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{U}
+  {Unramified local cohomology}
+  {Space}
+  {The two-dimensional unramified subspace of $H^1(\Q_q,M)$ at $q=233$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{\Delta}
+  {Cyclic Galois group}
+  {Group}
+  {The order-$p$ Galois group of $L$ over $\Q$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{\psi}
+  {Faithful cyclic character}
+  {Character}
+  {A faithful character of the cyclic Galois group $\Delta$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{S_\psi}
+  {Twisted discrete Selmer group}
+  {Group}
+  {The discrete Selmer group of $D_\psi$ over $\Q$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{B}
+  {Auxiliary Selmer torsion}
+  {Space}
+  {The $p$-torsion in the discrete Selmer group over $L$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{B_0}
+  {Kernel of localization}
+  {Space}
+  {The kernel of the localization of $B$ at the unique place of $L$ above $q$.}
+  {}
+  {subsec:cyclic-test}
+
+% Edge maps and projected cycles
+\ReaderSymbol{sec:fano-cycles}{f_{ij}}
+  {Edge map}
+  {Map}
+  {The translate $f_{45}\circ g^{-1}$ for an element of $A_5$ carrying $(4,5)$ to $(i,j)$.}
+  {}
+  {def:edge-maps}
+\ReaderSymbol{sec:fano-cycles}{f_{45}}
+  {Base edge map}
+  {Map}
+  {The morphism from the Fano surface extending the sum of the two points on $R_z$ obtained from the incidence construction.}
+  {}
+  {def:edge-maps}
+\ReaderSymbol{sec:fano-cycles}{R_z}
+  {Elliptic target}
+  {Curve}
+  {The elliptic curve attached to the unmarked parameter $z$ that receives the edge maps.}
+  {}
+  {def:edge-maps}
+\ReaderSymbol{sec:fano-cycles}{\Alb}
+  {Albanese variety}
+  {Variety}
+  {The abelian variety through which the five edge maps together induce an isogeny to $R_z^5$.}
+  {}
+  {prop:edge-maps}
+\ReaderSymbol{sec:fano-cycles}{\pi_1}
+  {Degree-one projector}
+  {Correspondence}
+  {The diagonal minus the two coordinate axes, acting as the identity on degree-one cohomology and as zero in degrees zero and two.}
+  {}
+  {subsec:projector}
+\ReaderSymbol{sec:fano-cycles}{\Delta_R}
+  {Elliptic diagonal}
+  {Cycle}
+  {The diagonal in $R\times R$.}
+  {}
+  {subsec:projector}
+\ReaderSymbol{sec:fano-cycles}{\Pi}
+  {Symmetric fifth projector}
+  {Correspondence}
+  {The product of the degree-one projectors followed by signed averaging over the five factors.}
+  {}
+  {def:projector}
+\ReaderSymbol{sec:fano-cycles}{\mathfrak S_5}
+  {Symmetric group}
+  {Group}
+  {The group acting by permutations of the five factors of $R^5$.}
+  {}
+  {def:projector}
+\ReaderSymbol{sec:fano-cycles}{Z_s}
+  {Marked Fano cycle}
+  {Cycle}
+  {The projection of the difference between the pushed-forward Fano surface and its image under inversion.}
+  {}
+  {def:fano-cycle}
+\ReaderUse{sec:fano-cycles}{sec:introduction}{A}
+\ReaderUse{sec:fano-cycles}{sec:introduction}{B}
+
+% The integral class at 29 and its use
+\ReaderSymbol{subsec:fano-29}{T_{29}}
+  {Integral representation at 29}
+  {Module}
+  {The fifth symmetric power of the 29-adic Tate module of $E$ twisted by $-2$.}
+  {}
+  {subsec:fano-29}
+\ReaderSymbol{subsec:fano-29}{F^+}
+  {Real quadratic field}
+  {Field}
+  {The real quadratic field $\Q(\sqrt3)$.}
+  {}
+  {subsec:fano-29}
+\ReaderSymbol{subsec:fano-29}{z}
+  {Primitive Fano class at 29}
+  {Class}
+  {The integral Abel--Jacobi class of $A$, detected modulo 29 at the prime 71.}
+  {}
+  {thm:fano-class-29}
+\ReaderSymbol{subsec:fano-29}{C(Y)}
+  {Graph pushforward at 71}
+  {Cycle}
+  {Intersect $Y$ with the two Frobenius graph pullbacks and push the zero-cycle to the fifth elliptic factor.}
+  {}
+  {subsec:fano-29}
+\ReaderUse{subsec:fano-29}{sec:introduction}{F}
+\ReaderUse{subsec:conditional-zero}{subsec:fano-29}{T_{29}}
+\ReaderUse{subsec:conditional-zero}{subsec:fano-29}{z}
+\ReaderUse{subsec:conditional-zero}{subsec:fano-29}{F^+}
+\ReaderUse{subsec:conditional-zero}{sec:introduction}{F}
+\ReaderSymbol{subsec:conditional-zero}{T[n]}
+  {Finite coefficient representation}
+  {Module}
+  {The quotient of $T_{29}$ modulo $29^n$.}
+  {}
+  {subsec:conditional-zero}
+\ReaderSymbol{subsec:integral-reciprocity}{h_0}
+  {Fixed comparison loss}
+  {Integer}
+  {The precision loss in the period-to-singular-coordinate comparison, independent of the depth and the chosen place.}
+  {}
+  {prop:integral-reciprocity}
+\ReaderSymbol{subsec:integral-reciprocity}{a'}
+  {Period valuation}
+  {Integer}
+  {The valuation $v_\varpi(P(g_0\otimes f_1))$ of the nonzero period.}
+  {}
+  {subsec:integral-reciprocity}
+
+% Companion twists and varying-prime transfer
+\ReaderSymbol{subsec:companion-application}{V_{29}}
+  {Rational representation at 29}
+  {Representation}
+  {The representation obtained by inverting 29 in $T_{29}$.}
+  {}
+  {subsec:companion-application}
+\ReaderSymbol{subsec:companion-application}{\chi_d}
+  {Quadratic twist character}
+  {Character}
+  {The quadratic character of square class $d$, with $d=3,-11,-33$ for the companion twists.}
+  {}
+  {subsec:companion-application}
+\ReaderSymbol{subsec:companion-application}{\Omega}
+  {Totally real abelian tail}
+  {Field}
+  {A compositum of the retained cyclic fields after omitting finitely many initial fields from the nonvanishing sequence.}
+  {}
+  {cor:companion-rank}
+\ReaderSymbol{subsec:companion-application}{\psi}
+  {Finite-order character}
+  {Character}
+  {A continuous finite-order character of the Galois group of $\Omega/\Q$.}
+  {}
+  {cor:companion-rank}
+\ReaderAlias{subsec:companion-application}{\chi_d}{\chi_3,\chi_{-11},\chi_{-33}}
+\ReaderUse{subsec:companion-application}{subsec:fano-29}{T_{29}}
+\ReaderSymbol{subsec:quadratic-transfer}{\ell}
+  {Coefficient prime}
+  {Prime}
+  {A prime at least 29 satisfying the two numerical conditions in the transfer theorem.}
+  {}
+  {thm:quadratic-transfer}
+\ReaderSymbol{subsec:quadratic-transfer}{E}
+  {Elliptic curve in the transfer theorem}
+  {Curve}
+  {A non-CM elliptic curve over $\Q$ with good reduction and full residual image at $\ell$.}
+  {}
+  {thm:quadratic-transfer}
+\ReaderSymbol{subsec:quadratic-transfer}{\chi_M}
+  {Quadratic character}
+  {Character}
+  {The character of the imaginary quadratic field $M$ used in the transfer theorem.}
+  {}
+  {thm:quadratic-transfer}
+\ReaderSymbol{subsec:quadratic-transfer}{T}
+  {Integral representation at the varying prime}
+  {Module}
+  {The lattice $\Sym^5 T_\ell(E)(-2)$ in the transfer theorem.}
+  {}
+  {thm:quadratic-transfer}
+\ReaderSymbol{subsec:quadratic-transfer}{V}
+  {Rational representation at the varying prime}
+  {Representation}
+  {The rationalization $T[1/\ell]$ of the lattice in the transfer theorem.}
+  {}
+  {thm:quadratic-transfer}
+
+% Reused meanings at the integral basis
+\ReaderUse{sec:integral-basis}{paper-start}{E}
+\ReaderUse{sec:integral-basis}{paper-start}{\Q}
+\ReaderUse{sec:integral-basis}{paper-start}{T_7(E)}
+\ReaderUse{sec:integral-basis}{paper-start}{\Sym}
+\ReaderUse{sec:integral-basis}{sec:introduction}{\Z_7}
+\ReaderUse{sec:integral-basis}{sec:introduction}{T}
+\ReaderUse{sec:integral-basis}{sec:introduction}{V}
+\ReaderUse{sec:integral-basis}{sec:introduction}{A}
+\ReaderUse{sec:integral-basis}{sec:introduction}{B}
+\ReaderUse{sec:integral-basis}{sec:introduction}{\Sel(T)}
+\ReaderUse{sec:integral-basis}{sec:introduction}{\cl}
+\ReaderUse{sec:integral-basis}{sec:introduction}{H^1}
+\ReaderUse{sec:integral-basis}{sec:introduction}{H^1_f}
+\ReaderUse{sec:integral-basis}{sec:independence}{\kk}
+\ReaderUse{sec:integral-basis}{sec:upper-bound}{\mathcal K_{\mathrm u}}
+
+% The invariant linear system for the graph test
+\ReaderSymbol{subsec:graph-statement}{c}
+  {Complementary central idempotent}
+  {Projector}
+  {The projector $1-e_1-e_W$ away from the trivial and five-dimensional representations of $A_5$.}
+  {}
+  {eq:c}
+\ReaderSymbol{subsec:graph-statement}{c_h}
+  {Idempotent coefficient}
+  {Scalar}
+  {The coefficient of the group element $h$ in the complementary idempotent $c$.}
+  {}
+  {eq:c}
+\ReaderSymbol{subsec:graph-statement}{\mathcal L}
+  {Invariant functional space}
+  {Space}
+  {The $A_5$-invariant linear forms on $\bigwedge^3W_x\otimes\bigwedge^2W_y$, extended by zero to the other exterior summands.}
+  {}
+  {eq:system}
+\ReaderSymbol{subsec:graph-statement}{m_{g,i}}
+  {Fixed-line linear form}
+  {Map}
+  {The contraction of an invariant functional against the inverse Gram matrix and the action attached to $g$, with insertion of the basis vector $x_i$.}
+  {}
+  {eq:system}
+\ReaderSymbol{subsec:graph-statement}{\mathsf D}
+  {Diagonal normalization}
+  {Map}
+  {The alternating sum of values on the wedge products indexed by complementary subsets.}
+  {}
+  {eq:system}
+
+% Notation carried across the integral and discrete arguments
+\ReaderUse{sec:upper-bound}{paper-start}{\Q}
+\ReaderUse{sec:upper-bound}{paper-start}{T_7(E)}
+\ReaderUse{sec:upper-bound}{paper-start}{\Sym}
+\ReaderUse{sec:upper-bound}{sec:introduction}{\Z_7}
+\ReaderUse{sec:upper-bound}{sec:introduction}{\Q_7}
+\ReaderUse{sec:upper-bound}{sec:introduction}{\F_7}
+\ReaderUse{sec:upper-bound}{sec:introduction}{T}
+\ReaderSymbol{sec:upper-bound}{V}
+  {Rational Galois representation}
+  {Representation}
+  {The seven-adic rationalization $T\otimes_{\Z_7}\Q_7$ of the integral lattice. The directed-enumeration lemma uses $V$ for its integer rounding scale.}
+  {}
+  {sec:introduction}
+\ReaderUse{sec:upper-bound}{sec:introduction}{\Sel(T)}
+\ReaderUse{sec:upper-bound}{sec:introduction}{G_{\Q,\Sigma}}
+\ReaderUse{sec:upper-bound}{sec:introduction}{H^1}
+\ReaderUse{sec:upper-bound}{sec:introduction}{H^1_f}
+\ReaderUse{sec:upper-bound}{sec:independence}{\kk}
+\ReaderUse{subsec:leading-term-seven}{paper-start}{\Q}
+\ReaderUse{subsec:leading-term-seven}{paper-start}{\Sym}
+\ReaderUse{subsec:leading-term-seven}{paper-start}{T_7(E)}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{\Z_7}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{\Q_7}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{T}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{V}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{\Sel(T)}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{H^1}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{H^1_f}
+\ReaderUse{subsec:leading-term-seven}{sec:independence}{\kk}
+\ReaderUse{subsec:leading-term-seven}{sec:upper-bound}{\mathcal K_0}
+\ReaderUse{subsec:leading-term-seven}{sec:upper-bound}{\mathcal K_{\mathrm u}}
+\ReaderSymbol{subsec:leading-term-seven}{S_0}
+  {Rational image in the discrete Selmer group}
+  {Group}
+  {The image of $H^1_f(\Q,V)$ in $S$, isomorphic to $(\Q_7/\Z_7)^2$.}
+  {}
+  {thm:sha-seven}
+\ReaderSymbol{subsec:leading-term-seven}{c_{p,7}}
+  {Local Tamagawa factor}
+  {Integer}
+  {For $p\ne7$, the order of the integral finite cohomology group modulo its unramified subgroup.}
+  {}
+  {subsec:leading-term-seven}
+
+\ReaderSymbol{sec:upper-bound}{E'}
+  {Auxiliary elliptic curve}
+  {Curve}
+  {An arbitrary elliptic curve over $\Q$ used for the local vanishing argument.}
+  {}
+  {prop:local-conditions}
+\ReaderSymbol{sec:upper-bound}{T'}
+  {Auxiliary integral representation}
+  {Module}
+  {The lattice $\Sym^5 T_7(E')(-2)$ attached to the auxiliary curve.}
+  {}
+  {prop:local-conditions}
+\ReaderSymbol{sec:upper-bound}{V'}
+  {Auxiliary rational representation}
+  {Representation}
+  {The rationalization of the lattice $T'$ attached to the auxiliary curve.}
+  {}
+  {prop:local-conditions}
+\ReaderSymbol{sec:upper-bound}{T_7(E)^0}
+  {Formal-group Tate line}
+  {Module}
+  {The ordinary Tate module line preserved by the decomposition group at seven.}
+  {}
+  {subsec:local}
+\ReaderSymbol{sec:upper-bound}{\mathrm{Fil}^iT}
+  {Ordinary filtration step}
+  {Module}
+  {The span of symmetric products with at least $i$ factors on the formal-group Tate line.}
+  {}
+  {subsec:local}
+\ReaderSymbol{subsec:fano-29}{T_{29}(E)}
+  {Tate module at 29}
+  {Module}
+  {The inverse limit of geometric 29-power torsion on $E$.}
+  {}
+  {subsec:fano-29}
+\ReaderUse{subsec:conditional-zero}{subsec:fano-29}{T_{29}(E)}
+\ReaderUse{subsec:fano-29}{paper-start}{\Q}
+\ReaderUse{subsec:fano-29}{paper-start}{E}
+\ReaderUse{subsec:fano-29}{paper-start}{\Sym}
+\ReaderUse{subsec:fano-29}{sec:introduction}{A}
+\ReaderUse{subsec:fano-29}{sec:introduction}{B}
+\ReaderUse{subsec:fano-29}{sec:introduction}{H^1_f}
+\ReaderUse{subsec:fano-29}{sec:introduction}{H^1}
+\ReaderUse{subsec:conditional-zero}{paper-start}{\Q}
+\ReaderUse{subsec:conditional-zero}{paper-start}{E}
+\ReaderUse{subsec:conditional-zero}{paper-start}{\Sym}
+\ReaderUse{subsec:conditional-zero}{sec:introduction}{H^1}
+\ReaderUse{subsec:quadratic-transfer}{paper-start}{\Q}
+\ReaderUse{subsec:quadratic-transfer}{paper-start}{\Sym}
+\ReaderUse{subsec:quadratic-transfer}{sec:introduction}{H^1}
+\ReaderUse{subsec:quadratic-transfer}{sec:introduction}{H^1_f}
+
+% Symbols carried into the geometry and graph calculation
+\ReaderUse{sec:fano-cycles}{paper-start}{\Q}
+\ReaderUse{sec:fano-cycles}{paper-start}{E}
+\ReaderUse{sec:fano-cycles}{paper-start}{\Sym}
+\ReaderUse{sec:fano-cycles}{sec:introduction}{\Z}
+\ReaderUse{sec:fano-cycles}{sec:introduction}{\ZZ}
+\ReaderUse{sec:fano-cycles}{sec:introduction}{A_5}
+\ReaderUse{sec:fano-cycles}{sec:introduction}{\cl}
+\ReaderUse{sec:independence}{sec:introduction}{A_5}
+\ReaderUse{sec:independence}{sec:introduction}{\ZZ}
+\ReaderUse{sec:independence}{sec:introduction}{\cl}
+\ReaderUse{sec:independence}{sec:fano-cycles}{W_\Z}
+\ReaderUse{sec:independence}{sec:fano-cycles}{W}
+\ReaderUse{sec:independence}{sec:fano-cycles}{\mathcal P}
+\ReaderUse{sec:independence}{sec:fano-cycles}{\Pi}
+\ReaderUse{sec:independence}{sec:fano-cycles}{S_s}
+\ReaderUse{sec:independence}{sec:fano-cycles}{Z_s}
+\ReaderUse{sec:independence}{sec:fano-cycles}{f_{ij}}
+\ReaderUse{sec:independence}{sec:fano-cycles}{R_z}
+\ReaderUse{subsec:rows}{paper-start}{E}
+\ReaderUse{subsec:rows}{sec:introduction}{A}
+\ReaderUse{subsec:rows}{sec:introduction}{B}
+\ReaderUse{subsec:rows}{sec:fano-cycles}{s}
+\ReaderUse{subsec:rows}{sec:fano-cycles}{z}
+\ReaderUse{subsec:rows}{sec:introduction}{w}
+
+% Analytic normalization and isolation of the rational factor
+\ReaderUse{sec:analytic}{paper-start}{\Q}
+\ReaderUse{sec:analytic}{paper-start}{E}
+\ReaderUse{sec:analytic}{paper-start}{\Sym}
+\ReaderSymbol{subsec:sym5-continuation}{\Lambda}
+  {Completed L-function}
+  {Function}
+  {The arithmetic $L$-function multiplied by the conductor power and its three archimedean gamma factors.}
+  {}
+  {lem:sym5-analytic}
+\ReaderSymbol{sec:analytic}{\Gamma_\C}
+  {Complex gamma factor}
+  {Function}
+  {The archimedean factor $2(2\pi)^{-s}\Gamma(s)$.}
+  {}
+  {lem:sym5-local}
+\ReaderSymbol{subsec:central-derivative}{\Phi}
+  {Centered completed function}
+  {Function}
+  {The entire even function obtained by shifting the completed function to the center and scaling by a positive constant.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:rational-factor}{L_\delta}
+  {Quadratic twist L-function}
+  {Function}
+  {The symmetric-fifth $L$-function of the quadratic twist of $E$ with square class $\delta$.}
+  {}
+  {subsec:rational-factor}
+\ReaderAlias{subsec:rational-factor}{L_\delta}{L_1,L_3,L_{-11},L_{-33}}
+\ReaderUse{subsec:rational-factor}{sec:introduction}{F}
+
+\ReaderSymbol{subsec:curves}{E_z}
+  {Quotient elliptic curve}
+  {Curve}
+  {The target of the displayed degree-three isogeny from the root curve $R_z$.}
+  {}
+  {subsec:curves}
+\ReaderSymbol{subsec:curves}{\phi_z}
+  {Degree-three isogeny}
+  {Map}
+  {The normalized isogeny $R_z\to E_z$ obtained by quotienting by the specified subgroup of order three.}
+  {}
+  {subsec:curves}
+\ReaderSymbol{subsec:curves}{\delta(z)}
+  {Reciprocal twist scalar}
+  {Scalar}
+  {The scalar $9(5z-729)/(z^2(z-5))$ relating the Weierstrass models of $E_z$ and $R_{729/z}$.}
+  {}
+  {lem:models}
+\ReaderSymbol{sec:independence}{\Lambda_p}
+  {Cohomological graph functional}
+  {Map}
+  {The point-valued functional on global cohomology classes whose value on a cycle class agrees with the graph functional of its reduction. The scalar formula in the proof gives its discrete logarithm in the chosen generator.}
+  {}
+  {thm:graph-functional}
+\ReaderAlias{sec:independence}{\Lambda_p}{\Lambda_{23},\Lambda_{97},\Lambda_{653}}
+\ReaderSymbol{sec:upper-bound}{\mathcal H}
+  {Squared Hecke value}
+  {Number}
+  {The squared absolute value $|L_K(1,\psi)|^2$ in the relative class-number calculation.}
+  {}
+  {subsec:class-group}
+\ReaderSymbol{sec:upper-bound}{\mathcal C}
+  {Relative unit group}
+  {Group}
+  {The subgroup of units of $M$ modulo $\{\pm1\}$ whose norms to both $M_2$ and $M_3$ are trivial.}
+  {}
+  {subsec:class-group}
+\ReaderSymbol{sec:upper-bound}{L_K}
+  {Hecke L-function over K}
+  {Function}
+  {The Hecke $L$-function over the degree-eight line field $K$.}
+  {}
+  {subsec:class-group}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{X_s}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{S_s}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{s}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{R_z}
+\ReaderUse{subsec:notation-conventions}{subsec:curves}{E_z}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{W}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{f_{ij}}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{\pi_1}
+\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{\Pi}
+\ReaderUse{subsec:notation-conventions}{sec:independence}{\F_p}
+\ReaderUse{subsec:notation-conventions}{sec:independence}{\lambda_p}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\varepsilon}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\eta}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\chi}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\theta}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{K}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{M}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{M_2}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{M_3}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\Delta}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\mathcal H}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\mathcal C}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{L_K}
+
+\ReaderSymbol{subsec:cyclic-test}{p}
+  {Selmer coefficient prime}
+  {Prime}
+  {The prime 29 throughout the cyclic test.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{q}
+  {Auxiliary ramified prime}
+  {Prime}
+  {The prime 233, which admits the order-29 character and has two unramified local coordinates.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{\mathcal O}
+  {Character coefficient ring}
+  {Ring}
+  {The ring $\Z_p[\psi(\sigma)]$ generated by the value of the faithful cyclic character.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{\pi}
+  {Uniformizer}
+  {Element}
+  {The generator $\psi(\sigma)-1$ of the maximal ideal of $\mathcal O$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{W}
+  {Twisted lattice}
+  {Module}
+  {The lattice $T\otimes_{\Z_p}\mathcal O(\psi)$ twisted by the faithful cyclic character.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{D_\psi}
+  {Twisted discrete module}
+  {Module}
+  {The quotient $W[1/p]/W$ for the twisted lattice.}
+  {}
+  {subsec:cyclic-test}
+\ReaderSymbol{subsec:cyclic-test}{S_K}
+  {Discrete Selmer group over K}
+  {Group}
+  {The discrete Selmer group $H^1_f(K,D)$ over the indicated field $K$.}
+  {}
+  {subsec:cyclic-test}
+\ReaderAlias{subsec:cyclic-test}{S_K}{S_L,S_\Q,S_{\Q}}
+\ReaderUse{subsec:cyclic-test}{subsec:leading-term-seven}{D}
+\ReaderUse{subsec:cyclic-test}{paper-start}{\Q}
+\ReaderUse{subsec:cyclic-test}{sec:introduction}{H^1}
+\ReaderUse{subsec:cyclic-test}{sec:introduction}{H^1_f}
+
+\ReaderUse{subsec:sym5-continuation}{subsec:sym5-local}{s}
+\ReaderUse{subsec:rational-factor}{subsec:sym5-local}{s}
+\ReaderUse{subsec:companion-application}{subsec:sym5-local}{s}
+\ReaderSymbol{subsec:central-derivative}{z}
+  {Displacement from the center}
+  {Variable}
+  {The complex displacement from $s=3$, so that the centered function uses $L(3+z)$.}
+  {}
+  {subsec:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{G}
+  {Centered completion factor}
+  {Function}
+  {The product $Q^z\Gamma(1+z)\Gamma(2+z)\Gamma(3+z)$ used to complete the centered function.}
+  {}
+  {subsec:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{Q}
+  {Completion scale}
+  {Number}
+  {The positive real number $\sqrt{N_5}/(2\pi)^3$.}
+  {}
+  {subsec:central-derivative}
+\ReaderUse{proof-thm:saturated-29}{sec:fano-cycles}{z}
+\ReaderUse{proof-thm:saturated-29}{sec:introduction}{w}
+\ReaderSymbol{subsec:companion-application}{k}
+  {Finite field in the tower}
+  {Number field}
+  {A finite subfield of the totally real abelian tail $\Omega$.}
+  {}
+  {cor:companion-rank}
+\ReaderSymbol{subsec:companion-application}{F_0}
+  {Initial biquadratic field}
+  {Field}
+  {The field $\Q(\sqrt3,\sqrt{-11})$ used for the companion twists.}
+  {}
+  {subsec:companion-application}
+\ReaderUse{subsec:companion-application}{sec:introduction}{H^1_f}
+
+\ReaderSymbol{subsec:conditional-zero}{\Pi_0}
+  {Unitary automorphic base change}
+  {Representation}
+  {The unitary base change to $F$ of the symmetric fifth automorphic representation over $\Q$.}
+  {}
+  {subsec:conditional-zero}
+
+\ReaderSymbol{subsec:two-cohomological-comparisons}{\Phi}
+  {Arithmetic Frobenius at the raising place}
+  {Galois element}
+  {The arithmetic Frobenius at the place $w$ chosen by Chebotarev.}
+  {}
+  {subsec:two-cohomological-comparisons}
+\ReaderSymbol{subsec:two-cohomological-comparisons}{q}
+  {Raising-place residue cardinality}
+  {Prime power}
+  {The size $p^2$ of the residue field at the inert place $w$.}
+  {}
+  {subsec:two-cohomological-comparisons}
+
+\ReaderSymbol{subsec:integral-reciprocity}{\varpi}
+  {Coefficient uniformizer}
+  {Element}
+  {A uniformizer of the chosen coefficient ring of integers at 29.}
+  {}
+  {subsec:packet-comparison}
+\ReaderSymbol{subsec:integral-reciprocity}{A_m}
+  {Finite coefficient ring}
+  {Ring}
+  {The coefficient ring $\mathcal O$ modulo $\varpi^m$.}
+  {}
+  {subsec:packet-comparison}
+\ReaderSymbol{subsec:integral-reciprocity}{P}
+  {Definite period counting sum}
+  {Functional}
+  {The counting pairing at the definite levels, proportional to the period by a fixed nonzero volume.}
+  {}
+  {subsec:packet-comparison}
+\ReaderSymbol{subsec:integral-reciprocity}{g_0}
+  {Even definite vector}
+  {Vector}
+  {The primitive even-rank vector in the chosen pure tensor with nonzero definite period.}
+  {}
+  {subsec:packet-comparison}
+\ReaderSymbol{subsec:integral-reciprocity}{f_1}
+  {Odd definite vector}
+  {Vector}
+  {The primitive odd-rank vector in the chosen pure tensor with nonzero definite period.}
+  {}
+  {subsec:packet-comparison}
+
+\ReaderSymbol{subsec:integral-reciprocity}{T_m}
+  {Finite graph coefficient module}
+  {Module}
+  {The tensor product $T_{29}\otimes A_m$.}
+  {}
+  {subsec:integral-reciprocity}
+\ReaderSymbol{subsec:integral-reciprocity}{m}
+  {Coefficient precision}
+  {Integer}
+  {The product $en$ of ramification index and depth.}
+  {}
+  {subsec:integral-reciprocity}
+\ReaderUse{subsec:packet-comparison}{subsec:conditional-zero}{\Pi_0}
+\ReaderUse{subsec:integral-reciprocity}{subsec:conditional-zero}{\Pi_0}
+\ReaderUse{subsec:packet-comparison}{subsec:fano-29}{F^+}
+\ReaderUse{subsec:two-cohomological-comparisons}{subsec:fano-29}{T_{29}}
+\ReaderUse{subsec:integral-reciprocity}{subsec:fano-29}{T_{29}}
+\ReaderUse{subsec:integral-reciprocity}{sec:introduction}{F}
+\ReaderUse{subsec:integral-reciprocity}{sec:introduction}{H^1}
+\ReaderUse{subsec:fixed-odd-lattice}{subsec:integral-reciprocity}{f_1}
+\ReaderUse{subsubsec:vertex-test}{subsec:integral-reciprocity}{g_0}
+\ReaderUse{subsubsec:vertex-test}{subsec:integral-reciprocity}{\varpi}
+\ReaderUse{subsubsec:boundary}{subsec:integral-reciprocity}{\varpi}
+\ReaderUse{subsubsec:denominator}{subsec:integral-reciprocity}{\varpi}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{\varpi}
+\ReaderUse{subsubsec:local-conditions}{subsec:integral-reciprocity}{\varpi}
+
+\ReaderSymbol{subsec:leading-term-seven}{\Omega}
+  {Positive Betti period}
+  {Number}
+  {The absolute value of $u_+^6u_-^3/(2\pi i)^3$ in the stated Betti convention.}
+  {}
+  {subsec:leading-term-seven}
+\ReaderSymbol{subsec:leading-term-seven}{R_{AB}}
+  {Height regulator}
+  {Number}
+  {The absolute determinant of the Beilinson--Bloch height pairing in the bases from $A,B$ and their Poincaré images.}
+  {}
+  {subsec:leading-term-seven}
+\ReaderAlias{subsec:leading-term-seven}{c_{p,7}}{c_{11,7}}
+\ReaderAlias{sec:independence}{\Lambda_p}{\Lambda_{103}}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{A}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{B}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{E^5}
+\ReaderUse{sec:questions}{paper-start}{E}
+\ReaderUse{sec:questions}{paper-start}{L}
+\ReaderUse{sec:questions}{paper-start}{\Sym}
+\ReaderUse{sec:questions}{sec:introduction}{A}
+\ReaderUse{sec:questions}{sec:introduction}{B}
+\ReaderUse{sec:questions}{sec:introduction}{\cl}
+\ReaderUse{sec:questions}{sec:independence}{p}
+\ReaderUse{sec:questions}{sec:independence}{\Lambda_p}
+\ReaderUse{sec:questions}{sec:independence}{\lambda_p}
+\ReaderUse{sec:questions}{sec:fano-cycles}{z}
+\ReaderUse{sec:questions}{subsec:leading-term-seven}{\Omega}
+\ReaderUse{sec:questions}{subsec:leading-term-seven}{R_{AB}}
+\ReaderUse{sec:questions}{subsec:leading-term-seven}{c_{p,7}}
+\ReaderUse{sec:questions}{sec:upper-bound}{K}
+\ReaderUse{sec:questions}{sec:upper-bound}{M}
+\ReaderSymbol{sec:questions}{\Cl}
+  {Ideal class group}
+  {Group}
+  {The group of fractional ideals modulo the principal fractional ideals.}
+  {}
+  {prob:class-group}
+\ReaderSymbol{sec:questions}{\Gal}
+  {Galois group}
+  {Group}
+  {The group of automorphisms of the indicated Galois extension over its base.}
+  {}
+  {prob:class-group}
+\ReaderUse{subsec:central-derivative}{subsec:sym5-continuation}{\Lambda}
+\ReaderUse{subsec:sym5-local}{paper-start}{L}
+\ReaderUse{subsec:sym5-continuation}{paper-start}{L}
+\ReaderUse{subsec:central-derivative}{paper-start}{L}
+\ReaderUse{subsec:rational-factor}{paper-start}{L}
+
+\ReaderSymbol{proof-map}{b}
+  {Exponent killing other localizations}
+  {Integer}
+  {The exponent for which multiplication by $29^b$ kills the class at the other exceptional places in the reciprocity pairing.}
+  {}
+  {subsubsec:local-conditions}
+\ReaderSymbol{proof-map}{e}
+  {Coefficient ramification index}
+  {Integer}
+  {The valuation of 29 in the chosen coefficient field, normalized to give its uniformizer valuation one.}
+  {}
+  {subsubsec:local-conditions}
+\ReaderSymbol{proof-map}{n}
+  {Congruence depth}
+  {Integer}
+  {The depth used to make $en$ exceed the three fixed costs.}
+  {}
+  {subsubsec:local-conditions}
+
+\ReaderSymbol{three-calculations-behind-the-proof-map}{a}
+  {First relation coefficient}
+  {Scalar}
+  {The coefficient of the class of $A$ in a putative relation modulo seven.}
+  {}
+  {prop:independence}
+\ReaderSymbol{three-calculations-behind-the-proof-map}{b}
+  {Second relation coefficient}
+  {Scalar}
+  {The coefficient of the class of $B$ in a putative relation modulo seven.}
+  {}
+  {prop:independence}
+
+\ReaderSymbol{three-calculations-behind-the-proof-map}{r}
+  {Normalized Hecke value}
+  {Number}
+  {The ratio $\mathcal H/H_0$ whose equality to one forces the class-group vanishing.}
+  {}
+  {cor:delta-zero}
+\ReaderSymbol{three-calculations-behind-the-proof-map}{H_0}
+  {Hecke normalization value}
+  {Number}
+  {The value used to normalize $\mathcal H$ in the class-number comparison.}
+  {}
+  {cor:delta-zero}
+\ReaderSymbol{three-calculations-behind-the-proof-map}{t}
+  {Scaled displacement from one}
+  {Number}
+  {The displacement $10^9(r-1)$ used to put the certified interval and the possible nonzero values on the same scale.}
+  {}
+  {cor:delta-zero}
+
+\ReaderSymbol{three-calculations-behind-the-proof-map}{w}
+  {Raising place}
+  {Place}
+  {The chosen place where the graph's ramification pairs nontrivially with the localized Fano class.}
+  {}
+  {subsubsec:local-conditions}
+\ReaderSymbol{three-calculations-behind-the-proof-map}{eb}
+  {Valuation cost of scaling}
+  {Integer}
+  {The valuation added by multiplying the Fano class by $29^b$ to kill its localizations at the other exceptional places.}
+  {}
+  {subsubsec:local-conditions}
+\ReaderSymbol{three-calculations-behind-the-proof-map}{en}
+  {Coefficient precision}
+  {Integer}
+  {The coefficient precision at depth $n$, equal to the ramification index times the depth.}
+  {}
+  {subsubsec:local-conditions}
+\ReaderSymbol{three-calculations-behind-the-proof-map}{\alpha}
+  {Surviving local invariant}
+  {Class}
+  {The nonzero local pairing at $w$ that contradicts the sum required by global reciprocity.}
+  {}
+  {subsubsec:local-conditions}
+\ReaderUse{proof-map}{subsec:integral-reciprocity}{a'}
+\ReaderUse{proof-map}{subsec:integral-reciprocity}{h_0}
+\ReaderUse{three-calculations-behind-the-proof-map}{subsec:integral-reciprocity}{a'}
+\ReaderUse{three-calculations-behind-the-proof-map}{subsec:integral-reciprocity}{h_0}
+\ReaderUse{three-calculations-behind-the-proof-map}{sec:upper-bound}{\mathcal H}
+\ReaderUse{three-calculations-behind-the-proof-map}{sec:independence}{p}
+
+\ReaderSymbol{sec:upper-bound}{\delta}
+  {Residual class-group dimension}
+  {Integer}
+  {The dimension over $\F_7$ of $\Cl(M)[7]^{(\theta)}$, whose vanishing eliminates the class-group contribution.}
+  {}
+  {cor:two-plus-delta}
+
+\ReaderSymbol{subsec:class-group}{\psi}
+  {Hecke character of order six}
+  {Character}
+  {The complex character $\iota\circ\theta^{-1}$ of $\Delta$, viewed by class field theory as a Hecke character over $K$.}
+  {}
+  {conv:psi}
+\ReaderSymbol{subsec:class-group}{\psi'}
+  {Companion Hecke character}
+  {Character}
+  {The character $\iota\circ(\eta'\varepsilon^2)$ with the same Hecke $L$-function as $\psi$.}
+  {}
+  {conv:psi}
+\ReaderSymbol{subsec:class-group}{\xi}
+  {Primitive sixth root of unity}
+  {Number}
+  {The complex number $e^{\pi i/3}$ used to identify the order-six character.}
+  {}
+  {conv:psi}
+\ReaderSymbol{conv:psi}{\iota}
+  {Character giving the complex realization}
+  {Character}
+  {The character of $\F_7^\times$ sending $3$ to the sixth root of unity $\xi$.}
+  {}
+  {conv:psi}
+\ReaderSymbol{subsec:class-group}{\mathfrak q_1}
+  {First prime above eleven}
+  {Prime ideal}
+  {The prime of $K$ above eleven with ramification index one, corresponding to the Tate line.}
+  {}
+  {conv:psi}
+\ReaderSymbol{subsec:class-group}{\mathfrak q_7}
+  {Second prime above eleven}
+  {Prime ideal}
+  {The prime of $K$ above eleven with ramification index seven, corresponding to the other seven lines.}
+  {}
+  {conv:psi}
+
+\ReaderSymbol{subsec:class-group}{\Omega}
+  {Relative regulator matrix}
+  {Matrix}
+  {The matrix of the logarithmic coordinates of the four chosen units on the four free archimedean orbits.}
+  {}
+  {prop:class-number}
+\ReaderSymbol{subsec:class-group}{q_\psi}
+  {Analytic conductor}
+  {Integer}
+  {The analytic conductor $2^{16}7^9 11^6$ of the Hecke character.}
+  {}
+  {prop:class-number}
+
+\ReaderSymbol{sec:upper-bound}{\mathcal G}
+  {Explicit relative unit subgroup}
+  {Group}
+  {The subgroup of $\mathcal C$ generated by the four chosen units and their translates by $\sigma$.}
+  {}
+  {subsec:class-group}
+
+\ReaderSymbol{subsec:rows}{h_2}
+  {Order-two representative}
+  {Permutation}
+  {The permutation of the six coordinate labels given by one-line notation $013254$.}
+  {}
+  {lem:detector}
+\ReaderSymbol{subsec:rows}{h_5}
+  {First order-five representative}
+  {Permutation}
+  {The permutation of the six coordinate labels given by one-line notation $024153$.}
+  {}
+  {lem:detector}
+\ReaderSymbol{subsec:rows}{h_5'}
+  {Second order-five representative}
+  {Permutation}
+  {The permutation of the six coordinate labels given by one-line notation $045231$.}
+  {}
+  {lem:detector}
+\ReaderSymbol{subsec:rows}{h_3}
+  {Order-three representative}
+  {Permutation}
+  {The permutation of the six coordinate labels given by one-line notation $120534$.}
+  {}
+  {lem:detector}
+\ReaderUse{sec:upper-bound}{sec:questions}{\Cl}
+\ReaderUse{subsec:notation-conventions}{subsec:class-group}{\psi}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\mathcal G}
+\ReaderUse{subsec:rows}{subsec:graph-statement}{\mathcal L}
+\ReaderUse{subsec:rows}{subsec:graph-statement}{\mathsf D}
+\ReaderUse{subsec:rows}{subsec:graph-statement}{m_{g,i}}
+
+\ReaderSymbol{subsec:curves}{u}
+  {Square-twist parameter}
+  {Parameter}
+  {The parameter giving $z=(5u^2-729)/(u^2-5)$ and making the reciprocal twist scalar a square.}
+  {}
+  {subsec:curves}
+\ReaderSymbol{subsec:curves}{c}
+  {Reciprocal isomorphism scale}
+  {Scalar}
+  {The square root $3u/z$ of the reciprocal twist scalar, equal to $-21/11$ at $u=7$.}
+  {}
+  {lem:models}
+\ReaderSymbol{subsec:curves}{\kappa_w}
+  {Reciprocal isomorphism}
+  {Map}
+  {The coordinate change $(x,y)\mapsto(x/c^2,y/c^3)$ taking $R_w$ to the quotient curve $E_z$.}
+  {}
+  {lem:models}
+\ReaderUse{sec:questions}{subsec:curves}{u}
+\ReaderUse{sec:questions}{subsec:curves}{c}
+\ReaderUse{sec:questions}{subsec:curves}{\kappa_w}
+\ReaderUse{sec:introduction}{subsec:rational-factor}{L_\delta}
+\ReaderAlias{sec:introduction}{L_\delta}{L_d}
+\ReaderUse{sec:introduction}{sec:questions}{\Gal}
+\ReaderUse{sec:introduction}{sec:independence}{\F_p}
+\ReaderAlias{sec:introduction}{\F_p}{\F_{71}}
+\ReaderSymbol{sec:introduction}{p}
+  {Prime for local calculation}
+  {Prime}
+  {The rational prime used for an Euler factor or a graph test in the proof outline.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\ell}
+  {Coefficient prime}
+  {Prime}
+  {The prime defining the adic coefficients, allowed to vary in the quadratic transfer theorem.}
+  {}
+  {thm:quadratic-transfer}
+
+\ReaderSymbol{related-work}{V_p(E)}
+  {Rational Tate module at p}
+  {Representation}
+  {The rationalization over $\Q_p$ of the $p$-adic Tate module of $E$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{related-work}{j}
+  {Symmetric power degree}
+  {Integer}
+  {The degree of the symmetric power in the comparison to Dainobu's range.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{why-two-coefficient-primes?}{d}
+  {Quadratic twist parameter}
+  {Square class}
+  {The square class indexing the four twist factors, with representatives $1,3,-11,-33$.}
+  {}
+  {subsec:rational-factor}
+\ReaderSymbol{subsec:notation-conventions}{i}
+  {First edge label}
+  {Index}
+  {The first coordinate label of the ordered edge, distinct from its second label.}
+  {}
+  {def:edge-maps}
+\ReaderSymbol{subsec:notation-conventions}{j}
+  {Second edge label}
+  {Index}
+  {The second coordinate label of the ordered edge, distinct from its first label.}
+  {}
+  {def:edge-maps}
+\ReaderSymbol{sec:upper-bound}{\sigma}
+  {Relative Galois generator}
+  {Automorphism}
+  {The generator of $\Delta=\Gal(M/K)$ selected by $\theta(\sigma)=5$.}
+  {}
+  {subsec:residual}
+\ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\sigma}
+\ReaderSymbol{sec:introduction}{V^\vee}
+  {Dual representation}
+  {Representation}
+  {The linear dual of $V$ with its induced Galois action. After a Tate twist by one, it is isomorphic to $V$.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{subsec:central-derivative}{c}
+  {Contour abscissa}
+  {Number}
+  {The real part of the integration variable on the line $z=c+it$.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{t}
+  {Contour ordinate}
+  {Variable}
+  {The imaginary part of the integration variable on a vertical contour.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{\vartheta}
+  {Contour rotation angle}
+  {Angle}
+  {The angle used to rotate the gamma integrals and obtain decay of the integrand.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{k}
+  {Taylor coefficient index}
+  {Integer}
+  {The odd integer for extracting the coefficient of $z^{k-1}$ of $\Phi$.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{h}
+  {Quadrature grid spacing}
+  {Number}
+  {The spacing $1/7$ used in the discretization of the vertical integral.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{j}
+  {Quadrature grid index}
+  {Integer}
+  {The integer indexing the grid point $t=jh$.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{m}
+  {Dirichlet cutoff}
+  {Integer}
+  {The number $320000$ of coefficients used in the certified calculation.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{d_6}
+  {Sixfold divisor function}
+  {Function}
+  {The number of ordered factorizations of a positive integer into six positive integers.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{D(c)}
+  {Quadrature contour bound}
+  {Number}
+  {The prescribed product of $B(c,k,\vartheta)$ and the divisor-series bound at abscissa $c$.}
+  {}
+  {lem:central-derivative}
+
+\ReaderSymbol{subsec:central-derivative}{B(c,k,\vartheta)}
+  {Gamma bound coefficient}
+  {Number}
+  {The coefficient of $e^{-3\vartheta|t|}$ in the gamma-factor bound on the line of abscissa $c$.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{\beta'}
+  {Second logarithmic derivative}
+  {Number}
+  {The second derivative of $\log G$ at zero, equal to $\pi^2/2-9/4$.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{\Gamma}
+  {Gamma function}
+  {Function}
+  {The classical gamma function in the three archimedean factors.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{\Re}
+  {Real part}
+  {Operator}
+  {The real part of a complex argument.}
+  {}
+  {lem:central-derivative}
+\ReaderSymbol{subsec:central-derivative}{\zeta}
+  {Riemann zeta function}
+  {Function}
+  {The zeta function bounding the tail of the Dirichlet series.}
+  {}
+  {lem:central-derivative}
+
+\ReaderSymbol{subsec:sym5-local}{\Q_2}
+  {Two-adic field}
+  {Field}
+  {The completion of the rational numbers at two.}
+  {}
+  {lem:sym5-local}
+\ReaderSymbol{subsec:sym5-local}{\chi}
+  {Quadratic local character at two}
+  {Character}
+  {The character of $\Q_2^\times$ attached to the extension $\Q_2(i)$.}
+  {}
+  {lem:sym5-local}
+\ReaderSymbol{subsec:sym5-local}{\nu}
+  {Unramified local character at two}
+  {Character}
+  {The unramified character of $\Q_2^\times$ taking the value $i$ on two.}
+  {}
+  {lem:sym5-local}
+\ReaderSymbol{subsec:sym5-local}{\ker N}
+  {Invariants of local monodromy}
+  {Space}
+  {The kernel of the nilpotent monodromy operator in the local Weil--Deligne representation.}
+  {}
+  {lem:sym5-local}
+\ReaderSymbol{subsec:sym5-local}{\Ind}
+  {Induction of representations}
+  {Operator}
+  {Induction from the Weil group of the indicated local extension.}
+  {}
+  {lem:sym5-local}
+\ReaderAlias{sec:analytic}{V_v}{V_2,V_{11}}
+\ReaderAlias{sec:analytic}{\sigma_v}{\sigma_2,\sigma_{11}}
+\ReaderAlias{sec:analytic}{w_v}{w_2,w_{11},w_\infty}
+
+\ReaderSymbol{subsec:sym5-continuation}{\Pi}
+  {Symmetric fifth automorphic representation}
+  {Representation}
+  {The automorphic representation of the symmetric fifth power, in the unitary normalization.}
+  {}
+  {lem:sym5-analytic}
+\ReaderSymbol{subsec:sym5-continuation}{\pi}
+  {Automorphic representation of the curve}
+  {Representation}
+  {The weight-two cuspidal automorphic representation attached to $E$.}
+  {}
+  {lem:sym5-analytic}
+\ReaderAlias{subsec:sym5-continuation}{\pi}{\pi_E}
+
+\ReaderSymbol{subsec:split-cohomology}{N}
+  {Unitary rank}
+  {Integer}
+  {The rank of the even or odd unitary space, six or seven.}
+  {}
+  {subsec:split-cohomology}
+\ReaderSymbol{subsec:split-cohomology}{d}
+  {Dimension of the indefinite variety}
+  {Integer}
+  {The dimension $N-1$ in the indefinite signature.}
+  {}
+  {subsec:split-cohomology}
+\ReaderSymbol{subsec:split-cohomology}{P}
+  {Completely split prime}
+  {Prime}
+  {A rational prime split completely and outside the exceptional set, used to compare Hecke and Frobenius operators.}
+  {}
+  {subsec:split-cohomology}
+\ReaderSymbol{subsec:split-cohomology}{U_i}
+  {Split Hecke operator}
+  {Operator}
+  {The double coset of $\operatorname{diag}(P\,1_i,1_{N-i})$ at the labelled split factor.}
+  {}
+  {subsec:split-cohomology}
+\ReaderSymbol{subsec:split-cohomology}{e_i}
+  {Elementary symmetric function}
+  {Function}
+  {The $i$-th elementary symmetric polynomial in the normalized roots.}
+  {}
+  {subsec:split-cohomology}
+\ReaderAlias{subsec:split-cohomology}{U_i}{U_0}
+
+\ReaderSymbol{subsubsec:boundary}{\Lambda}
+  {Finite coefficient ring}
+  {Ring}
+  {The quotient $\mathcal O/\varpi^r$ used in the arithmetic edge map.}
+  {}
+  {subsubsec:boundary}
+\ReaderSymbol{subsubsec:boundary}{I_w}
+  {Inertia group}
+  {Group}
+  {The inertia subgroup at the raising place $w$.}
+  {}
+  {subsubsec:boundary}
+\ReaderSymbol{subsubsec:boundary}{b_{\rm gr}}
+  {Arithmetic graph class}
+  {Class}
+  {The degree-one Hochschild--Serre edge class of the arithmetic graph before contracting the odd factor.}
+  {}
+  {subsubsec:boundary}
+\ReaderSymbol{subsubsec:boundary}{d}
+  {Ramified graph restriction}
+  {Class}
+  {The restriction of the contracted graph class to $I_w$.}
+  {}
+  {subsubsec:boundary}
+
+\ReaderSymbol{subsubsec:detected}{A}
+  {Even localized cohomology lattice}
+  {Module}
+  {The localized integral degree-five cohomology with twist three.}
+  {}
+  {subsubsec:detected}
+\ReaderSymbol{subsubsec:detected}{D_0^{\rm res}}
+  {Target residual representation}
+  {Module}
+  {The residual coefficient module $T[1]$ of the symmetric fifth power at 29.}
+  {}
+  {subsubsec:detected}
+\ReaderSymbol{subsubsec:detected}{f_g}
+  {Integral annihilating polynomial}
+  {Polynomial}
+  {A monic degree-six polynomial annihilating the action of $g$ on the selected eigenspace and reducing to the characteristic polynomial on $D_0^{\rm res}$.}
+  {}
+  {subsubsec:detected}
+
+\ReaderSymbol{subsubsec:coordinate}{C_w}
+  {Local inertia module}
+  {Module}
+  {The quotient $U/xU$ used to express the contracted graph on tame inertia.}
+  {}
+  {subsubsec:coordinate}
+\ReaderSymbol{subsubsec:coordinate}{Z}
+  {Frobenius coordinate difference}
+  {Element}
+  {The difference $b_5-q$ annihilating the contracted graph's inertia class.}
+  {}
+  {subsubsec:coordinate}
+\ReaderSymbol{subsubsec:coordinate}{P_m}
+  {Finite target coefficient quotient}
+  {Module}
+  {The quotient $U/(J,\varpi^m)U$ into which the singular coordinate is mapped.}
+  {}
+  {subsubsec:coordinate}
+\ReaderUse{subsec:two-cohomological-comparisons}{subsec:fano-29}{F^+}
+\ReaderUse{subsec:two-cohomological-comparisons}{sec:introduction}{F}
+\ReaderUse{subsec:split-cohomology}{subsec:fano-29}{F^+}
+\ReaderUse{subsec:split-cohomology}{sec:introduction}{F}
+\ReaderUse{subsec:integral-reciprocity}{three-calculations-behind-the-proof-map}{w}
+\ReaderUse{subsec:integral-reciprocity}{proof-map}{e}
+\ReaderUse{subsec:integral-reciprocity}{proof-map}{n}
+\ReaderUse{subsec:integral-reciprocity}{subsec:two-cohomological-comparisons}{q}
+\ReaderUse{subsec:fixed-odd-lattice}{sec:introduction}{F}
+\ReaderUse{subsubsec:boundary}{subsubsec:detected}{A}
+
+\ReaderSymbol{subsec:packet-comparison}{\Pi_1^\natural}
+  {Odd packet's cuspidal part}
+  {Representation}
+  {The six-dimensional cuspidal part $\Xi\otimes\mu^{-1}$ of the rank-seven standard parameter.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{\Pi_1}
+  {Odd standard parameter}
+  {Representation}
+  {The sum of the cuspidal part $\Pi_1^\natural$ and the trivial character.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{\Xi}
+  {Cuspidal automorphic lift}
+  {Representation}
+  {The conjugate self-dual cuspidal representation of $\GL_6(\mathbf A_F)$ used to form $\Pi_1^\natural$.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{\mu}
+  {Splitting character}
+  {Character}
+  {The unitary character of $F$ restricting to the quadratic character of $F/F^+$ with the specified infinite type.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{V_6}
+  {Even definite space}
+  {Space}
+  {The positive definite six-dimensional Hermitian space in the definitive pair.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{V_7}
+  {Odd definite space}
+  {Space}
+  {The rank-seven Hermitian space obtained by adjoining the line $\langle1\rangle$ to $V_6$.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{H_6}
+  {Even unitary group}
+  {Group}
+  {The unitary group of $V_6$.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{H_7}
+  {Odd unitary group}
+  {Group}
+  {The unitary group of $V_7$.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{\pi_0}
+  {Even automorphic representation}
+  {Representation}
+  {The automorphic representation of the definite group $H_6$ with standard parameter $\Pi_0$.}
+  {}
+  {lem:spherical-globalization-29}
+\ReaderSymbol{subsec:packet-comparison}{\pi_1}
+  {Odd automorphic representation}
+  {Representation}
+  {The automorphic representation of the definite group $H_7$ with standard parameter $\Pi_1$.}
+  {}
+  {lem:spherical-globalization-29}
+
+\ReaderSymbol{subsec:fixed-odd-lattice}{D_0}
+  {Even definite function module}
+  {Module}
+  {The free coefficient module of functions on the even definite set at level $K_6$.}
+  {}
+  {subsec:fixed-odd-lattice}
+\ReaderSymbol{subsec:fixed-odd-lattice}{D_1}
+  {Odd definite function module}
+  {Module}
+  {The free coefficient module of functions on the odd definite set at level $K_7$.}
+  {}
+  {subsec:fixed-odd-lattice}
+\ReaderSymbol{subsec:fixed-odd-lattice}{\phi_0}
+  {Even spherical Hecke character}
+  {Character}
+  {The eigencharacter of the spherical Hecke action on $\pi_0$.}
+  {}
+  {subsec:fixed-odd-lattice}
+\ReaderSymbol{subsec:fixed-odd-lattice}{\phi_1}
+  {Odd spherical Hecke character}
+  {Character}
+  {The eigencharacter of the spherical Hecke action on $\pi_1$.}
+  {}
+  {subsec:fixed-odd-lattice}
+
+\ReaderSymbol{subsubsec:vertex-test}{\Lambda}
+  {Bullet vertex lattice}
+  {Lattice}
+  {A vertex lattice satisfying $\Lambda^\vee=p\Lambda$ in the Hermitian model.}
+  {}
+  {subsubsec:vertex-test}
+\ReaderSymbol{subsubsec:vertex-test}{M}
+  {Circle vertex lattice}
+  {Lattice}
+  {A self-dual vertex lattice satisfying $M^\vee=M$ in the Hermitian model.}
+  {}
+  {subsubsec:vertex-test}
+\ReaderSymbol{subsubsec:vertex-test}{A'}
+  {Larger flag subbundle}
+  {Bundle}
+  {The universal rank-$d$ subbundle in the marked flag.}
+  {}
+  {subsubsec:vertex-test}
+\ReaderSymbol{subsubsec:vertex-test}{B'}
+  {Smaller flag subbundle}
+  {Bundle}
+  {The universal rank-$(d-1)$ subbundle of $A'$ in the marked flag.}
+  {}
+  {subsubsec:vertex-test}
+\ReaderSymbol{subsubsec:vertex-test}{I^\circ}
+  {Even incidence composition}
+  {Operator}
+  {The composition $CP$ of the two incidence maps acting on the circle vertices.}
+  {}
+  {subsubsec:vertex-test}
+\ReaderSymbol{subsubsec:vertex-test}{I}
+  {Incidence eigenvalue}
+  {Scalar}
+  {The spherical eigenvalue of the operator $I^\circ$.}
+  {}
+  {subsubsec:vertex-test}
+\ReaderSymbol{subsubsec:vertex-test}{C}
+  {Bullet-to-circle incidence operator}
+  {Operator}
+  {The incidence map $T^{\circ\bullet}$ from bullet to circle vertices.}
+  {}
+  {subsubsec:vertex-test}
+
+\ReaderSymbol{subsubsec:vertex-test}{G}
+  {Incidence detection scalar}
+  {Scalar}
+  {The product $-p^9\prod_i x_i$ equal to $\det(q-\Phi\mid T_{29})$.}
+  {}
+  {eq:incidence-value}
+\ReaderSymbol{subsubsec:vertex-test}{\mu_i}
+  {Sum of reciprocal roots}
+  {Scalar}
+  {The sum $\alpha_i+\alpha_i^{-1}$ for the $i$-th normalized even root pair.}
+  {}
+  {eq:incidence-value}
+
+\ReaderSymbol{subsubsec:denominator}{D_j}
+  {Finite crystalline deformation group}
+  {Group}
+  {The conjugation-invariant classes in degree one with coefficients $M/29^j$ satisfying the stated torsion crystalline conditions.}
+  {}
+  {lem:fixed-annihilator}
+\ReaderSymbol{subsubsec:denominator}{W_0}
+  {Fixed symmetric fifth lattice}
+  {Module}
+  {The lattice $\Sym^5 H^1(E_{\overline\Q},\Z_{29})$ used in the deformation argument.}
+  {}
+  {lem:fixed-annihilator}
+
+\ReaderSymbol{subsubsec:coordinate}{b_5}
+  {Root on the coefficient lattice}
+  {Element}
+  {The terminal Hensel root of the Frobenius polynomial, reducing to the residue cardinality.}
+  {}
+  {subsubsec:coordinate}
+\ReaderUse{subsec:two-cohomological-comparisons}{subsec:packet-comparison}{\Pi_1^\natural}
+\ReaderUse{subsec:fixed-odd-lattice}{subsec:packet-comparison}{\pi_0}
+\ReaderUse{subsec:fixed-odd-lattice}{subsec:packet-comparison}{\pi_1}
+\ReaderUse{subsubsec:vertex-test}{subsec:two-cohomological-comparisons}{q}
+\ReaderUse{subsubsec:vertex-test}{subsec:two-cohomological-comparisons}{\Phi}
+\ReaderUse{subsubsec:vertex-test}{subsec:fano-29}{T_{29}}
+\ReaderUse{subsubsec:boundary}{subsec:fixed-odd-lattice}{\phi_0}
+\ReaderUse{subsubsec:boundary}{subsec:integral-reciprocity}{m}
+\ReaderUse{subsubsec:boundary}{subsec:integral-reciprocity}{a'}
+\ReaderUse{subsubsec:boundary}{sec:introduction}{H^1}
+\ReaderUse{subsubsec:boundary}{three-calculations-behind-the-proof-map}{w}
+\ReaderUse{subsubsec:detected}{subsec:two-cohomological-comparisons}{q}
+\ReaderUse{subsubsec:detected}{subsec:two-cohomological-comparisons}{\Phi}
+\ReaderUse{subsubsec:detected}{sec:introduction}{F}
+\ReaderUse{subsubsec:denominator}{subsec:integral-reciprocity}{h_0}
+\ReaderUse{subsubsec:denominator}{subsec:fixed-odd-lattice}{\phi_0}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{m}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{A_m}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{T_m}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{h_0}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{a'}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{g_0}
+\ReaderUse{subsubsec:coordinate}{subsec:integral-reciprocity}{f_1}
+\ReaderUse{subsubsec:coordinate}{subsubsec:boundary}{d}
+\ReaderUse{subsubsec:coordinate}{three-calculations-behind-the-proof-map}{w}
+\ReaderUse{subsubsec:coordinate}{subsec:two-cohomological-comparisons}{q}
+\ReaderUse{subsubsec:local-conditions}{subsec:integral-reciprocity}{A_m}
+\ReaderUse{subsubsec:local-conditions}{subsec:integral-reciprocity}{T_m}
+\ReaderUse{subsubsec:local-conditions}{subsec:integral-reciprocity}{h_0}
+\ReaderUse{subsubsec:local-conditions}{subsec:integral-reciprocity}{a'}
+\ReaderUse{subsubsec:local-conditions}{subsec:fano-29}{z}
+\ReaderUse{subsubsec:local-conditions}{subsec:fano-29}{T_{29}}
+\ReaderUse{subsubsec:local-conditions}{subsec:conditional-zero}{\Pi_0}
+\ReaderUse{subsubsec:local-conditions}{proof-map}{b}
+\ReaderUse{subsubsec:local-conditions}{proof-map}{e}
+\ReaderUse{subsubsec:local-conditions}{proof-map}{n}
+\ReaderUse{subsubsec:local-conditions}{three-calculations-behind-the-proof-map}{w}
+\ReaderUse{subsubsec:local-conditions}{sec:introduction}{H^1}
+
+\ReaderSymbol{subsec:edge-maps}{a}
+  {First paired-coordinate mean}
+  {Coordinate}
+  {The mean of the coordinates labelled $\infty$ and $0$ in the split coordinate system.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{b}
+  {Second paired-coordinate mean}
+  {Coordinate}
+  {The mean of the coordinates labelled $1$ and $4$ in the split coordinate system.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{x}
+  {First paired-coordinate difference}
+  {Coordinate}
+  {The half-difference of the coordinates labelled $\infty$ and $0$.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{y}
+  {Second paired-coordinate difference}
+  {Coordinate}
+  {The half-difference of the coordinates labelled $1$ and $4$.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{w}
+  {Third paired-coordinate difference}
+  {Coordinate}
+  {The half-difference of the coordinates labelled $2$ and $3$.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{L_y}
+  {Conic coefficient of y squared}
+  {Polynomial}
+  {The linear form $ta+(t+3)b$ in the residual conic.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{L_w}
+  {Conic coefficient of w squared}
+  {Polynomial}
+  {The linear form $-(t+3)a-3b$ in the residual conic.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{Q_0}
+  {Discriminant conic}
+  {Curve}
+  {The conic $L_yL_w=t^2x^2$ of planes whose residual conic splits.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{u}
+  {Discriminant conic coordinate}
+  {Coordinate}
+  {The coordinate $tx$ after normalizing $L_w=1$.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{r}
+  {Genus-two cover coordinate}
+  {Coordinate}
+  {The coordinate satisfying $r^2=f(u^2)$ and distinguishing the two residual lines.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{f(u^2)}
+  {Residual cubic}
+  {Polynomial}
+  {The cubic in $v$ whose value at $u^2$ gives the square of the cover coordinate.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{D}
+  {Genus-two line curve}
+  {Curve}
+  {The curve $r^2=f(u^2)$ parametrizing residual lines over the discriminant conic.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{\rho}
+  {Map from the line curve}
+  {Map}
+  {The morphism $D\to R_z$ obtained by quotienting by $u\mapsto -u$ and scaling.}
+  {}
+  {subsec:edge-maps}
+\ReaderSymbol{subsec:edge-maps}{L}
+  {Input line on the cubic}
+  {Line}
+  {A line on $X_s$ used in the incidence formula for the base edge map.}
+  {}
+  {subsec:edge-maps}
+
+\ReaderSymbol{subsec:two-cycles}{s_0}
+  {Marking of the first parameter}
+  {Number}
+  {A square root of $z=-11$ used for the cycle defining $A$.}
+  {}
+  {def:cycles-AB}
+\ReaderSymbol{subsec:two-cycles}{r_0}
+  {Marking of the reciprocal parameter}
+  {Number}
+  {The square root $27/s_0$ of $w=729/z$ used for the cycle defining $B$.}
+  {}
+  {def:cycles-AB}
+\ReaderSymbol{subsec:two-cycles}{D_z}
+  {First half-trace of the marked cycles}
+  {Cycle}
+  {The average of the two cycles at the opposite markings above $z$.}
+  {}
+  {def:cycles-AB}
+\ReaderSymbol{subsec:two-cycles}{D_w}
+  {Reciprocal half-trace of the marked cycles}
+  {Cycle}
+  {The average of the two cycles at the opposite markings above $w$.}
+  {}
+  {def:cycles-AB}
+
+\ReaderSymbol{sec:fano-cycles}{\kappa_0}
+  {Identification with the target model}
+  {Map}
+  {The Weierstrass coordinate change identifying $E_{-11}$ with $E$.}
+  {}
+  {lem:models}
+
+\ReaderSymbol{subsec:projector}{R}
+  {Elliptic source for the projector}
+  {Curve}
+  {The elliptic curve to whose fifth Cartesian power the projector is applied.}
+  {}
+  {subsec:projector}
+\ReaderSymbol{subsec:projector}{\overline R}
+  {Geometric elliptic source}
+  {Curve}
+  {The base change of $R$ to an algebraic closure.}
+  {}
+  {subsec:projector}
+\ReaderSymbol{subsec:projector}{\sgn}
+  {Permutation sign}
+  {Character}
+  {The sign character used in the signed average over permutations of the five factors.}
+  {}
+  {subsec:projector}
+
+\ReaderSymbol{subsec:graph-statement}{\omega}
+  {Formal alternating form}
+  {Form}
+  {The alternating form pairing $x_i$ and $y_j$ by $\delta_{ij}+1$ and vanishing on pairs in the same summand.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{subsec:graph-statement}{x_i}
+  {First formal basis vector}
+  {Vector}
+  {The basis vector of $W_x$ indexed by $i$, corresponding to $e_i-e_5$.}
+  {}
+  {subsec:graph-statement}
+\ReaderSymbol{subsec:graph-statement}{y_i}
+  {Second formal basis vector}
+  {Vector}
+  {The basis vector of $W_y$ indexed by $i$, corresponding to $e_i-e_5$.}
+  {}
+  {subsec:graph-statement}
+
+\ReaderSymbol{sec:independence}{\sigma_{h,i}}
+  {Fixed-line sum}
+  {Point}
+  {The sum of the $f_{i5}$ images of lines on the reduced Fano surface fixed by $hF$.}
+  {}
+  {eq:fixed-sums}
+\ReaderSymbol{sec:independence}{b_{g,i}}
+  {Projected fixed-line logarithm}
+  {Scalar}
+  {The weighted sum of the logs of fixed-line sums, with weights given by the central idempotent coefficients.}
+  {}
+  {eq:fixed-sums}
+
+\ReaderSymbol{subsec:graph-proof}{S}
+  {Reduced Fano surface}
+  {Surface}
+  {The Fano surface of the smooth reduction of $X_s$ at the chosen prime $p$.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{\overline S}
+  {Geometric reduced Fano surface}
+  {Surface}
+  {The base change of the reduced Fano surface to an algebraic closure.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{k}
+  {Residue field}
+  {Field}
+  {The field $\F_p$ of the reduction.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{\mathcal X}
+  {Integral cubic model}
+  {Variety}
+  {The smooth cubic $X_s$ over the local ring of the reduction place.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{\mathcal S}
+  {Integral Fano scheme}
+  {Scheme}
+  {The smooth and projective Fano scheme of the integral cubic model.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{\mathcal R}
+  {Abelian scheme of the elliptic target}
+  {Scheme}
+  {The extension of $R_z$ over the local ring, which is its Néron model.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{t_{ij}}
+  {Triangle relation constant}
+  {Point}
+  {The two-torsion translation term in $f_{ij}=f_{i5}-f_{j5}+t_{ij}$.}
+  {}
+  {subsec:graph-proof}
+
+\ReaderSymbol{subsec:two-rows}{v_1}
+  {Distinguished ordinary place}
+  {Place}
+  {The degree-one place of $K$ over seven corresponding to the formal-group line.}
+  {}
+  {subsec:two-rows}
+\ReaderSymbol{subsec:two-rows}{K_{v_1}}
+  {Ordinary completion}
+  {Field}
+  {The completion of $K$ at $v_1$, identified with $\Q_7$.}
+  {}
+  {subsec:two-rows}
+\ReaderSymbol{subsec:two-rows}{\mathfrak P}
+  {Prime for the ordinary condition}
+  {Prime ideal}
+  {The prime of $M$ above the place $v_1$ used to test the unit representative.}
+  {}
+  {subsec:two-rows}
+\ReaderSymbol{subsec:two-rows}{u_\theta}
+  {Projected unit representative}
+  {Unit}
+  {The product of the conjugates $\sigma^j(u)$ with exponents $3^j$, representing $-[u]_\theta$.}
+  {}
+  {subsec:two-rows}
+\ReaderSymbol{subsec:two-rows}{z_\theta}
+  {Ordinary logarithm generator}
+  {Unit}
+  {The projected representative of the generator of the absolute model of $M$, used as the basis for the local logarithm.}
+  {}
+  {subsec:two-rows}
+\ReaderSymbol{subsec:two-rows}{M_{\mathfrak P}}
+  {Completion for the ordinary test}
+  {Field}
+  {The completion of $M$ at the prime above $v_1$.}
+  {}
+  {subsec:two-rows}
+\ReaderUse{subsec:edge-maps}{subsec:notation-conventions}{i}
+\ReaderUse{subsec:edge-maps}{subsec:notation-conventions}{j}
+\ReaderUse{subsec:two-cycles}{sec:introduction}{w}
+\ReaderUse{subsec:two-cycles}{subsec:curves}{\phi_z}
+\ReaderUse{subsec:two-cycles}{subsec:curves}{\kappa_w}
+\ReaderUse{sec:independence}{sec:introduction}{H^1}
+\ReaderUse{sec:independence}{sec:introduction}{\Z_7}
+\ReaderUse{sec:independence}{paper-start}{\Q}
+\ReaderUse{subsec:graph-proof}{subsec:graph-statement}{\omega}
+\ReaderSymbol{subsec:graph-proof}{x_i}
+  {Pullback cohomology class}
+  {Class}
+  {The pullback $f_{i5}^*x$ on the reduced Fano surface. It is the image of the corresponding formal basis vector.}
+  {}
+  {subsec:graph-proof}
+\ReaderSymbol{subsec:graph-proof}{y_i}
+  {Pullback cohomology class}
+  {Class}
+  {The pullback $f_{i5}^*y$ on the reduced Fano surface with Tate twist one. It is the image of the corresponding formal basis vector.}
+  {}
+  {subsec:graph-proof}
+\ReaderUse{subsec:graph-proof}{subsec:graph-statement}{\mathcal L}
+\ReaderUse{subsec:graph-proof}{subsec:graph-statement}{\mathsf D}
+\ReaderUse{subsec:graph-proof}{subsec:graph-statement}{c_h}
+\ReaderSymbol{subsec:graph-statement}{E'}
+  {Auxiliary elliptic curve for the graph functional}
+  {Curve}
+  {An elliptic curve over $\Q$ with good reduction at $p$ and eligible reduction over $\F_p$.}
+  {}
+  {thm:graph-functional}
+\ReaderSymbol{subsec:graph-proof}{E'}
+  {Auxiliary elliptic curve for the graph functional}
+  {Curve}
+  {An elliptic curve over $\Q$ with good reduction at $p$ and eligible reduction over $\F_p$.}
+  {}
+  {thm:graph-functional}
+\ReaderUse{subsec:graph-statement}{sec:upper-bound}{T'}
+\ReaderUse{subsec:graph-proof}{sec:upper-bound}{T'}
+\ReaderUse{subsec:rows}{sec:fano-cycles}{\kappa_0}
+\ReaderUse{subsec:rows}{subsec:curves}{\phi_z}
+\ReaderUse{subsec:rows}{subsec:curves}{\kappa_w}
+\ReaderAlias{subsec:edge-maps}{f(u^2)}{f(v)}
+\ReaderSymbol{subsec:edge-maps}{f^\flat}
+  {Based star of edge maps}
+  {Map}
+  {The five edge maps incident with the label five, jointly translated to send the base line to zero.}
+  {}
+  {subsec:edge-maps}
+\ReaderUse{subsec:two-cycles}{subsec:edge-maps}{f^\flat}
+\ReaderSymbol{subsec:projector}{f^\flat_*}
+  {Pushforward by the based star}
+  {Map}
+  {The pushforward of a cycle on the Fano surface along the based star of edge maps.}
+  {}
+  {def:fano-cycle}
+
+\ReaderSymbol{subsec:notation-conventions}{F}
+  {Frobenius in the notation table}
+  {Map}
+  {The table uses $F$ for the $p$-power Frobenius of a variety over $\F_p$. The preceding sentence describes the separate use of $F$ for the biquadratic field in the analytic section.}
+  {}
+  {subsec:notation-conventions}
+\ReaderSymbol{lem:directed-fp}{V}
+  {Integer rounding scale}
+  {Integer}
+  {The positive integer scale in the upper bound $d_i'\le Vd_i$ for the rounded quadratic weights.}
+  {}
+  {lem:directed-fp}
+\ReaderUse{proof-lem:directed-fp}{lem:directed-fp}{V}
+\ReaderSymbol{lem:directed-fp}{\delta_i}
+  {Rounding allowance}
+  {Integer}
+  {The allowance subtracted from the absolute rounded coordinate at index $i$.}
+  {}
+  {lem:directed-fp}
+\ReaderUse{proof-lem:directed-fp}{lem:directed-fp}{\delta_i}
+\ReaderSymbol{proof-prop:class-number}{\iota}
+  {Inclusion on logarithmic coordinates}
+  {Map}
+  {The real linear map from the logarithmic space of a subfield to that of $M$, scaling the coordinate at $w\mid v$ by $n_w/n_v$.}
+  {}
+  {prop:class-number}
+\ReaderSymbol{prop:independence}{G_p}
+  {Generator for the detector row}
+  {Point}
+  {The lexicographically first affine point of order seven on the reduction of $E$ at the indicated prime.}
+  {}
+  {prop:independence}
+\ReaderAlias{prop:independence}{G_p}{G_{23},G_{97},G_{653}}
+\ReaderUse{proof-prop:independence}{prop:independence}{G_p}
+\ReaderSymbol{prop:independence}{O}
+  {Elliptic curve identity}
+  {Point}
+  {The zero of the elliptic curve group law, indicating a zero detector value.}
+  {}
+  {prop:independence}
+\ReaderSymbol{proof-prop:independence}{\log_{G_R}}
+  {Logarithm in a full-order generator}
+  {Map}
+  {The discrete logarithm in the full-order generator $G_R$, reduced modulo seven.}
+  {}
+  {proof-prop:independence}

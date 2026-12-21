@@ -1,0 +1,83 @@
+{
+  "reading-map": {
+    "kind": "svg",
+    "title": "Relations modulo seven",
+    "page": 4,
+    "clip": [
+      82,
+      150,
+      514,
+      299
+    ],
+    "file": "kernels.svg",
+    "symbols": {
+      "a": [
+        "three-calculations-behind-the-proof-map",
+        "a"
+      ],
+      "b": [
+        "three-calculations-behind-the-proof-map",
+        "b"
+      ],
+      "p": [
+        "three-calculations-behind-the-proof-map",
+        "p"
+      ]
+    },
+    "palette": {
+      "86601d": "ochre"
+    }
+  },
+  "reading-map-2": {
+    "kind": "svg",
+    "title": "An isolated rational value",
+    "page": 4,
+    "clip": [
+      82,
+      459,
+      514,
+      500
+    ],
+    "file": "interval.svg",
+    "symbols": {
+      "t(?=[<>])": [
+        "three-calculations-behind-the-proof-map",
+        "t"
+      ]
+    }
+  },
+  "reading-map-3": {
+    "kind": "svg",
+    "title": "Valuation of the pairing",
+    "page": 4,
+    "clip": [
+      82,
+      664,
+      514,
+      701
+    ],
+    "file": "valuation.svg",
+    "symbols": {
+      "w": [
+        "three-calculations-behind-the-proof-map",
+        "w"
+      ],
+      "a′": [
+        "three-calculations-behind-the-proof-map",
+        "a'"
+      ],
+      "h0": [
+        "three-calculations-behind-the-proof-map",
+        "h_0"
+      ],
+      "eb": [
+        "three-calculations-behind-the-proof-map",
+        "eb"
+      ],
+      "en": [
+        "three-calculations-behind-the-proof-map",
+        "en"
+      ]
+    }
+  }
+}

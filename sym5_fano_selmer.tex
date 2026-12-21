@@ -9,6 +9,7 @@
 \usepackage{tikz}
 \usepackage[hidelinks]{hyperref}
 \input{formal-annotations}
+\input{reader-annotations}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -44,13 +45,6 @@
 \newcommand{\SL}{\operatorname{SL}}
 \newcommand{\ZZ}{\Z_{(7)}}
 \newcommand{\kk}{\F_7}
-
-% Concept DOI of the archive that accompanies the article; it resolves to
-% the latest version.  The citation appears wherever \supplementcite is
-% used.  Empty means no DOI is printed.
-\def\supplementdoi{10.5281/zenodo.24802771}
-\newcommand{\supplementcite}{\ifx\supplementdoi\empty\else\
-  (\href{https://doi.org/\supplementdoi}{\texttt{doi:\supplementdoi}})\fi}
 
 \emergencystretch=3em
 

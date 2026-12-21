@@ -55,7 +55,7 @@ the two Fano cycles form a \(\Z_7\)-basis of the integral Selmer lattice
 \]
 The proof assumes no Riemann hypothesis.  It depends on the certified
 computations of Table~\ref{tab:computations}.
-\end{theorem}
+\end{theorem}\ReaderPlate{2}\ReaderInteractive{kernels}
 
 \begin{theorem}[Analytic order, computer-assisted]\label{thm:analytic-order}\coverage{absent}\uses{thm:selmer-basis}\evidence{analytic-local,analytic-twists,analytic-derivative}
 The \(L\)-function \(L(\Sym^5E,s)\) is entire, its completed form is
@@ -230,6 +230,7 @@ coefficient formula.
 A relation with coefficients \((a,b)\) on the classes of \(A,B\)
 must pass each of the three tests. The dots are all \(49\) possible
 pairs modulo seven. Each marked line is the kernel of one test.
+\ReaderFigure{Three lines on a seven by seven grid meet only at the origin. Any two already have this intersection.}%
 \begin{center}
 \begin{tikzpicture}[x=.60cm,y=.60cm,font=\small]
 \foreach \i in {0,...,6}{
@@ -265,6 +266,7 @@ pairs modulo seven. Each marked line is the kernel of one test.
 \noindent Write \(r=\mathcal H/H_0\) for the normalized Hecke value
 and magnify its displacement from \(1\) by setting \(t=10^9(r-1)\).
 If \(r\ne1\), its denominator forces \(|t|\ge10^9/22{,}776{,}299>43\).
+\ReaderFigure{The interval from minus 8.4 to 8.4 contains zero and misses both rays beyond 43 in absolute value.}%
 \begin{center}
 \begin{tikzpicture}[x=.117cm,y=1cm,font=\small]
 \draw[black!45] (-59,0)--(59,0);
@@ -289,6 +291,7 @@ If \(r\ne1\), its denominator forces \(|t|\ge10^9/22{,}776{,}299>43\).
 \noindent Follow the valuation from the definite period to the local
 pairing at \(w\). Each arrow adds a fixed cost. The depth \(en\) can
 exceed their sum.
+\ReaderFigure{The period valuation increases by two fixed costs and stays below the chosen depth.}%
 \begin{center}
 \begin{tikzpicture}[x=1cm,y=1cm,font=\small]
 \foreach \x/\name/\val in {0/period/{a'},4.3/inertia of the graph/{a'+h_0},8.6/pairing at \(w\)/{a'+h_0+eb}}{
@@ -382,7 +385,7 @@ Fano surfaces of cubic threefolds have not previously been used to
 produce cycles on powers of an elliptic curve.
 
 \clearpage
-\subsection*{Notation}
+\subsection*{Notation}\label{subsec:notation-conventions}
 
 The symbols below keep these meanings throughout, apart from local uses
 declared where they occur: a subscripted \(\Delta\) is a diagonal, and

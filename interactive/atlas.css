@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; }
+body { margin: 0; background: var(--paper, Canvas); color: var(--ink, CanvasText); }
+main { max-width: 42em; padding: 1rem; margin: auto; }
+h1 { font-size: 1.25rem; margin: 0; }
+svg { display: block; width: min(100%, 18rem); margin: .6rem auto; }
+svg text { fill: currentColor; text-anchor: middle; font-size: 12px; }
+circle { stroke: currentColor; fill: none; opacity: .4; }
+circle.pass { fill: var(--blue, currentColor); stroke: none; opacity: 1; }
+fieldset { display: flex; flex-wrap: wrap; gap: .4em 1em; border: 1px solid var(--muted); }
+label { cursor: pointer; }
+output { display: block; text-align: center; }
+body.embed h1 { display: none; }
