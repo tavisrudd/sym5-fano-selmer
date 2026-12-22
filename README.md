@@ -10,11 +10,13 @@ Tavis Rudd — December 2026.
 
 Let `E` be the elliptic curve `y^2 = x^3 - x^2 - 77x + 289` over the
 rationals (conductor 176, Cremona label 176c2). We prove that the central order
-of the symmetric fifth power L-function and the seven-adic Bloch–Kato
-Selmer dimension are both two. Two Fano surfaces give an integral
-basis. A specialization of one cycle at 71 supplies the 29-adic class
-used to prove the central zero by reciprocity. Adding the test at 971
-gives a saturated rank-two summand at 29. The proof is
+of the symmetric fifth power L-function and the dimensions of the five-adic and
+seven-adic Bloch–Kato Selmer groups are all two, and that both the five-primary
+and seven-primary Bloch–Kato Shafarevich–Tate groups vanish. Two Fano surfaces
+give a `Z_7`-basis of the seven-adic integral Selmer lattice and a `Z_5`-basis
+of the five-adic divided-power Selmer lattice. A specialization of one cycle at
+71 supplies the 29-adic class used to prove the central zero by reciprocity.
+Adding the test at 971 gives a saturated rank-two summand at 29. The proof is
 computer-assisted and assumes no Riemann hypothesis.
 
 The quadratic transfer theorem applies at primes ℓ ≥ 29 for which
@@ -106,14 +108,21 @@ seven-adic Tate module of `E`.
 3. **Independence modulo algebraic equivalence.** No nontrivial rational
    combination of `A` and `B` is algebraically equivalent to zero, over the
    algebraic closure of the rationals or over the complex numbers.
-4. **Discrete Selmer group.** With the local conditions on `V/T` defined by
-   image from `V = T ⊗ Q_7`, the seven-primary Bloch–Kato
-   Shafarevich–Tate group vanishes. In the integral bases specified in the
-   paper, the leading-term conjecture predicts a rational factor that is a
-   seven-adic unit. The exact ratio of the quadratic Taylor coefficient to
-   the normalized height determinant remains open.
+4. **Discrete Selmer groups and five-adic basis.** With the local conditions on
+   `V/T` defined by image from `V = T ⊗ Q_7`, the seven-primary Bloch–Kato
+   Shafarevich–Tate group vanishes. At the prime five, an ordinary Kummer
+   descent over two degree-24 fields together with fixed-line tests at 353, 599
+   and 617 proves unconditionally that the five-adic Abel–Jacobi classes of `A`
+   and `B` form a `Z_5`-basis of the divided-power Selmer lattice
+   `H^1_f(Q, Gamma^5 T_5(E)(-2))`, that `dim_{Q_5} H^1_f(Q, V_5) = 2`, and that
+   the five-primary Bloch–Kato Shafarevich–Tate group vanishes (with
+   `c_{11,5} = 5`). In the integral bases specified in the paper, the
+   leading-term conjecture predicts a rational factor that is a seven-adic unit
+   and reconciles with the five-adic invariants. The exact ratio of the
+   quadratic Taylor coefficient to the normalized height determinant remains
+   open.
 
-Both main theorems are computer-assisted. The argument uses no Riemann hypothesis.
+The main theorems are computer-assisted. The argument uses no Riemann hypothesis.
 
 ## How the proof works
 

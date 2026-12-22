@@ -21,6 +21,7 @@ digraph manuscript {
   "lem:directed-fp" [fillcolor="#cdeccd", tooltip="complete"];
   "lem:elliptic-image-29" [fillcolor="#ffffff", tooltip="absent"];
   "lem:fano-cohomology" [fillcolor="#ffffff", tooltip="absent"];
+  "lem:five-local" [fillcolor="#ffffff", tooltip="absent"];
   "lem:fixed-annihilator" [fillcolor="#ffffff", tooltip="absent"];
   "lem:index-prime" [fillcolor="#fde8c8", tooltip="fragment"];
   "lem:integrality" [fillcolor="#ffffff", tooltip="absent"];
@@ -45,6 +46,8 @@ digraph manuscript {
   "prop:class-number" [fillcolor="#ffffff", tooltip="absent"];
   "prop:cyclic-233" [fillcolor="#ffffff", tooltip="absent"];
   "prop:edge-maps" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:five-class" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:five-upper" [fillcolor="#ffffff", tooltip="absent"];
   "prop:griffiths" [fillcolor="#ffffff", tooltip="absent"];
   "prop:hecke-value" [fillcolor="#ffffff", tooltip="absent"];
   "prop:image" [fillcolor="#ffffff", tooltip="absent"];
@@ -63,6 +66,7 @@ digraph manuscript {
   "thm:quadratic-transfer" [fillcolor="#ffffff", tooltip="absent"];
   "thm:saturated-29" [fillcolor="#ffffff", tooltip="absent"];
   "thm:selmer-basis" [fillcolor="#fde8c8", tooltip="fragment"];
+  "thm:selmer-basis-5" [fillcolor="#ffffff", tooltip="absent"];
   "thm:sha-seven" [fillcolor="#ffffff", tooltip="absent"];
   "thm:upper-bound" [fillcolor="#fde8c8", tooltip="fragment"];
   "analytic-allen" [shape=note, fillcolor="#eeeeee"];
@@ -135,6 +139,9 @@ digraph manuscript {
   "cyclic-duality" [shape=note, fillcolor="#eeeeee"];
   "cyclic-finite" [shape=note, fillcolor="#eeeeee"];
   "cyclic-ramification" [shape=note, fillcolor="#eeeeee"];
+  "selmer5-class" [shape=note, fillcolor="#eeeeee"];
+  "selmer5-descent" [shape=note, fillcolor="#eeeeee"];
+  "selmer5-fano" [shape=note, fillcolor="#eeeeee"];
   "two-markings-29" [shape=note, fillcolor="#eeeeee"];
   "analytic-allen" -> "cor:companion-rank" [style=dotted];
   "analytic-allen" -> "lem:fixed-annihilator" [style=dotted];
@@ -206,6 +213,7 @@ digraph manuscript {
   "analytic-traces" -> "thm:fano-class-29" [style=dotted];
   "analytic-twists" -> "cor:companion-rank" [style=dotted];
   "analytic-twists" -> "thm:analytic-order" [style=dotted];
+  "arith-bk-dimension" -> "lem:five-local" [style=dotted];
   "arith-bk-dimension" -> "prop:local-conditions" [style=dotted];
   "arith-character" -> "lem:prime-tail" [style=dotted];
   "arith-character" -> "prop:class-number" [style=dotted];
@@ -224,6 +232,7 @@ digraph manuscript {
   "arith-fields" -> "prop:kummer-space" [style=dotted];
   "arith-fields" -> "prop:unit-kernel" [style=dotted];
   "arith-hecke" -> "prop:hecke-value" [style=dotted];
+  "arith-hecke-fe" -> "prop:five-class" [style=dotted];
   "arith-hecke-fe" -> "prop:hecke-value" [style=dotted];
   "arith-hecke-growth" -> "prop:hecke-value" [style=dotted];
   "arith-homology" -> "lem:fano-cohomology" [style=dotted];
@@ -244,12 +253,14 @@ digraph manuscript {
   "arith-packing" -> "lem:packing" [style=dotted];
   "arith-pencil" -> "prop:edge-maps" [style=dotted];
   "arith-prime-count" -> "lem:prime-tail" [style=dotted];
+  "arith-prime-count" -> "prop:five-class" [style=dotted];
   "arith-regulator" -> "cor:delta-zero" [style=dotted];
   "arith-regulator" -> "lem:packing" [style=dotted];
   "arith-regulator" -> "prop:class-number" [style=dotted];
   "arith-specialization" -> "thm:graph-functional" [style=dotted];
   "arith-transport" -> "prop:independence" [style=dotted];
   "arith-trapezoid" -> "lem:trapezoid" [style=dotted];
+  "arith-trapezoid" -> "prop:five-class" [style=dotted];
   "arith-units" -> "lem:index-prime" [style=dotted];
   "arith-units" -> "prop:unit-kernel" [style=dotted];
   "cor:companion-rank" -> "thm:quadratic-transfer" [style=dashed];
@@ -280,6 +291,8 @@ digraph manuscript {
   "def:cycles-AB" -> "thm:fano-class-29" [style=dashed];
   "def:cycles-AB" -> "thm:fano-class-29" [style=solid];
   "def:cycles-AB" -> "thm:selmer-basis" [style=dashed];
+  "def:cycles-AB" -> "thm:selmer-basis-5" [style=dashed];
+  "def:cycles-AB" -> "thm:selmer-basis-5" [style=solid];
   "def:edge-maps" -> "def:fano-cycle" [style=dashed];
   "def:edge-maps" -> "lem:calibration" [style=dashed];
   "def:edge-maps" -> "lem:fano-cohomology" [style=dashed];
@@ -322,6 +335,8 @@ digraph manuscript {
   "lem:fano-cohomology" -> "lem:arithmetic-diagonal" [style=solid];
   "lem:fano-cohomology" -> "thm:fano-class-29" [style=dashed];
   "lem:fano-cohomology" -> "thm:graph-functional" [style=dashed];
+  "lem:five-local" -> "prop:five-upper" [style=dashed];
+  "lem:five-local" -> "prop:five-upper" [style=solid];
   "lem:fixed-annihilator" -> "prop:integral-reciprocity" [style=dashed];
   "lem:fixed-annihilator" -> "prop:integral-reciprocity" [style=solid];
   "lem:fixed-annihilator" -> "thm:quadratic-transfer" [style=solid];
@@ -406,6 +421,10 @@ digraph manuscript {
   "prop:edge-maps" -> "lem:calibration" [style=solid];
   "prop:edge-maps" -> "lem:fano-cohomology" [style=solid];
   "prop:edge-maps" -> "thm:graph-functional" [style=dashed];
+  "prop:five-class" -> "prop:five-upper" [style=dashed];
+  "prop:five-class" -> "prop:five-upper" [style=solid];
+  "prop:five-upper" -> "thm:selmer-basis-5" [style=dashed];
+  "prop:five-upper" -> "thm:selmer-basis-5" [style=solid];
   "prop:hecke-value" -> "cor:delta-zero" [style=solid];
   "prop:image" -> "cor:kummer" [style=solid];
   "prop:image" -> "lem:integrality" [style=dashed];
@@ -457,6 +476,10 @@ digraph manuscript {
   "prop:unit-kernel" -> "prop:class-number" [style=solid];
   "prop:unit-kernel" -> "thm:sha-seven" [style=solid];
   "prop:unit-kernel" -> "thm:upper-bound" [style=dashed];
+  "selmer5-class" -> "prop:five-class" [style=dotted];
+  "selmer5-descent" -> "lem:five-local" [style=dotted];
+  "selmer5-descent" -> "prop:five-upper" [style=dotted];
+  "selmer5-fano" -> "thm:selmer-basis-5" [style=dotted];
   "thm:actual-packet-comparison" -> "lem:fixed-annihilator" [style=dashed];
   "thm:actual-packet-comparison" -> "lem:fixed-annihilator" [style=solid];
   "thm:actual-packet-comparison" -> "lem:odd-functional" [style=dashed];
@@ -482,6 +505,7 @@ digraph manuscript {
   "thm:graph-functional" -> "prop:independence" [style=solid];
   "thm:graph-functional" -> "thm:fano-class-29" [style=dashed];
   "thm:graph-functional" -> "thm:saturated-29" [style=dashed];
+  "thm:graph-functional" -> "thm:selmer-basis-5" [style=solid];
   "thm:saturated-29" -> "prop:cyclic-233" [style=dashed];
   "thm:saturated-29" -> "prop:cyclic-233" [style=solid];
   "thm:selmer-basis" -> "cor:cycles-units" [style=solid];
@@ -489,6 +513,7 @@ digraph manuscript {
   "thm:selmer-basis" -> "thm:analytic-order" [style=solid];
   "thm:selmer-basis" -> "thm:sha-seven" [style=dashed];
   "thm:selmer-basis" -> "thm:sha-seven" [style=solid];
+  "thm:sha-seven" -> "thm:selmer-basis-5" [style=solid];
   "thm:upper-bound" -> "cor:cycles-units" [style=solid];
   "thm:upper-bound" -> "thm:selmer-basis" [style=solid];
   "two-markings-29" -> "thm:saturated-29" [style=dotted];

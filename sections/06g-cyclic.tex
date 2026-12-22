@@ -241,3 +241,33 @@ detects every nonzero element by its inertia
 coordinate modulo \(t\). Thus both global conditions at this last
 layer require zero localization, proving the assertion.
 \uses{thm:saturated-29,lem:elliptic-image-29,lem:sym5-local,thm:fano-class-29}\end{proof}
+
+\begin{remark}[Anticyclotomic order-\(29\) twists]\label{rem:anticyclotomic-29}
+One may ask whether the rational cyclic twist of
+Proposition~\ref{prop:cyclic-233} can be replaced by a conjugate-self-dual
+anticyclotomic character \(\chi\) of order \(29\) over an imaginary
+quadratic field \(M\) in which \(29\) is inert, so that
+Theorem~\ref{thm:quadratic-transfer} applies. Over \(M=\Q(\sqrt{-11})\)
+(where \(29\) is inert and \(L_{-11}(3)\ne0\)), no inert prime
+\(q\equiv-1\pmod{29}\) has \(\dim_{\F_{29}}H^1_{\mathrm{ur}}(M_q,M)=2\):
+the trace condition \(a_q^2\equiv-3,3,21\pmod{29}\) fails because
+\(-3,3,21\) are all quadratic nonresidues modulo \(29\). On the other
+hand, for split primes \(q=\mathfrak q\bar{\mathfrak q}\equiv1\pmod{29}\)
+with \(a_q\equiv5,23,28\pmod{29}\) (giving
+\(\dim_{\F_{29}}H^1_{\mathrm{ur}}(M_{\mathfrak q},M)=2\)), such as
+\(q=1567,1741,15139\) (\texttt{selmer5/check\_pair.gp}), an
+anticyclotomic character \(\chi\) of conductor \(q\) is locally trivial
+at \(29\) and at every inert moving place, with
+\(\mathrm{ad}^0(\rho\otimes\chi)=\mathrm{ad}^0(\rho)\) unramified at
+\(q\) and global root number \(+1\). An adaptation of the proof of
+Theorem~\ref{thm:quadratic-transfer} (incorporating the ramified split
+place \(q\) into the period and level-raising comparison) therefore
+yields rational vanishing \(H^1_f(M,V_{29}\otimes\chi)=0\) whenever the
+base-changed central \(L\)-value over \(F=kM\) does not vanish. However,
+writing \(D_M=V_{29}/T_{29}\) and
+\(\Sel(D_M,\chi)=H^1_f(M,D_M\otimes_{\Z_{29}}\mathcal O(\chi))\),
+because \(\chi\) is ramified at both \(\mathfrak q\) and
+\(\bar{\mathfrak q}\), the local Tamagawa factor of \(D_M\otimes\chi\)
+at \(q\) has total valuation \(v_\pi=4\) (two at each factor), so
+rational vanishing does not force \(\Sel(D_M,\chi)[\pi]=0\).
+\end{remark}

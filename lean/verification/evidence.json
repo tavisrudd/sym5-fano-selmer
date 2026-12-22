@@ -151,6 +151,31 @@
         "cd verification && sha256sum -c SHA256SUMS",
         "bash verification/detectors29/check.sh --full"
       ]
+    },
+    "selmer5-descent": {
+      "role": "Exact local Tamagawa order at 11 (c_{11,5} = 5), bnfcertify on K_5 and K_{12}, linearity and moment ranks at 8861, m = 4 ramification rank on U_3 11-units, and local nonvanishing of the unique M_2 survivor at 353, 599 and 617.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification/selmer5 && gp -fq -s 512M screen5.gp"
+      ]
+    },
+    "selmer5-class": {
+      "role": "Unconditional bnfcertify for h(K_5) = h(K_{12}) = h(K_{12,3}) = 1, 13/13 mod-5 unit saturation, I^+ = 1, qfminim(T_2 <= 200) index bound, and 128-bit Arb enclosure of |L_{K_5}(1, psi)|^2 proving h(U_i) = 2 I_i and 5 does not divide h(U_1), h(U_3).",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification/selmer5 && gp -fq -s 512M units5_cert.gp",
+        "cd verification/selmer5 && sage -python hecke5_cert.py | cmp - hecke5_cert.json"
+      ]
+    },
+    "selmer5-fano": {
+      "role": "Exhaustive fixed-line enumeration at 353, 599 and 617 giving mod-5 rows (0,4), (2,3) and (4,0) for the two Fano cycles.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification/selmer5 && make verify"
+      ]
     }
   }
 }

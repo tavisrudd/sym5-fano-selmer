@@ -8,6 +8,8 @@ own DOI and version label.
 
 The [two-prime test at 29](detectors29/README.md) includes a separate
 manifest and replay for the two independent classes.
+The [five-adic Selmer and anticyclotomic supplement](selmer5/README.md)
+includes its own manifest and replay (`make -C selmer5 verify`).
 
 This folder contains every program, input and compact output on which a
 computer-assisted statement of the article rests, together with the controls

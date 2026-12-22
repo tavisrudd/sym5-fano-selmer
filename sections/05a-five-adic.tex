@@ -1,0 +1,360 @@
+\section{The five-adic Selmer lattice}\label{sec:five-adic}
+
+At the prime five the symmetrizer \(\Pi\) of Definition~\ref{def:projector}
+has a single factor of five in its denominator, so the coinvariant and
+divided-power symmetric fifth powers of \(T_5(E)\) are distinct lattices.
+Working with both lattices, we prove unconditionally that the five-adic
+Abel--Jacobi classes of \(A\) and \(B\) form a \(\Z_5\)-basis of the
+integral Selmer lattice of the divided-power realization and that the
+five-primary Bloch--Kato Shafarevich--Tate group vanishes.
+
+\subsection{Two five-adic lattices and local conditions}\label{subsec:five-lattices}
+
+Put \(L=T_5(E)\) and \(V_5=\Sym^5(L\otimes_{\Z_5}\Q_5)(-2)\). Inside
+\(V_5\) sit two \(\Z_5[G_\Q]\)-lattices: the coinvariant lattice
+\[
+ T_5=\Sym^5L(-2)=(L^{\otimes5}(-2))_{\mathfrak S_5}
+\]
+and the divided-power sublattice of symmetric tensors
+\[
+ T_{\mathrm{sym}}=\Gamma^5L(-2)=(L^{\otimes5}(-2))^{\mathfrak S_5}
+ \subset T_5 .
+\]
+Under the unimodular alternating Weil pairing on \(L\), the induced
+product pairing on \(L^{\otimes5}(-2)\) identifies
+\(T_5^\vee(1)\simeq T_{\mathrm{sym}}\). Since
+\(\binom5i\equiv0\pmod5\) for \(1\le i\le4\), the quotient
+\(T_5/T_{\mathrm{sym}}\) is isomorphic to
+\(M_2=\Sym^3E[5](-1)\), while \(T_{\mathrm{sym}}/5T_5\) is isomorphic
+to \(M_1=E[5](-2)\). Both \(M_1\) and \(M_2\) are Tate self-dual and
+irreducible over \(\F_5\): the five-division polynomial of \(E\) is
+irreducible of degree twelve, and \(v_{11}(q_E)=v_{11}(\Delta(E))=3\)
+supplies an order-five transvection, so \(G_\Q\) surjects onto
+\(\GL_2(\F_5)\) on \(E[5]\). The reductions modulo five sit in dual
+nonsplit exact sequences
+\begin{equation}\label{eq:five-mod-seq}
+ 0\longrightarrow M_1\longrightarrow T_5/5T_5\longrightarrow M_2\longrightarrow0,
+ \qquad
+ 0\longrightarrow M_2\longrightarrow T_{\mathrm{sym}}/5T_{\mathrm{sym}}
+   \longrightarrow M_1\longrightarrow0 .
+\end{equation}
+Since \(-I\in\GL_2(\F_5)\) acts by \(-1\) on both \(M_1\) and \(M_2\),
+we have \(H^0(\Q,T_5/5T_5)=H^0(\Q,T_{\mathrm{sym}}/5T_{\mathrm{sym}})=0\),
+so \(H^1(\Q,T_5)\) and \(H^1(\Q,T_{\mathrm{sym}})\) are torsion-free.
+
+The correspondence \(\pi_1^{\otimes5}\) is integral on \(R_z^5\), and the
+canonical quotient \(q\colon L^{\otimes5}(-2)\twoheadrightarrow T_5\) is
+integral and satisfies \(q\circ\Pi=q\) on \(L^{\otimes5}\otimes\Q_5\).
+Since the half-trace denominator \(2\) and the isogeny degree \(3\) of
+\(\phi_z\) are five-adic units, pushing forward the integral cycles of
+Section~\ref{subsec:two-cycles} along \(\pi_1^{\otimes5}\) and \(q\)
+defines integral five-adic Abel--Jacobi classes \(\cl_5(A)\) and
+\(\cl_5(B)\) in \(H^1_f(\Q,T_5)\) (using \cite[Theorem~3.2]{Niziol} at
+five as in Corollary~\ref{cor:cycles-in-selmer}) whose images in
+\(H^1_f(\Q,V_5)\) coincide with the classes of \(\Pi\)-projected cycles
+\(A\) and \(B\).
+
+\begin{lemma}[Local five-adic conditions; computer-assisted]
+\label{lem:five-local}\coverage{absent}\evidence{selmer5-descent}\imports{arith-bk-dimension}
+Let \(T\in\{T_5,T_{\mathrm{sym}}\}\) and \(D=V_5/T\).
+\begin{enumerate}
+\item At \(p=2\), \(H^1(\Q_2,M_1)=H^1(\Q_2,M_2)=0\), hence
+  \(H^1_f(\Q_2,T)=0\) and \(c_{2,5}=1\).
+\item At \(p=5\), \(E\) is ordinary with \(a_5=-3\equiv2\pmod5\), and
+  \(T\) carries a saturated rank-three ordinary sublattice \(F^+T\) with
+  \(H^0(\Q_5,(T/F^+T)/5)=0\). Thus \(H^1_f(\Q_5,T)\) maps into
+  \(H^1(\Q_5,F^+T/5)\) modulo five, with induced ordinary filtrations
+  \(F^+M_1\subset M_1\) of rank one and \(F^+M_2\subset M_2\) of rank two.
+\item At \(p=11\), \(H^1_f(\Q_{11},T)\simeq H^0(\Q_{11},D)\simeq(\Z/5\Z)^2\),
+  whereas \(H^1_{\mathrm{ur}}(\Q_{11},T)\simeq\Z/5\Z\), so \(c_{11,5}=5\).
+  In \(T_{\mathrm{sym}}/5T_{\mathrm{sym}}\), the image of
+  \(H^1_f(\Q_{11},T_{\mathrm{sym}})\) in \(H^1(\Q_{11},M_1)\) is purely
+  unramified; in \(T_5/5T_5\), the intersection
+  \(H^1(\Q_{11},M_1)\cap H^1_f(\Q_{11},T_5/5T_5)\) is likewise unramified.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Since \(E\) has potentially good reduction at \(2\) and conductor
+exponent \(f_2(E)=4>2\), wild inertia at \(2\) acts nontrivially on
+\(E[5]\) as a finite \(2\)-subgroup of \(\SL_2(\F_5)\). Its unique
+element of order two is \(-I\), which acts by \(-1\) on both \(M_1\)
+and \(M_2\). Thus \(H^0(\Q_2,M_i)=H^2(\Q_2,M_i)=0\), and the local Euler
+characteristic formula gives \(H^1(\Q_2,M_i)=0\).
+
+(2) The three residual graded characters of \((T/F^+T)/5\) are
+\(\mathrm{unr}(a_5)\), \(\mathrm{unr}(a_5^3)\omega_5^{-1}\), and
+\(\mathrm{unr}(a_5)\omega_5^{-2}\) (since \(a_5\equiv2\pmod5\) has
+order four, so \(a_5^5\equiv a_5\) and \(a_5^3\equiv a_5^{-1}\)). None
+is trivial, so \(H^1(\Q_5,T/F^+T)\) is torsion-free and the finite
+condition coincides with \(H^1(\Q_5,F^+T)\) by the Bloch--Kato dimension
+formula. Moreover, \(H^0(\Q_5,M_2/F^+M_2)=0\), so for both lattices the
+induced local condition on \(M_1\) and \(M_2\) is the ordinary subgroup
+\(H^1(\Q_5,F^+M_i)\).
+
+(3) Over \(\Q_{11}\) the curve \(E\) has split multiplicative reduction
+with \(v_{11}(q_E)=3\). In the Tate basis, tame inertia acts by
+\(\tau(e_1)=e_1\), \(\tau(e_2)=e_2+3e_1\) and \(\Frob_{11}\) acts on
+\(e_1^{5-k}e_2^k(-2)\) by \(11^{3-k}\). The invariant line \(T^{I_{11}}\)
+is generated by \(e_1^5\), on which \(v_5(11^3-1)=1\), giving
+\(H^1_{\mathrm{ur}}(\Q_{11},T)\simeq\Z/5\Z\). Exact Smith normal form
+of the stacked matrix \((\tau-1;\,\Frob_{11}-1)\) in
+\texttt{selmer5/screen5.gp} gives \(v_5(\#H^0(\Q_{11},D))=2\) for both
+lattices, with elementary divisors \((5,5)\) at five, hence
+\(c_{11,5}=5\). For \(T_{\mathrm{sym}}\), the two generators of
+\(H^0(\Q_{11},D)[5]\) are \(w_0/5=e_1^5/5\) and \(w_1/5=e_1^4e_2\):
+the connecting cocycle of \(w_0/5\) is unramified, while that of
+\(w_1/5\) sends \(\tau\mapsto3w_0\) and \(\Frob_{11}\mapsto24w_1\),
+which maps in the quotient \(M_1\) to the \(G_{\Q_{11}}\)-coboundary of
+\(e_2\) (since \((\tau-1)e_2=3e_1\) and \((\Frob_{11}-1)e_2\equiv0\pmod5\)).
+For \(T_5\), the second generator \((4e_1^4e_2+e_2^5)/5\) has ramified
+image in \(H^1(\Q_{11},M_2)\), and the connecting map
+\(H^0(\Q_{11},M_2)\to H^1(\Q_{11},M_1)\) vanishes because
+\((\tau-1)(e_1^4e_2)=3e_1^5=(\tau-1)e_2^5\) and
+\((\Frob_{11}-1)e_2^5\equiv0\pmod5\); hence
+\(H^1(\Q_{11},M_1)\cap H^1_f(\Q_{11},T_5/5T_5)\) is also unramified.
+\end{proof}
+
+\subsection{Residual upper bound and class-number certification}
+\label{subsec:five-upper}
+
+Let \(K_5\) be the sextic field fixing a line \(L_1\subset E[5]\), and
+let \(K_{12}=\Q(x(P))\) for \(P\in L_1\setminus\{0\}\). Twisting the
+degree-\(24\) point field \(U_0=\Q(x(P),y(P))\) by \(\sqrt5\) gives a
+degree-\(24\) cyclic quartic extension \(U_1/K_5\), and taking the
+Lagrange resolvent in \(U_0(\zeta_5)\) gives a non-isomorphic
+degree-\(24\) cyclic quartic extension \(U_3/K_5\). Both fields have
+signature \((4,10)\) and discriminant \(2^{32}5^{25}11^{16}\), with
+unique degree-\(12\) subfields \(K_{12,1}=K_{12}\subset U_1\) and
+\(K_{12,3}\subset U_3\). Let \(\sigma_1\in\Gal(U_1/K_5)\) and
+\(\sigma_3\in\Gal(U_3/K_5)\) be generators.
+
+By Shapiro's lemma and Kummer theory, \(M_1\) embeds in the
+six-dimensional induced module \(I(\delta\omega_5^{-2})\) (linear forms
+on \(E[5]\)) and \(M_2\) embeds in \(I(\delta^3\omega_5^{-1})\) (cubic
+homogeneous functions on \(E[5]\), cut out by the two linear moment
+equations \(\sum_{[v]\in\PP^1(\F_5)}f(v)\,v=0\)). Their global
+cohomology injects into the corresponding \(\F_5\)-eigenspaces of
+\(U_1^\times/(U_1^\times)^5\) and \(U_3^\times/(U_3^\times)^5\).
+
+\begin{proposition}[Class numbers of \(U_1\) and \(U_3\); computer-assisted]
+\label{prop:five-class}\coverage{absent}\evidence{selmer5-class}\imports{arith-hecke-fe,arith-trapezoid,arith-prime-count}
+The class numbers of \(K_5\), \(K_{12}\), and \(K_{12,3}\) are equal to
+one, and \(5\nmid h(U_1)\), \(5\nmid h(U_3)\).
+\end{proposition}
+
+\begin{proof}
+PARI's \texttt{bnfcertify} certifies \(h(K_5)=h(K_{12})=h(K_{12,3})=1\)
+unconditionally (\texttt{selmer5/units5\_cert.gp}). In each \(U_i\),
+thirteen explicit norm-\(\pm1\) units generate a subgroup
+\(E_{\mathrm{known}}\subset\mathcal O_{U_i}^\times\) of index \(I_i\)
+containing all seven certified fundamental units of \(K_{12,i}\) (so the
+plus-index is \(I^+=1\)), with equal relative regulator ratios
+\(R_{\mathrm{known}}(U_i)/R(K_{12,i})=23942891.6108538798\dots\)
+(checked to agree to \(10^{-25}\)). Fifth-power residue logs at \(25\)
+degree-one primes \(p\equiv1\pmod5\) have full rank \(13/13\) modulo
+five for both \(U_1\) and \(U_3\), proving \(5\nmid I_1\) and
+\(5\nmid I_3\).
+
+Equip the six-dimensional relative logarithmic lattice \(\Lambda_i^-\)
+of \(E_i^-=\ker(N_{U_i/K_{12,i}}\colon\mathcal O_{U_i}^\times\to\mathcal O_{K_{12,i}}^\times)\)
+with the Euclidean norm \(\|w\|^2=2(t_1^2+t_2^2)+4\sum_{j=3}^6t_j^2\),
+where \(t_1,t_2\) (resp.\ \(t_3,\dots,t_6\)) are \(\log|v|\) at the two
+split-real (resp.\ four split-complex) places of \(K_{12,i}\); then
+\(R(\mathcal O_{K_{12,i}}^\times E_i^-)/R(K_{12,i})=64\operatorname{covol}(\Lambda_i^-)\)
+with \(Q=[\mathcal O_{U_i}^\times:\mathcal O_{K_{12,i}}^\times E_i^-]\mid64\).
+Enumerating all vectors of \(\mathcal O_{K_{12,i}}\) with
+\(T_2(z)\le200\) via \texttt{qfminim} (\(52{,}078\) and \(52{,}090\)
+vectors, asserted untruncated) finds no nontrivial relative units in
+\(E_i^-\). The
+function \(f(s)=\sinh^2(\sqrt s)\) is convex with \(f(0)=0\) and hence
+superadditive, so any nontrivial \(u\in E_i^-\) satisfies
+\(38<\sinh^2t_1+\sinh^2t_2+2\sum_{j=3}^6\sinh^2t_j\le\sinh^2(\|w\|/\sqrt2)\),
+giving \(\lambda_1^2>2\operatorname{arcsinh}(\sqrt{38})^2\). By
+Hermite's constant \(\gamma_6=(64/3)^{1/6}\),
+\(\operatorname{covol}(\Lambda_i^-)>440.7\), whence
+\(I_i=(Q/64)(R_{\mathrm{known}}(U_i)/R(K_{12,i}))/\operatorname{covol}(\Lambda_i^-)\le54{,}177\);
+the verification script uses the conservative bound
+\(I_1,I_3\le64\cdot54{,}177\le3{,}467{,}294\).
+
+The extensions \(U_1/K_5\) and \(U_3/K_5\) are cut out by distinct
+primitive quartic characters \(\psi_1,\psi_3\) of \(K_5\), given on
+upper-triangular matrices \(\mathrm{diag}(a,d)\in B_0\subset\GL_2(\F_5)\)
+by \(a^3d^2\) and \(a^2d^3\). Because every \(g\in\GL_2(\F_5)\) is
+conjugate to \(g^T\), the multiset of \((a,d)\) on lines fixed by \(g\)
+is symmetric under swapping \(a\) and \(d\), so
+\(\Ind_{K_5}^\Q(\psi_1)\simeq\Ind_{K_5}^\Q(\psi_3)\). By Artin
+formalism, \(L_{K_5}(s,\psi_1)=L_{K_5}(s,\psi_3)\), with common
+conductor norm \(6400\), total analytic conductor
+\(N=4{,}685{,}120{,}000{,}000\), archimedean factor \(\Gamma_\C(s)^3\),
+and root number \(W(\psi_1)=W(\psi_3)=\sqrt{(-1+2i)/\sqrt5}\). The
+relative class-number formula expresses \(h(U_i)/I_i\) as a known
+algebraic constant times \(|L_{K_5}(1,\psi_1)|^2\). Binned prime moments
+through \(10^7\) (verified against exact Dirichlet coefficients through
+\(200\) in \texttt{selmer5/hecke5\_moments.gp}) and \(128\)-bit Arb
+quadrature on \(\Re w=5\) (step \(1/14\), \(|t|\le25\), order \(14\),
+\texttt{selmer5/hecke5\_cert.py}) enclose
+\[
+ |L_{K_5}(1,\psi_1)|^2\in[0.6288760628,\,0.6288761267],\qquad
+ \frac{h(U_i)}{I_i}\in[1.9999998985,\,2.0000001015].
+\]
+Since \(|h(U_i)/I_i-2|\le1.015\cdot10^{-7}<2.884\cdot10^{-7}\le1/I_i\),
+we obtain \(h(U_i)=2I_i\) exactly, so \(5\nmid h(U_1),h(U_3)\).
+\end{proof}
+
+\begin{proposition}[Five-adic Selmer upper bound; computer-assisted]
+\label{prop:five-upper}\coverage{absent}\uses{lem:five-local,prop:five-class}\evidence{selmer5-descent}
+With local conditions induced from \(H^1_f(\Q_v,T_{\mathrm{sym}})\) or
+\(H^1_f(\Q_v,T_5)\), we have \(\dim_{\F_5}H^1_f(\Q,M_1)\le1\) and
+\(\dim_{\F_5}H^1_f(\Q,M_2)\le1\). Consequently
+\[
+ \dim_{\F_5}H^1_f(\Q,T_{\mathrm{sym}}/5T_{\mathrm{sym}})\le2,
+ \qquad
+ \dim_{\F_5}H^1_f(\Q,T_5/5T_5)\le2.
+\]
+Moreover, the unique surviving class \(w_{\mathrm{diff}}\) in the
+upper bound for \(H^1_f(\Q,M_2)\) has nonzero fifth-power residue symbol
+at non-fixed primes (of residue degrees \(4,2,4\), where \(5\mid(q^f-1)\))
+above each of \(q=353,599,617\).
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:five-class}, \(5\nmid h(U_1)\) and
+\(5\nmid h(U_3)\). All ranks below are checked in
+\texttt{selmer5/screen5.gp}. In both \(U_1\) and \(U_3\), each prime
+above \(5\) is unique over its prime of \(K_5\) and hence fixed by
+\(\sigma_i\), so elements in the \(\sigma_1=2\) or \(\sigma_3=3\)
+eigenspace have valuations divisible by five at all primes above \(5\).
+
+For \(M_1\), Lemma~\ref{lem:five-local}(3) shows that classes in
+\(H^1_f(\Q,M_1)\) are unramified outside \(5\) for both lattices, hence
+lie in the three-dimensional unit eigenspace of \(U_1\) on which
+\(\sigma_1\) acts by \(2\) (verified to be degree-one homogeneous on
+\(E[5]\) at the completely split prime \(q=8861\)). Imposing triviality
+at the fixed-line prime above \(5\) (of ramification index \(4\))
+together with the four linearity equations \(f(a,1)=af(1,0)+f(0,1)\) at
+\(q=8861\) gives rank \(2/3\), proving \(\dim_{\F_5}H^1_f(\Q,M_1)\le1\).
+
+For \(M_2\), Lemma~\ref{lem:five-local}(3) allows ramification at the
+four unramified primes above \(11\) in \(U_3\), whereas classes in
+\(H^1(\Q_{11},M_2)\) are automatically unramified at the ramified primes
+above \(11\) because \(c(\tau^5)=(\tau-1)^4c(\tau)=0\) on
+\(M_2=\Sym^3E[5](-1)\). Thus \(H^1_f(\Q,M_2)\) embeds in the
+four-dimensional \(11\)-unit eigenspace of \(U_3\) on which \(\sigma_3\)
+acts by \(3\) (verified to be degree-three homogeneous at \(q=8861\)).
+Above \(5\), \(U_3\) has two primes: \(\mathfrak p_{\mathrm{fix}}\) with
+\((e,f)=(2,2)\) (capturing the quotient character
+\(\mathrm{unr}(a_5^3)\omega_5^{-1}\) of \(M_2/F^+M_2\)) and
+\(\mathfrak p_{\mathrm{ram}}\) with \((e,f)=(20,1)\). Since
+\(v_5(\mathrm{disc}(U_3))=25\) and \(\mathfrak p_{\mathrm{fix}}\)
+contributes \(2\), the different exponent at \(\mathfrak p_{\mathrm{ram}}\)
+is \(23=19+4t_K\), giving wild ramification break \(t_K=1\). Its
+unramified Galois closure \(F_1=U_{3,\mathfrak p_{\mathrm{ram}}}(\zeta_5)\cdot\Q_5^{\mathrm{nr}}=\Q_5^{\mathrm{nr}}(E[5])\)
+is a degree-\(5\) wild extension of \(K_1=\Q_5^{\mathrm{nr}}(\zeta_5)\)
+with lower break \(t=1\) and Herbrand function \(\varphi(t')=(t'+4)/20\)
+over \(\Q_5\) for \(t'\ge1\). Over \(K_1\), the extension class
+\(b_E\in H^1(\Q_5,\omega_5\mathrm{unr}(a_5^{-2}))\) of \(E[5]\) comes
+from \(\alpha_E\in U_{K_1}^{(4)}\setminus U_{K_1}^{(5)}=U_{F_1}^{(20)}\setminus U_{F_1}^{(21)}\).
+Restricting any class \(c\in H^1(\Q_5,F^+M_2)\) to \(F_1\) yields a
+Kummer class \(\gamma\in U_{F_1}^{(k)}\) (\(5\nmid k\), \(k\equiv3\pmod4\))
+whose coboundary under \(\sigma_b\in\Gal(F_1/K_1)\) satisfies
+\(\sigma_b(\gamma)/\gamma\in\alpha_E^{\Z}(F_1^\times)^5\). Since
+\(v_{F_1}(\sigma_b(\gamma)/\gamma-1)=k+1\) is neither divisible by
+five nor at least \(20\) for \(k\in\{3,7,11\}\), we must have
+\(k\ge19\), hence \(t'=25-k\le6\) and upper break
+\(\varphi(t')\le\varphi(6)=1/2\). By contrast, any Kummer class in
+\(U_{3,\mathfrak p_{\mathrm{ram}}}\) with jump \(k\in\{1,2,3\}\) has
+\(t'=25-k\ge22\) and \(\varphi(t')\ge1.3>1/2\). Thus \(H^1_f(\Q,M_2)\)
+vanishes in \((\mathcal O_{U_3}/\mathfrak p_{\mathrm{ram}}^4)^\times\)
+modulo fifth powers, at \(\mathfrak p_{\mathrm{fix}}\), and under the
+two moment equations at \(q=8861\). Together these conditions have rank
+\(3/4\), giving \(\dim_{\F_5}H^1_f(\Q,M_2)\le1\). The unique surviving
+class \(w_{\mathrm{diff}}\) has nonzero fifth-power residue symbol at
+non-fixed primes (where \(5\mid(q^f-1)\)) above each of
+\(q=353,599,617\). The long exact sequences of \eqref{eq:five-mod-seq}
+give both dimension bounds.
+\uses{lem:five-local,prop:five-class}\end{proof}
+
+\subsection{Mod-five independence and integral basis}\label{subsec:five-basis}
+
+\begin{theorem}[Five-adic Selmer basis and discrete quotient; computer-assisted]
+\label{thm:selmer-basis-5}\coverage{absent}\uses{def:cycles-AB,prop:five-upper}\evidence{selmer5-fano}
+The five-adic Abel--Jacobi classes \(\cl_5(A)\) and \(\cl_5(B)\) lie in
+\(H^1_f(\Q,T_{\mathrm{sym}})\) and form a \(\Z_5\)-basis of
+\(H^1_f(\Q,T_{\mathrm{sym}})\). In particular,
+\[
+ \dim_{\Q_5}H^1_f(\Q,V_5)=2,\qquad
+ \operatorname{Sha}^{\mathrm{BK}}_5(T_{\mathrm{sym}})
+ =\operatorname{Sha}^{\mathrm{BK}}_5(T_5)=0,
+\]
+and the index \([H^1_f(\Q,T_5):\Z_5\cl_5(A)+\Z_5\cl_5(B)]\) lies in
+\(\{1,5\}\).
+\end{theorem}
+
+\begin{proof}
+Let \(q\) be a good prime with \(q\not\equiv1\pmod5\),
+\(\bigl(\frac{-11}{q}\bigr)=1\), and \(M=5^e\parallel\#E(\F_q)\) with
+\(e\ge2\). On \(L=T_5(E)\) over \(\F_q\), arithmetic Frobenius has
+eigenvalues \(\alpha\equiv1\pmod M\) and \(\beta=q/\alpha\equiv q\pmod5\),
+so on \(e_1^3e_2^2(-2)\) it acts by \(\alpha^3\beta^2(\alpha\beta)^{-2}=\alpha\equiv1\pmod M\),
+identifying \(H^1(\F_q,T_5)\simeq E(\F_q)[M]\). The graph pairing
+\(\Lambda_q\) of Definition~\ref{def:graph-functional} acts on the
+weight-\((3,2)\) invariant tensor
+\(w_3=\sum_{\text{10 perms}}e_1^{\otimes3}e_2^{\otimes2}\in T_{\mathrm{sym}}\)
+by \((\alpha-\beta)^2\in\Z_5^\times\), hence defines a \(\Z_5\)-integral
+homomorphism \(\Lambda_q\colon H^1(\Q_q,T_{\mathrm{sym}})\to E(\F_q)[M]\),
+whereas on \(T_5\) the rescaled functional
+\(5\Lambda_q\colon H^1(\Q_q,T_5)\to E(\F_q)[M]\) detects the
+\(e_1^3e_2^2\)-coordinate of \(H^1(\F_q,T_5/T_{\mathrm{sym}})=H^1(\F_q,M_2)\).
+
+Over \(\Q(q)\), solving the invariant linear system of
+Section~\ref{sec:independence} (\texttt{detectors29/pencil.gp}) gives
+the universal identity
+\[
+ \sum_{j=1}^5\frac{H_j(q)}{d(q)}\,r_j
+ =\frac{(q-1)^2}{5}\,\mathsf D(\ell_S)
+ =\log_G\lambda_q(\overline Z_s),
+\]
+where \(d(q)=3q^2+4q+3\) and
+\(H(q)=(0,(q-1)^2,5q^2+6q+5,-(5q^2+6q+5),-14q^2-20q-14)\). Whenever
+\(q\not\equiv1\pmod5\), \(d(q)\) is a five-adic unit; the transport
+factor \((\deg\phi_z)^2=9\) and the half-trace denominator \(2\) are
+also five-adic units. In the arithmetic-diagonal argument of
+Section~\ref{subsec:graph-proof}, using \(c_0=1-e_W\) (denominator
+\(12\in\Z_5^\times\)) avoids \(e_1=\frac1{60}\sum h\), or retaining
+\(c=1-e_1-e_W\) costs at most one factor of five and still determines
+the result modulo \(M/5\ge5\); moreover, every \(\Z\)-integral
+\(A_5\)-invariant form \(\ell\) on \(\bigwedge^3W_x\otimes\bigwedge^2W_y\)
+satisfies \(\mathsf D(\ell)\in5\Z\), so \(\lambda_q(\overline Z_s)\)
+lies integrally in \(E(\F_q)[M]\). Exhaustive fixed-line enumeration at
+\(q=353,599,617\) (\(M=125,25,25\)) in \texttt{selmer5/star5.cpp} and
+\texttt{selmer5/fano5.py} evaluates \(\Lambda_q\) on \((\cl_5(A),\cl_5(B))\)
+to
+\[
+ (85,69)\bmod125,\qquad (12,23)\bmod25,\qquad (19,15)\bmod25,
+\]
+which reduce modulo five to \((0,4)\), \((2,3)\), and \((4,0)\).
+
+In particular \(5\Lambda_q(\cl_5(A))\equiv5\Lambda_q(\cl_5(B))\equiv0\pmod5\)
+at \(q=353,599,617\), so \(\cl_5(A)\) and \(\cl_5(B)\) map to zero in
+\(H^1(\F_q,M_2)\). By Proposition~\ref{prop:five-upper}, the unique
+nonzero class \(w_{\mathrm{diff}}\) of \(H^1_f(\Q,M_2)\) localizes
+nontrivially at \(q=353\) (and at \(599,617\)), so \(\cl_5(A)\) and
+\(\cl_5(B)\) map to zero in \(H^1_f(\Q,M_2)\) and therefore lie in
+\(\ker(H^1_f(\Q,T_5)\to H^1_f(\Q,M_2))=H^1_f(\Q,T_{\mathrm{sym}})\).
+
+For the pairs \((353,617)\), \((353,599)\), and \((599,617)\), the
+determinants of the rows \((0,4)\), \((2,3)\), \((4,0)\) are \(4\),
+\(2\), and \(3\) modulo five, all nonzero. Hence \(\cl_5(A)\) and
+\(\cl_5(B)\) are linearly independent in \(H^1_f(\Q,T_{\mathrm{sym}})/5\).
+Combining this with Proposition~\ref{prop:five-upper}, Nakayama's lemma
+proves that \(\cl_5(A)\) and \(\cl_5(B)\) form a \(\Z_5\)-basis of
+\(H^1_f(\Q,T_{\mathrm{sym}})\), so \(\dim_{\Q_5}H^1_f(\Q,V_5)=2\).
+Since \(\dim_{\F_5}H^1_f(\Q,T/5T)\le2\) for both \(T=T_{\mathrm{sym}}\)
+and \(T=T_5\) while the divisible image \(S_0[5]\) already has dimension
+two, the same divisibility argument as in Theorem~\ref{thm:sha-seven}
+yields \(\operatorname{Sha}^{\mathrm{BK}}_5(T_{\mathrm{sym}})=\operatorname{Sha}^{\mathrm{BK}}_5(T_5)=0\).
+Finally, \(H^1_f(\Q,T_5)/H^1_f(\Q,T_{\mathrm{sym}})\) injects into
+\(H^1_f(\Q,M_2)\), which has dimension at most one, giving index in
+\(\{1,5\}\).
+\uses{def:cycles-AB,thm:graph-functional,prop:five-upper,thm:sha-seven}\end{proof}

@@ -853,6 +853,46 @@
       "conclusion": "Twist vanishing, minimal residual dimension over the cyclic field and bijective base localization are equivalent. The strict comparison holds through length 27 and through 28 with surjective localization.",
       "cautions": "No verification of any equivalent condition or of a rank upper bound at 29. The argument is entirely outside Lean.",
       "statement_digest": "f4b40e922caf4fcf39b9fc8b4e766e7bfa968509f4d1f68a82824bda78a7ee07"
+    },
+    {
+      "manuscript_label": "lem:five-local",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Coinvariant and divided-power five-adic symmetric fifth lattices of 176c2.",
+      "hypotheses": "Wild inertia at 2, good ordinary reduction at 5 (a_5 = -3), and split multiplicative reduction at 11 (v_{11}(Delta) = 3).",
+      "conclusion": "Acyclicity at 2, exact ordinary filtration at 5, and local finite group (Z/5Z)^2 at 11 giving c_{11,5} = 5 with purely unramified image in M_1 for T_sym.",
+      "cautions": "Exact Smith normal form at 11 is verified in verification/selmer5/screen5.gp. Entirely outside Lean.",
+      "statement_digest": "7d1514e08902bb084a8870e89ec78a2ef15b4865345064f65e0ead90df789cae"
+    },
+    {
+      "manuscript_label": "prop:five-class",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Sextic field K_5, degree-12 subfields K_{12} and K_{12,3}, and degree-24 cyclic quartic extensions U_1 and U_3.",
+      "hypotheses": "Certified class numbers h(K_5) = h(K_{12}) = h(K_{12,3}) = 1, 13/13 mod-5 unit saturation, I^+ = 1, qfminim(T_2 <= 200) index bound, and 128-bit Arb enclosure of |L_{K_5}(1, psi)|^2.",
+      "conclusion": "h(U_i) = 2 I_i and 5 does not divide h(U_1) or h(U_3), unconditionally.",
+      "cautions": "Certified by PARI/GP and Sage/Arb in verification/selmer5/. Entirely outside Lean.",
+      "statement_digest": "126dc4f929f85bd23ce886214f0b54c0625f996c3a8365b49d5aa46ec90f64b8"
+    },
+    {
+      "manuscript_label": "prop:five-upper",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Residual five-adic Selmer groups of M_1 = E[5](-2), M_2 = Sym^3 E[5](-1), T_sym/5, and T_5/5.",
+      "hypotheses": "Local conditions of lem:five-local and class-number coprimality of prop:five-class.",
+      "conclusion": "dim H^1_f(Q, M_1) <= 1 and dim H^1_f(Q, M_2) <= 1, giving dim H^1_f(Q, T/5) <= 2 for both lattices; the unique M_2 survivor localizes nontrivially at 353, 599 and 617.",
+      "cautions": "Ranks and local nonvanishing are checked in verification/selmer5/screen5.gp. Entirely outside Lean.",
+      "statement_digest": "df04296902b8fc44a9e4ef022513434090d228f7186cb82a244a9a14cde9e38a"
+    },
+    {
+      "manuscript_label": "thm:selmer-basis-5",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Five-adic Abel-Jacobi classes of the Fano cycles A and B in the divided-power and coinvariant Selmer lattices.",
+      "hypotheses": "Upper bound of prop:five-upper and fixed-line rows (0,4), (2,3), (4,0) mod 5 at 353, 599 and 617.",
+      "conclusion": "cl_5(A) and cl_5(B) form a Z_5-basis of H^1_f(Q, T_sym), dim_{Q_5} H^1_f(Q, V_5) = 2, Sha^{BK}_5(T_sym) = Sha^{BK}_5(T_5) = 0, and [H^1_f(Q, T_5) : <A, B>] in {1, 5}.",
+      "cautions": "Fixed-line enumeration is verified in verification/selmer5/star5.cpp and fano5.py. Entirely outside Lean.",
+      "statement_digest": "46ed6a40807f333af9ff06994ae2c6e7c4103597f0b358eae95855bb3ef30281"
     }
   ],
   "machinery": [
