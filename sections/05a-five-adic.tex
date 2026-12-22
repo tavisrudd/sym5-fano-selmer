@@ -358,3 +358,93 @@ Finally, \(H^1_f(\Q,T_5)/H^1_f(\Q,T_{\mathrm{sym}})\) injects into
 \(H^1_f(\Q,M_2)\), which has dimension at most one, giving index in
 \(\{1,5\}\).
 \uses{def:cycles-AB,thm:graph-functional,prop:five-upper,thm:sha-seven}\end{proof}
+
+\subsection{Scope of the five-adic descent beyond 176c2}\label{subsec:five-family}
+
+The degree-\(24\) ordinary five-adic descent of
+Propositions~\ref{prop:five-class} and~\ref{prop:five-upper} uses no
+geometric input from the Fano surface; it applies to any non-CM elliptic
+curve \(E'/\Q\) with surjective mod-five representation and good ordinary
+reduction at \(5\) satisfying \(a_5(E')\not\equiv0,1\pmod5\). Moreover,
+its \(M_2\)-step alone governs the irreducible four-dimensional motive
+\(\Sym^3V_5(E')(-1)\), where \(\Sym^3T_5(E')(-1)\simeq\Gamma^3T_5(E')(-1)\)
+canonically because \(3<5\). Table~\ref{tab:five-family} summarizes four
+unconditional examples verified without Riemann hypotheses in
+\texttt{verification/selmer5/}.
+
+\begin{proposition}[Five-adic Bloch--Kato bounds on four further curves; computer-assisted]
+\label{prop:five-family}\coverage{absent}\uses{prop:five-upper}\evidence{selmer5-family}\imports{arith-bk-dimension,arith-hecke-fe,arith-trapezoid,arith-prime-count}
+Let \(V_{5,k}(E')=\Sym^kV_5(E')((1-k)/2)\) and
+\(T_{5,k}(E')=\Sym^kT_5(E')((1-k)/2)\). Unconditionally:
+\begin{enumerate}
+\item For \(E'=54\mathrm{b}1\) (\(y^2+xy+y=x^3-x^2+x-1\), \(N=54\)),
+ \(H^1_f(\Q,V_{5,5}(E'))=0\) and
+ \(\operatorname{Sha}^{\mathrm{BK}}_5(T_{5,5}(E'))=0\); simultaneously
+ \(H^1_f(\Q,V_{5,3}(E'))=0\) and
+ \(\operatorname{Sha}^{\mathrm{BK}}_5(T_{5,3}(E'))=0\).
+\item For \(E'=79\mathrm{a}1\) (\(y^2+xy+y=x^3+x^2-2x\), \(N=79\) prime),
+ \(\dim_{\F_5}H^1_f(\Q,T_{5,5}(E')/5)\le2\), whence
+ \(\dim_{\Q_5}H^1_f(\Q,V_{5,5}(E'))\le2=\operatorname{ord}_{s=3}L(\Sym^5E',s)\).
+\item For \(E'=17\mathrm{a}1\) (\(y^2+xy+y=x^3-x^2-x-14\), \(N=17\) prime),
+ \(H^1_f(\Q,V_{5,3}(E'))=0\) and
+ \(\operatorname{Sha}^{\mathrm{BK}}_5(T_{5,3}(E'))=0\).
+\item For \(E'=73\mathrm{a}1\) (\(y^2+xy=x^3-x^2+4x-3\), \(N=73\) prime),
+ \(\dim_{\F_5}H^1_f(\Q,T_{5,3}(E')/5)\le2\), whence
+ \(\dim_{\Q_5}H^1_f(\Q,V_{5,3}(E'))\le2=\operatorname{ord}_{s=2}L(\Sym^3E',s)\).
+\end{enumerate}
+\end{proposition}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+Curve & Motive & \(N\) & \(\operatorname{ord} L\) & Arb \(h(U_i)/I_i\) & Descent rk & Bound \\
+\midrule
+\(54\mathrm{b}1\) & \(\Sym^5,\Sym^3\) & \(2\cdot3^3\) & \(0,\,0\) & \(2\pm1.09\cdot10^{-12}\) & \(3/3,\,3/3\) & \(H^1_f=0,\,\mathrm{Sha}_5=0\) \\
+\(79\mathrm{a}1\) & \(\Sym^5\) & \(79\) & \(2\) & \(2\pm1.48\cdot10^{-7}\) & \(3/4,\,2/3\) & \(\dim_{\F_5}H^1_f\le2\) \\
+\(17\mathrm{a}1\) & \(\Sym^3\) & \(17\) & \(0\) & \(2\pm4.65\cdot10^{-13}\) & \(3/3\) & \(H^1_f=0,\,\mathrm{Sha}_5=0\) \\
+\(73\mathrm{a}1\) & \(\Sym^3\) & \(73\) & \(2\) & \(4\pm1.07\cdot10^{-7}\) & \(1/3\) & \(\dim_{\F_5}H^1_f\le2\) \\
+\bottomrule
+\end{tabular}
+\caption{Unconditional five-adic Bloch--Kato bounds beyond \(176\mathrm{c}2\).}
+\label{tab:five-family}
+\end{table}
+
+\begin{proof}
+Each curve has surjective mod-five representation, good ordinary
+reduction at \(5\) with \(a_5\in\{-3,-2,2\}\) and wild ramification break
+\(t_K=1\) (\(v_5(\mathrm{disc}(U_3))=25\)), so the Herbrand bound of
+Proposition~\ref{prop:five-upper} applies verbatim. For \(54\mathrm{b}1\),
+inertia at \(3\) (Kodaira \(\mathrm{II}\)) contains \(-I\) while split
+multiplicative reduction at \(2\) (\(v_2(\Delta)=3\)) has Frobenius
+eigenvalues \(2^{-1}\equiv3\), \(2^2\equiv4\), and \(2^3\equiv3\pmod5\) on
+the inertia invariants of \(M_1,M_2,T_{5,5}\); thus all local cohomology
+away from \(5\) vanishes and \(c_{2,5}=c_{3,5}=1\). For \(17\mathrm{a}1\)
+and \(73\mathrm{a}1\), split multiplicative reduction at \(q\in\{17,73\}\)
+has \(5\nmid v_q(\Delta)\) and \(q^2\equiv4\not\equiv1\pmod5\), giving
+local acyclicity and \(c_{q,5}=1\) on \(M_2=\Sym^3E'[5](-1)\). For
+\(79\mathrm{a}1\), nonsplit multiplicative reduction at \(79\equiv-1\pmod5\)
+(\(v_{79}(\Delta)=1\)) reverses the roles of \(M_1\) and \(M_2\) relative
+to \(176\mathrm{c}2\): \(M_2\) is locally acyclic at \(79\) (so units
+suffice on \(U_3\)), while \(\dim_{\F_5}H^0(\Q_{79},M_1)=1\) adjoins one
+\(79\)-unit on \(U_1\).
+
+Unconditional coprimality \(5\nmid h(U_i)\) follows as in
+Proposition~\ref{prop:five-class}: \texttt{bnfcertify} certifies \(K_6\)
+and \(K_{12,i}\) on \(54\mathrm{b}1,17\mathrm{a}1,73\mathrm{a}1\), while
+on \(79\mathrm{a}1\) \texttt{bnfcertify} certifies \(h(K_6)=1\) and a
+\(128\)-bit Arb enclosure of the quadratic Hecke value
+\(L_{K_6}(1,\chi_2)=0.8396629\pm4.93\cdot10^{-8}\) together with \(7/7\)
+mod-five unit saturation and \texttt{qfminim} (\(T_2\le60\)) proves
+\(h(K_{12,i})=I_{12,i}\) and \(5\nmid h(K_{12,i})\). For all four curves,
+\(13/13\) mod-five saturation on \(U_i\), \(I^+=1\), exhaustive
+\texttt{qfminim} (\(T_2\le60\) on \(17\mathrm{a}1,54\mathrm{b}1\);
+\(T_2\le200\) on \(73\mathrm{a}1,79\mathrm{a}1\)), and \(128\)-bit Arb
+enclosures of \(|L_{K_6}(1,\psi)|^2\) isolate \(h(U_i)/I_i\in\{2,4\}\)
+with \(I_{i,\max}\cdot\mathrm{rad}<2\cdot10^{-3}<1\), proving
+\(5\nmid h(U_i)\) without GRH. Combining these with the unit-eigenspace
+ranks in Table~\ref{tab:five-family} (on \(73\mathrm{a}1\), the rank
+stays \(1/3\) across four split primes \(q=3881,5471,11621,14411\)) yields
+all four bounds; in the rank-zero cases, divisibility gives
+\(\operatorname{Sha}^{\mathrm{BK}}_5=0\).
+\uses{prop:five-class,prop:five-upper}\end{proof}

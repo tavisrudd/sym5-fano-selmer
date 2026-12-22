@@ -893,6 +893,16 @@
       "conclusion": "cl_5(A) and cl_5(B) form a Z_5-basis of H^1_f(Q, T_sym), dim_{Q_5} H^1_f(Q, V_5) = 2, Sha^{BK}_5(T_sym) = Sha^{BK}_5(T_5) = 0, and [H^1_f(Q, T_5) : <A, B>] in {1, 5}.",
       "cautions": "Fixed-line enumeration is verified in verification/selmer5/star5.cpp and fano5.py. Entirely outside Lean.",
       "statement_digest": "46ed6a40807f333af9ff06994ae2c6e7c4103597f0b358eae95855bb3ef30281"
+    },
+    {
+      "manuscript_label": "prop:five-family",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Five-adic Bloch-Kato Selmer groups of Sym^5 V_5(E')(-2) on 54b1, 79a1 and Sym^3 V_5(E')(-1) on 17a1, 73a1.",
+      "hypotheses": "Degree-24 ordinary five-adic Kummer descent, 5-saturation, qfminim index bounds, and 128-bit Arb Hecke L-value enclosures.",
+      "conclusion": "Unconditional H^1_f = 0 and Sha^{BK}_5 = 0 on 54b1 (Sym^5, Sym^3) and 17a1 (Sym^3); unconditional dim_{F_5} H^1_f <= 2 on 79a1 (Sym^5, ord L = 2) and 73a1 (Sym^3, ord L = 2).",
+      "cautions": "Verified in verification/selmer5/sym5_family_selmer5.gp, sym3_selmer5.gp, hecke5_family_cert.py, and hecke5_sym3_cert.py. Entirely outside Lean.",
+      "statement_digest": "8cdb4b7d6dcd040f61f3f4043ca20c3b2cebfc8681f7fb0330870654f4510a29"
     }
   ],
   "machinery": [

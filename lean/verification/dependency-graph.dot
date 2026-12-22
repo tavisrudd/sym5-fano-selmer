@@ -47,6 +47,7 @@ digraph manuscript {
   "prop:cyclic-233" [fillcolor="#ffffff", tooltip="absent"];
   "prop:edge-maps" [fillcolor="#ffffff", tooltip="absent"];
   "prop:five-class" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:five-family" [fillcolor="#ffffff", tooltip="absent"];
   "prop:five-upper" [fillcolor="#ffffff", tooltip="absent"];
   "prop:griffiths" [fillcolor="#ffffff", tooltip="absent"];
   "prop:hecke-value" [fillcolor="#ffffff", tooltip="absent"];
@@ -141,6 +142,7 @@ digraph manuscript {
   "cyclic-ramification" [shape=note, fillcolor="#eeeeee"];
   "selmer5-class" [shape=note, fillcolor="#eeeeee"];
   "selmer5-descent" [shape=note, fillcolor="#eeeeee"];
+  "selmer5-family" [shape=note, fillcolor="#eeeeee"];
   "selmer5-fano" [shape=note, fillcolor="#eeeeee"];
   "two-markings-29" [shape=note, fillcolor="#eeeeee"];
   "analytic-allen" -> "cor:companion-rank" [style=dotted];
@@ -214,6 +216,7 @@ digraph manuscript {
   "analytic-twists" -> "cor:companion-rank" [style=dotted];
   "analytic-twists" -> "thm:analytic-order" [style=dotted];
   "arith-bk-dimension" -> "lem:five-local" [style=dotted];
+  "arith-bk-dimension" -> "prop:five-family" [style=dotted];
   "arith-bk-dimension" -> "prop:local-conditions" [style=dotted];
   "arith-character" -> "lem:prime-tail" [style=dotted];
   "arith-character" -> "prop:class-number" [style=dotted];
@@ -233,6 +236,7 @@ digraph manuscript {
   "arith-fields" -> "prop:unit-kernel" [style=dotted];
   "arith-hecke" -> "prop:hecke-value" [style=dotted];
   "arith-hecke-fe" -> "prop:five-class" [style=dotted];
+  "arith-hecke-fe" -> "prop:five-family" [style=dotted];
   "arith-hecke-fe" -> "prop:hecke-value" [style=dotted];
   "arith-hecke-growth" -> "prop:hecke-value" [style=dotted];
   "arith-homology" -> "lem:fano-cohomology" [style=dotted];
@@ -254,6 +258,7 @@ digraph manuscript {
   "arith-pencil" -> "prop:edge-maps" [style=dotted];
   "arith-prime-count" -> "lem:prime-tail" [style=dotted];
   "arith-prime-count" -> "prop:five-class" [style=dotted];
+  "arith-prime-count" -> "prop:five-family" [style=dotted];
   "arith-regulator" -> "cor:delta-zero" [style=dotted];
   "arith-regulator" -> "lem:packing" [style=dotted];
   "arith-regulator" -> "prop:class-number" [style=dotted];
@@ -261,6 +266,7 @@ digraph manuscript {
   "arith-transport" -> "prop:independence" [style=dotted];
   "arith-trapezoid" -> "lem:trapezoid" [style=dotted];
   "arith-trapezoid" -> "prop:five-class" [style=dotted];
+  "arith-trapezoid" -> "prop:five-family" [style=dotted];
   "arith-units" -> "lem:index-prime" [style=dotted];
   "arith-units" -> "prop:unit-kernel" [style=dotted];
   "cor:companion-rank" -> "thm:quadratic-transfer" [style=dashed];
@@ -421,8 +427,11 @@ digraph manuscript {
   "prop:edge-maps" -> "lem:calibration" [style=solid];
   "prop:edge-maps" -> "lem:fano-cohomology" [style=solid];
   "prop:edge-maps" -> "thm:graph-functional" [style=dashed];
+  "prop:five-class" -> "prop:five-family" [style=solid];
   "prop:five-class" -> "prop:five-upper" [style=dashed];
   "prop:five-class" -> "prop:five-upper" [style=solid];
+  "prop:five-upper" -> "prop:five-family" [style=dashed];
+  "prop:five-upper" -> "prop:five-family" [style=solid];
   "prop:five-upper" -> "thm:selmer-basis-5" [style=dashed];
   "prop:five-upper" -> "thm:selmer-basis-5" [style=solid];
   "prop:hecke-value" -> "cor:delta-zero" [style=solid];
@@ -479,6 +488,7 @@ digraph manuscript {
   "selmer5-class" -> "prop:five-class" [style=dotted];
   "selmer5-descent" -> "lem:five-local" [style=dotted];
   "selmer5-descent" -> "prop:five-upper" [style=dotted];
+  "selmer5-family" -> "prop:five-family" [style=dotted];
   "selmer5-fano" -> "thm:selmer-basis-5" [style=dotted];
   "thm:actual-packet-comparison" -> "lem:fixed-annihilator" [style=dashed];
   "thm:actual-packet-comparison" -> "lem:fixed-annihilator" [style=solid];
