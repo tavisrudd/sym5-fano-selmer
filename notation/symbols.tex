@@ -1038,8 +1038,8 @@
 \ReaderSymbol{sec:analytic}{E}
   {Curve and local uses}
   {Notation}
-  {The elliptic curve $176\mathrm{c}2$, including its base changes. In the doubling integral $E((g_1,g_2),s,\Phi_s)$ denotes an Eisenstein series. The local notation $E'/k'$ there denotes a quadratic algebra.}
-  {}
+  {The elliptic curve $176\mathrm{c}2$, including its base changes. The curve $E'$ is its twist by $-1$ in the local calculation at two and by $3$ in the companion argument.}
+  {In the doubling integral $E((g_1,g_2),s,\Phi_s)$ denotes an Eisenstein series. The local notation $E'/k'$ there denotes a quadratic algebra.}
   {sec:analytic}
 \ReaderUse{sec:analytic}{paper-start}{\Sym}
 \ReaderSymbol{subsec:sym5-continuation}{\Lambda}
@@ -3949,3 +3949,313 @@
   {A class in $S_2$ whose localization at $p$ lies in the included copy of $F_1$.}
   {}
   {proof-prop:rank-support}
+
+% Stability in cyclic extensions
+\ReaderUse{sec:stability}{paper-start}{E}
+\ReaderUse{sec:stability}{paper-start}{\Q}
+\ReaderUse{sec:stability}{paper-start}{\Sym}
+\ReaderUse{sec:stability}{paper-start}{(-2)}
+\ReaderUse{sec:stability}{sec:introduction}{T_7(E)}
+\ReaderUse{sec:stability}{sec:introduction}{H^1_f}
+\ReaderUse{sec:stability}{sec:introduction}{H^1}
+\ReaderUse{sec:stability}{sec:questions}{\Gal}
+\ReaderUse{proof-prop:stability-local}{proof-thm:selmer-29-bounds}{H^0}
+\ReaderUse{proof-prop:stability-local}{proof-prop:strict-stop}{H^2}
+\ReaderUse{proof-prop:stability-count}{sec:upper-bound}{E[7]}
+\ReaderUse{proof-prop:stability-count}{sec:independence}{\F_p}
+\ReaderUse{proof-prop:stability-count}{sec:introduction}{\F_7}
+\ReaderUse{proof-prop:stability-count}{sec:fano-cycles}{\F_5}
+\ReaderSymbol{sec:stability}{p}
+  {Coefficient prime}
+  {Prime}
+  {The prime $5$ or $7$ at which we compare Selmer groups.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{V_p(E)}
+  {Rational Tate module}
+  {Representation}
+  {The $p$-adic Tate module of $E$ tensored with $\Q_p$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{V}
+  {Twisted fifth symmetric power}
+  {Representation}
+  {The six-dimensional representation $\Sym^5 V_p(E)(-2)$ of the absolute Galois group of $\Q$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{\Lambda}
+  {Integral lattice}
+  {Lattice}
+  {At seven we take $\Sym^5 T_7(E)(-2)$. At five we test both $T_5$ and $T_{\mathrm{sym}}$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{T_5}
+  {Coinvariant lattice}
+  {Lattice}
+  {The symmetric fifth power of $T_5(E)$ formed by taking coinvariants of the tensor power, with Tate twist $(-2)$.}
+  {}
+  {subsec:five-lattices}
+\ReaderSymbol{sec:stability}{T_{\mathrm{sym}}}
+  {Divided-power lattice}
+  {Lattice}
+  {The sublattice of $T_5$ given by symmetric tensors in $T_5(E)^{\otimes 5}(-2)$.}
+  {}
+  {subsec:five-lattices}
+\ReaderSymbol{sec:stability}{D}
+  {Discrete module}
+  {Module}
+  {The quotient $V/\Lambda$ with the induced Galois action.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{M}
+  {Residual module}
+  {Module}
+  {The $p$-torsion $D[p]$, identified with $\Lambda/p\Lambda$ by division by $p$. Its local conditions are pulled back from $D$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{K}
+  {Field of restriction}
+  {Field}
+  {A field over which we take Selmer groups. In the stability theorem it ranges over the intermediate fields of $L/\Q$, including both endpoints.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{m}
+  {Degree exponent}
+  {Integer}
+  {A positive integer specifying the cyclic degree $p^m$. It can vary from step to step in a tower.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{q}
+  {Conductor prime}
+  {Prime}
+  {A prime of good reduction congruent to $1$ modulo $p^m$. At five eligibility also requires complete splitting of $2,5,11$ in $L$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{L}
+  {Cyclic field}
+  {Field}
+  {The unique degree $p^m$ subfield of $\Q(\zeta_q)$. Its only ramified finite prime is $q$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{\zeta_q}
+  {Primitive root of unity}
+  {Root of unity}
+  {A root of unity of exact order $q$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{\chi}
+  {Cyclic character}
+  {Character}
+  {A character of $\Gal(L/\Q)$. The vanishing assertion for twists concerns the nontrivial characters.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{\mathcal O}
+  {Coefficient ring of the character}
+  {Ring}
+  {The ring of integers of $\Q_p(\chi)$, the field obtained by adjoining the values of $\chi$ to $\Q_p$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{\Q_p}
+  {Coefficient field}
+  {Field}
+  {The completion of $\Q$ at the coefficient prime $p$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{\Z_p}
+  {Coefficient ring}
+  {Ring}
+  {The ring of integers in $\Q_p$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{sec:stability}{D_\chi}
+  {Discrete twist}
+  {Module}
+  {The tensor product of $D$ over $\Z_p$ with the free rank-one $\mathcal O$-module on which Galois acts by $\chi$.}
+  {}
+  {sec:stability}
+\ReaderSymbol{thm:stability}{a}
+  {Degree exponent at five}
+  {Integer}
+  {The positive integer specifying the degree $5^a$ in the simultaneous test.}
+  {}
+  {thm:stability}
+\ReaderSymbol{thm:stability}{b}
+  {Degree exponent at seven}
+  {Integer}
+  {The positive integer specifying the degree $7^b$ in the simultaneous test.}
+  {}
+  {thm:stability}
+\ReaderSymbol{subsec:stability-local}{S(\Lambda)}
+  {Residual Selmer group}
+  {Group}
+  {The two-dimensional group $H^1_f(\Q,M)$ with the local conditions pulled back from $D$.}
+  {}
+  {subsec:stability-local}
+\ReaderSymbol{subsec:stability-local}{U(\Lambda)}
+  {Unramified target}
+  {Group}
+  {The unramified local group at $q$, identified with the Frobenius coinvariants $M/(\Frob_q-1)M$.}
+  {}
+  {subsec:stability-local}
+\ReaderSymbol{subsec:stability-local}{H^1_{\rm ur}}
+  {Unramified cohomology}
+  {Group}
+  {The kernel of restriction from local first Galois cohomology to the cohomology of inertia.}
+  {}
+  {subsec:stability-local}
+\ReaderSymbol{subsec:stability-local}{\Frob_q}
+  {Frobenius at the conductor}
+  {Operator}
+  {Frobenius acting on the unramified module $M$ at $q$.}
+  {}
+  {subsec:stability-local}
+\ReaderSymbol{sec:stability}{\Q_q}
+  {Local field at the conductor}
+  {Field}
+  {The completion of $\Q$ at $q$.}
+  {}
+  {subsec:stability-local}
+\ReaderSymbol{sec:stability}{I}
+  {Identity matrix}
+  {Matrix}
+  {The identity on $E[p]$. The central scalar $-I$ acts by $-1$ on the twisted fifth symmetric power.}
+  {}
+  {subsec:stability-local}
+\ReaderSymbol{prop:stability-local}{\operatorname{loc}_q}
+  {Localization at the conductor}
+  {Map}
+  {Restriction of global residual Selmer classes to the unramified local group at $q$.}
+  {}
+  {prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{M^+}
+  {Ordinary submodule}
+  {Module}
+  {The submodule of $M$ at seven given by the positive part of the ordinary filtration.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{M^-}
+  {Ordinary quotient}
+  {Module}
+  {The quotient $M/M^+$ at seven. The residual finite condition is the kernel of projection to its first cohomology.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{\Lambda^*}
+  {Tate dual lattice}
+  {Lattice}
+  {The dual $\Lambda^\vee(1)$. Duality preserves the lattice at seven and exchanges the two lattices at five.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{v}
+  {Element in the local comparison}
+  {Element}
+  {In the diagram $v$ belongs to $V$ and maps to the class of $v/p$ in $D$. In the coboundary argument $v$ belongs to $D_\chi$.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{d}
+  {Local dimension}
+  {Dimension}
+  {The common dimension over $\F_p$ of $U(\Lambda)$ and $U(\Lambda^*)$.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{f_\Lambda}
+  {Localization rank}
+  {Dimension}
+  {The rank of the map $S(\Lambda)\to U(\Lambda)$.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{f_{\Lambda^*}}
+  {Dual localization rank}
+  {Dimension}
+  {The rank of localization for the Tate dual lattice. Removing the condition at $q$ increases the residual dimension for $\Lambda$ by $d-f_{\Lambda^*}$.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{\tau}
+  {Tame inertia generator}
+  {Group element}
+  {An element of tame inertia at $q$ whose image generates $\Gal(L/\Q)$.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-local}{\pi}
+  {Uniformizer of the character field}
+  {Element}
+  {For nontrivial $\chi$, the element $\chi(\tau)-1$ generates the maximal ideal of $\mathcal O$.}
+  {}
+  {proof-prop:stability-local}
+\ReaderSymbol{proof-prop:stability-count}{u}
+  {Semisimple eigenvalue}
+  {Scalar}
+  {One eigenvalue of a semisimple element of $\mathrm{SL}_2(\F_7)$ over an algebraic closure. The other is its inverse.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-prop:stability-count}{E[5]}
+  {Five-torsion}
+  {Group}
+  {The geometric points of $E$ killed by five, a two-dimensional space over $\F_5$ with its Galois action.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-prop:stability-count}{\mathrm{SL}_2}
+  {Special linear group}
+  {Group}
+  {The group of two-by-two matrices of determinant one over the indicated field.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-prop:stability-count}{\GL_2}
+  {General linear group}
+  {Group}
+  {The invertible two-by-two matrices over the indicated field, acting here on $E[p]$.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-prop:stability-count}{\mathrm{PSL}_2}
+  {Projective special linear group}
+  {Group}
+  {The quotient of $\mathrm{SL}_2$ by its centre over the indicated field.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-prop:stability-count}{M_1}
+  {Two-dimensional simple factor}
+  {Module}
+  {The twist $E[5](-2)$. It is the submodule in the reduction of $T_5$ and the quotient in the reduction of $T_{\mathrm{sym}}$.}
+  {}
+  {subsec:five-lattices}
+\ReaderSymbol{proof-prop:stability-count}{M_2}
+  {Four-dimensional simple factor}
+  {Module}
+  {The twist $\Sym^3 E[5](-1)$. It is the quotient in the reduction of $T_5$ and the submodule in the reduction of $T_{\mathrm{sym}}$.}
+  {}
+  {subsec:five-lattices}
+\ReaderSymbol{sec:stability}{\mu_{p^m}}
+  {Roots of unity of order dividing the degree}
+  {Group}
+  {The group of all $p^m$-th roots of unity.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{sec:stability}{\F_q}
+  {Residue field at the conductor}
+  {Field}
+  {The field with $q$ elements. Its multiplicative group has a cyclic quotient of order $p^m$.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-prop:stability-count}{\mu_p}
+  {Roots of unity of order dividing the coefficient prime}
+  {Group}
+  {The group of all $p$-th roots of unity.}
+  {}
+  {proof-prop:stability-count}
+\ReaderSymbol{proof-cor:stability-tower}{k}
+  {Current field}
+  {Field}
+  {The number field at the current stage of one of the two towers.}
+  {}
+  {proof-cor:stability-tower}
+\ReaderSymbol{proof-cor:stability-tower}{R}
+  {Places required to split}
+  {Set}
+  {A finite set of finite places of $k$ containing those above $2,11,p$ and enough places to generate the ideal class group.}
+  {}
+  {proof-cor:stability-tower}
+\ReaderSymbol{proof-cor:stability-tower}{v}
+  {Ramified place}
+  {Place}
+  {The chosen place of $k$ above $q$. Its completion is $\Q_q$ and the next step is totally ramified there.}
+  {}
+  {proof-cor:stability-tower}

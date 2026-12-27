@@ -287,8 +287,7 @@ The five-adic Abel--Jacobi classes \(\cl_5(A)\) and \(\cl_5(B)\) lie in
  \operatorname{Sha}^{\mathrm{BK}}_5(T_{\mathrm{sym}})
  =\operatorname{Sha}^{\mathrm{BK}}_5(T_5)=0,
 \]
-and the index \([H^1_f(\Q,T_5):\Z_5\cl_5(A)+\Z_5\cl_5(B)]\) lies in
-\(\{1,5\}\).
+and the index \([H^1_f(\Q,T_5):\Z_5\cl_5(A)+\Z_5\cl_5(B)]\) is five.
 \end{theorem}
 
 \begin{proof}
@@ -296,16 +295,24 @@ Let \(q\) be a good prime with \(q\not\equiv1\pmod5\),
 \(\bigl(\frac{-11}{q}\bigr)=1\), and \(M=5^e\parallel\#E(\F_q)\) with
 \(e\ge2\). On \(L=T_5(E)\) over \(\F_q\), arithmetic Frobenius has
 eigenvalues \(\alpha\equiv1\pmod M\) and \(\beta=q/\alpha\equiv q\pmod5\),
-so on \(e_1^3e_2^2(-2)\) it acts by \(\alpha^3\beta^2(\alpha\beta)^{-2}=\alpha\equiv1\pmod M\),
-identifying \(H^1(\F_q,T_5)\simeq E(\F_q)[M]\). The graph pairing
+so on \(e_1^3e_2^2(-2)\) it acts by \(\alpha^3\beta^2(\alpha\beta)^{-2}=\alpha\).
+Thus the weight-\((3,2)\) summand of \(H^1(\F_q,T_5)\) identifies
+with \(E(\F_q)[M]\). Indeed the eigenlines split integrally, and on
+\(e_1^ie_2^{5-i}(-2)\) Frobenius acts modulo five by \(q^{3-i}\).
+For \(q=353,617\) the order of \(q\) modulo five is four, so only
+\(i=3\) contributes. At \(599\) the indices \(1,3,5\) contribute,
+but each of the two graph contractions needs distinct eigenlines,
+so their product kills weights \(1\) and \(5\).
+The graph pairing
 \(\Lambda_q\) of Definition~\ref{def:graph-functional} acts on the
 weight-\((3,2)\) invariant tensor
 \(w_3=\sum_{\text{10 perms}}e_1^{\otimes3}e_2^{\otimes2}\in T_{\mathrm{sym}}\)
 by \((\alpha-\beta)^2\in\Z_5^\times\), hence defines a \(\Z_5\)-integral
-homomorphism \(\Lambda_q\colon H^1(\Q_q,T_{\mathrm{sym}})\to E(\F_q)[M]\),
-whereas on \(T_5\) the rescaled functional
-\(5\Lambda_q\colon H^1(\Q_q,T_5)\to E(\F_q)[M]\) detects the
-\(e_1^3e_2^2\)-coordinate of \(H^1(\F_q,T_5/T_{\mathrm{sym}})=H^1(\F_q,M_2)\).
+homomorphism \(\Lambda_q\colon H^1(\Q_q,T_{\mathrm{sym}})\to E(\F_q)[M]\).
+Since \(w_3\) maps to \(10e_1^3e_2^2\), the integral map
+\(5\Lambda_q\colon H^1(\Q_q,T_5)\to E(\F_q)[M]\) has coefficient
+\((\alpha-\beta)^2/2\) there. Modulo five it detects this coordinate
+in \(H^1(\F_q,T_5/T_{\mathrm{sym}})=H^1(\F_q,M_2)\).
 
 Over \(\Q(q)\), solving the invariant linear system of
 Section~\ref{sec:independence} (\texttt{detectors29/pencil.gp}) gives
@@ -319,33 +326,47 @@ where \(d(q)=3q^2+4q+3\) and
 \(H(q)=(0,(q-1)^2,5q^2+6q+5,-(5q^2+6q+5),-14q^2-20q-14)\). Whenever
 \(q\not\equiv1\pmod5\), \(d(q)\) is a five-adic unit; the transport
 factor \((\deg\phi_z)^2=9\) and the half-trace denominator \(2\) are
-also five-adic units. In the arithmetic-diagonal argument of
-Section~\ref{subsec:graph-proof}, using \(c_0=1-e_W\) (denominator
-\(12\in\Z_5^\times\)) avoids \(e_1=\frac1{60}\sum h\), or retaining
-\(c=1-e_1-e_W\) costs at most one factor of five and still determines
-the result modulo \(M/5\ge5\); moreover, every \(\Z\)-integral
+also five-adic units.
+
+In the arithmetic-diagonal argument of Section~\ref{subsec:graph-proof}
+work modulo \(M\) with \(c_0=1-e_W\), of denominator \(12\).
+This retains the two extra bidegrees \((0,4),(4,0)\). Lift the
+geometric top class and apply \(c_0\). The lift is invariant under
+\(A_5\) since \(c_0\) kills \(H^3\) and hence its summand in \(H^4\)
+injects into geometric cohomology by Hochschild--Serre. Add the two
+resulting terms to the lifted middle component. The same argument
+on the product applies since every summand in degree three has an
+odd factor killed by \(c_0\). After pullback by \((1,gF)\) the extra
+terms pair trivially with the \(x_i\). The pairing is invariant on
+\(W_x\), on which \(e_W\) acts as one, and \(e_W\) kills constants.
+
+Moreover, every \(\Z\)-integral
 \(A_5\)-invariant form \(\ell\) on \(\bigwedge^3W_x\otimes\bigwedge^2W_y\)
 satisfies \(\mathsf D(\ell)\in5\Z\), so \(\lambda_q(\overline Z_s)\)
 lies integrally in \(E(\F_q)[M]\). Exhaustive fixed-line enumeration at
 \(q=353,599,617\) (\(M=125,25,25\)) in \texttt{selmer5/star5.cpp} and
-\texttt{selmer5/fano5.py} evaluates \(\Lambda_q\) on \((\cl_5(A),\cl_5(B))\)
-to
+\texttt{selmer5/fano5.py} gives the graph rows for \(A,B\)
 \[
  (85,69)\bmod125,\qquad (12,23)\bmod25,\qquad (19,15)\bmod25,
 \]
 which reduce modulo five to \((0,4)\), \((2,3)\), and \((4,0)\).
 
-In particular \(5\Lambda_q(\cl_5(A))\equiv5\Lambda_q(\cl_5(B))\equiv0\pmod5\)
-at \(q=353,599,617\), so \(\cl_5(A)\) and \(\cl_5(B)\) map to zero in
-\(H^1(\F_q,M_2)\). By Proposition~\ref{prop:five-upper}, the unique
-nonzero class \(w_{\mathrm{diff}}\) of \(H^1_f(\Q,M_2)\) localizes
-nontrivially at \(q=353\) (and at \(599,617\)), so \(\cl_5(A)\) and
+To compare with the classes in \(T_5\), use the integral
+correspondence \(5\Pi\) in the specialization argument of
+Section~\ref{subsec:graph-proof}. Applying \(5\Lambda_q\) to the
+classes gives five times the displayed rows modulo \(M\).
+At \(q=353\) the weight-\((3,2)\) coordinate accounts for all of
+\(H^1(\F_q,M_2)\). Since \(5\Lambda_q(\cl_5(A))\equiv
+5\Lambda_q(\cl_5(B))\equiv0\pmod5\), both images there vanish.
+By Proposition~\ref{prop:five-upper} the line spanned by
+\(w_{\mathrm{diff}}\) contains \(H^1_f(\Q,M_2)\) and is detected
+at \(353\). Thus \(\cl_5(A)\) and
 \(\cl_5(B)\) map to zero in \(H^1_f(\Q,M_2)\) and therefore lie in
 \(\ker(H^1_f(\Q,T_5)\to H^1_f(\Q,M_2))=H^1_f(\Q,T_{\mathrm{sym}})\).
 
-For the pairs \((353,617)\), \((353,599)\), and \((599,617)\), the
-determinants of the rows \((0,4)\), \((2,3)\), \((4,0)\) are \(4\),
-\(2\), and \(3\) modulo five, all nonzero. Hence \(\cl_5(A)\) and
+We may now cancel five to recover the values of \(\Lambda_q\)
+modulo \(M/5\), hence modulo five. The rows at \(353,617\) alone
+have determinant \(4\) modulo five. Hence \(\cl_5(A)\) and
 \(\cl_5(B)\) are linearly independent in \(H^1_f(\Q,T_{\mathrm{sym}})/5\).
 Combining this with Proposition~\ref{prop:five-upper}, Nakayama's lemma
 proves that \(\cl_5(A)\) and \(\cl_5(B)\) form a \(\Z_5\)-basis of
@@ -354,10 +375,14 @@ Since \(\dim_{\F_5}H^1_f(\Q,T/5T)\le2\) for both \(T=T_{\mathrm{sym}}\)
 and \(T=T_5\) while the divisible image \(S_0[5]\) already has dimension
 two, the same divisibility argument as in Theorem~\ref{thm:sha-seven}
 yields \(\operatorname{Sha}^{\mathrm{BK}}_5(T_{\mathrm{sym}})=\operatorname{Sha}^{\mathrm{BK}}_5(T_5)=0\).
-Finally, \(H^1_f(\Q,T_5)/H^1_f(\Q,T_{\mathrm{sym}})\) injects into
-\(H^1_f(\Q,M_2)\), which has dimension at most one, giving index in
-\(\{1,5\}\).
-\uses{def:cycles-AB,thm:graph-functional,prop:five-upper,thm:sha-seven}\end{proof}
+Finally the reduction of \(H^1_f(\Q,T_5)\) in \(H^1(\Q,T_5/5T_5)\)
+has dimension two. By \eqref{eq:five-mod-seq} and
+Proposition~\ref{prop:five-upper}, its kernel on projection to
+\(H^1(\Q,M_2)\) has dimension at most one, coming from \(M_1\).
+The image also has dimension at most one, so it is a line.
+The kernel before reduction is \(H^1_f(\Q,T_{\mathrm{sym}})\)
+by the identical rational condition. This proves the index.
+\uses{def:cycles-AB,def:graph-functional,thm:graph-functional,prop:five-upper,thm:sha-seven}\end{proof}
 
 \subsection{Scope of the five-adic descent beyond 176c2}\label{subsec:five-family}
 

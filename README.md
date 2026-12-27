@@ -25,6 +25,18 @@ stops growing from level one to level two, two residual local images
 distinguish rank two from rank three. Applying this test to the curve
 remains open. The proofs are computer-assisted.
 
+**Stability in cyclic extensions (§9).** Fix a positive exponent m and
+take the degree pᵐ subfield of the cyclotomic field of prime conductor
+q, with q a good prime congruent to 1 modulo pᵐ. At five require
+2, 5 and 11 to split completely. For exactly 16/125 of the eligible
+primes at five and 48/343 at seven, the integral Selmer groups stay
+unchanged in every layer, the discrete quotients vanish and all
+nontrivial character twists have zero discrete Selmer group.
+At five the cycles span a subgroup of index five in the coinvariant
+Selmer lattice. The two proportions multiply for a common conductor, with
+the two fields taken separately. The analytic orders over these
+extensions remain open.
+
 The quadratic transfer theorem applies at primes ℓ ≥ 29 for which
 ℓ − 1 has a prime divisor ≥ 7 and (ℓ − 1)/gcd(ℓ − 1, 10) > 7.
 These include 29 and every prime congruent to 1 modulo 13.

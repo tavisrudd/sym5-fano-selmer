@@ -890,9 +890,9 @@
       "declarations": [],
       "objects": "Five-adic Abel-Jacobi classes of the Fano cycles A and B in the divided-power and coinvariant Selmer lattices.",
       "hypotheses": "Upper bound of prop:five-upper and fixed-line rows (0,4), (2,3), (4,0) mod 5 at 353, 599 and 617.",
-      "conclusion": "cl_5(A) and cl_5(B) form a Z_5-basis of H^1_f(Q, T_sym), dim_{Q_5} H^1_f(Q, V_5) = 2, Sha^{BK}_5(T_sym) = Sha^{BK}_5(T_5) = 0, and [H^1_f(Q, T_5) : <A, B>] in {1, 5}.",
+      "conclusion": "cl_5(A) and cl_5(B) form a Z_5-basis of H^1_f(Q, T_sym), dim_{Q_5} H^1_f(Q, V_5) = 2, Sha^{BK}_5(T_sym) = Sha^{BK}_5(T_5) = 0, and [H^1_f(Q, T_5) : <A, B>] = 5.",
       "cautions": "Fixed-line enumeration is verified in verification/selmer5/star5.cpp and fano5.py. Entirely outside Lean.",
-      "statement_digest": "46ed6a40807f333af9ff06994ae2c6e7c4103597f0b358eae95855bb3ef30281"
+      "statement_digest": "b87641a0c3c7fa38eb522c7a15bf6b7ce3b95415511596e5129e65ef19b604c0"
     },
     {
       "manuscript_label": "prop:five-family",
@@ -983,6 +983,46 @@
       "conclusion": "The full rank is N + 3 − dim J − dim K + ε*. Rows of rank t give r ≤ n₂ ≤ N + 3 + ε − t − dim(J/I) − rank ω. The bound on n₂ is exact for full rank and ε = ε*. Even n improves the sufficient threshold.",
       "cautions": "The rank counts only combinations with all exterior ramification cancelled. No such certificate deciding the rank or Lean verification is given.",
       "statement_digest": "f2eab57f2b7dcb6033a4b21b1531761ea2bf8c356826ea05ffa18c2fb207ac68"
+    },
+    {
+      "manuscript_label": "thm:stability",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Cyclic extensions of fixed p-power degree and prime conductor for the normalized symmetric fifth of 176c2.",
+      "hypotheses": "At five impose complete splitting of 2, 5 and 11 and test both lattices. At both primes require q ≡ 1 modulo the degree and good reduction at q.",
+      "conclusion": "Proportions preserving integral groups with zero discrete quotient in all layers and zero discrete Selmer groups for nontrivial twists are 16/125 at five, 48/343 at seven and 768/42875 jointly.",
+      "cautions": "No conclusion on the compositum or analytic order in extensions. Outside Lean.",
+      "statement_digest": "477a7f253b033ed6dcdf3de3c2a6eb3530b86f3108a16c4e8265deabd080f616"
+    },
+    {
+      "manuscript_label": "prop:stability-local",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Residual finite groups S(Λ) and unramified targets U(Λ).",
+      "hypotheses": "Use the two known bases, discrete quotients and Tate dual lattices.",
+      "conclusion": "The joint field and twist assertions are equivalent to localization isomorphisms for all indicated lattices.",
+      "cautions": "The fixed part alone is insufficient. The kernel argument is residual. Outside Lean.",
+      "statement_digest": "749bc6894a27ad6a16afdb4c62b57ddc5e05606948b9a0099c47bfe31b049f78"
+    },
+    {
+      "manuscript_label": "prop:stability-count",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Natural proportions of eligible conductors detecting both directions.",
+      "hypotheses": "Fix the degrees and optionally impose splitting in a fixed finite solvable Galois extension.",
+      "conclusion": "Proportions 16/125 at five and 48/343 at seven multiply under simultaneous eligibility.",
+      "cautions": "Uses a nonidentity unipotent at five and order three at seven. Outside Lean.",
+      "statement_digest": "206b0f4e5028dec34f88dea05b40cf0a58f0ee1d1e44cc2a0400412461123dfe"
+    },
+    {
+      "manuscript_label": "cor:stability-tower",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Two towers with prescribed cyclic steps for 176c2.",
+      "hypotheses": "Use solvable splitting and the localization tests.",
+      "conclusion": "Each step ramifies at one place over a common new prime. The bases and zero discrete quotients persist in all finite subfields. Nontrivial character twists have zero discrete group over each step’s base.",
+      "cautions": "No Galois or control assertion over the union. Outside Lean.",
+      "statement_digest": "ce39fa6d2b6a7c18b3f913984155afde9e060ca5dd0de45b26bdb4518681acbe"
     }
   ],
   "machinery": [

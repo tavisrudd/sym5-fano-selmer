@@ -1,0 +1,342 @@
+\section{Stability in cyclic extensions}\label{sec:stability}
+
+We return to the two primes where the Fano classes give bases.
+How often do the same classes still suffice over a larger field?
+For extensions of prime conductor we can test the old classes at
+the single ramified prime. We ask at the same time for vanishing
+of the discrete Selmer groups of the new characters.
+
+Take \(E=176\mathrm{c}2\), \(p=5\) or \(7\) and
+\(V=\Sym^5 V_p(E)(-2)\). At seven take the lattice
+\(\Lambda=\Sym^5 T_7(E)(-2)\). At five take both lattices
+\(T_5,T_{\mathrm{sym}}\) of Section~\ref{subsec:five-lattices}.
+Write \(D=V/\Lambda\) and \(M=D[p]\). Use the local image
+conditions on \(D\) and their pullbacks on \(M\), as in
+Section~\ref{subsec:leading-term-seven}. Thus the discrete quotient
+over a field \(K\) is
+\[
+ H^1_f(K,D)\big/\operatorname{im}\bigl(H^1_f(K,V)\to H^1(K,D)\bigr).
+\]
+
+Let \(m\ge1\). For a good prime \(q\equiv1\bmod p^m\), let
+\(L\) be the degree \(p^m\) subfield of \(\Q(\zeta_q)\).
+At five require in addition that \(2,5,11\) split completely in
+\(L\). Call these primes \(q\) eligible. For a character \(\chi\)
+of \(\Gal(L/\Q)\) use the ring of integers \(\mathcal O\) of
+\(\Q_p(\chi)\) and put \(D_\chi=D\otimes_{\Z_p}\mathcal O(\chi)\).
+
+\begin{theorem}[Stability at five and seven]\label{thm:stability}
+\coverage{absent}\uses{prop:stability-local,prop:stability-count}
+Among eligible primes the natural proportion for which both
+of the following assertions hold for every indicated lattice is
+\(16/125\) at five and \(48/343\) at seven.
+\begin{enumerate}
+\item For every intermediate field \(K\) restriction gives
+\(H^1_f(\Q,\Lambda)\simeq H^1_f(K,\Lambda)\) and the discrete
+quotient over \(K\) vanishes.
+\item For every nontrivial \(\chi\) we have \(H^1_f(\Q,D_\chi)=0\).
+\end{enumerate}
+For fixed \(a,b\ge1\), among primes eligible at both \(5^a\)
+and \(7^b\), the proportion satisfying both assertions for
+both fields is \(768/42875\).
+\end{theorem}
+
+In particular the two cycles remain an integral basis at seven
+and for the divided powers at five. For the coinvariants at five
+their span has index five. The last assertion uses two subfields
+of the same cyclotomic field. It gives no rank over their
+compositum. The analytic order over the extensions remains open.
+
+Mazur and Rubin obtain stability of rational points by choosing
+ramification through two dual Selmer groups
+\cite[Proposition~9.17 and Theorem~9.21]{MRStability}.
+For a two-dimensional residual representation, Klagsbrun, Mazur
+and Rubin show how surjective localization at a prime of width two
+can lower the Selmer rank by two
+\cite[Proposition~7.1(iii)]{KMRMarkov}. Yu uses a single prime
+for a drop of two for Jacobians at two
+\cite[proof of Proposition~6.5]{YuRanks}. See also
+\cite[Theorem~A]{RayStability} on stability of points and
+Shafarevich--Tate groups, \cite[Theorem~B]{BKRJumps} on growth
+in prime-conductor extensions and
+\cite[Definitions~4.1--4.3]{SmithTwists} on discrete twists.
+Here a single place tests both directions in a six-dimensional
+representation. At five we must track two different reductions.
+
+\subsection{A test at the ramified prime}\label{subsec:stability-local}
+
+Write
+\[
+ S(\Lambda)=H^1_f(\Q,M),\qquad
+ U(\Lambda)=H^1_{\rm ur}(\Q_q,M)=M/(\Frob_q-1)M .
+\]
+Knowing the fixed classes upstairs need not determine the whole
+group. We will apply the fixed-vector argument to the kernel of
+residual localization.
+
+\begin{proposition}\label{prop:stability-local}
+\coverage{absent}\uses{thm:selmer-basis,thm:sha-seven,thm:selmer-basis-5,prop:local-conditions,lem:five-local,prop:image}
+\imports{cyclic-finite,rank-comparison}
+\ReaderCites{MazurRubinSystems,BlochKato}
+The two assertions above hold together for all the indicated
+lattices if and only if
+\[
+           S(\Lambda)\xrightarrow{\;\operatorname{loc}_q\;}
+                  U(\Lambda)
+\]
+is an isomorphism for each of them.
+\end{proposition}
+
+\begin{proof}
+The scalar \(-I\) in the elliptic image acts by \(-1\) on
+\(M\). Thus \(M\) has no global invariants, even over \(L\),
+since a nonzero space of invariants there would have a fixed
+vector under the \(p\)-group. Hence the same holds for \(D\),
+and \(H^1_f(K,M)=H^1_f(K,D)[p]\) throughout. By
+Theorems~\ref{thm:selmer-basis}, \ref{thm:sha-seven}
+and~\ref{thm:selmer-basis-5}, \(S(\Lambda)\) is two-dimensional
+and is the reduction of the integral finite group.
+
+\emph{Local conditions.}
+Away from \(q\) the residual conditions descend under restriction
+to \(K\) and are unchanged for \(D_\chi\) modulo the uniformizer.
+At good primes away from \(p,q\) they are unramified. Inertia acts
+trivially and Frobenius minus one is onto on the discrete module
+by purity. At \(q\) the untwisted condition is again unramified.
+For \(K\ne\Q\) total ramification kills the residual inertia
+coordinate since the tame inertia index is divisible by \(p\).
+Restriction on the unramified group is the identity.
+
+For \(p=5\) splitting handles the exceptional places. For \(p=7\)
+use Proposition~\ref{prop:local-conditions}. At two the wild scalar
+\(-I\) persists. At eleven the inertia invariants of \(D\) are
+divisible of corank one, with Frobenius acting by \(11^3\).
+After unramified extension or twisting this eigenvalue becomes
+a positive power of \(11^3\) or its product with a root of unity.
+Thus unramified discrete cohomology vanishes in degree one.
+Divisibility of the inertia invariants gives injection on inertia
+cohomology from the residual module, so the residual condition is
+exactly unramified.
+
+At seven let \(M^+\) be the ordinary submodule from the positive
+filtration and \(M^-=M/M^+\). Both \(M^-\) and the Tate dual of
+\(M^+\) have no invariants by the characters in
+Proposition~\ref{prop:local-conditions}. This persists over an
+unramified seven-extension by the fixed-vector argument and for a
+twist by reduction. Thus the positive lattice has zero local
+\(H^2\). The dimension argument of that proposition, multiplied
+by the local degree, still identifies the rational finite group
+with the image from the positive subspace. Consequently the
+residual condition is the kernel of projection to \(H^1(M^-)\).
+Indeed positive classes lift by the \(H^2\) vanishing, and the
+negative quotient injects on \(H^1\) into its discrete version
+by invariant vanishing. This kernel descends by inflation and
+restriction.
+
+\emph{The relaxed group.}
+Put \(\Lambda^*=\Lambda^\vee(1)\), so duality preserves the
+lattice at seven and interchanges the lattices at five.
+The propagated conditions are exact annihilators. To see this,
+the finite pullback on \(M\) is the reduction of the integral
+finite preimage. Given a residual finite class, choose a rational
+finite class with the same discrete image. Its multiple by \(p\)
+has an integral lift. The reduction of the lift differs from the
+given class by a boundary from \(H^0(D)\), itself the reduction
+of an integral torsion class. This is the comparison of the rows
+\[
+\begin{array}{ccccccccc}
+0&\to&\Lambda&\to&V&\to&D&\to&0\\
+ &&\downarrow&&\downarrow&&\Vert\\
+0&\to&M&\to&D&\xrightarrow{p}&D&\to&0
+\end{array}
+\]
+with middle map \(v\mapsto v/p\bmod\Lambda\).
+Reduce rational orthogonality \cite[Proposition~3.8]{BlochKato}
+using torsion-freeness of \(H^2(\Z_p(1))\) locally.
+At a finite place the dimension of the reduction is
+\(\dim H^1_f(V)+\dim H^0(M)-\dim H^0(V)\)
+by the torsion sequence. The two dual dimensions sum to
+\(\dim H^1(M)\) by the local Euler characteristics.
+
+Let \(d=\dim U(\Lambda)=\dim U(\Lambda^*)\), using
+\(q\equiv1\bmod p\), and let \(f_\Lambda\) be the rank of
+\(S(\Lambda)\to U(\Lambda)\). Removing the condition at \(q\)
+gives a group of dimension
+\[
+                         2+d-f_{\Lambda^*}.
+\]
+Indeed the possible singular images annihilate precisely the dual
+finite image by \cite[Theorem~2.3.4]{MazurRubinSystems}.
+For \(K\ne\Q\) this relaxed group identifies with the fixed part
+of \(H^1_f(K,M)\) by the local checks and inflation and restriction.
+
+Suppose the localization maps are isomorphisms. The relaxed
+group then equals \(S(\Lambda)\). Upstairs the kernel of
+localization at the unique place above \(q\) has no fixed vectors,
+so is zero. The target still has dimension two. This gives
+equality on residual groups and therefore on integral lattices by
+reduction modulo \(p\) and Nakayama's lemma. The rational image
+in \(H^1_f(K,D)\) is divisible and contains all its \(p\)-torsion.
+The quotient vanishes as in Theorem~\ref{thm:sha-seven}.
+
+\emph{The twists and the converse.}
+For nontrivial \(\chi\) let \(\tau\) generate tame inertia at
+\(q\) on \(L\). Then \(\pi=\chi(\tau)-1\) is a uniformizer and
+\(D_\chi[\pi]=M\). There are no global invariants. At \(q\) the
+rational finite space of the twist is zero by ramification.
+If an unramified residual cocycle becomes a coboundary of
+\(v\in D_\chi\), evaluation on \(\tau\) gives \(\pi v=0\).
+Thus it was already a coboundary in \(M\). The twisted residual
+condition intersects \(U(\Lambda)\) trivially. Every class of
+\(H^1_f(\Q,D_\chi)[\pi]\) belongs to the relaxed group, so
+injectivity of localization kills it. This proves vanishing.
+
+Conversely, stability of the integral group together with zero
+discrete quotient over \(L\) forces the fixed dimension above to
+be two, hence \(f_{\Lambda^*}=d\). The kernel of residual
+localization lies in every twisted residual group, so vanishing
+for one nontrivial twist forces \(f_\Lambda=2\). Applying this
+to each lattice proves the equivalence.
+\end{proof}
+
+\subsection{Counting the conductors}\label{subsec:stability-count}
+
+\begin{proposition}\label{prop:stability-count}
+\coverage{absent}\uses{prop:image,prop:five-upper,thm:selmer-basis-5,thm:selmer-basis,thm:sha-seven}
+\ReaderCites{KMRMarkov}
+The proportions of eligible primes satisfying the localization
+test for every lattice are \(16/125\) at five and \(48/343\) at
+seven. The proportions multiply for simultaneous eligibility.
+These statements persist after imposing complete splitting in
+any fixed finite solvable Galois extension of \(\Q\).
+\end{proposition}
+
+\begin{proof}
+At seven take the residual cocycles of the two cycles. Their
+joint restriction to the kernel of the action on \(E[7]\)
+fills \(M^2\). Indeed restriction on cohomology is injective
+since the central scalar \(-I\) acts by \(-1\). The fifth
+symmetric power is absolutely simple in characteristic seven.
+One can extract the two raising and lowering operators by
+interpolation on the elementary unipotents in degree five.
+Their commutator has six distinct weights and the adjacent
+coefficients are nonzero. A proper submodule of \(M^2\) would
+therefore impose a linear relation on the classes.
+
+For a semisimple element of \(\mathrm{SL}_2(\F_7)\) with
+eigenvalues \(u,u^{-1}\), the six exponents are
+\(\pm1,\pm3,\pm5\). The order of \(u\) divides six or eight.
+Only order three gives two coinvariants. A nontrivial unipotent
+has a single Jordan block on \(M\), and its negative has no
+coinvariants. The order-three elements form a single class of
+size \(336/6=56\). For fixed such Frobenius, the two translations
+project uniformly onto a pair of vectors in a plane. The fraction
+giving a basis is the rank-two count of
+\cite[proof of Proposition~9.4]{KMRMarkov}. Including the
+Frobenius condition gives
+\[
+               \frac{56}{336}\frac{(49-1)(49-7)}{49^2}
+                  =\frac{48}{343}.
+\]
+
+At five use the simple factors \(M_1,M_2\) of
+\eqref{eq:five-mod-seq}. In each sequence the two-dimensional
+global residual finite group maps onto a line in the quotient
+cohomology with kernel a line from the submodule, by
+Proposition~\ref{prop:five-upper}. These are the same two lines
+in the two sequences. Indeed inclusion and multiplication by
+five between the lattices preserve finite classes. Their reductions
+factor through \(M_1\) and \(M_2\), respectively. The maps on
+\(H^1\) from the submodules are injective by vanishing of global
+invariants of the quotients. Thus each image is the other kernel.
+The cocycles of the two lines together fill \(M_1\oplus M_2\)
+on the elliptic kernel as above, since the two modules are
+absolutely simple and inequivalent.
+
+For a semisimple element the eigenvalue orders now divide four
+or six. Only order three gives two coinvariants, but then
+\(M_1\) has none, so the line from \(M_1\) localizes to zero.
+Negative unipotents have no coinvariants. For a nonidentity
+unipotent each simple factor has one coinvariant dimension.
+Each six-dimensional middle module has at least two Jordan
+blocks since the element has order five. Right exactness on
+coinvariants gives at most two, so both sequences on coinvariants
+are exact also on the left. Localization is an isomorphism for
+both lattices precisely when both simple lines localize nontrivially.
+There are six choices for the fixed line in \(E[5]\) and four
+nonidentity unipotents per line. The fraction is
+\[
+                       \frac{24}{120}\left(\frac45\right)^2
+                         =\frac{16}{125}.
+\]
+
+To justify these counts, eligibility means complete splitting
+in \(\Q(\mu_{p^m})\), adjoining also the \(5^m\)-th roots of
+\(2,5,11\) at five by the cyclic quotient of \(\F_q^\times\).
+These are solvable splitting fields. In each case the full
+cocycle image is the semidirect product of the translations
+just found with \(\GL_2(\F_p)\). Its determinant kernel is
+perfect since \(\mathrm{SL}_2(\F_p)\) is perfect and commutators
+with \(-I\) fill the translations. Restriction to any solvable
+Galois extension containing \(\mu_p\) therefore leaves exactly
+this kernel. The two kernels have no common simple quotient,
+since their only simple quotients are \(\mathrm{PSL}_2(\F_5)\)
+and \(\mathrm{PSL}_2(\F_7)\), respectively. Goursat's lemma
+gives the full product over the common splitting field.
+The tests are conjugacy invariant since coboundaries vanish
+in coinvariants. Chebotarev proves the assertions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:stability}]
+Apply Propositions~\ref{prop:stability-local} and
+\ref{prop:stability-count} and multiply the two proportions.
+\proves{thm:stability}\uses{prop:stability-local,prop:stability-count}
+\end{proof}
+
+\subsection{Iteration}\label{subsec:stability-tower}
+
+\begin{corollary}\label{cor:stability-tower}
+\coverage{absent}\uses{prop:stability-local,prop:stability-count}
+\ReaderCites{MRStability}
+Starting from \(\Q\), one can build two towers, one for each
+coefficient prime \(p\), with cyclic steps of any prescribed
+successive degrees \(p^m\), \(m\ge1\). Each step ramifies at
+just one finite place. At each stage the two places may be chosen
+over the same new rational prime. The integral groups remain
+unchanged and the discrete quotients vanish over every finite
+subfield of the respective unions. All nontrivial character
+twists of a step have zero discrete group over its base.
+\end{corollary}
+
+\begin{proof}
+Compare \cite[Theorem~4.1 and Lemma~9.15]{MRStability}.
+For a current field \(k\), choose a finite set of finite places
+\(R\) containing those over \(2,11,p\) and enough to generate
+the ideal class group. Adjoin \(\mu_{p^m}\) and \(p^m\)-th roots
+of generators of the \(R\)-unit group. The normal closure over
+\(\Q\) is solvable. Indeed the tower so far has solvable normal
+closure by induction, and the radicals of all conjugates give an
+abelian extension after adjoining the roots of unity.
+
+Apply Proposition~\ref{prop:stability-count} with splitting in
+both normal closures. At a place \(v\) over the resulting prime
+\(q\) the completion is \(\Q_q\), so the old classes still give
+the local isomorphisms. The ray class group of modulus \(v\)
+modulo the classes of \(R\) is \(\F_q^\times\) modulo reductions
+of \(R\)-units. Indeed one cancels the ideal class using \(R\)
+with exactly this ambiguity. The cyclic quotient of order \(p^m\)
+therefore gives an extension split at \(R\) and totally ramified
+at \(v\), unramified elsewhere.
+
+For sufficiency in Proposition~\ref{prop:stability-local} over
+\(k\) one needs only reciprocity. A class relaxed at \(v\)
+pairs to zero away from \(v\) with every dual finite class.
+At \(v\) it therefore annihilates the entire dual unramified
+group and is unramified itself. The residual kernel and twist
+arguments now apply unchanged. Finally any finite subfield lies
+in a finite stage. Restriction on residual cohomology is injective
+by passing to the normal closure, a \(p\)-extension with no
+module invariants. The two old directions already fill the
+residual group at the stage, giving the same conclusion over
+the subfield.
+\end{proof}

@@ -8,6 +8,7 @@ digraph manuscript {
   "cor:delta-zero" [fillcolor="#fde8c8", tooltip="fragment"];
   "cor:independence" [fillcolor="#fde8c8", tooltip="fragment"];
   "cor:kummer" [fillcolor="#ffffff", tooltip="absent"];
+  "cor:stability-tower" [fillcolor="#ffffff", tooltip="absent"];
   "cor:two-plus-delta" [fillcolor="#fde8c8", tooltip="fragment"];
   "def:cycles-AB" [fillcolor="#ffffff", tooltip="absent"];
   "def:edge-maps" [fillcolor="#ffffff", tooltip="absent"];
@@ -64,6 +65,8 @@ digraph manuscript {
   "prop:rank-support" [fillcolor="#ffffff", tooltip="absent"];
   "prop:rank-witness" [fillcolor="#ffffff", tooltip="absent"];
   "prop:reciprocal-pair" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:stability-count" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:stability-local" [fillcolor="#ffffff", tooltip="absent"];
   "prop:strict-stop" [fillcolor="#ffffff", tooltip="absent"];
   "prop:sym5-projector" [fillcolor="#ffffff", tooltip="absent"];
   "prop:unit-kernel" [fillcolor="#fde8c8", tooltip="fragment"];
@@ -77,6 +80,7 @@ digraph manuscript {
   "thm:selmer-basis" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:selmer-basis-5" [fillcolor="#ffffff", tooltip="absent"];
   "thm:sha-seven" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:stability" [fillcolor="#ffffff", tooltip="absent"];
   "thm:upper-bound" [fillcolor="#fde8c8", tooltip="fragment"];
   "analytic-allen" [shape=note, fillcolor="#eeeeee"];
   "analytic-automorphy" [shape=note, fillcolor="#eeeeee"];
@@ -310,6 +314,7 @@ digraph manuscript {
   "cyclic-duality" -> "prop:cyclic-233" [style=dotted];
   "cyclic-finite" -> "lem:bounds-local" [style=dotted];
   "cyclic-finite" -> "prop:cyclic-233" [style=dotted];
+  "cyclic-finite" -> "prop:stability-local" [style=dotted];
   "cyclic-finite" -> "prop:strict-stop" [style=dotted];
   "cyclic-ramification" -> "lem:bounds-local" [style=dotted];
   "cyclic-ramification" -> "prop:cyclic-233" [style=dotted];
@@ -331,6 +336,7 @@ digraph manuscript {
   "def:fano-cycle" -> "def:cycles-AB" [style=dashed];
   "def:fano-cycle" -> "thm:graph-functional" [style=dashed];
   "def:graph-functional" -> "thm:graph-functional" [style=dashed];
+  "def:graph-functional" -> "thm:selmer-basis-5" [style=solid];
   "def:projector" -> "def:fano-cycle" [style=dashed];
   "def:projector" -> "prop:sym5-projector" [style=dashed];
   "def:projector" -> "prop:sym5-projector" [style=solid];
@@ -380,6 +386,7 @@ digraph manuscript {
   "lem:fano-cohomology" -> "thm:graph-functional" [style=dashed];
   "lem:five-local" -> "prop:five-upper" [style=dashed];
   "lem:five-local" -> "prop:five-upper" [style=solid];
+  "lem:five-local" -> "prop:stability-local" [style=dashed];
   "lem:fixed-annihilator" -> "prop:integral-reciprocity" [style=dashed];
   "lem:fixed-annihilator" -> "prop:integral-reciprocity" [style=solid];
   "lem:fixed-annihilator" -> "thm:quadratic-transfer" [style=solid];
@@ -482,6 +489,7 @@ digraph manuscript {
   "prop:five-class" -> "prop:five-upper" [style=solid];
   "prop:five-upper" -> "prop:five-family" [style=dashed];
   "prop:five-upper" -> "prop:five-family" [style=solid];
+  "prop:five-upper" -> "prop:stability-count" [style=dashed];
   "prop:five-upper" -> "thm:selmer-basis-5" [style=dashed];
   "prop:five-upper" -> "thm:selmer-basis-5" [style=solid];
   "prop:hecke-value" -> "cor:delta-zero" [style=solid];
@@ -491,6 +499,8 @@ digraph manuscript {
   "prop:image" -> "prop:hecke-value" [style=dashed];
   "prop:image" -> "prop:induced" [style=dashed];
   "prop:image" -> "prop:kummer-space" [style=solid];
+  "prop:image" -> "prop:stability-count" [style=dashed];
+  "prop:image" -> "prop:stability-local" [style=dashed];
   "prop:image" -> "thm:sha-seven" [style=solid];
   "prop:independence" -> "cor:independence" [style=solid];
   "prop:induced" -> "cor:kummer" [style=dashed];
@@ -511,6 +521,7 @@ digraph manuscript {
   "prop:local-conditions" -> "lem:ordinary" [style=solid];
   "prop:local-conditions" -> "lem:torsion-free" [style=solid];
   "prop:local-conditions" -> "prop:kummer-space" [style=solid];
+  "prop:local-conditions" -> "prop:stability-local" [style=dashed];
   "prop:local-conditions" -> "thm:graph-functional" [style=dashed];
   "prop:local-conditions" -> "thm:sha-seven" [style=solid];
   "prop:rank-witness" -> "prop:rank-support" [style=dashed];
@@ -520,6 +531,12 @@ digraph manuscript {
   "prop:reciprocal-pair" -> "prop:independence" [style=solid];
   "prop:reciprocal-pair" -> "thm:saturated-29" [style=dashed];
   "prop:reciprocal-pair" -> "thm:selmer-basis" [style=dashed];
+  "prop:stability-count" -> "cor:stability-tower" [style=dashed];
+  "prop:stability-count" -> "thm:stability" [style=dashed];
+  "prop:stability-count" -> "thm:stability" [style=solid];
+  "prop:stability-local" -> "cor:stability-tower" [style=dashed];
+  "prop:stability-local" -> "thm:stability" [style=dashed];
+  "prop:stability-local" -> "thm:stability" [style=solid];
   "prop:strict-stop" -> "prop:rank-support" [style=dashed];
   "prop:strict-stop" -> "prop:rank-witness" [style=dashed];
   "prop:sym5-projector" -> "cor:cycles-in-selmer" [style=solid];
@@ -539,6 +556,7 @@ digraph manuscript {
   "prop:unit-kernel" -> "thm:sha-seven" [style=solid];
   "prop:unit-kernel" -> "thm:upper-bound" [style=dashed];
   "rank-comparison" -> "prop:rank-support" [style=dotted];
+  "rank-comparison" -> "prop:stability-local" [style=dotted];
   "rank-comparison" -> "prop:strict-stop" [style=dotted];
   "rank-pairing" -> "prop:strict-stop" [style=dotted];
   "selmer5-class" -> "prop:five-class" [style=dotted];
@@ -578,10 +596,16 @@ digraph manuscript {
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=solid];
   "thm:selmer-basis" -> "cor:cycles-units" [style=solid];
+  "thm:selmer-basis" -> "prop:stability-count" [style=dashed];
+  "thm:selmer-basis" -> "prop:stability-local" [style=dashed];
   "thm:selmer-basis" -> "thm:analytic-order" [style=dashed];
   "thm:selmer-basis" -> "thm:analytic-order" [style=solid];
   "thm:selmer-basis" -> "thm:sha-seven" [style=dashed];
   "thm:selmer-basis" -> "thm:sha-seven" [style=solid];
+  "thm:selmer-basis-5" -> "prop:stability-count" [style=dashed];
+  "thm:selmer-basis-5" -> "prop:stability-local" [style=dashed];
+  "thm:sha-seven" -> "prop:stability-count" [style=dashed];
+  "thm:sha-seven" -> "prop:stability-local" [style=dashed];
   "thm:sha-seven" -> "thm:selmer-basis-5" [style=solid];
   "thm:upper-bound" -> "cor:cycles-units" [style=solid];
   "thm:upper-bound" -> "thm:selmer-basis" [style=solid];
