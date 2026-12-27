@@ -184,6 +184,16 @@
         "cd verification && sha256sum -c SHA256SUMS",
         "cd verification/selmer5 && make verify"
       ]
+    },
+    "bounds29": {
+      "role": "The signed Euler sums, determinant-dependent tails, finite residue tests, Fourier inequalities and interval estimates for the two upper bounds at 29. The compact check uses the archived prime tables. Regeneration recomputes those inputs.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification && sha256sum -c SHA256SUMS",
+        "cd verification/bounds29 && sha256sum -c SHA256SUMS",
+        "make -C verification/bounds29 check",
+        "make -C verification/bounds29 regenerate"
+      ]
     }
   }
 }

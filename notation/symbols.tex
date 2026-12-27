@@ -28,7 +28,7 @@
 \ReaderSymbol{paper-start}{\Sym}
   {Symmetric power}
   {Operator}
-  {The degree-five symmetric power forms the representation whose Selmer group and central $L$-value are studied.}
+  {The exponent is the degree of the symmetric power. The main representation has degree five. The comparisons also use degree three and variable degrees $j$ or $n$.}
   {}
   {sec:introduction}
 \ReaderSymbol{paper-start}{L}
@@ -40,10 +40,10 @@
 \ReaderSymbol{paper-start}{s}
   {Complex argument}
   {Variable}
-  {The complex argument of the $L$-function, with center $s=3$.}
+  {Complex variable of an $L$-function. In the arithmetic normalization the symmetric fifth has centre three and the symmetric cube has centre two.}
   {}
   {sec:introduction}
-\ReaderSymbol{paper-start}{T_7(E)}
+\ReaderSymbol{sec:introduction}{T_7(E)}
   {Seven-adic Tate module}
   {Module}
   {The inverse limit of the geometric seven-power torsion of $E$ under multiplication by seven.}
@@ -52,7 +52,7 @@
 \ReaderSymbol{paper-start}{(-2)}
   {Tate twist}
   {Operation}
-  {The twist by the inverse square of the seven-adic cyclotomic character.}
+  {Tensor with the inverse square of the cyclotomic character at the indicated coefficient prime $\ell$. The integral lattice at seven uses $\ell=7$.}
   {}
   {sec:introduction}
 
@@ -84,7 +84,7 @@
 \ReaderSymbol{sec:introduction}{\F_7}
   {Field of seven elements}
   {Field}
-  {The residue field of $\Z_7$.}
+  {The residue field of $\Z_7$. In the introduction it contains the two entries of each graph test at $23,97,653$.}
   {}
   {sec:introduction}
 \ReaderSymbol{sec:introduction}{E^5}
@@ -192,19 +192,19 @@
 \ReaderSymbol{sec:introduction}{\ord_{s=3}}
   {Order of vanishing}
   {Operator}
-  {The multiplicity of the zero of the $L$-function at the indicated argument.}
+  {The multiplicity of the central zero of the symmetric fifth power at $s=3$ in the analytic order theorem.}
   {}
   {sec:introduction}
 \ReaderSymbol{sec:introduction}{A_5}
   {Icosahedral group}
   {Group}
-  {The alternating group on five letters acting on the Fano surface via the icosahedral pencil.}
+  {The alternating group on five letters. Its icosahedral action on the Fano surface is used in the graph tests. In projective coordinates it acts through $\operatorname{PSL}_2(\F_5)$.}
   {}
   {sec:introduction}
 \ReaderSymbol{sec:introduction}{F}
   {Biquadratic field}
   {Field}
-  {The field $\Q(\sqrt3,\sqrt{-11})$ used to isolate the central zero. The notation table uses $F$ for the Frobenius endomorphism.}
+  {The field $F=\Q(\sqrt3,\sqrt{-11})$ in the graph test at $71$. The notation table separately uses $F$ for the Frobenius endomorphism.}
   {}
   {sec:introduction}
 
@@ -230,7 +230,7 @@
 \ReaderSymbol{sec:fano-cycles}{H}
   {Coordinate hyperplane}
   {Space}
-  {The hyperplane $\sum_qx_q=0$ in $\Q^{\mathcal P}$.}
+  {In the pencil, $H$ alone denotes the hyperplane $\sum_qx_q=0$ in $\Q^{\mathcal P}$. A superscript in $H^i$ denotes a cohomology group.}
   {}
   {subsec:pencil}
 \ReaderSymbol{sec:fano-cycles}{W_\Z}
@@ -284,7 +284,7 @@
 \ReaderSymbol{sec:fano-cycles}{X_s}
   {Cubic threefold}
   {Variety}
-  {The pencil member cut out in $\PP(H)$ by $p_3+t g_3$, written using the marked parameter $s$.}
+  {The member $X_t$ cut out by $p_3+t g_3$ in $\PP(H)$, also written $X_s$ for $s=(t+6)/t$.}
   {}
   {subsec:pencil}
 \ReaderSymbol{sec:fano-cycles}{\iota}
@@ -395,7 +395,13 @@
   {The conductor $2^{12}\cdot11^5$ of the symmetric fifth $L$-function.}
   {}
   {subsec:sym5-local}
-\ReaderAlias{sec:fano-cycles}{X_s}{X_t,X_{-s}}
+\ReaderAlias{sec:fano-cycles}{X_s}{X_t}
+\ReaderSymbol{sec:fano-cycles}{X_{-s}}
+  {Opposite marking}
+  {Variety}
+  {Replacing $s$ by $-s$ replaces $t$ by $-3t/(t+3)$. The coordinate permutation of the marking lemma identifies the two cubics.}
+  {}
+  {lem:marking-swap}
 \ReaderSymbol{sec:introduction}{E}
   {Elliptic curve}
   {Curve}
@@ -411,7 +417,6 @@
   {}
   {sec:introduction}
 \ReaderUse{sec:introduction}{paper-start}{s}
-\ReaderUse{sec:introduction}{paper-start}{T_7(E)}
 \ReaderUse{sec:introduction}{paper-start}{x}
 \ReaderUse{sec:introduction}{paper-start}{y}
 
@@ -645,7 +650,7 @@
 \ReaderSymbol{subsec:cyclic-test}{M}
   {Residual representation at 29}
   {Module}
-  {The mod-$p$ quotient $T/pT$ for $p=29$.}
+  {The quotient $T/pT$ for $p=29$. In the anticyclotomic remark $M$ also names an imaginary quadratic field. In $H^1(M_q,M)$ the first argument is a completion of the field and the second is the module.}
   {}
   {subsec:cyclic-test}
 \ReaderSymbol{subsec:cyclic-test}{U}
@@ -853,7 +858,7 @@
 % Reused meanings at the integral basis
 \ReaderUse{sec:integral-basis}{paper-start}{E}
 \ReaderUse{sec:integral-basis}{paper-start}{\Q}
-\ReaderUse{sec:integral-basis}{paper-start}{T_7(E)}
+\ReaderUse{sec:integral-basis}{sec:introduction}{T_7(E)}
 \ReaderUse{sec:integral-basis}{paper-start}{\Sym}
 \ReaderUse{sec:integral-basis}{sec:introduction}{\Z_7}
 \ReaderUse{sec:integral-basis}{sec:introduction}{T}
@@ -901,12 +906,17 @@
 
 % Notation carried across the integral and discrete arguments
 \ReaderUse{sec:upper-bound}{paper-start}{\Q}
-\ReaderUse{sec:upper-bound}{paper-start}{T_7(E)}
+\ReaderUse{sec:upper-bound}{sec:introduction}{T_7(E)}
 \ReaderUse{sec:upper-bound}{paper-start}{\Sym}
 \ReaderUse{sec:upper-bound}{sec:introduction}{\Z_7}
 \ReaderUse{sec:upper-bound}{sec:introduction}{\Q_7}
 \ReaderUse{sec:upper-bound}{sec:introduction}{\F_7}
-\ReaderUse{sec:upper-bound}{sec:introduction}{T}
+\ReaderSymbol{sec:upper-bound}{T}
+  {Lattice and analytic variables}
+  {Notation}
+  {In the descent $T=\Sym^5T_7(E)(-2)$. In the Hecke calculation $T$ is the positive height of the horizontal contours at $\pm T$, then the indeterminate in reciprocal Euler factors.}
+  {}
+  {subsec:class-group}
 \ReaderSymbol{sec:upper-bound}{V}
   {Rational Galois representation}
   {Representation}
@@ -920,7 +930,7 @@
 \ReaderUse{sec:upper-bound}{sec:independence}{\kk}
 \ReaderUse{subsec:leading-term-seven}{paper-start}{\Q}
 \ReaderUse{subsec:leading-term-seven}{paper-start}{\Sym}
-\ReaderUse{subsec:leading-term-seven}{paper-start}{T_7(E)}
+\ReaderUse{subsec:leading-term-seven}{sec:introduction}{T_7(E)}
 \ReaderUse{subsec:leading-term-seven}{sec:introduction}{\Z_7}
 \ReaderUse{subsec:leading-term-seven}{sec:introduction}{\Q_7}
 \ReaderUse{subsec:leading-term-seven}{sec:introduction}{T}
@@ -1025,7 +1035,12 @@
 
 % Analytic normalization and isolation of the rational factor
 \ReaderUse{sec:analytic}{paper-start}{\Q}
-\ReaderUse{sec:analytic}{paper-start}{E}
+\ReaderSymbol{sec:analytic}{E}
+  {Curve and local uses}
+  {Notation}
+  {The elliptic curve $176\mathrm{c}2$, including its base changes. In the doubling integral $E((g_1,g_2),s,\Phi_s)$ denotes an Eisenstein series. The local notation $E'/k'$ there denotes a quadratic algebra.}
+  {}
+  {sec:analytic}
 \ReaderUse{sec:analytic}{paper-start}{\Sym}
 \ReaderSymbol{subsec:sym5-continuation}{\Lambda}
   {Completed L-function}
@@ -1105,7 +1120,12 @@
 \ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{W}
 \ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{f_{ij}}
 \ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{\pi_1}
-\ReaderUse{subsec:notation-conventions}{sec:fano-cycles}{\Pi}
+\ReaderSymbol{subsec:notation-conventions}{\Pi}
+  {Projector and automorphic notation}
+  {Notation}
+  {In the table $\Pi$ is the symmetric fifth projector on the product of elliptic curves. The preceding convention reserves the same letter for an automorphic representation in the analytic argument.}
+  {}
+  {subsec:notation-conventions}
 \ReaderUse{subsec:notation-conventions}{sec:independence}{\F_p}
 \ReaderUse{subsec:notation-conventions}{sec:independence}{\lambda_p}
 \ReaderUse{subsec:notation-conventions}{sec:upper-bound}{\varepsilon}
@@ -1130,7 +1150,7 @@
 \ReaderSymbol{subsec:cyclic-test}{q}
   {Auxiliary ramified prime}
   {Prime}
-  {The prime 233, which admits the order-29 character and has two unramified local coordinates.}
+  {The cyclic test takes $q=233$. In the anticyclotomic remark $q$ ranges over auxiliary primes.}
   {}
   {subsec:cyclic-test}
 \ReaderSymbol{subsec:cyclic-test}{\mathcal O}
@@ -1164,12 +1184,22 @@
   {}
   {subsec:cyclic-test}
 \ReaderAlias{subsec:cyclic-test}{S_K}{S_L,S_\Q,S_{\Q}}
-\ReaderUse{subsec:cyclic-test}{subsec:leading-term-seven}{D}
+\ReaderSymbol{subsec:cyclic-test}{D}
+  {Discrete module at 29}
+  {Module}
+  {The quotient $V/T$ for $T=\Sym^5 T_{29}(E)(-2)$ and $V=T[1/29]$.}
+  {}
+  {subsec:cyclic-test}
 \ReaderUse{subsec:cyclic-test}{paper-start}{\Q}
 \ReaderUse{subsec:cyclic-test}{sec:introduction}{H^1}
 \ReaderUse{subsec:cyclic-test}{sec:introduction}{H^1_f}
 
-\ReaderUse{subsec:sym5-continuation}{subsec:sym5-local}{s}
+\ReaderSymbol{subsec:sym5-continuation}{s}
+  {Arguments of the functional equations}
+  {Variable}
+  {The unitary argument $s$ with centre $1/2$ in $L(s,\Pi\times1)$ corresponds to arithmetic argument $s+5/2$ with centre three. In $L(s)$ the variable itself is arithmetic.}
+  {}
+  {subsec:sym5-continuation}
 \ReaderUse{subsec:rational-factor}{subsec:sym5-local}{s}
 \ReaderUse{subsec:companion-application}{subsec:sym5-local}{s}
 \ReaderSymbol{subsec:central-derivative}{z}
@@ -1302,7 +1332,12 @@
 \ReaderUse{subsec:leading-term-seven}{sec:introduction}{B}
 \ReaderUse{subsec:leading-term-seven}{sec:introduction}{E^5}
 \ReaderUse{sec:questions}{paper-start}{E}
-\ReaderUse{sec:questions}{paper-start}{L}
+\ReaderSymbol{sec:questions}{L}
+  {L-functions in the questions}
+  {Function}
+  {The central derivative concerns the symmetric fifth power of $E$. The class group question refers to the Hecke value $L_K(1,\psi)$.}
+  {}
+  {sec:questions}
 \ReaderUse{sec:questions}{paper-start}{\Sym}
 \ReaderUse{sec:questions}{sec:introduction}{A}
 \ReaderUse{sec:questions}{sec:introduction}{B}
@@ -1329,10 +1364,25 @@
   {}
   {prob:class-group}
 \ReaderUse{subsec:central-derivative}{subsec:sym5-continuation}{\Lambda}
-\ReaderUse{subsec:sym5-local}{paper-start}{L}
-\ReaderUse{subsec:sym5-continuation}{paper-start}{L}
+\ReaderSymbol{subsec:sym5-local}{L}
+  {Global and local factors}
+  {Function}
+  {The arithmetic product $L(s)$ for the symmetric fifth uses local factors $L(V_v,s-5/2)$ at finite places. The archimedean factor enters the completion.}
+  {}
+  {subsec:sym5-local}
+\ReaderSymbol{subsec:sym5-continuation}{L}
+  {Rankin–Selberg and arithmetic functions}
+  {Function}
+  {The all-place product $L(s,\Pi\times1)$ includes the gamma factors and the arithmetic $L(s+5/2)$. Subscripts on the representation indicate the individual local factors.}
+  {}
+  {subsec:sym5-continuation}
 \ReaderUse{subsec:central-derivative}{paper-start}{L}
-\ReaderUse{subsec:rational-factor}{paper-start}{L}
+\ReaderSymbol{subsec:rational-factor}{L}
+  {Base change and twists}
+  {Function}
+  {The arithmetic $L$-function of the displayed representation. Over the biquadratic field $F$ the symmetric fifth product factors into the four rational twists with indices $1,3,-11,-33$.}
+  {}
+  {subsec:rational-factor}
 
 \ReaderSymbol{proof-map}{b}
   {Exponent killing other localizations}
@@ -1540,7 +1590,7 @@
 \ReaderSymbol{sec:introduction}{p}
   {Prime for local calculation}
   {Prime}
-  {The rational prime used for an Euler factor or a graph test in the proof outline.}
+  {The prime of a graph test or Euler factor. In the comparison with Dainobu it is the coefficient prime for $V_p(E)$.}
   {}
   {sec:introduction}
 \ReaderSymbol{sec:introduction}{\ell}
@@ -1553,15 +1603,15 @@
 \ReaderSymbol{related-work}{V_p(E)}
   {Rational Tate module at p}
   {Representation}
-  {The rationalization over $\Q_p$ of the $p$-adic Tate module of $E$.}
+  {The rationalization over $\Q_p$ of the $p$-adic Tate module of $E$, used in the comparison with Dainobu.}
   {}
-  {sec:introduction}
+  {related-work}
 \ReaderSymbol{related-work}{j}
   {Symmetric power degree}
   {Integer}
-  {The degree of the symmetric power in the comparison to Dainobu's range.}
+  {The exponent $j\le p-2$ of the symmetric power in the comparison with Dainobu. Here $j$ is an integer, distinct from the curve invariant $j(E)$.}
   {}
-  {sec:introduction}
+  {related-work}
 \ReaderSymbol{why-two-coefficient-primes?}{d}
   {Quadratic twist parameter}
   {Square class}
@@ -2382,3 +2432,1204 @@
   {The discrete logarithm in the full-order generator $G_R$, reduced modulo seven.}
   {}
   {proof-prop:independence}
+
+% The upper bounds at 29
+\ReaderUse{sec:bounds-29}{paper-start}{E}
+\ReaderUse{sec:bounds-29}{paper-start}{\Q}
+\ReaderUse{sec:bounds-29}{paper-start}{\Sym}
+\ReaderUse{sec:bounds-29}{sec:introduction}{H^1_f}
+\ReaderUse{sec:bounds-29}{sec:introduction}{H^1}
+\ReaderUse{sec:bounds-29}{sec:questions}{\Cl}
+\ReaderUse{sec:bounds-29}{sec:questions}{\Gal}
+\ReaderUse{sec:bounds-29}{sec:independence}{\F_p}
+\ReaderAlias{sec:bounds-29}{\F_p}{\F_{29},\mathbf F_{29}}
+\ReaderSymbol{sec:bounds-29}{E[29]}
+  {Torsion at 29}
+  {Group}
+  {The geometric points of $E$ killed by multiplication by $29$, with their Galois action.}
+  {}
+  {sec:bounds-29}
+\ReaderAlias{sec:bounds-29}{E[29]}{E[p]}
+\ReaderSymbol{sec:bounds-29}{\Q_p}
+  {Coefficient field at 29}
+  {Field}
+  {The completion of $\Q$ at $p=29$.}
+  {}
+  {sec:bounds-29}
+\ReaderSymbol{thm:selmer-29-bounds}{T_p(E)}
+  {Tate module at 29}
+  {Module}
+  {The inverse limit of the groups $E[29^j]$ under multiplication by $29$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{(-2)}
+  {Inverse square twist}
+  {Twist}
+  {The Tate twist by the inverse square of the $29$-adic cyclotomic character.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{T}
+  {Integral fifth symmetric power at 29}
+  {Module}
+  {The Galois lattice $\Sym^5 T_p(E)(-2)$ for $p=29$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{V}
+  {Rational fifth symmetric power at 29}
+  {Representation}
+  {The rational representation $T[1/p]$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{D}
+  {Discrete quotient}
+  {Module}
+  {The quotient $V/T$ with its induced Galois action.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{S}
+  {Discrete Selmer group at 29}
+  {Group}
+  {The Bloch--Kato group $H^1_f(\Q,D)$ with local conditions given by the images from $V$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{S[p]}
+  {Residual Selmer group}
+  {Group}
+  {The elements of the discrete Selmer group $S$ killed by $p=29$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{n}
+  {Residual dimension}
+  {Dimension}
+  {The dimension of $S[p]$ over $\F_p$ at $p=29$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{r}
+  {Rational Selmer rank}
+  {Dimension}
+  {The dimension of $H^1_f(\Q,V)$ over $\Q_p$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{thm:selmer-29-bounds}{p}
+  {Coefficient prime}
+  {Prime}
+  {The prime $29$.}
+  {}
+  {thm:selmer-29-bounds}
+\ReaderSymbol{sec:bounds-29}{K}
+  {Field of a line}
+  {Field}
+  {The field of definition of a line in $E[29]$, of degree $30$ over $\Q$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\theta}
+  {Character of the line stabilizer}
+  {Character}
+  {If $a$ gives the action on the chosen line, then $\theta=a^{-5}\det^3$. This character identifies $\Gal(U/K)$ with $\F_{29}^\times$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{sec:bounds-29}{U}
+  {Field of a twisted vector}
+  {Field}
+  {The fixed field of the kernel of $\theta$ on $G_K$. It fixes a nonzero vector in $E[29](5)$ and has degree $840$ over $\Q$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\Delta}
+  {Scalar Galois group}
+  {Group}
+  {The cyclic group $\Gal(U/K)$ of order $28$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\sigma}
+  {Scalar generator}
+  {Automorphism}
+  {The image of the scalar matrix $2I$ in $\Delta$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{sec:bounds-29}{U_d}
+  {Intermediate field}
+  {Field}
+  {For $d$ dividing $28$, the unique subfield of $U$ of degree $d$ over $K$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderAlias{sec:bounds-29}{U_d}{U_{14},U_4,U_2}
+\ReaderSymbol{sec:bounds-29}{\tau}
+  {Scalar involution}
+  {Automorphism}
+  {The element $\sigma^{14}$ of order two, fixing $U_{14}$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\eta}
+  {Scalar of order seven}
+  {Automorphism}
+  {The element $\sigma^4$, generating $\Gal(U/U_4)$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{sec:bounds-29}{M_1}
+  {Simultaneous norm-one units}
+  {Group}
+  {The units in $U$ of relative norm one to both $U_{14}$ and $U_4$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{sec:bounds-29}{a_0}
+  {Strict residual dimension}
+  {Dimension}
+  {The dimension of the kernel of localization at $p$ on $S[p]$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{sec:bounds-29}{\rho}
+  {Defect of localization}
+  {Dimension}
+  {Three minus the dimension $n-a_0$ of the image of $S[p]$ at $p=29$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{sec:bounds-29}{\mathfrak p}
+  {Prime above 29}
+  {Prime ideal}
+  {The unique prime of $U$ over $29$, totally and tamely ramified.}
+  {}
+  {lem:bounds-local}
+\ReaderUse{subsec:bounds-lines}{thm:selmer-29-bounds}{p}
+\ReaderSymbol{subsec:bounds-lines}{M}
+  {Residual representation}
+  {Representation}
+  {The reduction $T/pT$ of the twisted symmetric fifth power at $p=29$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{P}
+  {Torsion representation}
+  {Representation}
+  {The two-dimensional $\F_p$-space $E[p]$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{a}
+  {Action on the chosen line}
+  {Character}
+  {The character by which its stabilizer acts on the line in $P$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{G_K}
+  {Absolute Galois group of the line field}
+  {Group}
+  {The Galois group of $\overline{\Q}$ over $K$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{I}
+  {Identity matrix}
+  {Matrix}
+  {The identity on the two-dimensional space $P$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\mathcal O_U}
+  {Ring of integers}
+  {Ring}
+  {The ring of algebraic integers of $U$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\alpha}
+  {Unit in both norm kernels}
+  {Unit}
+  {An element of $M_1$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{i}
+  {Orbit index}
+  {Index}
+  {The exponent of $\eta$ in the sevenfold norm, from zero through six.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{lem:bounds-local}{\delta}
+  {Scalar automorphism}
+  {Automorphism}
+  {An element of $\Delta$ acting on the ideal class group of $U$.}
+  {}
+  {lem:bounds-local}
+\ReaderSymbol{lem:bounds-local}{x}
+  {Ideal class}
+  {Class}
+  {A class in $\Cl(U)$ on which the character is evaluated.}
+  {}
+  {lem:bounds-local}
+\ReaderSymbol{lem:bounds-local}{v}
+  {Dyadic valuation}
+  {Valuation}
+  {The additive valuation at a prime of $U$ above two, normalized by $v(2)=6$.}
+  {}
+  {lem:bounds-local}
+\ReaderUse{proof-lem:bounds-local}{lem:bounds-local}{v}
+\ReaderSymbol{proof-lem:bounds-local}{G_U}
+  {Absolute Galois group of the vector field}
+  {Group}
+  {The Galois group of $\overline{\Q}$ over $U$.}
+  {}
+  {proof-lem:bounds-local}
+\ReaderSymbol{proof-lem:bounds-local}{F}
+  {Local torsion field}
+  {Field}
+  {The field $F=\Q_p(E[p])$ in the first unit grade calculation at $p=29$. It is unramified quadratic over $U_{\mathfrak p}$. The notation $\F_p$ denotes the residue field.}
+  {}
+  {proof-lem:bounds-local}
+\ReaderSymbol{proof-lem:bounds-local}{U_{\mathfrak p}}
+  {Local vector field}
+  {Field}
+  {The completion of $U$ at its prime above $29$.}
+  {}
+  {proof-lem:bounds-local}
+\ReaderSymbol{proof-lem:bounds-local}{t}
+  {Hilbert 90 representative}
+  {Element}
+  {An element of $U^\times$ with $\tau(t)/t=\alpha$, adjusted to be a unit locally at two.}
+  {}
+  {proof-lem:bounds-local}
+\ReaderSymbol{proof-lem:bounds-local}{N_{U/U_4}}
+  {Sevenfold norm}
+  {Map}
+  {The relative field norm from $U$ to $U_4$.}
+  {}
+  {proof-lem:bounds-local}
+\ReaderSymbol{subsec:bounds-ratio}{L}
+  {Unit log lattice}
+  {Lattice}
+  {The image of the units of $U$ under the logarithmic embedding, with doubled complex logs.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{subsec:bounds-ratio}{P}
+  {Faithful projection}
+  {Map}
+  {The orthogonal projection to the sum of character spaces of $\Delta$ with characters of order $28$.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{sec:bounds-29}{H}
+  {Order of the joint class norm kernel}
+  {Integer}
+  {The class number quotient $h_{28}h_2/(h_{14}h_4)$, equal to the order of the common kernel of the two class group norms.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{sec:bounds-29}{Q}
+  {Conductor of a faithful factor}
+  {Integer}
+  {The conductor $2^{60}11^{28}29^{30}$ of each representation induced to $\Q$ from a faithful character of $\Delta$.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{sec:bounds-29}{\mathcal L}
+  {Faithful Hecke product}
+  {Function}
+  {The product over the twelve characters $\chi$ of $\Delta$ of order $28$ of the factors $L_K(s,\chi)$.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderUse{subsec:bounds-ratio}{thm:selmer-29-bounds}{p}
+\ReaderSymbol{subsec:bounds-ratio}{h_d}
+  {Class number}
+  {Integer}
+  {The order of the ordinary ideal class group of $U_d$.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderAlias{subsec:bounds-ratio}{h_d}{h_{28},h_{14},h_4,h_2}
+\ReaderSymbol{subsec:bounds-ratio}{R_d}
+  {Regulator}
+  {Number}
+  {The regulator of $U_d$ with doubled logarithms at complex places.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderAlias{subsec:bounds-ratio}{R_d}{R_{28},R_{14},R_4,R_2}
+\ReaderSymbol{subsec:bounds-ratio}{\chi}
+  {Faithful character}
+  {Character}
+  {A complex character of $\Delta$ of order $28$.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{subsec:bounds-ratio}{s}
+  {Hecke variable}
+  {Variable}
+  {The complex argument of the Hecke factors.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{subsec:bounds-ratio}{L_K}
+  {Hecke factor}
+  {Function}
+  {The Hecke $L$-function over $K$ of the character indicated.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderUse{proof-lem:bounds-ratio}{proof-lem:bounds-local}{N_{U/U_4}}
+\ReaderSymbol{proof-lem:bounds-ratio}{L_d}
+  {Embedded unit lattice}
+  {Lattice}
+  {The logarithms of the units of $U_d$ embedded in $L$.}
+  {}
+  {proof-lem:bounds-ratio}
+\ReaderAlias{proof-lem:bounds-ratio}{L_d}{L_{14},L_4,L_2}
+\ReaderSymbol{proof-lem:bounds-ratio}{u}
+  {Unit with vanishing projection}
+  {Unit}
+  {A unit of $U$ whose logarithm has zero projection onto the faithful component.}
+  {}
+  {proof-lem:bounds-ratio}
+\ReaderSymbol{proof-lem:bounds-ratio}{v}
+  {Ratio of conjugates}
+  {Unit}
+  {The quotient $\tau(u)/u$, fixed by $\eta$.}
+  {}
+  {proof-lem:bounds-ratio}
+\ReaderSymbol{proof-lem:bounds-ratio}{s_d}
+  {Infinite place count}
+  {Integer}
+  {The total number of archimedean places of $U_d$.}
+  {}
+  {proof-lem:bounds-ratio}
+\ReaderSymbol{proof-lem:bounds-ratio}{k_d}
+  {Real places becoming complex}
+  {Integer}
+  {The number of real places of $U_d$ that become complex in $U$.}
+  {}
+  {proof-lem:bounds-ratio}
+\ReaderSymbol{proof-lem:bounds-ratio}{g_d}
+  {Covolume factor}
+  {Number}
+  {The factor converting $R_d$ to the covolume of $L_d$ inside the log space of $U$.}
+  {}
+  {proof-lem:bounds-ratio}
+
+% The faithful Hecke product
+\ReaderUse{proof-prop:bounds-euler}{subsec:central-derivative}{\Re}
+\ReaderUse{proof-prop:bounds-euler}{subsec:bounds-ratio}{s}
+\ReaderSymbol{proof-prop:bounds-euler}{\Im}
+  {Imaginary part}
+  {Map}
+  {The imaginary part of a complex number.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\Lambda}
+  {Completed Hecke product}
+  {Function}
+  {The entire function $Q^{6s}\Gamma_{\mathbf C}(s)^{180}\mathcal L(s)$, symmetric about $1/2$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\Gamma_{\mathbf C}}
+  {Complex gamma factor}
+  {Function}
+  {The completion factor $2(2\pi)^{-s}\Gamma(s)$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\Gamma}
+  {Gamma function}
+  {Function}
+  {The classical gamma function in the analytic completion and the transform formula.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\psi}
+  {Digamma function}
+  {Function}
+  {The logarithmic derivative $\Gamma'/\Gamma$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\gamma_E}
+  {Euler's constant}
+  {Number}
+  {The Euler--Mascheroni constant in the integral representation of the digamma function.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{D}
+  {Constant in the completion}
+  {Number}
+  {The logarithmic derivative $6\log Q-180\log(2\pi)$ of the exponential part of the completion.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{G}
+  {Completion derivative}
+  {Function}
+  {The function $D+180\psi(s)$, so $\Lambda'/\Lambda=G+\mathcal L'/\mathcal L$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{q}
+  {Rational prime}
+  {Prime}
+  {The prime below a prime power $m=q^j$ in the trace sums.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{m}
+  {Argument of the Euler kernel}
+  {Variable}
+  {A prime power $q^j$ in the explicit formula, extended to a real argument when integrating the kernel.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{j}
+  {Positive summation index}
+  {Index}
+  {The exponent in a prime power $q^j$, and the positive integer index in the series involving $\eta(2j-1)$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{c_m}
+  {Local Frobenius trace}
+  {Number}
+  {At $m=q^j$ this is the trace of Frobenius to the power $j$ on inertia invariants in the sum of the twelve induced representations.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderAlias{proof-prop:bounds-euler}{c_m}{c_{11},c_{121}}
+\ReaderSymbol{proof-prop:bounds-euler}{h}
+  {Test function}
+  {Function}
+  {An even, continuous, piecewise smooth function supported on $[-R,R]$, chosen according to the region used for the zeros.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{R}
+  {Support radius}
+  {Number}
+  {The logarithm of the cutoff $X$ for the prime sum.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{X}
+  {Euler cutoff}
+  {Number}
+  {The endpoint $e^R$, equal to $2^{53}$ for the whole strip and $2^{26}$ on the critical line.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\widehat h}
+  {Centred transform}
+  {Function}
+  {The integral of $h(x)e^{(z-1/2)x}$ over the real line.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{G_h}
+  {Completion contribution}
+  {Number}
+  {The term in the explicit formula given by $2h(0)(D-180\gamma_E)$ and the digamma integral with weight $h$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\omega}
+  {Zero of the completion}
+  {Number}
+  {A zero of $\Lambda$ in the open critical strip, counted with multiplicity.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{T}
+  {Height of a zero}
+  {Number}
+  {The absolute value of the imaginary part of $\omega$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{i}
+  {Imaginary unit}
+  {Number}
+  {The imaginary unit in the vertical contour and Fourier exponentials.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{a}
+  {Distance to the right of one}
+  {Parameter}
+  {The positive real parameter in $s=1+a$, integrated from zero to infinity.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{f_t}
+  {Compactly supported comparison function}
+  {Function}
+  {For $t>0$, the value on $[-R,R]$ is $\sinh(t(R-|x|))/(2(\cosh(tR)+1))$, and it vanishes outside.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderAlias{proof-prop:bounds-euler}{f_t}{f_a,f_{a+1}}
+\ReaderSymbol{proof-prop:bounds-euler}{K_X}
+  {Integrated prime weight}
+  {Function}
+  {The integral over $a>0$ of $2h(\log m)/\sqrt{m}$ for the chosen test function and cutoff $X$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{K_Y}
+  {Critical-line prime weight}
+  {Function}
+  {The integrated weight at $X=Y$ for $h=f_{a+1/2}$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{r_h}
+  {Twice the central value of the test function}
+  {Number}
+  {Twice $h(0)$ for the whole-strip test function.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{I}
+  {Digamma correction}
+  {Function}
+  {The integral of $e^{-(1+a)x}/(1+e^{-x})$ over $x>0$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{x}
+  {Real integration or evaluation variable}
+  {Variable}
+  {A real argument in the transforms and integrals. At a prime power $m$ the test function is evaluated at $x=\log m$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{u}
+  {Normalized logarithm}
+  {Variable}
+  {The ratio $\log(m)/R$, used also as the integration variable after the same substitution.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{J}
+  {Auxiliary kernel integral}
+  {Function}
+  {The integral of $y^{v-1}/(1+y)^2$ from zero to one.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{v}
+  {Argument of the auxiliary integral}
+  {Variable}
+  {A positive real argument of $J$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{b}
+  {Factor in the prime weight}
+  {Number}
+  {The factor in the whole-strip formula for $K_X(m)$ bounded between $1-2/X$ and $1$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{v_j}
+  {Elliptic Frobenius trace}
+  {Integer}
+  {The trace of the $j$th Frobenius power at a good prime $q\ne29$, computed by the quadratic recurrence.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderAlias{proof-prop:bounds-euler}{v_j}{v_0,v_1,v_{j+1},v_{j+2}}
+\ReaderSymbol{proof-prop:bounds-euler}{\mathbf F_q}
+  {Residue field of a good prime}
+  {Field}
+  {The finite field of order $q$ over which $E$ is counted.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{Y}
+  {First cutoff}
+  {Integer}
+  {The bound $2^{26}$ for the initial prime powers and the cutoff in the critical-line comparison.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{Z}
+  {General prime cutoff}
+  {Integer}
+  {The endpoint $2^{32}$ of the sum over all primes beyond $Y$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{Z_1}
+  {Extended prime cutoff}
+  {Integer}
+  {The endpoint $2^{35}$ used for primes congruent to one modulo $29$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{A}
+  {Lower interval endpoint}
+  {Integer}
+  {The lower endpoint of a bin $[A,B]$ for summing upper traces of fixed exponent.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{C(d)}
+  {Trace bound by residue class}
+  {Number}
+  {An upper bound for the trace at good prime powers congruent to $d$ modulo $29$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\Psi_d}
+  {Weighted progression count}
+  {Function}
+  {The sum of $\log q$ over $q^j\le t$ with $q^j\equiv d$ modulo $29$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{r_B}
+  {Progression error coefficient}
+  {Number}
+  {The factor $1/(840\log B)$ in the error bound above the cutoff $B$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\eta}
+  {Alternating zeta function}
+  {Function}
+  {The series with terms $(-1)^{n-1}/n^s$ at the positive odd arguments in the integrated tail.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{\zeta_U}
+  {Dedekind zeta function}
+  {Function}
+  {The zeta function of $U$. The cyclic factorization over $K$ contains all twelve faithful factors.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{W}
+  {Elementary critical-line weight}
+  {Function}
+  {The decreasing function $1/m-\log(m)/(Y(2R-\log m))$ bounding the integrated prime weight times $\log m$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{dx}
+  {Differential in the real argument}
+  {Differential}
+  {Integration with respect to $x$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{dz}
+  {Contour differential}
+  {Differential}
+  {Integration with respect to $z$ on the vertical contour.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{da}
+  {Differential of the displacement}
+  {Differential}
+  {Integration in the parameter $a=s-1$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{dy}
+  {Differential in the kernel integral}
+  {Differential}
+  {Integration with respect to the variable $y$ in $J$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{du}
+  {Differential of the normalized logarithm}
+  {Differential}
+  {Integration with respect to $u$ after the substitution $u=\log(m)/R$.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-euler}{dm}
+  {Differential of the kernel argument}
+  {Differential}
+  {Integration with respect to the real-valued argument $m$ of the weight.}
+  {}
+  {proof-prop:bounds-euler}
+
+% The depth-nine subgroup and the distance estimate
+\ReaderSymbol{prop:bounds-packing}{b}
+  {Saving in the local index}
+  {Integer}
+  {The indicator of $\rho=0$. In that case grade one cannot contribute to the index at depth nine.}
+  {}
+  {prop:bounds-packing}
+\ReaderSymbol{sec:bounds-packing}{\alpha}
+  {Simultaneous norm-one unit}
+  {Unit}
+  {A unit in $M_1$, restricted in the distance estimate to a nonidentity element of $M(9)$.}
+  {}
+  {sec:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{M(i)}
+  {Local congruence subgroup}
+  {Group}
+  {The units of $M_1$ congruent to one modulo $\mathfrak p^i$ for $i\ge1$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{M(i)}{M(i+1),M(1),M(9)}
+\ReaderSymbol{proof-prop:bounds-packing}{v_{\mathfrak p}}
+  {Valuation at 29}
+  {Valuation}
+  {The valuation of $U$ above $29$, normalized by $v_{\mathfrak p}(29)=840$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{u_\iota}
+  {Half logarithm}
+  {Number}
+  {One half of $\log|\iota\alpha|$ at an embedding of $U$ into the complex numbers.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\iota}
+  {Embedding of the vector field}
+  {Map}
+  {One of the $840$ embeddings of $U$ into $\mathbf C$, counting both embeddings of a conjugate pair.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{D_0}
+  {Operator on units}
+  {Map}
+  {The group ring operator $(\tau-1)(1+\sigma^2)$ whose image satisfies both norm conditions.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\Phi_{14}}
+  {Cyclotomic polynomial}
+  {Polynomial}
+  {The monic polynomial with roots the primitive fourteenth roots of unity.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{w}
+  {Logarithmic weight}
+  {Parameter}
+  {The value $0.546$ used in the distance inequality at depth nine.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\lambda}
+  {Real-place scaling factor}
+  {Number}
+  {The ratio $w/0.37$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\gamma}
+  {Real metric weight}
+  {Number}
+  {The value $0.6\lambda$ multiplying the squared real logarithms in the packing metric.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\gamma_\iota}
+  {Metric coefficient}
+  {Number}
+  {The weight $\gamma$ at a real embedding and one at a complex embedding.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\Lambda}
+  {Depth-nine log lattice}
+  {Lattice}
+  {The logarithms of $M(9)$ with squared length $4\sum_\iota\gamma_\iota u_\iota^2$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{N_{U/\Q}}
+  {Absolute field norm}
+  {Map}
+  {The product of all conjugates from $U$ to $\Q$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{m^2}
+  {Square factor in the unit norm}
+  {Integer}
+  {The quotient of $N_{U/\Q}(\alpha-1)$ by $2^{560}29^j$ where $j=v_{\mathfrak p}(\alpha-1)$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{d_i}
+  {Residue potential}
+  {Number}
+  {The tabulated real number for class $2^i$ modulo sign at $29$, with $i$ taken modulo $14$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{d_i}{d_0,d_6,d_7,d_{13},d_{i+k}}
+\ReaderSymbol{proof-prop:bounds-packing}{\ell_n}
+  {Weight of a residue test}
+  {Number}
+  {The weight for a prime ideal norm $n$, zero except for $13,83,181,49$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{\ell_n}{\ell_{13},\ell_{83},\ell_{181},\ell_{49}}
+\ReaderSymbol{proof-prop:bounds-packing}{a_p(E)}
+  {Trace at a good prime}
+  {Integer}
+  {The integer $p+1-\#E(\mathbf F_p)$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{T_e}
+  {Twisted Frobenius trace}
+  {Number}
+  {The trace modulo $29$ of the $e$th Frobenius power on $E[29](5)$ at a good prime away from $29$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{T_e}{T_0,T_1,T_{i+2},T_{i+1},T_i}
+\ReaderSymbol{proof-prop:bounds-packing}{\Xi}
+  {Centred residue sum}
+  {Function}
+  {The weighted sum of indicators of kernels of the local maps, each centred by subtracting the reciprocal target order.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\varphi}
+  {Half argument}
+  {Angle}
+  {Half the argument of $\iota\alpha$, taken modulo $\pi$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{L(u,\varphi)}
+  {Archimedean norm term}
+  {Function}
+  {The logarithm of the modulus of $2\sinh(u+i\varphi)$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\delta}
+  {Smoothing radius}
+  {Number}
+  {The radius $0.03$ of each circle used to average the complex terms.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{Z}
+  {Random translation}
+  {Variable}
+  {In the archimedean estimate, $Z$ is the difference of two independent uniform points on the circle of radius $\delta$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{r_0}
+  {Disk parameter for zero logarithms}
+  {Number}
+  {The parameter $0.98$ used at the $28$ complex embeddings where the logarithm vanishes.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{r_1}
+  {Disk parameter at real places}
+  {Number}
+  {The parameter $0.998$ used to separate the odd and even powers at the real embeddings.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\epsilon}
+  {Real sign}
+  {Number}
+  {The sign of the image of $\alpha$ at the given real embedding.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{w_0}
+  {Reference weight}
+  {Number}
+  {The value $0.37$ used in the one-dimensional inequality at real places.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{f_0}
+  {Real comparison function}
+  {Function}
+  {The quadratic and logarithmic expression bounding the even part at a real embedding.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{t_i}
+  {Real frequency}
+  {Number}
+  {The frequency of the $i$th cosine in the real comparison, with the $56$ frequencies in increasing order.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{A_i}
+  {Real cosine weight}
+  {Number}
+  {The positive coefficient of $\cos(t_i x)$ in the minorant of $f_0$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\Delta}
+  {Grid spacing}
+  {Number}
+  {The interpolation step $1/20000$ on $[0,0.05]$ and $1/1000$ on $[0.05,5]$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{x_0}
+  {Left endpoint of a mesh range}
+  {Number}
+  {The left endpoint of the interval on which the second derivative bound is used.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{M_*}
+  {Constant in the distance inequality}
+  {Number}
+  {The constant term in the lower bound $M_*+\Psi(v)$ for a nonzero lattice vector's squared length.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{D_*}
+  {Diagonal bound}
+  {Number}
+  {A strict upper bound for the correction $\Psi(0)$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\Psi}
+  {Correction to squared distance}
+  {Function}
+  {The sum of the archimedean character mixtures multiplied by four, together with $32w\Xi$ on $\Lambda$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{Z_0}
+  {Complex-place contribution}
+  {Number}
+  {The sum $784(8w^2/3+\delta^2)$ from the complex embeddings with variable logarithm.}
+  {}
+  {proof-prop:bounds-packing}
+
+% The hemisphere calculation and the Selmer bound
+\ReaderSymbol{proof-prop:bounds-packing}{s}
+  {Angular threshold}
+  {Number}
+  {The value $0.486$ in the factor $t-s$ of the polynomial $f$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{R}
+  {Packing radius}
+  {Number}
+  {The positive radius with $R^2=M_*/(2(1-s))$ in the weighted log space.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{X}
+  {Formal parameter or scaled displacement}
+  {Variable}
+  {In the local multiplication series $X$ is a formal parameter. From the averaging argument onward it is displacement from the centre divided by $R$. In the transforms it is uniform on the unit ball in dimension $180$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{Y}
+  {Second scaled displacement}
+  {Vector}
+  {A second unit ball point, independent of $X$ and uniform in the transform integrals.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{X_1}
+  {First coordinate of the displacement}
+  {Number}
+  {The first coordinate of $X$ in the direction used for the Fourier integral.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{Y_1}
+  {First coordinate of the second displacement}
+  {Number}
+  {The first coordinate of $Y$ in the same direction as $X_1$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{h_X}
+  {Height of the lift}
+  {Number}
+  {The nonnegative last coordinate $\sqrt{1-|X|^2}$ of the point over $X$ on the hemisphere.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{h_Y}
+  {Height of the second lift}
+  {Number}
+  {The nonnegative last coordinate $\sqrt{1-|Y|^2}$ over $Y$ on the hemisphere.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{P_j^d}
+  {Normalized zonal polynomial}
+  {Polynomial}
+  {The degree $j$ zonal polynomial of the sphere in $\mathbf R^d$, normalized to take value one at one.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{P_j^d}{P_{j+1}^d,P_{j-1}^d,P_j^n,P_j^{181},P_{j-l}^{181+2l}}
+\ReaderSymbol{proof-prop:bounds-packing}{C_j}
+  {Zonal coefficient}
+  {Integer}
+  {The coefficient of $P_j^{181}$ in the degree-eleven polynomial $q$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{g}
+  {Nonnegative angular polynomial}
+  {Polynomial}
+  {The quartic multiplier times $q^2$, nonnegative on $[-1,1]$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{f}
+  {Signed angular polynomial}
+  {Polynomial}
+  {The product $(t-s)g(t)$, with $t$ the inner product of the hemisphere lifts.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\mathbf E}
+  {Expectation}
+  {Operator}
+  {Averages with respect to uniform probability in the unit ball, with independent points when two are used.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{L_p}
+  {Weighted Fourier transform}
+  {Function}
+  {The two-point transform with polynomial $p$ of the lifted inner product, divided by $(\mathbf E h_X^4)^2$. Its argument is squared frequency.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{L_p}{L_f,L_g,L_{P_j^{181}}}
+\ReaderSymbol{proof-prop:bounds-packing}{F}
+  {Transform of the signed polynomial}
+  {Function}
+  {The transform $L_f$ of the signed angular polynomial.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{G}
+  {Transform of the nonnegative polynomial}
+  {Function}
+  {The transform $L_g$ of the quartic times $q^2$, proved nonnegative at every squared frequency.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{N}
+  {Mean number of lattice points}
+  {Number}
+  {The volume of the ball of radius $R$ divided by the covolume of $\Lambda$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\kappa}
+  {Character frequency}
+  {Vector}
+  {A frequency representing a character on the scaled lattice $\Lambda/R$, in radians.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\xi}
+  {Dual frequency}
+  {Vector}
+  {A vector of the dual lattice to $\Lambda/R$ with the Fourier convention in radians.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{B}
+  {Retained complex weight}
+  {Number}
+  {A lower bound for the total coefficient of the first complex log cosines in $\Psi/(2R^2)$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{B_i}
+  {Retained real weight}
+  {Number}
+  {The total coefficient of the $i$th real cosine in $\Psi/(2R^2)$ for $1\le i\le4$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{c_i}
+  {Real shift length squared}
+  {Number}
+  {The squared frequency $R^2t_i^2\,6/(56\gamma)$ for a retained real cosine.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{A}
+  {Zero-frequency contribution}
+  {Number}
+  {The positive lower bound $F(0)+B G(c)+\sum_{i=1}^4B_iG(c_i)$ in the normalized average.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{d_j}
+  {Dimension of spherical harmonics}
+  {Integer}
+  {At argument $n$ the dimension of the space of degree $j$ spherical harmonics in $n$ variables.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{d_j}{d_l,d_{j-l}}
+\ReaderSymbol{proof-prop:bounds-packing}{\phi_\nu}
+  {Angular moment series}
+  {Function}
+  {The series with coefficient $(-1/4)^r/(r!(\nu)_r)$ in degree $r$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{\phi_\nu}{\phi_{93+l+k/2},\phi_{90+l}}
+\ReaderSymbol{proof-prop:bounds-packing}{p_{jlk}}
+  {Branch coefficient}
+  {Number}
+  {The coefficient of $h^k$ in $P_{j-l}^{181+2l}(h)$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{d_{jl}}
+  {Branch weight}
+  {Number}
+  {The normalization of the degree $l$ angular contribution to $L_{P_j^{181}}$, including the dimension and squared norm factors.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{A_{lk}}
+  {Radial transform factor}
+  {Function}
+  {The beta integral ratio times $\phi_{93+l+k/2}$ in the branch of angular degree $l$ and height power $k$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\mathrm B}
+  {Beta integral}
+  {Function}
+  {The classical beta integral from integrating the radial coordinate.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{l}
+  {Angular degree}
+  {Index}
+  {The degree of a spherical harmonic on the sphere in $\mathbf R^{180}$, from zero through $j$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{Y_l}
+  {Angular harmonic}
+  {Function}
+  {A member of an orthonormal basis of degree $l$ spherical harmonics for probability measure on the unit sphere in $\mathbf R^{180}$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\omega}
+  {Angular direction}
+  {Vector}
+  {A unit vector in $\mathbf R^{180}$ in the polar decomposition $X=r\omega$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\Delta_{S^{179}}}
+  {Spherical Laplacian}
+  {Operator}
+  {The Laplacian in the angular direction on the unit sphere of $\mathbf R^{180}$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{e_1}
+  {First coordinate vector}
+  {Vector}
+  {The first standard basis vector in $\mathbf R^{180}$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{\omega_1}
+  {Angular coordinate}
+  {Number}
+  {The first coordinate of the unit direction $\omega$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-packing}{J_{\nu+l+a'}}
+  {Bessel function}
+  {Function}
+  {A Bessel function of the first kind. The recurrence expresses each needed order in terms of the two orders $\nu,\nu+1$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{J_{\nu+l+a'}}{J_{\nu+h},J_\nu,J_{\nu+1}}
+\ReaderSymbol{proof-prop:bounds-packing}{v_h}
+  {Bessel recurrence vector}
+  {Vector}
+  {The coefficient vector of $J_{\nu+h}$ in the pair $J_\nu,J_{\nu+1}$, as a polynomial vector in $2/z$.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderAlias{proof-prop:bounds-packing}{v_h}{v_0,v_1,v_{h+1},v_{h-1},v_{l+a'}}
+\ReaderSymbol{proof-prop:bounds-packing}{a'}
+  {Half of the even part of a power}
+  {Index}
+  {The integer in $k=2a'+e$ with parity $e$ equal to zero or one.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderUse{proof-prop:bounds-packing}{proof-prop:bounds-euler}{\Gamma}
+\ReaderUse{proof-thm:selmer-29-bounds}{thm:selmer-29-bounds}{p}
+\ReaderSymbol{proof-thm:selmer-29-bounds}{d}
+  {Exponent in the class bound}
+  {Integer}
+  {The exponent $177$ for the whole-strip estimate or $172$ using the Dedekind zero theorem. The resulting residual bound is $n\le d+2$.}
+  {}
+  {proof-thm:selmer-29-bounds}
+
+\ReaderUse{subsec:bounds-lines}{thm:selmer-29-bounds}{T}
+\ReaderUse{subsec:bounds-lines}{thm:selmer-29-bounds}{n}
+\ReaderUse{subsec:bounds-lines}{thm:selmer-29-bounds}{S[p]}
+\ReaderUse{subsec:bounds-ratio}{subsec:bounds-lines}{\eta}
+\ReaderUse{subsec:bounds-ratio}{subsec:bounds-lines}{\Delta}
+\ReaderUse{subsec:bounds-ratio}{subsec:bounds-lines}{\theta}
+\ReaderUse{proof-prop:bounds-packing}{prop:bounds-packing}{b}
+\ReaderUse{proof-prop:bounds-packing}{subsec:bounds-lines}{\eta}
+\ReaderUse{proof-prop:bounds-packing}{subsec:bounds-lines}{\sigma}
+\ReaderUse{proof-thm:selmer-29-bounds}{thm:selmer-29-bounds}{n}
+\ReaderUse{proof-thm:selmer-29-bounds}{thm:selmer-29-bounds}{r}
+\ReaderUse{proof-thm:selmer-29-bounds}{thm:selmer-29-bounds}{D}
+\ReaderUse{proof-thm:selmer-29-bounds}{thm:selmer-29-bounds}{S[p]}
+\ReaderUse{proof-thm:selmer-29-bounds}{prop:bounds-packing}{b}
+\ReaderSymbol{proof-prop:bounds-packing}{PL}
+  {Projected unit lattice}
+  {Lattice}
+  {The projection of the unit log lattice of $U$ onto the faithful scalar components.}
+  {}
+  {subsec:bounds-ratio}
+\ReaderSymbol{proof-prop:bounds-packing}{\mathbf R}
+  {Real numbers}
+  {Field}
+  {The field of real numbers, used for the ambient Euclidean spaces.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderUse{proof-prop:bounds-euler}{proof-prop:bounds-packing}{\mathbf R}
+
+\ReaderSymbol{proof-prop:bounds-packing}{\mathbf Z_{>0}}
+  {Positive integers}
+  {Set}
+  {The strictly positive rational integers.}
+  {}
+  {proof-prop:bounds-packing}
+\ReaderSymbol{proof-prop:bounds-euler}{d'}
+  {Shifted cutoff factor}
+  {Number}
+  {The factor $1/(1+e^{(a+1)R})$ in the whole-strip completion estimate.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-thm:selmer-29-bounds}{H^0}
+  {Galois invariants}
+  {Group}
+  {The elements fixed by the absolute Galois group of the indicated field.}
+  {}
+  {proof-thm:selmer-29-bounds}
+\ReaderSymbol{sec:bounds-29}{\GL_2}
+  {General linear group}
+  {Group}
+  {The invertible two-by-two matrices over the indicated field, acting here on $E[29]$.}
+  {}
+  {subsec:bounds-lines}
+\ReaderSymbol{subsec:bounds-lines}{\Hom}
+  {Additive characters}
+  {Group}
+  {The homomorphisms into the additive group of $\F_p$, required to be continuous on the absolute Galois group.}
+  {}
+  {lem:bounds-local}
+\ReaderAlias{proof-prop:bounds-euler}{C(d)}{C(1)}
+\ReaderSymbol{proof-prop:bounds-euler}{dK_X}
+  {Differential of the Euler weight}
+  {Differential}
+  {The differential of the decreasing kernel $K_X$, taken with a minus sign in partial summation.}
+  {}
+  {proof-prop:bounds-euler}
+\ReaderSymbol{proof-prop:bounds-packing}{\pi}
+  {Circle constant}
+  {Number}
+  {The constant in the angular frequencies and the Euclidean ball volume.}
+  {}
+  {proof-prop:bounds-packing}

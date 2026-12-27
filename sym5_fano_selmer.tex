@@ -64,25 +64,21 @@
 \maketitle
 
 \begin{abstract}
-Let \(E\) be the elliptic curve \(y^2=x^3-x^2-77x+289\) over
-\(\Q\), of conductor \(176\). We prove that the central order
-of \(L(\Sym^5 E,s)\) and the dimensions of the five-adic and seven-adic
-Bloch--Kato Selmer groups of \(\Sym^5 V_\ell(E)(-2)\) are all two, and
-that the five-primary and seven-primary Bloch--Kato Shafarevich--Tate
-groups vanish. The Fano surfaces of two cubic threefolds with icosahedral
-symmetry give a \(\Z_7\)-basis of the integral seven-adic Selmer lattice
-and a \(\Z_5\)-basis of the divided-power five-adic Selmer lattice.
-Intersections with graphs of Frobenius detect independence, and descents
-in fields of degree \(48\) at seven and degree \(24\) at five give the
-upper bounds. To prove central vanishing we use one of the cycles
-at \(29\). A nonzero central value over a biquadratic field
-would yield a graph class pairing nontrivially with this
-cycle at exactly one place, contrary to reciprocity.
-Three nonzero quadratic twists isolate the rational zero.
-At \(29\) the cycles span a saturated rank-two summand.
-We give a Selmer vanishing criterion over imaginary quadratic
-fields at varying primes.
-The proof is computer-assisted and assumes no Riemann hypothesis.
+Let \(E/\Q\) be \(y^2=x^3-x^2-77x+289\), of conductor \(176\).
+We prove that \(L(\Sym^5 E,s)\) has central order two. At five
+and seven the Bloch--Kato Selmer rank of \(\Sym^5 V_\ell(E)(-2)\)
+is two and the primary Shafarevich--Tate group vanishes.
+Two icosahedral Fano surfaces give bases of the integral lattice
+at seven and the divided-power lattice at five. Frobenius graphs
+detect independence. Descents in degrees \(48\) and \(24\)
+give the respective upper bounds. At \(29\) the cycles span a
+saturated rank-two summand. Packing unit logarithms bounds the
+dimension of the discrete Selmer group's \(29\)-torsion by \(179\)
+directly and by \(174\) using OpenAI's Dedekind zero theorem.
+One cycle at \(29\) forces central vanishing by reciprocity over
+a biquadratic field. Three nonzero twists isolate the rational
+zero. We also give a Selmer vanishing criterion over imaginary
+quadratic fields at varying primes. The proofs are computer-assisted.
 \end{abstract}
 
 \noindent\textbf{Keywords.} Cubic threefold; Fano surface; algebraic
@@ -103,6 +99,11 @@ elliptic curve.
 \clearpage
 \input{sections/06g-cyclic}
 \clearpage
+\input{sections/29-bounds}
+\input{sections/29-analytic}
+\input{sections/29-packing}
+\input{sections/29-conclusion}
+\clearpage
 \input{sections/08-questions}
 
 \clearpage
@@ -122,7 +123,7 @@ AI-assisted material, and assumes responsibility for all content.
 \small
 \raggedright
 \bibliographystyle{alpha}
-\bibliography{refs,period-refs,packet-refs,deformation-refs,boundary-refs}
+\bibliography{refs,period-refs,packet-refs,deformation-refs,boundary-refs,bounds-refs}
 \endgroup
 
 \end{document}

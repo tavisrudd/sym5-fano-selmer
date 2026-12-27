@@ -1,0 +1,307 @@
+\subsection{Bounding the faithful product at one}\label{sec:bounds-euler}
+
+The two bounds use the same explicit formula. A compactly supported
+function limits the primes that enter it. To control every zero in the
+strip, we first compare transforms on the two edges. When the zeros
+lie on the middle line, a shorter prime sum suffices.
+
+\begin{proposition}[Faithful Hecke product, computer-assisted]
+\label{prop:bounds-euler}\coverage{absent}\evidence{bounds29}
+\uses{lem:bounds-ratio}
+\imports{arith-hecke-29,arith-bmor,arith-erh}
+\ReaderCites{ThornerZaman,BMOR,OpenAIERH,MITERH}
+For the product \(\mathcal L\) of the twelve faithful Hecke factors
+of \(U/K\), we have \(\log\mathcal L(1)<18.57\) using only the
+classical zero strip. Using the Dedekind ERH theorem we have
+\(\log\mathcal L(1)<1.477475\).
+\end{proposition}
+
+\begin{proof}
+By the conductor and signature calculation in
+Lemma~\ref{lem:bounds-ratio}, with \(Q=2^{60}11^{28}29^{30}\),
+the completed product is
+\[
+ \Lambda(s)=Q^{6s}\Gamma_{\mathbf C}(s)^{180}\mathcal L(s),
+ \qquad \Gamma_{\mathbf C}(s)=2(2\pi)^{-s}\Gamma(s).
+\]
+The primitive characters are nontrivial and occur in conjugate pairs.
+Thus \(\Lambda\) is entire of order one, symmetric about \(1/2\),
+with zeros in \(0<\Re s<1\)
+\cite[\S2.2, (2.3)--(2.8)]{ThornerZaman}.
+Write \(D=6\log Q-180\log(2\pi)\), \(G(s)=D+180\psi(s)\),
+where \(\psi=\Gamma'/\Gamma\). At \(m=q^j\) let \(c_m\) be the
+trace of the \(j\)-th power of Frobenius on the inertia invariants
+of the sum of the twelve induced representations.
+
+\paragraph{The comparison.}
+For an even, continuous, piecewise smooth function \(h\) supported
+on \([-R,R]\), put \(X=e^R\) and
+\[
+ \begin{aligned}
+ \widehat h(z)&=\int_{\mathbf R} h(x)e^{(z-1/2)x}\,dx,\\
+ G_h&=2h(0)(D-180\gamma_E)
+   +360\int_0^\infty
+     \frac{h(0)e^{-x}-h(x)e^{-x/2}}{1-e^{-x}}\,dx ,
+ \end{aligned}
+\]
+with \(\gamma_E\) Euler's constant. Counting zeros with multiplicity,
+\begin{equation}\label{eq:bounds-explicit}
+ \sum_\omega \widehat h(\omega)
+ =G_h-\sum_{m=q^j<X}\frac{2h(\log m)}{\sqrt m}\,c_m\log q .
+\end{equation}
+Indeed, pairing about \(1/2\) in the Hadamard product gives
+\[
+ \frac{\Lambda'}{\Lambda}(z)=
+ \sum_\omega \frac12\left(\frac1{z-\omega}+\frac1{z-1+\omega}\right).
+\]
+Symmetry kills the linear exponential. Integrate against
+\(2\widehat h(z)\,dz/(2\pi i)\) on \(\Re z=2\). Fourier inversion sends
+\(1/(z-\omega)\) against \(\widehat h\) to
+\(\int_0^\infty h(x)e^{(\omega-1/2)x}\,dx\), so the two fractions
+give the full transform. For the functions below \(\widehat h(2+iy)=O((1+y^2)^{-1})\)
+by two integrations by parts. For \(T=|\Im\omega|\ge2\), the paired
+fraction is \(O((1+|y|)/T^2)\) on \(|y|\le T/2\). On the complement
+integrate the two fractions separately against the decay of \(\widehat h\).
+The absolute integral is \(O(T^{-2}\log T)\), summable by order one.
+On the other side, inversion of the Euler series and the formula
+\(\psi(z)=-\gamma_E+\int_0^\infty(e^{-x}-e^{-zx})/(1-e^{-x})\,dx\)
+give \eqref{eq:bounds-explicit}. At zero one can truncate the
+integral first, using the Lipschitz bound on \(h\) in the limit.
+
+Let \(a>0\), \(s=1+a\). For \(t>0\) take
+\[
+ f_t(x)=\frac{\sinh(t(R-|x|))}{2(\cosh(tR)+1)}
+ \quad (|x|\le R),\qquad f_t(x)=0\quad (|x|>R).
+\]
+Direct integration gives
+\[
+ \int_{\mathbf R} f_t(x)e^{iyx}\,dx
+ =\frac{t}{t^2+y^2}\frac{\cosh(tR)-\cos(Ry)}{\cosh(tR)+1}
+ \le\frac{t}{t^2+y^2}.
+\]
+For the whole strip use \(h(x)=(f_a(x)+f_{a+1}(x))/(2\cosh(x/2))\).
+On either edge \(z=iy,1+iy\), the real part of \(\widehat h(z)\) is the
+average of these two Fourier transforms. Hence
+\[
+ \Re \widehat h(z)\le\frac12\Re\left(\frac1{s-z}+\frac1{s-1+z}\right)
+ \qquad(0\le\Re z\le1).
+\]
+The edge comparison extends by the minimum principle since the
+difference is harmonic and tends uniformly to zero at both ends.
+Summing bounds the left side of \eqref{eq:bounds-explicit}
+above by \((\Lambda'/\Lambda)(s)=G(s)+(\mathcal L'/\mathcal L)(s)\).
+Now \(\mathcal L(s)>0\) for \(s\ge1\) and tends to one at infinity.
+Integrating in \(a\) gives
+\begin{equation}\label{eq:bounds-log}
+ \log\mathcal L(1)\le
+ \int_0^\infty (G(s)-G_h)\,da+
+ \sum_{m=q^j<X} c_m\log q\,K_X(m),
+\end{equation}
+where \(K_X(m)=\int_0^\infty 2h(\log m)/\sqrt m\,da\).
+
+\paragraph{Completion on the whole strip.}
+Take \(X=2^{53}\). Put \(d=(1+e^{aR})^{-1}\),
+\(d'=(1+e^{(a+1)R})^{-1}\), \(r_h=2h(0)=1-d-d'\) and
+\(I(a)=\int_0^\infty e^{-(1+a)x}/(1+e^{-x})\,dx\).
+For \(0\le x\le R\),
+\[
+ e^{-ax}-2f_a(x)=2d e^{-ax}+2d^2\sinh(ax).
+\]
+Apply this also at \(a+1\). Keeping \(\sinh(ax)\ge ax\) and
+dropping the other hyperbolic sine gives
+\[
+ r_h e^{-(a+1/2)x}-2h(x)
+ \ge (d-d')e^{-(a+1/2)x}\tanh(x/2)+\frac{ad^2x}{\cosh(x/2)}.
+\]
+For \(x>R\) the first term still applies since \(r_h\ge d-d'\).
+The digamma integral now gives
+\[
+ G(s)-G_h\le (d+d')G(s)-180(d-d')I(a)
+             -180ad^2\int_0^R\frac{x}{\sinh x}\,dx .
+\]
+By duplication,
+\[
+ \psi(1+a)-I(a)=\psi((1+a)/2)+\log 2
+ \le-\gamma_E-\log 2+\frac{\pi^2a}4-\frac{2a^2}{1+a},
+\]
+using the tangent bound for the digamma series except for the
+exact first summand. Also \(G(s)+180I(a)\le1200+300a\) by
+\(D<928\), \(I(a)\le1\) and \(\psi'(s)\le\pi^2/6\).
+The integral of \(x/\sinh x\) exceeds
+\(\pi^2/4-2(R+1)/(X-1)>2.45\). On \(0<a<\infty\),
+\[
+ \int d\,da=\frac1{53},\qquad
+ \int ad\,da=\frac{\pi^2}{12R^2},\qquad
+ \int ad^2\,da=\frac{\pi^2/12-\log 2}{R^2}.
+\]
+These follow by geometric expansion and \(d^2=d+(\partial_a d)/R\).
+Likewise \(\int a^2d/(1+a)\,da\ge\int(a^2-a^3)d\,da>
+1.8/R^3-6/R^4\), using fourteen terms of the alternating cube
+sum for the quadratic moment and \(d\le e^{-aR}\) for the cubic.
+Thus the first term of \eqref{eq:bounds-log} is at most
+\[
+ \begin{aligned}
+ &\frac{D-180(\gamma_E+\log 2)}{53}
+  +\frac{45\pi^4}{12R^2}-360\left(\frac{1.8}{R^3}-\frac6{R^4}\right)\\
+ &\qquad -\frac{180\cdot2.45}{R^2}(\pi^2/12-\log 2)
+  +\frac{1200/R+300/R^2}{X}<13.406 .
+ \end{aligned}
+\]
+
+\paragraph{Finite Euler sums.}
+Write \(x=\log m\), \(u=x/R\). The kernel \(K_X\) decreases to
+zero by its integral, and \(0\le xK_X(m)\le1/m\) by
+\(2f_t(x)\le e^{-tx}\). More precisely,
+\[
+ \begin{aligned}
+ J(v)&=\int_0^1\frac{y^{v-1}}{(1+y)^2}\,dy
+ =\frac12+\frac{1-v}{2}
+   \left(\psi((v+1)/2)-\psi(v/2)\right),\\
+ K_X(m)&=\frac{J(u)-J(2-u)+b\left(1/(mu)-m/(X^2(2-u))\right)}
+                  {R(m+1)},\qquad 1-2/X\le b\le1 .
+ \end{aligned}
+\]
+Indeed \(2f_t(x)=(e^{-tx}-e^{-t(2R-x)})/(1+e^{-tR})^2\).
+Use \(y=e^{-tR}\) for the integral over \(t>0\) and bound the
+reciprocal denominator for \(t>1\).
+
+At a good prime \(q\ne29\), compute \(v_j\) from \(v_0=2\),
+\(v_1=q+1-\#E(\mathbf F_q)\), \(v_{j+2}=v_1v_{j+1}-qv_j\).
+Provisionally count one line for each distinct root \(z\) of \(z^2-v_jz+m=0\)
+in \(\mathbf F_{29}\). The multiplier is \(z^{-2}(m/z)^3\).
+The sum of the faithful characters is \(12,-12,-2,2\) at
+orders \(1,2,7,14\) respectively and zero otherwise, by summing
+the roots of unity. A scalar has thirty fixed lines and forces
+\(29^2\mid v_j^2-4m\), by writing the integral Frobenius power
+as a scalar plus \(29\) times a matrix. Thus multiplying a positive
+sum by thirty whenever this divisibility holds gives an upper bound,
+with all other sums unchanged.
+
+By the inertia calculation in the proof of
+Lemma~\ref{lem:bounds-ratio} the traces vanish at \(2,29\).
+At \(11\) choose a Frobenius lift diagonal in the Tate basis,
+using the inertia translations to remove the upper right entry.
+Its eigenlines represent the two inertia orbits. The split
+multiplicative eigenvalues \(11,1\) give multipliers \(11^{-2},11^3\).
+Since \(11\) has order \(28\) modulo \(29\), we get
+\(c_{11}=2\) and \(c_{121}=-2+2=0\). Use \(24\) for all
+higher powers as an upper bound.
+
+Put \(Y=2^{26}\), \(Z=2^{32}\), \(Z_1=2^{35}\).
+For each exponent \(j\), sum positive and negative upper traces
+separately in each integer interval \([A,B]\). Multiply the
+positive sum by \(K_X(A)\log(B)/j\) and the negative sum by
+\(K_X(B)\log(A)/j\). Below \(Y\) take all prime powers, using
+width \(2^{\max(0,\lfloor\log_2 m\rfloor-8)}\) and treating
+powers of \(11\) separately. The resulting upper bound is
+\(1.330\). The following two prime ranges together contribute
+less than \(0.020\).
+\[
+ \begin{array}{lrr}
+  \text{range} & \text{width} & \text{number of primes}\\ \hline
+  Y\le q<Z &2^{21}&199\,322\,412\\
+  Z\le q<Z_1,\quad q\equiv1\bmod 29 &2^{26}&45\,604\,485
+ \end{array}
+\]
+Each interval starts at a multiple of its width. Sieving the full
+ranges and applying the trace recurrence gives the signed sums.
+The numerical inequalities use outward-rounded interval arithmetic.
+
+\paragraph{The remaining powers and progressions.}
+For \(d=m\bmod 29\) a unit, take \(B=Z_1\) if \(d=1\), and
+\(B=Z\) otherwise. For \(Y\le q^j<B\), \(j\ge2\), we have
+\(j\le34\). Using \(c_m\le360\) and summing over all integers
+from \(\lceil Y^{1/j}\rceil\) by the first term and an integral,
+we obtain, including the separate cost of powers of \(11\) above
+their cutoff,
+\[
+ \sum_{j=2}^{34}\frac{360}{jY}
+  \left(1+\frac{Y^{1/j}}{j-1}\right)
+ +\frac{24\cdot11}{10Z}<0.024.
+\]
+For good powers beyond \(B\), the largest possible trace is
+bounded by \(C(d)\) as follows.
+\[
+ \begin{array}{c|ccccc}
+ d&1&\text{other fourth powers}&-1&\text{other squares}&
+ \text{nonsquares}\\ \hline
+ C(d)&360&60&0&14&12\\
+ \text{count}&1&6&1&6&14
+ \end{array}
+\]
+Indeed the two multipliers have product \(d\). Only square
+multipliers contribute, and \(z\mapsto-1/z\) negates the character sum.
+For distinct roots both contributions can be \(12\) only if
+\(d=1\). For a repeated root a nonzero contribution requires
+a fourth power determinant, and outside \(d=1\) costs at most
+\(30\cdot2\). This explains the longer prime sum for \(d=1\).
+
+Let \(\Psi_d(t)=\sum_{q^j\le t,\ q^j\equiv d\bmod 29}\log q\).
+By Bennett, Martin, O'Bryant and Rechnitzer
+\cite[Theorems 1.1 and 1.9, (1.9)--(1.11) and (1.18)]{BMOR},
+\(\left|\Psi_d(t)-t/28\right|\) is at most \(2\sqrt t\) up to
+\(10^{13}\) and \(t/(840\log t)\) from \(8\cdot10^9\).
+Thus for \(t\ge B\) both ranges give error at most \(r_B t\),
+where \(r_B=1/(840\log B)\), since \(2/\sqrt B\le r_B\).
+Subtracting at \(B\) gives
+\[
+ \Psi_d(t)-\Psi_d(B)
+ \le(1/28+r_B)(t-B)+2r_B B .
+\]
+The endpoint \(B\) is a power of two with zero trace. Partial
+summation against \(-dK_X\) therefore bounds each tail by
+\[
+ C(d)\left((1/28+r_B)\int_B^X K_X(m)\,dm+\frac{2r_B}{\log B}\right).
+\]
+With \(z=(1-\log B/R)^2\), the kernel formula gives
+\[
+ \begin{aligned}
+ \int_B^X K_X(m)\,dm
+ &\le\frac1{B\log B}+\int_{\log B/R}^1(J(u)-J(2-u))\,du\\
+ &=\frac1{B\log B}+\sum_{j\ge1}\frac{z^j}{j}\eta(2j-1),
+ \end{aligned}
+\]
+where \(\eta\) is the alternating zeta function. Indeed substitute
+\(y=e^{-x}\) in \(J\) and integrate in \(u\) to get the integral of
+\(2(\cosh(\sqrt z\,x)-1)e^{-x}/(x(1+e^{-x})^2)\) over \(x>0\).
+Expand the hyperbolic cosine in nonnegative terms and integrate
+by parts using \(1/(1+e^x)\), whose alternating exponential sums
+are bounded by \(e^{-x}\). The series is at most
+\[
+ z\log 2+\tfrac12 z^2(1-1/8+1/27)+z^3/(3(1-z)).
+\]
+Using \(\sum_{d\ne1}C(d)=612\) and \(C(1)=360\) gives a combined
+tail below \(3.782\). The five costs add to
+\(13.406+1.330+0.020+0.024+3.782=18.562\).
+
+\paragraph{The critical line.}
+Apply the OpenAI theorem on the extended Riemann hypothesis for
+Dedekind zeta functions \cite{OpenAIERH,MITERH} to \(U\).
+Its statement concerns any function holomorphic off \(1\)
+and agreeing with the Dedekind series on \(\Re s>1\), so applies
+to the usual continuation. In the cyclic factorization of
+\(\zeta_U\) over \(K\) all factors are holomorphic in the open
+strip. Every zero there of a faithful factor is therefore a zero
+of \(\zeta_U\). This puts all zeros of \(\Lambda\) on
+\(\Re s=1/2\).
+
+Now take \(X=Y\), \(R=\log Y\), \(t=a+1/2\) and \(h=f_t\).
+On the middle line the Fourier bound alone gives the comparison
+used in \eqref{eq:bounds-log}. Since \(2f_t(x)\le2f_t(0)e^{-tx}\)
+for \(x\ge0\), \(G_h\ge2f_t(0)G(s)\). With
+\(1-2f_t(0)\le2e^{-tR}\), the completion costs at most
+\(2Y^{-1/2}(928/R+300/R^2)\).
+Integrating the numerator in the formula for \(2f_t(x)\) gives
+\[
+ (1+Y^{-1/2})^{-2}W(m)\le K_Y(m)\log m\le W(m),\quad
+ W(m)=\frac1m-\frac{\log m}{Y(2R-\log m)} .
+\]
+Here \(W\) decreases to zero. In the same intervals below \(Y\)
+use \(W(A)/j\) for positive sums and
+\((1+Y^{-1/2})^{-2}W(B)/j\) for negative sums. Including the
+completion, the interval sum with the upper trace \(24\) at
+\(11^2\) is below \(1.576645\). That singleton contributes
+\(12W(121)>0.09917\) to this upper sum. Its actual trace is zero,
+so deleting it gives \(\log\mathcal L(1)<1.477475\).
+\uses{lem:bounds-local,lem:bounds-ratio}
+\end{proof}

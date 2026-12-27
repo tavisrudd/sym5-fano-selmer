@@ -1,7 +1,17 @@
 # Claim audit
 
-Of 68 claims, 55 are absent, 11 are fragments, 0 are conditional deductions
+Of 73 claims, 60 are absent, 11 are fragments, 0 are conditional deductions
 and 2 are complete. Of 219 reviewer terminals, 101 are auxiliary results.
+
+The five statements on the upper bound at 29 have no terminals in this
+package. The direct bound of 179 uses the full zero strip. The bound of
+174 imports the Dedekind zeta theorem
+`OAI.NumberTheory.ERH.extended_riemann_hypothesis` for the field of
+degree 840. Its proof and independent verification are cited in the
+paper. The transfer to the faithful Hecke factors, both estimates at
+one and the Selmer argument are in the manuscript. The computational
+checks for these bounds are in `verification/bounds29/` at the paper
+root. Neither argument determines the rank at 29.
 
 Run `python3 -B lean/verification/review_claim.py lem:models --types`
 from the paper root to read a statement comparison. The view derives

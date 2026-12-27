@@ -1,0 +1,23 @@
+   538 Makefile
+  3233 README.md
+   241 expected.txt
+  2649 enclosures/Cargo.lock
+   121 enclosures/Cargo.toml
+  1193 enclosures/build.rs
+    57 enclosures/wrapper.h
+   634 enclosures/real_weights.json
+  7451 enclosures/src/arith.rs
+  5460 enclosures/src/euler.rs
+    91 enclosures/src/main.rs
+ 12098 enclosures/src/packing.rs
+   212 traces/Cargo.toml
+  6223 traces/Cargo.lock
+  5403 traces/README.md
+ 11244 traces/traces.rs
+   184 traces/pointcounts.gp
+125706 traces/bins
+ 43003 traces/direct_all.json
+ 10264 traces/direct_one.json
+   146 traces/BYTES
+   618 traces/SHA256SUMS
+236769 total

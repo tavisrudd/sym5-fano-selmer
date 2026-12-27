@@ -1,0 +1,15 @@
+[package]
+name = "selmer29-traces"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+
+[[bin]]
+name = "traces"
+path = "traces.rs"
+
+[dependencies]
+rayon = "1.12"
+sha2 = "0.10"
+tempfile = "3"

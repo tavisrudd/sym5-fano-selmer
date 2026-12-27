@@ -1,16 +1,12 @@
 \section{Introduction}\label{sec:introduction}
 
-
-For the elliptic curve
-\[
- E\colon y^2=x^3-x^2-77x+289
-\]
-over \(\Q\), the functional equation of \(L(\Sym^5 E,s)\) has
-sign \(+1\). What forces a double zero at \(s=3\) when the sign
-would allow a nonzero value? We prove vanishing using a cycle
-on \(E^5\). Together with a second cycle it gives a basis of the
-integral seven-adic Selmer lattice. This proves the rank equality
-predicted by Bloch--Kato for this symmetric power at seven.
+The functional equation of \(L(\Sym^5 E,s)\) for
+\(E\colon y^2=x^3-x^2-77x+289\) over \(\Q\) has sign \(+1\).
+Why is there a double zero at \(s=3\) when the sign permits a
+nonzero value? A cycle on \(E^5\) forces vanishing. Together
+with a second cycle it gives a basis of the integral seven-adic
+Selmer lattice, proving the rank equality predicted by Bloch--Kato
+at seven.
 
 The curve \(E\) has conductor \(176=2^4\cdot11\), discriminant
 \(-2^8\cdot11^3\) and Cremona label 176c2. It has no complex
@@ -112,10 +108,13 @@ forbids this. Writing \(L_d(s)=L(\Sym^5 E^{(d)},s)\), we have
 The last three factors are nonzero at \(3\). Hence \(L_1(3)=0\).
 
 Testing at \(971\) too gives saturation at \(29\)
-(Theorem~\ref{thm:saturated-29}). For varying curves, two nonzero
-central values force Selmer vanishing over imaginary quadratic fields
-at \(29\) and primes \(\ell\equiv1\bmod13\), subject to the reduction,
-image and ramification hypotheses of Theorem~\ref{thm:quadratic-transfer}.
+(Theorem~\ref{thm:saturated-29}). Packing unit logarithms in degree
+\(840\) bounds the residual dimension by \(179\), or \(174\)
+using the Dedekind zero theorem (Theorem~\ref{thm:selmer-29-bounds}).
+For varying curves Theorem~\ref{thm:quadratic-transfer} uses two
+nonzero central values to force Selmer vanishing over imaginary
+quadratic fields at \(29\) and primes \(\ell\equiv1\bmod13\)
+under its reduction, image and ramification hypotheses.
 
 \clearpage
 \pdfbookmark[2]{Proof map}{proof-map}
@@ -219,9 +218,8 @@ prime: with \(V_5=\Sym^5V_5(E)(-2)\), the cycles \(A\) and \(B\) form a
 (Theorem~\ref{thm:selmer-basis-5}). The reciprocity argument
 gives rank zero at \(29\) for the three companion twists
 through a common family of abelian extensions
-(Corollary~\ref{cor:companion-rank}). We leave open the
-upper bound at \(29\) for \(E\) itself and the exact leading
-coefficient formula.
+(Corollary~\ref{cor:companion-rank}). The exact rank at \(29\)
+for \(E\) and the leading coefficient formula remain open.
 
 \clearpage
 \pdfbookmark[2]{Three calculations}{three-calculations}

@@ -1,0 +1,503 @@
+\subsection{Packing the logarithms of units}\label{sec:bounds-packing}
+
+The class number formula fixes the product of \(H\) and a covolume.
+To bound \(H\) we show that the logarithms of units cannot be too
+dense. The norm of \(\alpha-1\) detects both the size and the argument
+of each conjugate of a unit \(\alpha\). We retain the arguments in a
+correction to the squared distance between lattice points. Averaging
+over centres of balls then turns that correction into a gain at small
+Fourier frequencies.
+
+\begin{proposition}[Unit lattice bound, computer-assisted]
+\label{prop:bounds-packing}\coverage{absent}\uses{lem:bounds-ratio,prop:bounds-euler}\evidence{bounds29}
+Put \(b=1\) if \(\rho=0\) and \(b=0\) otherwise. Then
+\[
+ H<28.126\cdot29^{177-b}.
+\]
+Using the Dedekind zero theorem as in Proposition~\ref{prop:bounds-euler},
+we have \(H<21.772\cdot29^{172-b}\).
+\end{proposition}
+
+\begin{proof}
+We give the distance inequality first, then the averaging argument
+and the finite verification of the Fourier inequalities it uses.
+
+\emph{The lattice and its index.}
+Let \(M_1\) be the units of \(U\) with both relative norms one,
+so \(\tau\alpha=\alpha^{-1}\) and
+\(\prod_{i=0}^6\eta^i\alpha=1\), where \(\tau=\sigma^{14}\) and
+\(\eta=\sigma^4\). The logarithm map is injective on \(M_1\) since
+\(U\) has real places and \(-1\) fails the second norm condition.
+For \(i\ge1\) put
+\[
+ M(i)=\{\alpha\in M_1:v_{\mathfrak p}(\alpha-1)\ge i\},
+ \qquad v_{\mathfrak p}(29)=840.
+\]
+Both norms reduce to powers in the residue field, so \(M(1)=M_1\).
+For \(\alpha\ne1\) put \(j=v_{\mathfrak p}(\alpha-1)\).
+On the first nonzero term of \(\alpha-1\), tame inertia gives
+\((-1)^j\) for \(\tau\), whereas inversion gives \(-1\).
+Also \(7\nmid j\), since otherwise \(\eta\) would fix that term
+and the sevenfold norm would multiply it by seven.
+The coefficient at grade \(i\) gives an additive map on \(M(i)\)
+with kernel \(M(i+1)\) and values in \(\F_{29}\).
+Only grades \(1,3,5\) can occur below nine. Lemma~\ref{lem:bounds-local}
+excludes grade one when \(\rho=0\). Hence
+\[
+ [M_1:M(9)]\le29^{3-b}.
+\]
+
+Write \(u_\iota=\tfrac12\log|\iota\alpha|\) for each of the 840
+embeddings. Complex conjugation on the twisted vectors has two
+eigenlines. The \(+1\) line gives 28 real places. On the \(-1\)
+line it acts as \(\tau\), so 28 logarithms vanish identically.
+The remaining 784 embeddings come in groups of four under conjugation
+and \(\tau\). Pairing the real places by \(\tau\) and imposing the
+sum zero on each orbit of seven gives \(14\cdot6/7=12\) real
+and \(196\cdot6/7=168\) complex degrees of freedom.
+These are all the constraints in the real span. Indeed the operator
+\[
+ D_0=(\tau-1)(1+\sigma^2)
+\]
+maps units into \(M_1\) and kills precisely the nonfaithful scalar
+components. The faithful characters each occur 15 times, and
+\(|\det(D_0|_{PL\otimes\mathbf R})|=2^{180}7^{30}\), since squaring
+the primitive 28th roots gives each primitive 14th root twice and
+\(\Phi_{14}(-1)=7\).
+
+Set \(w=0.546,\ \lambda=w/0.37,\ \gamma=0.6\lambda\).
+Use the lattice \(\Lambda=\log M(9)\) with metric
+\[
+ |v|^2=4\sum_\iota \gamma_\iota u_\iota^2,\qquad
+ \gamma_\iota=\gamma\ \text{at real places},\quad \gamma_\iota=1\ \text{otherwise}.
+\]
+Passing from doubled complex logs to counting both embeddings
+multiplies covolume by \(2^{-84}\), and the real weight contributes
+\(\gamma^6\). Since \(D_0L=D_0PL\subset\log M_1\), Lemma~\ref{lem:bounds-ratio}
+gives
+\begin{equation}\label{eq:bounds-volume}
+ H\operatorname{vol}(\Lambda)
+ \le 29^{3-b}\frac{\gamma^6 Q^6 7^{15}\mathcal L(1)}{64(2\pi)^{180}}.
+\end{equation}
+
+\emph{The finite places.}
+For \(1\ne\alpha\in M(9)\) we claim
+\[
+ N_{U/\Q}(\alpha-1)=2^{560}29^j m^2,\qquad
+ m\in\mathbf Z_{>0},\quad m^2\equiv-1\pmod {29}.
+\]
+The norm is positive. In a real pair its sign is minus the sign of
+\(\iota\alpha\), and the signs multiply to one over each orbit of
+seven pairs. Away from 2 and 29, \(U/U_{14}\) is unramified
+(at 11 inertia has odd order). The divisor is \(\tau\)-invariant,
+so split primes have equal orders and inert primes double the
+residue degree. At 2, Lemma~\ref{lem:bounds-local} gives order at
+least four with ramification index six and residue degree 28.
+This gives \(4\cdot840/6=560\) and any excess is divisible by 28.
+
+For the congruence take a formal parameter \(z\) of a nonzero
+29-torsion point in the local torsion field. Its valuation is one
+and \(z^{840}/29\) reduces to one. Indeed Frobenius has trace zero
+on the reduction, so its square is \([-29]\) and the reduced
+multiplication series for 29 starts with \(-X^{841}\).
+Balancing this term with \(29X\) gives both assertions.
+The residue field of the local torsion field has order \(29^2\),
+so \(((\alpha-1)/z^j)^{840}\) reduces to one. Inertia represents
+the 840 embeddings and its leading multipliers on \(z\) run through
+all 840th roots of unity. Their product raised to the odd power
+\(j\) is \(-1\), proving the congruence since \(2^{560}\equiv1\).
+
+Each prime of \(U_{14}\) away from 2 and 29 contributes its norm
+\(n\) to \(m\) once per order of \(\alpha-1\) above it.
+Index the classes modulo 29 up to sign by \(2^i\), \(i\bmod 14\).
+The dyadic factor of \(m\) has trivial class, while \(m\) has
+class 7. To count small divisors without spending this congruence
+twice, use the fourteen numbers
+\[
+ \begin{aligned}
+ 10^4(d_0,\ldots,d_6)&=(0,57531,12056,69588,3014,60545,15071),\\
+ 10^4(d_7,\ldots,d_{13})&=(72602,6028,63559,13828,58774,9042,66574).
+ \end{aligned}
+\]
+For \(n\) in class \(k\) the finite check gives
+\[
+ d_{i+k}-d_i\le\log n-\ell_n,\qquad
+ (\ell_{13},\ell_{83},\ell_{181},\ell_{49})=(2.263,3.213,4.294,2.509),
+\]
+with all other \(\ell_n=0\). For \(n\ge1433\) the range of the
+\(d_i\) suffices. Below 1433 test every prime power \(n=p^e\),
+\(p\ne2,29\). A return up to sign on \(E[29](5)\) requires
+\(T_e^2=(1+n^{11})^2\) in \(\F_{29}\), where
+\[
+ T_0=2,\qquad T_1=p^5a_p(E),\qquad
+ T_{i+2}=T_1T_{i+1}-p^{11}T_i.
+\]
+At 11 use instead \(n^{2k}=1\) for \(k=5\) or 6, since the
+inertia orbits are indexed by the fixed line and the nonzero
+quotient coordinates, with these two Frobenius exponents up to
+sign. Counting points on the curve gives the covering list
+\[
+ 13,49,83,169,181,317,359,883,1117,1181,1291.
+\]
+Summing the inequalities along the factors of \(m\) telescopes
+from \(d_0\) to \(d_7\).
+
+For a homomorphism into a group of order \(q\), use the indicator
+of its kernel minus \(1/q\). This is a positive sum of characters
+by finite Fourier inversion for abelian groups. Let \(\Xi\) sum
+these centred indicators on \(\Lambda\) with the following weights.
+\[
+ \begin{array}{lrrr}
+ \text{map}&\text{number}&q&\text{weight}\\ \hline
+ \text{reduction at }13&14&12&\ell_{13}\\
+ \text{reduction modulo }13^2&14&156&\ell_{13}\\
+ \text{reduction at }83&14&82&\ell_{83}\\
+ \text{reduction at }181&14&180&\ell_{181}\\
+ \text{reduction at }7&7&50&\ell_{49}\\
+ \text{grade nine at }29&1&29&\log29
+ \end{array}
+\]
+At \(13,83,181\) the twisted Frobenius has distinct eigenvalues
+including \(1\), so take one lift for each of the fourteen sign pairs on that
+eigenline. The second test at 13 counts a second order. At 7 one
+root is 12 of order four, giving seven degree-two primes inert
+in \(U\), with norm-one residue group of order 50. At 29 a zero
+coefficient implies \(j\ge11\). Restoring the means of the
+indicators gives
+\begin{equation}\label{eq:bounds-norm}
+ \log N_{U/\Q}(\alpha-1)\ge h+2\Xi(v),\qquad
+ h=560\log2+9\log29+2\cdot11.4533.
+\end{equation}
+Indeed \(d_7\) plus the sum of weight divided by \(q\) over all
+maps exceeds \(11.4533\), and \(\Xi(0)<185.2\).
+
+\emph{The archimedean places.}
+Write \(\iota\alpha=\exp(2u+2i\varphi)\) at each embedding, with
+\(\varphi\) taken modulo \(\pi\). Since \(\sum u=0\), the norm
+logarithm in \eqref{eq:bounds-norm} is the sum of
+\(L(u,\varphi)=\log|2\sinh(u+i\varphi)|\). We minorize
+\(\gamma_\iota u^2-4wL\) by a constant plus a positive mixture of
+characters of the lattice. We keep track of the total mass of the
+mixture, its value at the identity.
+
+At the 784 complex embeddings with variable logarithm, put
+\(k=\pi/(2w)\). For \(u\ne0\),
+\[
+ u^2-4wL\ge-\frac{8w^2}3+
+ \sum_{n\ge1}\frac{16w^2\cos(nku)}{\pi^2 n^2}
+ +4w\sum_{n\ge1}\frac{e^{-2n|u|}\cos(2n\varphi)}n .
+\]
+Indeed the constant and first series are the periodic extension of
+\(u^2-4w|u|\) from \([0,4w]\), by two integrations by parts.
+Outside \([-4w,4w]\) that quadratic is nonnegative.
+The second series comes from the logarithm. Both series have
+positive spectral weights, since \(e^{-c|u|}\) for \(c>0\)
+is the Fourier transform of \(c/(\pi(c^2+t^2))\).
+
+To make the diagonal finite, translate \(u+i\varphi\) by the
+difference \(Z\) of two independent uniform points on the circle
+of radius \(\delta=0.03\) and average. The spectral weights acquire
+a squared modulus. The mean of \(L\) can only increase by
+subharmonicity, and the quadratic increases by \(\delta^2\).
+The averaged series converge absolutely even at the identity.
+Indeed a circle projection gives any interval of length \(1/n\)
+mass \(O(n^{-1/2})\) by its arcsine density, so conditioning on
+one point and summing successive such intervals gives the same
+bound for the averaged exponential.
+The new constant is \(-8w^2/3-\delta^2\), and the mass is
+\[
+ 8w^2/3+\delta^2-4w\log(2\delta).
+\]
+Here the periodic extension is exact on the support of \(Z\),
+\(\log|\sinh z/z|\) is harmonic for \(|z|<\pi\), and the mean
+logarithm of a chord length is \(\log\delta\) by the circle
+mean formula. The coefficient of \(\cos(ku)\) is at least
+\(16w^2(1-k^2\delta^2/2)/\pi^2\), by the second moment.
+
+For the 28 positions with \(u=0\), use
+\[
+ |1-z|\le\frac{2}{1+r}|1-rz|\qquad (|z|\le1,\ 0<r<1),
+\]
+by maximizing the ratio on the boundary. Taking \(r_0=0.98\)
+and \(z=e^{2i\varphi}\), the logarithmic series gives constant
+\(-4w\log(2/(1+r_0))\) and mass \(-4w\log(1-r_0)\).
+
+At a real place let \(x=|u|,\ \epsilon=\operatorname{sign}(\iota\alpha)\).
+Take \(r_1=0.998,\ w_0=0.37\). Apply the same inequality to
+\(\epsilon e^{-2x}\) and split into even and odd powers. We obtain
+\[
+ \begin{aligned}
+ \gamma u^2-4wL&\ge\lambda f_0(x)-4w\log(2/(1+r_1))
+             +4w\epsilon\operatorname{arctanh}(r_1e^{-2x}),\\
+ f_0(x)&=0.6x^2-4w_0x-2w_0\log(1-r_1^2e^{-4x}).
+ \end{aligned}
+\]
+The odd powers give positive mixtures since the sign is a character.
+For the even part the certificate gives 56 positive pairs
+\((t_i,A_i)\), in increasing frequency order, with
+\[
+ f_0(x)\ge-0.419+\sum_i A_i\cos(t_i x),\qquad
+ \sum_i A_i<2.05.
+\]
+The first four pairs, in units of \(1/10\) and \(10^{-6}\) respectively, are
+\[
+ (23,323476),\quad (24,353983),\quad (44,149725),\quad (45,158999).
+\]
+The quadratic term suffices for \(x\ge5\). For smaller arguments
+we use a uniform mesh of step \(\Delta=1/20000\) on \([0,0.05]\) and of step
+\(1/1000\) on \([0.05,5]\). At every node the gap exceeds
+\[
+ \frac{\Delta^2}8\left(1.2+\frac{32w_0 z}{(1-z)^2}+\sum_i A_it_i^2\right),
+ \qquad z=r_1^2 e^{-4x_0},
+\]
+where \(x_0\) starts the respective interval. The parentheses
+bound the second derivative above, so interpolation proves the
+inequality throughout.
+
+Combining the three bounds with \eqref{eq:bounds-norm} gives
+\begin{equation}\label{eq:bounds-distance}
+ |v|^2\ge M_*+\Psi(v)\qquad(0\ne v\in\Lambda),
+ \qquad \Psi(0)<D_* .
+\end{equation}
+Here \(\Psi\) is four times the sum of the archimedean mixtures
+plus \(32w\Xi\). With \(Z_0=784(8w^2/3+\delta^2)\) the constants are
+\[
+ \begin{aligned}
+ M_*/4&=4wh-Z_0-28\bigl(0.419\lambda+
+             4w\log((100/99)(1000/999))\bigr),\\
+ D_*/4&=Z_0-784\cdot4w\log(2\delta)+8w\cdot185.2\\
+    &\quad+28\bigl(2.05\lambda+
+        4w(\operatorname{arctanh}r_1+\log50)\bigr).
+ \end{aligned}
+\]
+In particular \(M_*>1288\) and \(D_*<27142\).
+
+\emph{Averaging over centres.}
+Put \(s=0.486,\ R^2=M_*/(2(1-s))\). For displacements \(X,Y\)
+from a common centre, scaled by \(1/R\) into the unit ball, put
+\[
+ h_X=\sqrt{1-|X|^2},\qquad t=X\cdot Y+h_Xh_Y.
+\]
+Lifting to the hemisphere gives \(2(1-t)\ge|X-Y|^2\).
+The transform of the distance term alone need not have the
+right sign at low frequencies. The cosine terms retained in
+the separation inequality supply shifted transforms to make
+up the deficit.
+Use the zonal polynomials \(P_j^d\) on the sphere in \(\mathbf R^d\),
+normalized at one. They start with \(1,t\) and satisfy
+\[
+ (j+d-2)P_{j+1}^d=(2j+d-2)tP_j^d-jP_{j-1}^d .
+\]
+Set
+\[
+ \begin{aligned}
+ q&=\sum_{j=0}^{11} C_j P_j^{181},\qquad f(t)=(t-s)g(t),\\
+ g(t)&=(175043+2591t-109455t^2+8095t^3+23727t^4)q(t)^2 .
+ \end{aligned}
+\]
+In order, the coefficients \(C_j\) are
+\[
+ \begin{array}{rrrr}
+ 1000&70986&2461539&55079645\\
+ 901222244&11224940168&113900728830&907635979408\\
+ 6241951637502&32737626809162&140825384035166&521701365178884
+ \end{array}
+\]
+The constant in the quartic exceeds the sum of the absolute
+coefficients of degrees one to three, so \(g\ge0\) on \([-1,1]\).
+For independent uniform \(X,Y\) in the ball define
+\[
+ L_p(x)=\frac{\mathbf E[h_X^4h_Y^4 p(t)
+                 e^{i\sqrt{x}(X_1-Y_1)}]}{(\mathbf E h_X^4)^2},
+ \qquad F=L_f,\quad G=L_g .
+\]
+The transform checks below give
+\begin{equation}\label{eq:bounds-transforms}
+ \begin{aligned}
+ G(x)&\ge0 &&(x\ge0),\\
+ G'(x)&\le0,\quad G''(x)\ge0 &&(0\le x\le110^2),\\
+ F(x)+0.5954 G(x+561.91)&\ge0 &&(0\le x\le85^2),\\
+ F(x)&\ge0 &&(x\ge85^2).
+ \end{aligned}
+\end{equation}
+
+Sum over ordered pairs of lattice points in a ball of radius \(R\)
+with weight \(h_X^4h_Y^4\) the expression
+\[
+ f(t)+\Psi(R(X-Y))g(t)/(2R^2).
+\]
+By \eqref{eq:bounds-distance} every distinct pair contributes at
+most zero. Averaging over a fundamental domain of centres, the
+diagonal is bounded above by
+\[
+ N\mathbf E[h_X^8]f(1)(1+D_*/M_*),\qquad
+ N=\frac{(\pi R^2)^{90}}{90!\operatorname{vol}(\Lambda)} .
+\]
+
+To bound the average below, expand each polynomial in \(X,Y,h_X,h_Y\)
+as a finite sum of separated products. For a character of the scaled
+lattice write its value at \(X-Y\) as \(e^{i\kappa\cdot(X-Y)}\)
+by choosing arguments on a basis. Multiply the two factors by
+opposite phases and periodize, including the ball cutoff and
+weights. Parseval on the torus of centres pairs the Fourier
+coefficients. Unfolding gives \(N\) times a uniform ball integral
+for each coefficient. The sum of products converges absolutely by
+Cauchy--Schwarz, uniformly bounded in the shift since the phases
+have modulus one. Thus after division by \(N^2(\mathbf E h_X^4)^2\)
+the polynomial \(p\) with this character contributes
+\[
+ \sum_\xi L_p(|\xi+\kappa|^2)
+\]
+by rotation invariance, over the dual of \(\Lambda/R\) in radians.
+In particular we may discard any part of the positive mixture
+multiplying \(g\) \emph{after} averaging, by \(G\ge0\).
+
+Retain the first complex log cosines. In \(\Psi/(2R^2)\) their
+total coefficient is at least \(B\) and their squared frequency is
+\(c\), where
+\[
+ B=\frac{4\cdot784\cdot16w^2(1-k^2\delta^2/2)}{2R^2\pi^2}>0.5954,
+ \qquad c=R^2 k^2\frac6{112}<561.91.
+\]
+Each complex coordinate occurs four times, \(u\) is half the log,
+and projection off the seven-coordinate mean gives \(6/7\).
+Likewise each real coordinate occurs twice with weight \(\gamma\).
+For the first four real cosines retain
+\[
+ B_i=\frac{4\cdot28\lambda A_i}{2R^2},\qquad
+ c_i=R^2 t_i^2\frac6{56\gamma}<110^2.
+\]
+At \(|\xi|\le85\) both complex shifts have length below 110.
+Convexity bounds their mean contribution per unit coefficient
+below by \(G(|\xi|^2+c)\). Monotonicity and
+\eqref{eq:bounds-transforms} now give nonnegativity after adding
+\(F(|\xi|^2)\). At larger frequencies each term is nonnegative.
+Keeping the zero frequency therefore gives
+\[
+ N\le\frac{\mathbf E h_X^8}{(\mathbf E h_X^4)^2}
+       \frac{f(1)(1+D_*/M_*)}{A},\qquad
+ A=F(0)+B G(c)+\sum_{i=1}^4 B_iG(c_i)>0 .
+\]
+
+\emph{Computing the transforms.}
+We give the reduction to finite sign tests, including the range
+\(x\ge85^2\). Expand \(f,g\) in \(P_j^{181}\).
+Write \((a)_j\) for the rising factorial and put
+\[
+ d_j(n)=\frac{2j+n-2}{n-2}\binom{n-3+j}j,\qquad
+ \phi_\nu(y)=\sum_{r\ge0}\frac{(-y/4)^r}{r!(\nu)_r}.
+\]
+For \(0\le l\le j\) write \(P_{j-l}^{181+2l}(h)=\sum_k p_{jlk}h^k\).
+The formula used in the check is
+\[
+ \begin{aligned}
+ L_{P_j^{181}}(x)&=\sum_{l=0}^j d_{jl}(x/4)^l
+                   \left(\sum_k p_{jlk} A_{lk}(x)\right)^2,\\
+ d_{jl}&=\frac{d_l(180)d_{j-l}(181+2l)(181/2)_l}
+               {d_j(181)(90)_l},\\
+ A_{lk}(x)&=\frac{\mathrm B(90+l,3+k/2)}{(90)_l\mathrm B(90,3)}
+                    \phi_{93+l+k/2}(x),
+ \end{aligned}
+\]
+where \(\mathrm B\) denotes the beta integral.
+
+To see the normalization, the space of degree \(j\) spherical
+harmonics in \(n\) variables has dimension \(d_j(n)\) by subtracting
+the dimension of the polynomials of degree \(j-2\) from that of
+degree \(j\), both homogeneous. Its reproducing kernel for probability
+measure is \(d_j(n)P_j^n\) of the inner product. Indeed by rotation
+invariance the kernel with one argument fixed solves the zonal
+equation
+\[
+ (1-t^2)y''-(n-1)ty'+j(j+n-2)y=0,
+\]
+whose polynomial solution normalized at one is given by the
+recurrence above. Integrating the diagonal fixes the multiplier.
+Write \(X=r\omega\). On the full sphere in \(\mathbf R^{181}\)
+an orthogonal basis in degree \(j\) consists of
+\[
+ r^l Y_l(\omega)P_{j-l}^{181+2l}(h),
+\]
+where \(Y_l\) runs over an orthonormal basis in degree \(l\)
+on the sphere in \(\mathbf R^{180}\). Substitution into
+\((1-h^2)\partial_h^2-180h\partial_h+(1-h^2)^{-1}\Delta_{S^{179}}\)
+gives eigenvalue \(-j(j+179)\), and the dimensions sum to
+\(d_j(181)\). Under full sphere measure \(r^2\) has beta law
+\((90,1/2)\). Weighting by \(r^{2l}\) contributes
+\((90)_l/(181/2)_l\) and shifts the dimension for the last
+coordinate to \(181+2l\). The squared norm of the remaining
+zonal there is \(1/d_{j-l}(181+2l)\) by the reproducing identity.
+This gives \(d_{jl}\) on summing the angular basis.
+
+For fixed \(r\) the angular integral of
+\(Y_l(\omega)\exp(i z\omega_1)\) is
+\[
+ Y_l(e_1)\frac{(iz/2)^l}{(90)_l}\phi_{90+l}(z^2).
+\]
+Indeed the moment tensor of order \(2m\) is the sum of all pair
+contractions divided by \(2^m(90)_m\), by invariance and taking
+traces. Harmonicity kills pairings within \(Y_l\), leaving
+\((l+2m)!/(2^m m!)\) pairings at order \(l+2m\) of the exponential.
+Now in the ball weighted by \(h_X^4\), \(r^2\) has beta law
+\((90,3)\). Integrating at \(z=r\sqrt x\) with \(r^l h_X^k\)
+gives the stated \(A_{lk}\) after removing \((i\sqrt{x}/2)^l\).
+The second ball variable supplies the conjugate.
+
+\emph{Finite sign checks.}
+On \([0,110^2]\) take Taylor polynomials through degree 440.
+The coefficient of \(x^m\) in either transform has absolute value
+at most \(2G(0)/(m!(90)_m)\), by averaging over the Fourier
+direction, using \(|X-Y|\le2\) and \(|f|\le2g\).
+For derivative order \(j\le2\) multiply this bound by
+\(m^j12100^{m-j}\). From \(m=441\) onward the ratios are below
+\(1/2\), and twice the first bound is below \(10^{-45}G(0)\).
+The interval calculation verifies positive Bernstein coefficients
+for \(G''\) and for \(F(x)+0.5954G(x+561.91)\) on the respective
+intervals of \eqref{eq:bounds-transforms}, after subtracting the
+error allowances. It also gives \(G'(110^2)<0,\ G(85^2)>0\).
+Here on rescaling to \([0,1]\) the Bernstein coefficient at
+index \(j\) of a monomial of degree \(k\le j\) in degree \(m\)
+is \(\binom jk/\binom mk\), and is zero for \(k>j\).
+This proves all required signs below \(85^2\) and the derivative
+bounds up to \(110^2\).
+
+For \(z=\sqrt x\ge85\) put \(u=2/z\). In each branch \(j,l\)
+the powers \(k=2a'+e\) have one parity \(e\in\{0,1\}\).
+With \(\nu=92+e/2\), the Bessel series gives
+\[
+ (z/2)^l A_{lk}(z^2)=
+ \frac{\Gamma(93)\Gamma(3+e/2)}{\Gamma(3)}
+ u^\nu (3+e/2)_{a'}u^{a'}J_{\nu+l+a'}(z).
+\]
+Expand \(J_{\nu+h}(z)\) in \(J_\nu(z),J_{\nu+1}(z)\) using
+coefficient vectors \(v_0=(1,0),v_1=(0,1)\) and
+\(v_{h+1}=(\nu+h)u v_h-v_{h-1}\), directly from the series.
+After removing the common squared factor for each parity, the
+transform is a quadratic form. Its matrix sums the outer products of
+\[
+ \sum_{k=2a'+e}p_{jlk}(3+e/2)_{a'}u^{a'}v_{l+a'}
+\]
+times \(d_{jl}\) and the signed zonal coefficient in degree \(j\).
+For both transforms and both parities the exact check gives
+positive first diagonal entry and determinant for \(0<u\le2/85\).
+After removing initial powers of \(u\), it checks positive
+endpoints and nonnegative Bernstein coefficients on successively
+bisected intervals. The numbers of intervals for the two tests are
+\((24,2),(28,5)\) for \(F\) and \((17,2),(17,2)\) for \(G\),
+even parity first. This proves \eqref{eq:bounds-transforms}.
+
+Finally \(h_X^2\) under uniform ball measure has beta law
+\((1,90)\). Substituting the resulting moments and the bound for
+\(N\) into \eqref{eq:bounds-volume} gives
+\[
+ 29^b H\le
+ \frac{29^3 \gamma^6 Q^6 7^{15}\mathcal L(1)}{64(2\pi)^{180}}
+ \frac{90!}{(\pi R^2)^{90}}
+ \frac{(4!/(91)_4) f(1)(1+D_*/M_*)}{(2!/(91)_2)^2 A}.
+\]
+Using the Taylor enclosures at \(0,c,c_i\) gives \(A>0\).
+With the two bounds for \(\log\mathcal L(1)\) in
+Proposition~\ref{prop:bounds-euler}, \(18.57\) and \(1.477475\),
+the right side is strictly below \(28.126\cdot29^{177}\)
+and \(21.772\cdot29^{172}\), respectively.
+\uses{lem:bounds-local,lem:bounds-ratio,prop:bounds-euler}\end{proof}

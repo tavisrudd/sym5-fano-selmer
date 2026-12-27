@@ -1,0 +1,5 @@
+Exact rational Bessel signs verified
+Degree-440 interval and remainder signs verified
+log L < 18.57: 29^b H < 28.126 * 29^177
+log L < 1.477475: 29^b H < 21.772 * 29^172
+Faithful product: log < 18.57 directly, < 1.477475 on the critical line

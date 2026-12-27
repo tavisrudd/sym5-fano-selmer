@@ -1,0 +1,16 @@
+\begin{proof}[Proof of Theorem~\ref{thm:selmer-29-bounds}]
+Let \(b=1\) for \(\rho=0\) and \(b=0\) otherwise.
+By Propositions~\ref{prop:bounds-euler} and~\ref{prop:bounds-packing},
+\(H<29^{d+1-b}\) with \(d=177\) directly and \(d=172\)
+using the Dedekind theorem. Since \(29^{a_0}\mid H\),
+\[
+ n=3+a_0-\rho\le d+3-b-\rho\le d+2 .
+\]
+When localization has full rank, the first unit coefficient
+vanishes and saves the missing factor of \(29\). Otherwise
+localization itself saves at least one dimension.
+
+The finite integral lattice maps modulo \(p\) into \(S[p]\)
+since \(H^0(\Q,D)=0\), and its rank is \(r\).
+Theorem~\ref{thm:saturated-29} supplies the two independent classes.
+\proves{thm:selmer-29-bounds}\uses{thm:saturated-29,lem:bounds-local,lem:bounds-ratio,prop:bounds-euler,prop:bounds-packing}\end{proof}

@@ -788,6 +788,57 @@
           "matched": "The twists at 29 are unramified and the representations crystalline. Three positive Tate weights contribute per coefficient dimension and the invariant term vanishes. Orthogonality is used on the untwisted pair."
         }
       ]
+    },
+    "arith-hecke-29": {
+      "citation": "ThornerZaman",
+      "pinpoint": "Section 2.2, (2.3)–(2.8), arXiv:1604.01750v2",
+      "used": "The completed Hecke factors are entire of order one, with zeros in the open critical strip. The functional equations and Hadamard products give the paired logarithmic derivative.",
+      "conventions": [
+        {
+          "aspect": "Primitivity and conductor",
+          "requirement": "Take a primitive nontrivial character and use the absolute discriminant of the base field times its conductor norm.",
+          "matched": "Each faithful character of the cyclic extension U/K is taken at its conductor. The base field has degree 30, and the conductor of each induced representation is 2⁶⁰ 11²⁸ 29³⁰."
+        },
+        {
+          "aspect": "Archimedean factors and duality",
+          "requirement": "Include the real parities in the gamma factors and pair each character with its inverse under the functional equation.",
+          "matched": "The two real places have opposite parities. Their factors give one complex gamma factor in addition to the fourteen complex places. The twelve faithful characters form six inverse pairs, giving 180 complex gamma factors and symmetry about 1/2."
+        }
+      ]
+    },
+    "arith-bmor": {
+      "citation": "BMOR",
+      "pinpoint": "Theorems 1.1 and 1.9, (1.9)–(1.11) and (1.18), arXiv:1802.00085v3",
+      "used": "For reduced residues d modulo 29, the absolute error in ψ(x;29,d) from x/28 is at most 2√x through 10¹³ and at most x/(840 log x) from 8 · 10⁹.",
+      "conventions": [
+        {
+          "aspect": "Counting function and residue classes",
+          "requirement": "Use the von Mangoldt weighted sum over all prime powers in a reduced residue class.",
+          "matched": "Each progression contains q^j congruent to d modulo 29, with weight log q and d nonzero. The Euler coefficients at 29 vanish."
+        },
+        {
+          "aspect": "Range",
+          "requirement": "Use the square-root estimate only for x at most x₂(29), and the large-x estimate beyond its stated threshold.",
+          "matched": "The smaller cutoff is 2³². Use the square-root estimate only through 8 · 10⁹, below x₂(29) = 10¹³. The estimate x/(840 log x) then covers the rest through 2⁵³, including the entire tail from 2³⁵."
+        }
+      ]
+    },
+    "arith-erh": {
+      "citation": "OpenAIERH",
+      "pinpoint": "Family 384, OAI.NumberTheory.ERH.extended_riemann_hypothesis in FormalConjectures.lean",
+      "used": "All zeros of the Dedekind zeta function of U in the open critical strip have real part 1/2. This input gives the estimate log ℒ(1) < 1.477475.",
+      "conventions": [
+        {
+          "aspect": "Continuation",
+          "requirement": "Use a number field and a function holomorphic off 1 agreeing with its Dedekind series for real part greater than one.",
+          "matched": "U is a number field of degree 840. Its usual Dedekind zeta function has the stated properties, with its value at 1 immaterial."
+        },
+        {
+          "aspect": "Open strip",
+          "requirement": "Apply the theorem only to zeros with real part strictly between zero and one.",
+          "matched": "The completed faithful factors have all their zeros in this strip. Each such zero is a zero of the Dedekind zeta function of U because every factor in the cyclic decomposition over K is holomorphic there."
+        }
+      ]
     }
   }
 }

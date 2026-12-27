@@ -903,6 +903,56 @@
       "conclusion": "Unconditional H^1_f = 0 and Sha^{BK}_5 = 0 on 54b1 (Sym^5, Sym^3) and 17a1 (Sym^3); unconditional dim_{F_5} H^1_f <= 2 on 79a1 (Sym^5, ord L = 2) and 73a1 (Sym^3, ord L = 2).",
       "cautions": "Verified in verification/selmer5/sym5_family_selmer5.gp, sym3_selmer5.gp, hecke5_family_cert.py, and hecke5_sym3_cert.py. Entirely outside Lean.",
       "statement_digest": "8cdb4b7d6dcd040f61f3f4043ca20c3b2cebfc8681f7fb0330870654f4510a29"
+    },
+    {
+      "manuscript_label": "thm:selmer-29-bounds",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "For E = 176c2 and p = 29, let T = Sym^5 T_p(E)(−2), V = T[1/p], D = V/T and S = H¹_f(ℚ,D). Write r for the rational Selmer dimension and n for dim S[p] over 𝔽_p.",
+      "hypotheses": "The local conditions on D are images from V. The lower bound uses the two saturated Fano classes. Both upper bounds use the ordinary class number ratio, the Euler estimates and the depth-nine unit lattice calculation.",
+      "conclusion": "2 ≤ r ≤ n ≤ 179 directly. The Dedekind zero theorem gives n ≤ 174.",
+      "cautions": "The finite part of S can contribute to S[p]. Neither estimate gives equality r = 2. This package has no Lean deduction of either bound.",
+      "statement_digest": "237a12751ce3fa2b1d96f39967dd651559a17dd63b1b3e7d94506a0d80108738"
+    },
+    {
+      "manuscript_label": "lem:bounds-local",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The degree-840 field U fixed by the kernel of θ over the line field K, its simultaneous norm-one units M₁ and the kernel of localization of S[29] at 29 of dimension a₀.",
+      "hypotheses": "The line character a gives θ = a⁻⁵ det³. The image and local conditions are those of 176c2. Write ρ = 3 − (n − a₀).",
+      "conclusion": "0 ≤ ρ ≤ 3 and a₀ is at most the dimension of the θ-equivariant ordinary class characters. The prime above 29 is totally and tamely ramified. For ρ = 0, global units congruent to one there are one modulo the square of the prime. Each prime over two has e = 6, f = 28 and v(α − 1) ≥ 4 for α in M₁ with v(2) = 6.",
+      "cautions": "The restriction to unramified characters uses the kernel of localization. The first unit grade vanishes under the full local image hypothesis. Neither argument has a Lean terminal here.",
+      "statement_digest": "ad20ec2ac45f5a54656b265b0e4591052ff88d307af47b8f4785682c82c344c9"
+    },
+    {
+      "manuscript_label": "lem:bounds-ratio",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "For U_d of degree d over K in U, write h_d for its ordinary class number, H = h₂₈ h₂/(h₁₄ h₄), L for the log unit lattice of U and P for orthogonal projection onto the faithful character spaces.",
+      "hypotheses": "Use doubled complex logarithms, Q = 2⁶⁰ 11²⁸ 29³⁰ and the product ℒ of the twelve faithful Hecke factors over K.",
+      "conclusion": "H is a positive integer divisible by 29^{a₀}, PL has rank 180 and H vol(PL) = 2⁻¹⁰² 7⁻¹⁵ Q⁶ (2π)⁻¹⁸⁰ ℒ(1).",
+      "cautions": "The projected lattice and the logarithms of simultaneous norm-one units require a separate index comparison. The class number and regulator formula is outside this Lean package.",
+      "statement_digest": "e6a1e4e195819fb7c3734fc5df0cd173e08d08fb205d55b2ff226d03dfec6c6a"
+    },
+    {
+      "manuscript_label": "prop:bounds-euler",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The real logarithm of ℒ(1) for the faithful characters of Gal(U/K).",
+      "hypotheses": "The direct estimate uses a compact transform on the whole strip, signed prime-power sums and explicit progression bounds. The sharper estimate applies the Dedekind zero theorem to U and uses the factorization of its zeta function over K.",
+      "conclusion": "log ℒ(1) < 18.57 directly and log ℒ(1) < 1.477475 with the Dedekind theorem.",
+      "cautions": "The external formal theorem controls zeros of Dedekind zeta functions. The passage to individual factors, explicit formula and interval sums have no Lean proof in this package.",
+      "statement_digest": "590ed588f15d29cda8ec69104e8b39bddf13cdc8462b49a9b1452ee84471bfa3"
+    },
+    {
+      "manuscript_label": "prop:bounds-packing",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The ordinary class number ratio H and the logarithms of simultaneous norm-one units congruent to one modulo the ninth power of the prime above 29.",
+      "hypotheses": "Put b = 1 if ρ = 0 and b = 0 otherwise. The index at depth nine is at most 29^{3−b}. Use the residue and phase inequalities, the verified Fourier bounds and the corresponding upper estimate for log ℒ(1).",
+      "conclusion": "H < 28.126 · 29^{177−b} directly and H < 21.772 · 29^{172−b} with the Dedekind theorem.",
+      "cautions": "Only the second inequality uses the sharper Euler estimate. The finite polynomial and interval checks are external to Lean, as is the packing argument.",
+      "statement_digest": "a25e8fc58df5b6e5c4b248b81df98ffb876b0533dc1e332574920d5270e12396"
     }
   ],
   "machinery": [

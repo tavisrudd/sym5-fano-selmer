@@ -6,6 +6,9 @@ folder accompanies the current manuscript. The DOI 10.5281/zenodo.24802771
 resolves to the latest released version. Each released version has its
 own DOI and version label.
 
+The [upper bounds at 29](bounds29/README.md) have a Rust replay with
+FLINT interval arithmetic and separate regeneration of the trace tables.
+From the paper root use `make -C verification/bounds29 check`.
 The [two-prime test at 29](detectors29/README.md) includes a separate
 manifest and replay for the two independent classes.
 The [five-adic Selmer and anticyclotomic supplement](selmer5/README.md)
