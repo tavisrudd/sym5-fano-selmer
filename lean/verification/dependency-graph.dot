@@ -61,7 +61,10 @@ digraph manuscript {
   "prop:integral-reciprocity" [fillcolor="#ffffff", tooltip="absent"];
   "prop:kummer-space" [fillcolor="#ffffff", tooltip="absent"];
   "prop:local-conditions" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:rank-support" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:rank-witness" [fillcolor="#ffffff", tooltip="absent"];
   "prop:reciprocal-pair" [fillcolor="#ffffff", tooltip="absent"];
+  "prop:strict-stop" [fillcolor="#ffffff", tooltip="absent"];
   "prop:sym5-projector" [fillcolor="#ffffff", tooltip="absent"];
   "prop:unit-kernel" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:actual-packet-comparison" [fillcolor="#ffffff", tooltip="absent"];
@@ -149,6 +152,8 @@ digraph manuscript {
   "cyclic-duality" [shape=note, fillcolor="#eeeeee"];
   "cyclic-finite" [shape=note, fillcolor="#eeeeee"];
   "cyclic-ramification" [shape=note, fillcolor="#eeeeee"];
+  "rank-comparison" [shape=note, fillcolor="#eeeeee"];
+  "rank-pairing" [shape=note, fillcolor="#eeeeee"];
   "selmer5-class" [shape=note, fillcolor="#eeeeee"];
   "selmer5-descent" [shape=note, fillcolor="#eeeeee"];
   "selmer5-family" [shape=note, fillcolor="#eeeeee"];
@@ -305,6 +310,7 @@ digraph manuscript {
   "cyclic-duality" -> "prop:cyclic-233" [style=dotted];
   "cyclic-finite" -> "lem:bounds-local" [style=dotted];
   "cyclic-finite" -> "prop:cyclic-233" [style=dotted];
+  "cyclic-finite" -> "prop:strict-stop" [style=dotted];
   "cyclic-ramification" -> "lem:bounds-local" [style=dotted];
   "cyclic-ramification" -> "prop:cyclic-233" [style=dotted];
   "def:cycles-AB" -> "prop:griffiths" [style=dashed];
@@ -466,6 +472,7 @@ digraph manuscript {
   "prop:class-number" -> "lem:packing" [style=solid];
   "prop:cyclic-233" -> "lem:bounds-local" [style=dashed];
   "prop:cyclic-233" -> "lem:bounds-local" [style=solid];
+  "prop:cyclic-233" -> "prop:strict-stop" [style=dashed];
   "prop:edge-maps" -> "def:fano-cycle" [style=dashed];
   "prop:edge-maps" -> "lem:calibration" [style=solid];
   "prop:edge-maps" -> "lem:fano-cohomology" [style=solid];
@@ -506,12 +513,15 @@ digraph manuscript {
   "prop:local-conditions" -> "prop:kummer-space" [style=solid];
   "prop:local-conditions" -> "thm:graph-functional" [style=dashed];
   "prop:local-conditions" -> "thm:sha-seven" [style=solid];
+  "prop:rank-witness" -> "prop:rank-support" [style=dashed];
   "prop:reciprocal-pair" -> "cor:cycles-in-selmer" [style=dashed];
   "prop:reciprocal-pair" -> "cor:cycles-in-selmer" [style=solid];
   "prop:reciprocal-pair" -> "cor:independence" [style=dashed];
   "prop:reciprocal-pair" -> "prop:independence" [style=solid];
   "prop:reciprocal-pair" -> "thm:saturated-29" [style=dashed];
   "prop:reciprocal-pair" -> "thm:selmer-basis" [style=dashed];
+  "prop:strict-stop" -> "prop:rank-support" [style=dashed];
+  "prop:strict-stop" -> "prop:rank-witness" [style=dashed];
   "prop:sym5-projector" -> "cor:cycles-in-selmer" [style=solid];
   "prop:sym5-projector" -> "prop:griffiths" [style=solid];
   "prop:sym5-projector" -> "prop:reciprocal-pair" [style=solid];
@@ -528,6 +538,9 @@ digraph manuscript {
   "prop:unit-kernel" -> "prop:class-number" [style=solid];
   "prop:unit-kernel" -> "thm:sha-seven" [style=solid];
   "prop:unit-kernel" -> "thm:upper-bound" [style=dashed];
+  "rank-comparison" -> "prop:rank-support" [style=dotted];
+  "rank-comparison" -> "prop:strict-stop" [style=dotted];
+  "rank-pairing" -> "prop:strict-stop" [style=dotted];
   "selmer5-class" -> "prop:five-class" [style=dotted];
   "selmer5-descent" -> "lem:five-local" [style=dotted];
   "selmer5-descent" -> "prop:five-upper" [style=dotted];
@@ -561,6 +574,7 @@ digraph manuscript {
   "thm:graph-functional" -> "thm:selmer-basis-5" [style=solid];
   "thm:saturated-29" -> "prop:cyclic-233" [style=dashed];
   "thm:saturated-29" -> "prop:cyclic-233" [style=solid];
+  "thm:saturated-29" -> "prop:strict-stop" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=solid];
   "thm:selmer-basis" -> "cor:cycles-units" [style=solid];

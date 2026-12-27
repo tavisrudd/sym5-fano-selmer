@@ -3633,3 +3633,319 @@
   {The constant in the angular frequencies and the Euclidean ball volume.}
   {}
   {proof-prop:bounds-packing}
+
+% subsec:rank-tests
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{p}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{T}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{V}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{D}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{S}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{S[p]}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{r}
+\ReaderUse{subsec:rank-tests}{thm:selmer-29-bounds}{n}
+\ReaderUse{subsec:rank-tests}{sec:introduction}{\Z}
+\ReaderUse{subsec:rank-tests}{sec:introduction}{G_{\Q,\Sigma}}
+\ReaderSymbol{subsec:rank-tests}{i}
+  {Torsion level}
+  {Index}
+  {The positive integer specifying the exponent $p^i$ in the torsion filtration.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\Z_p}
+  {Integers at 29}
+  {Ring}
+  {The ring of $p$-adic integers for $p=29$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{D_i}
+  {Finite coefficient module}
+  {Module}
+  {The subgroup $D[p^i]$ of $V/T$ killed by $p^i$.}
+  {}
+  {subsec:rank-tests}
+\ReaderAlias{subsec:rank-tests}{D_i}{D_2,D_{2i}}
+\ReaderSymbol{subsec:rank-tests}{\Sigma}
+  {Allowed places}
+  {Set}
+  {The bad primes $2$ and $11$, the coefficient prime $29$ and the real place.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\infty}
+  {Real place}
+  {Place}
+  {The archimedean place of $\Q$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{Z_i}
+  {Global classes at finite level}
+  {Group}
+  {The group $H^1(G_{\Q,\Sigma},D_i)$ with no local condition at $p$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{H_i}
+  {Local classes at finite level}
+  {Group}
+  {The group $H^1(\Q_p,D_i)$, free of rank six over $\Z/p^i$.}
+  {}
+  {subsec:rank-tests}
+\ReaderAlias{subsec:rank-tests}{H_i}{H_1,H_2}
+\ReaderSymbol{subsec:rank-tests}{F_i}
+  {Finite local condition}
+  {Subgroup}
+  {The intersection of $H_i$ with $H^1_f(\Q_p,D)$ in $H^1(\Q_p,D)$.}
+  {}
+  {subsec:rank-tests}
+\ReaderAlias{subsec:rank-tests}{F_i}{F_1,F_2}
+\ReaderSymbol{subsec:rank-tests}{X_i}
+  {Global image at 29}
+  {Subgroup}
+  {The image of localization $Z_i\to H_i$.}
+  {}
+  {subsec:rank-tests}
+\ReaderAlias{subsec:rank-tests}{X_i}{X_1,X_2}
+\ReaderSymbol{subsec:rank-tests}{C_i}
+  {Strict kernel}
+  {Subgroup}
+  {The classes in $Z_i$ whose localization at $p$ vanishes. Set $C_0=0$.}
+  {}
+  {subsec:rank-tests}
+\ReaderAlias{subsec:rank-tests}{C_i}{C_0,C_1,C_2,C_{i-1}}
+\ReaderSymbol{subsec:rank-tests}{S_i}
+  {Selmer group at finite level}
+  {Group}
+  {The subgroup $S[p^i]$ of the discrete Selmer group. Its classes in $Z_i$ localize into $F_i$.}
+  {}
+  {subsec:rank-tests}
+\ReaderAlias{subsec:rank-tests}{S_i}{S_1,S_2,S_{2i},S_{i+1}}
+\ReaderSymbol{subsec:rank-tests}{P_i}
+  {Residual classes lifting to the given level}
+  {Subspace}
+  {The image $p^{i-1}S_i$ in $S[p]$.}
+  {}
+  {prop:strict-stop}
+\ReaderAlias{subsec:rank-tests}{P_i}{P_2,P_{i+1}}
+\ReaderSymbol{subsec:rank-tests}{n_i}
+  {Dimension after lifting}
+  {Dimension}
+  {The dimension over $\F_p$ of the residual image $P_i$.}
+  {}
+  {prop:strict-stop}
+\ReaderAlias{subsec:rank-tests}{n_i}{n_2}
+\ReaderSymbol{subsec:rank-tests}{c_i}
+  {Growth of the strict kernel}
+  {Dimension}
+  {The dimension of $p^{i-1}C_i$ over $\F_p$. It vanishes exactly when $C_i=C_{i-1}$.}
+  {}
+  {prop:strict-stop}
+\ReaderAlias{subsec:rank-tests}{c_i}{c_2}
+\ReaderSymbol{proof-prop:strict-stop}{H^2}
+  {Second cohomology}
+  {Group}
+  {Continuous second Galois cohomology of the indicated field with the given coefficients.}
+  {}
+  {proof-prop:strict-stop}
+\ReaderSymbol{proof-prop:strict-stop}{x}
+  {Selmer class}
+  {Element}
+  {A class in $S_i$ tested against the scaled Cassels--Tate pairing.}
+  {}
+  {proof-prop:strict-stop}
+\ReaderSymbol{subsec:rank-tests}{R}
+  {Reduction of the global image}
+  {Subspace}
+  {The subspace $pX_2$ of $X_1$. The lift has no finite local condition at $p$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{J}
+  {Finite residual image}
+  {Subspace}
+  {The intersection $X_1\cap F_1$, the localization of $S_1$ at $p$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{I}
+  {Common residual image}
+  {Subspace}
+  {The intersection $R\cap J$. Its elements admit lifts to $X_2$ and to $F_2$, possibly different.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{m}
+  {Difference between the residual images}
+  {Dimension}
+  {The sum $\dim(R/I)+\dim(J/I)$, which vanishes exactly when $R=J$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\langle\, ,\,\rangle_i}
+  {Local Tate pairing}
+  {Pairing}
+  {The perfect symmetric pairing on $H_i$ with values in $p^{-i}\Z/\Z$. Inclusion is adjoint to reduction.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\omega}
+  {Pairing of two lifts}
+  {Alternating form}
+  {For $u,v\in I$, pair a lift of $u$ in $F_2$ with a lift of $v$ in $X_2$ by local Tate duality. The result is independent of the lifts.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderSymbol{prop:rank-witness}{x}
+  {Local witness}
+  {Element}
+  {An element of $X_2$. In the second test it is killed by $p$ and hence belongs to the included $H_1$.}
+  {}
+  {prop:rank-witness}
+\ReaderSymbol{prop:rank-witness}{y}
+  {Finite test class}
+  {Element}
+  {An element of $J$ paired with the witness in $H_1$.}
+  {}
+  {prop:rank-witness}
+\ReaderSymbol{proof-prop:rank-witness}{L}
+  {Finite image at level two}
+  {Subgroup}
+  {The intersection $F_2\cap X_2$, whose reduction $pL$ is the radical of $\omega$.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderSymbol{proof-prop:rank-witness}{u}
+  {First argument of the form}
+  {Element}
+  {A class in $I$ lifted to $F_2$ for the first argument of $\omega$.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderSymbol{proof-prop:rank-witness}{v}
+  {Second argument of the form}
+  {Element}
+  {A class in $I$ lifted to $X_2$ for the second argument of $\omega$.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderSymbol{proof-prop:rank-witness}{f_u}
+  {Finite lift}
+  {Element}
+  {A choice of lift in $F_2$ with $pf_u=u$.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderSymbol{proof-prop:rank-witness}{x_v}
+  {Lift in the global image}
+  {Element}
+  {For the indicated class in $I$, a lift in $X_2$ reducing to that class under multiplication by $p$.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderAlias{proof-prop:rank-witness}{x_v}{x_u}
+\ReaderSymbol{proof-prop:rank-witness}{\ell}
+  {Module length}
+  {Function}
+  {Length over $\Z_p$. A finite module of length $j$ has order $p^j$.}
+  {}
+  {proof-prop:rank-witness}
+\ReaderSymbol{subsec:rank-tests}{A}
+  {Fixed part of the finite condition}
+  {Subgroup}
+  {In the two algebraic models, the sum of the first axes of the first two hyperbolic pairs.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{e}
+  {Finite axis}
+  {Subgroup}
+  {The axis of the last hyperbolic pair included in the finite condition $A\oplus e$ in both models.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{e'}
+  {Complementary axis}
+  {Subgroup}
+  {The other axis of the last hyperbolic pair, paired with $e$ in both models.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{Q}
+  {Auxiliary primes}
+  {Set}
+  {A finite set of primes of good reduction outside $\Sigma$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{q}
+  {Auxiliary prime}
+  {Prime}
+  {A prime in $Q$ where the local condition may allow ramification.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\Q_q}
+  {Local field at an auxiliary prime}
+  {Field}
+  {The completion of $\Q$ at $q\in Q$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{N}
+  {Dimension of allowed ramification}
+  {Dimension}
+  {The dimension of $B$ over $\F_p$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{B}
+  {Allowed singular images}
+  {Subspace}
+  {A subspace of the direct sum over $q\in Q$ of $H^1(\Q_q,D_1)$ modulo unramified classes. Inclusion carries it into the level-two singular quotients.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\epsilon_*}
+  {Dimension of the evaluation kernel}
+  {Dimension}
+  {The dimension of the subspace of $pC_2$ whose unramified localizations at $Q$ pair trivially with all of $B$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{G_{\Q,\Sigma\cup Q}}
+  {Enlarged Galois group}
+  {Group}
+  {The Galois group of the maximal extension of $\Q$ unramified outside $\Sigma\cup Q$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{z}
+  {Global class giving a row}
+  {Element}
+  {A class in $H^1(G_{\Q,\Sigma\cup Q},D_2)$ whose singular image at $Q$ lies in the included copy of $B$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{b(z)}
+  {Singular coordinate}
+  {Element}
+  {The unique element of $B$ mapping to the singular image of $z$ at the auxiliary primes.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{\operatorname{loc}_p}
+  {Localization at the coefficient prime}
+  {Map}
+  {Restriction of global cohomology classes to the local Galois group at $p=29$.}
+  {}
+  {subsec:rank-tests}
+\ReaderSymbol{subsec:rank-tests}{K}
+  {Strict classes with Selmer lifts}
+  {Subspace}
+  {The intersection $C_1\cap P_2$. These strict residual classes admit Selmer lifts to level two.}
+  {}
+  {prop:rank-support}
+\ReaderSymbol{prop:rank-support}{t_{\max}}
+  {Rank of all attainable rows}
+  {Dimension}
+  {The dimension of the image of the row map in $B\oplus H_1/F_1$.}
+  {}
+  {prop:rank-support}
+\ReaderSymbol{prop:rank-support}{t}
+  {Rank of the chosen rows}
+  {Dimension}
+  {The dimension over $\F_p$ of the span of the selected attainable rows.}
+  {}
+  {prop:rank-support}
+\ReaderSymbol{prop:rank-support}{\epsilon}
+  {Evaluation bound}
+  {Number}
+  {Any upper bound for the kernel dimension $\epsilon_*$.}
+  {}
+  {prop:rank-support}
+\ReaderSymbol{proof-prop:rank-support}{x}
+  {Local class in the base condition}
+  {Element}
+  {A class in $H_2$ whose reduction lies in $F_1$.}
+  {}
+  {proof-prop:rank-support}
+\ReaderSymbol{proof-prop:rank-support}{y}
+  {Dual Selmer class}
+  {Element}
+  {A class in $S_2$ whose localization at $p$ lies in the included copy of $F_1$.}
+  {}
+  {proof-prop:rank-support}

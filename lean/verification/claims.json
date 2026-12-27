@@ -953,6 +953,36 @@
       "conclusion": "H < 28.126 · 29^{177−b} directly and H < 21.772 · 29^{172−b} with the Dedekind theorem.",
       "cautions": "Only the second inequality uses the sharper Euler estimate. The finite polynomial and interval checks are external to Lean, as is the packing argument.",
       "statement_digest": "a25e8fc58df5b6e5c4b248b81df98ffb876b0533dc1e332574920d5270e12396"
+    },
+    {
+      "manuscript_label": "prop:strict-stop",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The discrete fifth-power Selmer group S at 29, its strict subgroups Cᵢ at level i and the images Pᵢ of S[29ⁱ] in S[29].",
+      "hypotheses": "Use 176c2, the propagated finite conditions and the two saturated classes. Let nᵢ = dim Pᵢ and cᵢ = dim 29ⁱ⁻¹ Cᵢ.",
+      "conclusion": "2 ≤ r ≤ nᵢ ≤ 3 + cᵢ with nᵢ congruent to r modulo two. When Cᵢ equals the preceding strict group, r = nᵢ is two or three.",
+      "cautions": "The stopping hypothesis has not been verified at level two. No Lean proof of the finite pairings or the rank comparison is supplied.",
+      "statement_digest": "2227697e18151fa17aa360b9f8fe1897057e83675d0ca5d71f8795d0afc2e72d"
+    },
+    {
+      "manuscript_label": "prop:rank-witness",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The reduced relaxed image R = 29 X₂, residual finite image J and intersection I at 29.",
+      "hypotheses": "Use the self-annihilating images at both levels and the preceding stopping criterion.",
+      "conclusion": "3 + c₂ − n₂ is dim(R/I) + dim(J/I) plus the rank of an alternating form on I. When C₂ = C₁, rank two is equivalent to R ≠ J, detected by one of the two residual witnesses.",
+      "cautions": "The second pairing uses inverse inclusion of a local class killed by 29. Neither witness is exhibited for the curve. This criterion is outside Lean.",
+      "statement_digest": "8557fa617aaeea189843a0a4cfc6622cfbb27c334e538bd3a56482c272bce119"
+    },
+    {
+      "manuscript_label": "prop:rank-support",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Auxiliary singular directions B of dimension N, evaluation kernel of dimension ε* on 29 C₂, and K = C₁ ∩ P₂.",
+      "hypotheses": "Use level-two classes supported in the included B away from the fixed places. Append the residual localization modulo F₁. Take ε ≥ ε*.",
+      "conclusion": "The full rank is N + 3 − dim J − dim K + ε*. Rows of rank t give r ≤ n₂ ≤ N + 3 + ε − t − dim(J/I) − rank ω. The bound on n₂ is exact for full rank and ε = ε*. Even n improves the sufficient threshold.",
+      "cautions": "The rank counts only combinations with all exterior ramification cancelled. No such certificate deciding the rank or Lean verification is given.",
+      "statement_digest": "f2eab57f2b7dcb6033a4b21b1531761ea2bf8c356826ea05ffa18c2fb207ac68"
     }
   ],
   "machinery": [

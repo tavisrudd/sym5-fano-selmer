@@ -1,0 +1,264 @@
+\subsection{Distinguishing rank two from rank three}\label{subsec:rank-tests}
+
+A third class in \(S[p]\) need not come from a third rational
+direction. The image of the rational Selmer group in \(S\) is
+divisible. A finite summand of \(S\) can also contribute to
+\(S[p]\), but its classes eventually fail to lift. We give a test
+that can decide the rank already at \(p^2\). It uses only the
+finite local condition modulo \(p\). We have yet to verify its
+arithmetic hypotheses for \(176\mathrm{c}2\).
+
+We retain the notation of Theorem~\ref{thm:selmer-29-bounds}.
+For each \(i\ge1\) set \(D_i=D[p^i]\) and \(\Sigma=\{2,11,p,\infty\}\).
+Write \(G_{\Q,\Sigma}\) for the Galois group of the maximal extension
+unramified outside \(\Sigma\). Use the groups
+\[
+ Z_i=H^1(G_{\Q,\Sigma},D_i),\qquad H_i=H^1(\Q_p,D_i),\qquad
+ F_i=H_i\cap H^1_f(\Q_p,D).
+\]
+Write \(X_i\) for the image of localization \(Z_i\to H_i\) and
+\(C_i\) for its kernel. The preimage of \(F_i\) is \(S_i=S[p^i]\).
+Indeed the proof of Proposition~\ref{prop:cyclic-233} gives vanishing
+of the residual invariants globally and at \(p\), local acyclicity
+at two and eleven, and the unramified condition at all other finite
+places. These facts persist by filtration. Thus we can use inclusions
+in the discrete groups at \(p\) and globally. Reduction by one level
+is multiplication by \(p\) in these groups.
+
+\begin{proposition}[Stopping at a finite level]\label{prop:strict-stop}
+\coverage{absent}\uses{prop:cyclic-233,thm:saturated-29}
+\imports{cyclic-finite,rank-comparison,rank-pairing}
+\ReaderCites{BlochKato,MazurRubinSystems,MorganSmithFinite,NekovarSelmerComplexes}
+Put \(P_i=p^{i-1}S_i\), \(n_i=\dim_{\F_p}P_i\) and
+\(c_i=\dim_{\F_p}p^{i-1}C_i\). Then
+\[
+          2\le r\le n_i\le 3+c_i,\qquad n_i\equiv r\pmod 2 .
+\]
+If \(C_i=C_{i-1}\), with \(C_0=0\), then \(r=n_i\in\{2,3\}\).
+\end{proposition}
+
+\begin{proof}
+The alternating form on \(T\) induced by the Weil pairing is perfect
+since \(5!\) is a unit. Local duality gives a perfect symmetric Tate
+pairing on \(H_i\), with inclusion adjoint to reduction. The local
+invariant vanishing also gives \(H^2(\Q_p,T)=0\). Hence \(H_i\) is
+free of rank six over \(\Z/p^i\) by the local Euler characteristic.
+By \cite[Proposition~3.8 and Corollary~3.8.4]{BlochKato} the rational
+finite space is its own annihilator and has dimension three.
+Intersecting with the integral lattice and reducing gives \(F_i\),
+a self-annihilating free summand of rank three.
+
+Compare the zero and full conditions at \(p\) by Poitou--Tate
+duality \cite[Theorem~2.3.4]{MazurRubinSystems}. The other conditions
+are self-annihilating, so \(X_i=X_i^\perp\). In particular
+\[
+                 |Z_i|=p^{3i}|C_i|.
+\]
+Taking ratios at consecutive levels, starting with trivial groups
+at level zero, gives \(\dim_{\F_p}p^{i-1}Z_i=3+c_i\). This proves
+the upper bound.
+
+The groups \(P_i\) decrease to a space of dimension \(r\).
+Indeed \(S[p]\) is finite, so the compact dual of \(S\) is finitely
+generated over \(\Z_p\). Only the divisible summands survive in
+the intersection. The inverse limit of the \(S_i\) under multiplication
+by \(p\) imposes the integral finite condition on \(H^1(G_{\Q,\Sigma},T)\),
+since at \(p\) the limit of the \(F_i\) is the finite lattice.
+The invariant groups are finite, so their derived inverse limit
+vanishes. Inverting \(p\) gives \(H^1_f(\Q,V)\), of dimension at
+least two by Theorem~\ref{thm:saturated-29}.
+
+For the parity assertion compare the filtration in
+\cite[Lemma~10.6.5]{NekovarSelmerComplexes}. We give the finite
+argument. Equip
+\[
+       0\longrightarrow D_i\longrightarrow D_{2i}
+          \xrightarrow{p^i} D_i\longrightarrow0
+\]
+with the indicated Selmer conditions. The first condition is the
+pullback and the last is the image. At \(p\) this follows from
+the finite lattice. At good primes away from \(p\), restriction
+to inertia detects ramification and the unramified groups are
+Frobenius coinvariants, so reduction is onto.
+By \cite[Theorem~1.3]{MorganSmithFinite} the sequence gives a
+Cassels--Tate pairing on \(S_i\) with both kernels \(p^i S_{2i}\).
+The polarization identifies the sequence with its dual. Its
+transpose is its negative, so duality and naturality in that
+theorem make the pairing skew-symmetric, hence alternating.
+
+Multiply the pairing by \(p^{i-1}\). A class \(x\in S_i\) is in
+the radical precisely when \(p^{i-1}x\in p^i S_{2i}\). Since the
+left side is killed by \(p\), this is equivalent to
+\(p^{i-1}x\in p^i S_{i+1}=P_{i+1}\). Thus \(P_i/P_{i+1}\)
+has a perfect alternating pairing. All losses are even.
+When \(C_i=C_{i-1}\) we have \(c_i=0\), leaving only two
+consecutive possibilities for \(n_i\) and \(r\).
+\end{proof}
+
+At level two compare two subspaces of \(X_1\). The first records
+which local images lift globally with no condition at \(p\).
+The second records which local images are finite. Put
+\[
+ R=pX_2,\qquad J=X_1\cap F_1,\qquad I=R\cap J,\qquad
+ m=\dim(R/I)+\dim(J/I).
+\]
+Here and below dimensions are over \(\F_p\). Write
+\(\langle\, ,\,\rangle_i\) for the local Tate pairing on \(H_i\),
+valued in \(p^{-i}\Z/\Z\).
+
+\begin{proposition}[Two residual witnesses]\label{prop:rank-witness}
+\coverage{absent}\uses{prop:strict-stop}\ReaderCites{CesnaviciusParity}
+There is an alternating form \(\omega\) on \(I\) such that
+\[
+               3+c_2-n_2=m+\operatorname{rank}\omega .
+\]
+Suppose \(C_2=C_1\). Then \(r=3\) if \(R=J\) and \(r=2\)
+otherwise. In the latter case exactly one of the following occurs.
+\begin{enumerate}
+\item Some \(x\in X_2\) has \(px\notin F_1\).
+\item Some \(x\in X_2\) has \(px=0\) and
+\(\langle y,x\rangle_1\ne0\) for some \(y\in J\).
+\end{enumerate}
+In the second test we view \(x\) in \(H_1\) by inverting
+inclusion. Its reduction is zero.
+\end{proposition}
+
+\begin{proof}
+Adjointness and \(X_2=X_2^\perp\) give \(X_2\cap H_1=R^\perp\)
+inside \(H_1\). Put \(L=F_2\cap X_2\). Then
+\[
+        L[p]=F_1\cap R^\perp,\qquad
+        \dim L[p]=3-\dim(R/I)
+\]
+since \(F_1^\perp=F_1\) and \(R\cap F_1=I\).
+
+Use the three self-annihilating subgroups \(F_2,X_2,H_1\) of
+\(H_2\), as in the proof of \cite[Lemma~5.9.2]{CesnaviciusParity}.
+For \(u,v\in I\) choose \(f_u\in F_2\) and \(x_v\in X_2\)
+with \(pf_u=u\), \(px_v=v\). Set
+\[
+              \omega(u,v)=\langle f_u,x_v\rangle_2 .
+\]
+Changes of lifts belong to \(F_1\) and \(R^\perp\), respectively,
+so adjointness makes this well defined. The values are killed by
+\(p\). The squares of \(f_u,x_u,f_u-x_u\) vanish by isotropy of
+the three subgroups. Symmetry and odd \(p\) give \(\omega(u,u)=0\).
+
+Subtracting \(x_u\) from \(f_u\) gives
+\(\omega(u,v)=\langle f_u-x_u,v\rangle_1\). Thus \(u\) is in the
+radical exactly when
+\[
+                 f_u-x_u\in I^\perp=F_1+R^\perp .
+\]
+This is exactly the freedom to make the lifts equal. Hence the
+radical is \(pL\). Write \(\ell\) for length over \(\Z_p\).
+Comparing the localization images of \(S_2,S_1\) gives
+\[
+ n_2-c_2=\ell L-\dim J
+   =3-\dim(R/I)+\dim I-\operatorname{rank}\omega-\dim J .
+\]
+If \(c_2=0\), Proposition~\ref{prop:strict-stop} gives \(n_2=r\ge2\).
+The even rank of \(\omega\) must vanish. The two tests detect
+\(R\not\subseteq J\) and \(J\not\subseteq R\), respectively,
+and \(m\le1\).
+\end{proof}
+
+\emph{Why the order alone can fail.}
+Consider two algebraic models. Take six copies of \(\Q_p/\Z_p\)
+with hyperbolic pairings at each finite level. Let \(A\) be the
+sum of the first axes of the first two pairs and \(e,e'\) the
+axes of the last pair. Take \(A\oplus e\) as finite condition.
+Map a group \((\Q_p/\Z_p)^3\oplus\Z/p\) to the six copies.
+The first two factors map identically onto \(A\). Send the third
+by multiplication by \(p\) onto \(e\) and the last isomorphically
+onto \(e'[p]\). In the second model interchange the two targets
+\(e,e'\), keeping the finite condition fixed.
+
+Restrict to \(p^i\)-torsion at each level. The last two image
+lengths are \(i-1\) and \(1\) in some order, so the image is
+self-annihilating. Both models have the same image at level two,
+\(C_2=C_1\) of order \(p\), \(|S_2|=p^6\) and \(R=A[p]\).
+In the first \(J=R\) and the finite preimage has corank three.
+In the second \(J=R\oplus e[p]\) and the preimage has corank two
+with finite summand \((\Z/p)^2\). Only the second witness can
+distinguish them.
+
+\emph{Allowing ramification at auxiliary primes.}
+There is also a sufficient test without assuming \(C_2=C_1\).
+Let \(Q\) be a finite set of good primes outside \(\Sigma\).
+At \(q\in Q\) call the quotient of \(H^1(\Q_q,D_i)\) by its
+unramified subgroup the singular quotient. Inclusion from level
+one to two is injective on these quotients by restriction to
+inertia. Choose an \(N\)-dimensional subspace \(B\) of the sum of
+the residual singular quotients. Local duality pairs \(B\) with
+the unramified localizations at \(Q\). Let \(\epsilon_*\) be the
+dimension of the kernel of this evaluation on \(pC_2\).
+
+Take classes of \(H^1(G_{\Q,\Sigma\cup Q},D_2)\) whose singular
+images at \(Q\) lie in the included \(B\). For each such class
+\(z\) record the row
+\[
+             (b(z),\,p\operatorname{loc}_p z\bmod F_1)
+                     \ \in B\oplus H_1/F_1 ,
+\]
+where \(b(z)\) is its singular image read back in \(B\).
+
+\begin{proposition}[A rank bound from auxiliary primes]\label{prop:rank-support}
+\coverage{absent}\uses{prop:strict-stop,prop:rank-witness}\imports{rank-comparison}
+\ReaderCites{MazurRubinSystems}
+Put \(K=C_1\cap P_2\). The rank of all attainable rows is
+\[
+            t_{\max}=N+3-\dim J-\dim K+\epsilon_* .
+\]
+For any list of rows of rank \(t\) and any \(\epsilon\ge\epsilon_*\),
+\[
+     r\le n_2\le N+3+\epsilon-t-\dim(J/I)-\operatorname{rank}\omega .
+\]
+The upper bound on \(n_2\) is exact for \(t=t_{\max}\) and
+\(\epsilon=\epsilon_*\). Thus \(t\ge N+1+\epsilon\) alone proves
+rank two. If \(n\) is even, \(t\ge N+\epsilon\) suffices.
+\end{proposition}
+
+\begin{proof}
+Use \cite[Theorem~2.3.4]{MazurRubinSystems} with the base condition
+\(\{x\in H_2:px\in F_1\}\) at \(p\) and unramified conditions at
+\(Q\). Enlarge to the full groups at \(p\) and \(Q\). In the
+quotient of local conditions restrict to \(B\oplus H_1/F_1\).
+Intersecting an annihilator with this subspace amounts to
+restricting the dual functionals to it. This allows \(B\) to mix
+different primes. The dual base Selmer group is
+\[
+             \{y\in S_2:\operatorname{loc}_p y\in F_1\}
+\]
+by adjointness. Multiplication by \(p\) maps this group onto \(K\)
+with kernel \(S_1\). The dual row coordinates are evaluation on
+\(py\) at \(Q\) and the localization of \(y\) read in \(F_1\).
+Their common kernel consists of \(y\in C_2\) with \(py\) in the
+evaluation kernel. Its length is \(\dim C_1+\epsilon_*\).
+The dual image therefore has dimension
+\(n+\dim K-\dim C_1-\epsilon_*=\dim J+\dim K-\epsilon_*\).
+
+The attainable rows are its exact annihilator. This gives the
+formula. Localization on \(P_2\) has kernel \(K\) and image
+\(p(F_2\cap X_2)\), the radical of \(\omega\) by the proof of
+Proposition~\ref{prop:rank-witness}. Thus
+\[
+       n_2=\dim K+\dim J-\dim(J/I)-\operatorname{rank}\omega .
+\]
+Substitute for \(\dim K\) to get the bound and equality.
+For the last assertion use \(r\equiv n\pmod 2\)
+from Proposition~\ref{prop:strict-stop}.
+\end{proof}
+
+In particular the second witness can reduce the required row rank.
+The pairing of \(J\) with \(X_2\cap H_1=R^\perp\) has left kernel
+\(I\), so even a partial pairing matrix gives a lower bound on
+\(\dim(J/I)\). The first witness already contributes a row at \(p\)
+with zero singular coordinates at \(Q\).
+
+All ramification outside the allowed subspace must cancel before
+counting rows. If the additional singular coordinates form a block
+of columns, subtract its rank from the rank of the whole matrix.
+The difference is the rank on combinations killing that block.
+Only the evaluation kernel on \(pC_2\) needs to be bounded, even
+when \(C_1\) is larger. No such rank certificate is known here.

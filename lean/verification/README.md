@@ -1,7 +1,11 @@
 # Claim audit
 
-Of 73 claims, 60 are absent, 11 are fragments, 0 are conditional deductions
+Of 76 claims, 63 are absent, 11 are fragments, 0 are conditional deductions
 and 2 are complete. Of 219 reviewer terminals, 101 are auxiliary results.
+
+The three finite rank tests at 29 are also outside Lean. Whether the
+strict group stops growing at level two or the auxiliary rows reach
+the required rank remains open for this curve.
 
 The five statements on the upper bound at 29 have no terminals in this
 package. The direct bound of 179 uses the full zero strip. The bound of

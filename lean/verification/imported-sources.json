@@ -789,6 +789,30 @@
         }
       ]
     },
+    "rank-comparison": {
+      "citation": "MazurRubinSystems",
+      "pinpoint": "Theorem 2.3.4(i)–(ii)",
+      "used": "The images for nested local conditions and the reversed dual conditions are exact annihilators.",
+      "conventions": [
+        {
+          "aspect": "Local quotients at several places",
+          "requirement": "Take complementary local conditions on the Tate dual and pair the full quotients.",
+          "matched": "The alternating polarization gives self-duality. Compare strict and full at 29. For auxiliary support compare the inverse image of F₁ with full at 29 and take the full conditions at the good primes before restricting the comparison to the included B. The dual of the base condition at 29 is the included F₁."
+        }
+      ]
+    },
+    "rank-pairing": {
+      "citation": "MorganSmithFinite",
+      "pinpoint": "Definition 1.1, (1.9) and Theorem 1.3, arXiv:2103.08530v3",
+      "used": "Both kernels, duality and naturality of the finite Cassels–Tate pairing.",
+      "conventions": [
+        {
+          "aspect": "Selmer conditions on the short exact sequence",
+          "requirement": "Use the pullback and image of the middle conditions on the first and last terms.",
+          "matched": "For Dᵢ in D₂ᵢ and the quotient Dᵢ, the finite lattice gives both identities at 29. Inertia and Frobenius coinvariants give them at good primes. The remaining local H¹ groups vanish. The alternating polarizations take the sequence to its dual and transpose with a minus sign."
+        }
+      ]
+    },
     "arith-hecke-29": {
       "citation": "ThornerZaman",
       "pinpoint": "Section 2.2, (2.3)–(2.8), arXiv:1604.01750v2",

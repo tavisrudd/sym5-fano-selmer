@@ -20,7 +20,10 @@ Adding the test at 971 gives a saturated rank-two summand at 29. We bound
 the dimension of the discrete Selmer group’s 29-torsion by 179 directly
 and by 174 using the Dedekind zero theorem of OpenAI. Packing unit
 logarithms bounds the part of the class number belonging to the faithful
-characters of a cyclic extension. The proofs are computer-assisted.
+characters of a cyclic extension. If the kernel of localization at 29
+stops growing from level one to level two, two residual local images
+distinguish rank two from rank three. Applying this test to the curve
+remains open. The proofs are computer-assisted.
 
 The quadratic transfer theorem applies at primes ℓ ≥ 29 for which
 ℓ − 1 has a prime divisor ≥ 7 and (ℓ − 1)/gcd(ℓ − 1, 10) > 7.
