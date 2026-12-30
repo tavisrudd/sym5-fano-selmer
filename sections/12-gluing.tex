@@ -1,0 +1,255 @@
+\section{An explicit strict lifting obstruction}\label{sec:strict-gluing}
+
+The two-field descent detects residual classes. We now give an independent
+criterion for whether such a class lifts \emph{strictly} at $29$ to level
+$29^2$. A lift on the old line has one new scalar digit, but that digit must
+be compatible on all thirty conjugate lines. The compatibility obstruction
+has 24-dimensional coefficients. The construction also explains why local representatives
+alone generally do not determine the answer.
+
+Put $p=29$, $M=\operatorname{Sym}^5 E[p]\det^{-2}$ and
+$T_2=\operatorname{Sym}^5 E[p^2]\det^{-2}$. Let
+$G=G_{\Q,\Sigma}$ for $\Sigma=\{2,11,p,\infty\}$, and let $B=G_K$
+with the induced ramification condition, where $K$ is the line field of
+Theorem~\ref{thm:elliptic-descent}. A class is \emph{strict} if its
+localization at $p$ is zero. Write $L$ for the strict residual classes
+whose unramified evaluation at $1741$ is zero. This prime gives
+a two-dimensional evaluation space by Remark~\ref{rem:anticyclotomic-29}.
+In the notation of Section~\ref{subsec:rank-tests} we seek
+$L\cap pC_2$. This is the kernel on $pC_2$ in
+Proposition~\ref{prop:rank-support} when the auxiliary set is
+$\{1741\}$ and we take the full singular quotient, by local duality.
+We impose the evaluation condition on the residual class only. Let
+$\beta_2$ be the connecting map for $0\to M\to T_2\to M\to0$
+in the cohomology of the shifted cone of restriction at $p$.
+A degree-one cocycle there consists of a global cocycle and a local
+primitive. Since $-I$ occurs in the local image by nonsplit
+inertia, local invariants vanish. Degree one therefore identifies
+with strict classes, and exactness identifies the kernel of
+$\beta_2$ with the image of strict level-two classes.
+
+\begin{theorem}[Strict gluing on the line field]\label{thm:strict-gluing}
+\coverage{absent}\uses{thm:elliptic-descent,prop:strict-stop}
+Let $x\in L$. There is a $B$-module $J$ of order $p^3$ and an exact
+sequence $0\to\theta\to J\to P\to0$, with $\dim P=2$, such that
+$x$ has a strict lift to $H^1(G,T_2)$ if and only if both conditions hold.
+\begin{enumerate}
+\item Its image in $H^1(B,P)$ has a lift to $H^1(B,J)$ that is strict at
+      the unique place of $K$ above $p$.
+\item The gluing class defined below vanishes after adding one strict
+      correction from $H^1(B,\theta)$.
+\end{enumerate}
+If $b_1$ is the rank of the first obstruction on $L$ and $b_2$ is the
+rank of the second on its kernel, then
+\[
+ \dim\ker(\beta_2|_L)=\dim L-b_1-b_2.
+\]
+The same two-stage criterion without the strict conditions applies after
+adjoining finitely many good primes to $\Sigma$.
+\end{theorem}
+
+\begin{proof}
+Choose $X,Y$ in $E[p^2]$ with $X$ reducing to the chosen line. For
+$g\in B$ write $gX=aX+pcY$, $gY=bX+dY$ and $\Delta=ad-pbc$.
+Retain the coefficient $s$ of $Y^5$ modulo $p^2$ and the coefficient
+$t$ of $XY^4$ modulo $p$, suppressing the determinant twist in the
+monomials. The other coefficients form a stable kernel, and
+\begin{equation}\label{eq:strict-jet-action}
+ s'=\Delta^{-2}(d^5s+pcd^4t)\pmod{p^2},\qquad
+ t'=\Delta^{-2}(5bd^4s+ad^4t)\pmod p.
+\end{equation}
+Thus $pJ=\theta$, where $\theta=d^5\Delta^{-2}\bmod p$, and
+$P=J/pJ$. The projection $M\to P$ is the derivative in the frame
+$Y,X/5$; in particular $P\simeq A[p]\chi^{-1}$ in the notation of
+Theorem~\ref{thm:elliptic-descent}. The term involving $c$ in
+\eqref{eq:strict-jet-action} records the movement of the lifted line.
+
+For the first test, if $(s_0,t)$ is the projected cocycle and $S_0$ is
+any lift of $s_0$ to $\Z/p^2$, the scalar defect is
+\[
+ k(g,h)=\frac{S_0(g)+A_gS_0(h)-S_0(gh)}p+C_gt(h),\qquad
+ A_g=d_g^5\Delta_g^{-2},\quad C_g=c_gd_g^4\Delta_g^{-2}.
+\]
+It is computed modulo $p$. A correction $u$ must satisfy
+$d_\theta u=-k$. For a strict lift, choose a local primitive of
+$(s_0,t)$, lift it to $J$, and require the corrected local cocycle to be
+a coboundary. Thus we use the connecting class in the shifted cone
+over $K$ for the first obstruction. Its absolute image is $[k]$. By vanishing of global and local invariants of $P$, the classes
+of differences between strict solutions form the strict
+subgroup of $H^1(B,\theta)$.
+
+Induce the sequence to $G$, writing $I=\operatorname{Ind}_B^G\theta$,
+$N=\operatorname{Ind}_B^G P$ and $Z=\operatorname{Ind}_B^G J$. Quintic
+evaluation and its derivative give a diagram
+\[
+\begin{array}{ccccccccc}
+0&\longrightarrow&M&\longrightarrow&T_2&\longrightarrow&M&\longrightarrow&0\\
+ &&\downarrow&&\downarrow&&\downarrow&&\\
+0&\longrightarrow&I&\longrightarrow&Z&\longrightarrow&N&\longrightarrow&0.
+\end{array}
+\]
+Both outer vertical maps are injective: a homogeneous quintic or both
+of its derivatives cannot vanish on all thirty projective lines unless
+it is zero. Put $Q=I/M$, of dimension $24$. The central element $-1$
+acts negatively on the residual terms and their quotients, both globally
+and locally at $p$; their invariants therefore vanish.
+
+By Shapiro a strict first-stage lift gives a strict class in
+$H^1(G,Z)$. Subtract a lifted coboundary from its representative $z$
+so that its
+reduction is exactly the image of a cocycle representing $x$. For any
+cochain $X_2$ lifting $x$, the difference $z-\iota X_2$ is $I$-valued.
+Its reduction modulo $M$ is a $Q$-cocycle. Indeed the differential of $X_2$
+takes values in the left copy of $M$. Changing $X_2$ adds only
+an $M$-cochain to the difference. For fixed $x$ two normalizations
+in one class differ by a coboundary with primitive in $I$ since
+$N^G=0$. A change of representative of $x$ can be lifted as a
+$T_2$-coboundary on both sides. A strict correction changes it by the corresponding
+image of $H^1(B,\theta)$. Vanishing modulo those images is necessary
+for a strict $T_2$-lift. Conversely, after the correction subtract a lifted
+coboundary to make $z$ take values in $T_2$. The quotient $Z/T_2$ has no
+local invariants, so a lift strict over the unique place above $p$ is
+strict over $\Q_p$. This proves the equivalence. The rank formula is
+rank--nullity for the two successive additive obstructions. Multiplying a
+first-stage lift by $p$ changes the second obstruction only by an
+element of $M$.
+\uses{thm:elliptic-descent,prop:strict-stop}
+\end{proof}
+
+\subsection{Reflected values and the local ambiguity}\label{subsec:gluing-local}
+
+Use the determinant bracket to write $I$ as homogeneous functions
+of degree five on nonzero vectors with determinant twist three.
+Write $I'$ for the analogous space of degree $23$ and twist $26$.
+There is an equivariant reflected map $Q\hookrightarrow I'$ given, in
+homogeneous coordinates, by the line sum
+\[
+ f\longmapsto\bigl(v\longmapsto\sum_{\ell}f(v_\ell)[v_\ell,v]^{23}\bigr),
+\]
+where $v_\ell$ is any nonzero representative. The total degree in
+$v_\ell$ is $28$, so scaling has no effect. For fixed $v$ choose
+affine representatives with bracket one, leaving out the line of
+$v$. Every quintic sums to zero on this affine line in characteristic
+$29$. The powers of $24$ distinct linear forms to degree $23$
+span the binary forms of degree $23$ by Vandermonde and the
+nonvanishing binomial coefficients. Thus the kernel on $I$ is
+exactly $M$.
+For a good prime $q\ne p$ satisfying
+\begin{equation}\label{eq:reflected-filter}
+ a_q q^5\equiv1+q^{11}\pmod p,
+\end{equation}
+exclude the case $q\equiv1\pmod p$ and
+$p^2\mid q+1-a_q$. At a retained prime choose a fixed line for the
+reflected character (the multiplier on the value in $I'$ is one),
+consistent frames for every column, and a common
+global normalization of the jet cocycles. In a determinant frame choose
+$r,v$ with $[v,r]=1$, and let $s_t$ be the $s$-coordinate at the
+complementary line $v+tr$, with $t$ running through zero and the
+Teichm\"uller units modulo $p^2$. Take $s_t$ from $z$ evaluated
+at arithmetic Frobenius, transporting the jet to this lifted vector
+before taking its value. The reflected value is
+\begin{equation}\label{eq:reflected-carry}
+             \frac{\sum_t s_t}{p}-s_0\pmod p.
+\end{equation}
+Indeed the sum of the values of a quintic on these lines is $p$ times
+its value at $v$ modulo $p^2$. The first five positive Teichm\"uller
+power sums vanish. The subtraction in \eqref{eq:reflected-carry} is
+therefore essential. Corrections must be evaluated in the same frames.
+No numerical obstruction rank is asserted here.
+
+The need for a common normalization can be tested locally.
+
+\begin{theorem}[Local ambiguity]\label{thm:gluing-local-ambiguity}
+\coverage{absent}\uses{thm:strict-gluing}\evidence{relative29}
+Let $g$ be
+a good Frobenius acting on $Z$, and write subscripts $g$ for
+coinvariants. Even after fixing the reduction of a representative as a
+cochain, its possible changes in the gluing coordinate form the image
+of
+\begin{equation}\label{eq:gluing-ambiguity}
+                 N^g\longrightarrow I_g\longrightarrow Q_g,
+\end{equation}
+where the first map sends a fixed vector to $(g-1)$ on any lift to $Z$.
+For a retained prime with $q\not\equiv1\pmod p$, put
+$k=\operatorname{ord}_p(q)$. The image in
+\eqref{eq:gluing-ambiguity} is zero precisely when $g^k=1$ on
+$E[p^2]$, and otherwise is all of $Q_g$; moreover
+\begin{equation}\label{eq:gluing-local-dimension}
+              \dim Q_g=\frac{28}{k}-\left\lfloor\frac5k\right\rfloor.
+\end{equation}
+For a retained prime with $q\equiv1\pmod p$ the residual Frobenius is
+nontrivial unipotent, $\dim Q_g=1$, and the ambiguity is all of $Q_g$.
+These are local changes of representative; they need not arise from a
+globally normalized cocycle.
+\end{theorem}
+
+\begin{proof}
+The unramified class fixes the value of $z$ modulo $(g-1)Z$.
+Adding $(g-1)b$ preserves its reduction exactly when $b$ reduces
+to a fixed vector in $N$. This gives \eqref{eq:gluing-ambiguity}.
+
+In the distinct-root case choose eigenvectors $X,Y$ modulo $p^2$
+with roots $a,d$ reducing to $q^{-5},q^6$. These are distinct
+since $\gcd(11,28)=1$. The line of $Y$ has reflected multiplier one.
+At $X+tY$ use Teichm\"uller $t$. The action on values is pullback by
+$t\mapsto at/d$ with multiplier $d^5/q^2$. Write
+$d^5/q^2=1+pD$ and $d/a=[d/a](1+pH)$, with brackets denoting
+Teichm\"uller lift here. On each affine orbit a fixed jet has
+constant value $s$, and on each nonzero orbit its logarithmic
+derivative $t f'(t)$ is independently constant. Taylor expansion
+gives the orbit sum of $Ds-Ht f'(t)$ in $I_g$. At infinity the value
+multiplier reduces to $q\ne1$, so there is no coordinate there.
+
+All orbit lengths are units. If $D\ne0$ the values fill $I_g$.
+If $H\ne0$ the derivatives fill the nonzero orbits, and the
+constant polynomial supplies the origin modulo $M$.
+Vanishing of $H$ gives equal principal digits of $a,d$, whence
+$D$ equals their common digit. Thus both vanish exactly when
+$g^k=1$ modulo $p^2$. Subtracting the invariant monomials of
+degrees divisible by $k$ from the $1+28/k$ orbits gives
+\eqref{eq:gluing-local-dimension} by semisimplicity.
+
+In the repeated-root case $\det(1-g)\ne0\bmod p^2$ excludes
+scalar reduction. Choose a basis with inverse action $t\mapsto t+1$
+modulo $p$. The affine sum and value at infinity give the two
+coordinates of $I_g$. The sum kills quintics and $t^5$ fills the
+second coordinate. Take a jet with zero values and affine derivative
+one, zero at infinity. It is fixed modulo $p$. In lifts $0,\ldots,28$
+the inverse slope is $t+1+pP(t)$ with $P$ of degree at most two
+by expanding the fractional linear action. The sum of $P$ vanishes
+modulo $p$, but returning from $29$ to zero contributes one after
+division by $p$. This proves surjectivity.
+\uses{thm:strict-gluing}
+\end{proof}
+
+Among the primes through $2738381$ satisfying
+\eqref{eq:reflected-filter} and the stated exclusion, exactly seven have
+zero local ambiguity. They are
+\[
+ 91939,\ 281971,\ 317327,\ 746203,\ 1027969,\ 1284443,\ 1299359.
+\]
+There are $7074$ retained primes in this interval. Six of the seven
+have $k=14$ and one has $k=28$, giving thirteen available local
+coordinates in total. This count gives no independence assertion for global classes.
+
+\subsection{Three singular directions}\label{subsec:gluing-pilots}
+
+The primes $13,83,181$ may instead be admitted as ramified places when
+constructing the rows before Proposition~\ref{prop:rank-support}. At each, choose residual elliptic eigenvectors
+$X,Y$ with eigenvalues $q^{-5},q^6$ and use the degree-one place of $K$
+for $Y$. The only singular direction is $X^5\det^{-2}$, with eigenvalue
+$q$; the other normalized weights miss $q$. For the lifted $Y$-root,
+with traces $-4,-6,-13$, the digits $(d^5-q^2)/p$ modulo $p$ are respectively
+\[
+                         22,\quad 3,\quad 20.
+\]
+The ratio orders are $14,7,7$. Since $a^5/q^2=q/(d^5/q^2)$,
+the difference of the singular eigenvalue from $q$ has valuation
+one. Hence at every depth the kernel of Frobenius minus $q$ on
+tame inertia values is exhausted by inclusion from level one. With the letters interchanged in
+\eqref{eq:strict-jet-action}, a level-two inertia value has $t=0$ and
+$s$ divisible by $p$; $s/p$ is the coefficient of this singular vector.
+There is no orbit factor at the chosen degree-one place. Corrections can
+change these digits, and all admitted singular columns must be retained
+until they are cancelled. These singular uses are separate from the
+unramified reflected tests at the same rational primes.

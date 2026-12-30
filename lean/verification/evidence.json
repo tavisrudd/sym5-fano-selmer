@@ -194,6 +194,16 @@
         "make -C verification/bounds29 check",
         "make -C verification/bounds29 regenerate"
       ]
+    },
+    "relative29": {
+      "role": "Relative signed sums, height and leading-term intervals, and local ambiguity counts at 29. The compact calculation uses stored prime data.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh check",
+        "uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh short",
+        "uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh long",
+        "uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh deeper"
+      ]
     }
   }
 }

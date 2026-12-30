@@ -803,13 +803,13 @@
     },
     "rank-pairing": {
       "citation": "MorganSmithFinite",
-      "pinpoint": "Definition 1.1, (1.9) and Theorem 1.3, arXiv:2103.08530v3",
+      "pinpoint": "Definition 1.1, (1.9), Theorem 1.3 and Example 1.4, arXiv:2103.08530v3",
       "used": "Both kernels, duality and naturality of the finite Cassels–Tate pairing.",
       "conventions": [
         {
           "aspect": "Selmer conditions on the short exact sequence",
           "requirement": "Use the pullback and image of the middle conditions on the first and last terms.",
-          "matched": "For Dᵢ in D₂ᵢ and the quotient Dᵢ, the finite lattice gives both identities at 29. Inertia and Frobenius coinvariants give them at good primes. The remaining local H¹ groups vanish. The alternating polarizations take the sequence to its dual and transpose with a minus sign."
+          "matched": "For Dᵢ in D₂ᵢ and the quotient Dᵢ, the finite lattice gives both identities at 29. Inertia and Frobenius coinvariants give them at good primes. The remaining local H¹ groups vanish. The alternating polarizations take the sequence to its dual and transpose with a minus sign. For the elliptic descent the ordinary Kummer conditions on A over F are the ones in Example 1.4 with the principal polarization."
         }
       ]
     },
@@ -861,6 +861,42 @@
           "aspect": "Open strip",
           "requirement": "Apply the theorem only to zeros with real part strictly between zero and one.",
           "matched": "The completed faithful factors have all their zeros in this strip. Each such zero is a zero of the Dedekind zeta function of U because every factor in the cyclic decomposition over K is holomorphic there."
+        }
+      ]
+    },
+    "relative-bsd": {
+      "citation": "OAI-BSD",
+      "pinpoint": "Theorem 1.1",
+      "used": "Finiteness, the order and leading term, and nonvanishing to the right of one.",
+      "conventions": [
+        {
+          "aspect": "Normalization",
+          "requirement": "Use all archimedean components, complex measure twice area, discriminant and minimal differential factors, heights summed over the field.",
+          "matched": "Apply to the elliptic curve twisted by 29 over K and F, with the diagonal twice the absolute height times the degree."
+        }
+      ]
+    },
+    "relative-heights": {
+      "citation": "SilvermanAdvanced",
+      "pinpoint": "Chapters I, IV §9 and VI §§3–4",
+      "used": "Lattice discriminant, Tate algorithm and local height formulas.",
+      "conventions": [
+        {
+          "aspect": "Height",
+          "requirement": "Use the local heights for the divisor of the origin and the minimal discriminant.",
+          "matched": "The dyadic model has three distinct cubic roots. Local heights are averaged before passing to the Poincaré pairing."
+        }
+      ]
+    },
+    "relative-poisson": {
+      "citation": "RudinRCA",
+      "pinpoint": "Chapter 11, representation of positive harmonic functions",
+      "used": "Represent the shifted real part by a positive measure.",
+      "conventions": [
+        {
+          "aspect": "Domain",
+          "requirement": "The harmonic function must be nonnegative in the disk.",
+          "matched": "Transport the right half-plane by a Cayley transform after adding four. Growth on the positive ray excludes an atom at infinity."
         }
       ]
     }

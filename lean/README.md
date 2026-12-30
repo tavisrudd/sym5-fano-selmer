@@ -152,7 +152,7 @@ in the same tree. The public namespace is
 
 ## Verification
 
-Of 80 claims, 67 are absent, 11 are fragments, 0 are conditional deductions
+Of 88 claims, 75 are absent, 11 are fragments, 0 are conditional deductions
 and 2 are complete. Of 219 reviewer terminals, 101 are auxiliary results.
 
 Lean v4.32.0-rc1 and the Mathlib revision are pinned in this directory.

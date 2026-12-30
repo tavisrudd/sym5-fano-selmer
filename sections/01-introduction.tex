@@ -107,15 +107,6 @@ forbids this. Writing \(L_d(s)=L(\Sym^5 E^{(d)},s)\), we have
 \]
 The last three factors are nonzero at \(3\). Hence \(L_1(3)=0\).
 
-Testing at \(971\) too gives saturation at \(29\)
-(Theorem~\ref{thm:saturated-29}). Packing unit logarithms in degree
-\(840\) bounds the residual dimension by \(179\), or \(174\)
-using the Dedekind zero theorem (Theorem~\ref{thm:selmer-29-bounds}).
-For varying curves Theorem~\ref{thm:quadratic-transfer} uses two
-nonzero central values to force Selmer vanishing over imaginary
-quadratic fields at \(29\) and primes \(\ell\equiv1\bmod13\)
-under its reduction, image and ramification hypotheses.
-
 \clearpage
 \pdfbookmark[2]{Proof map}{proof-map}
 \subsection*{Proof map}
@@ -218,7 +209,28 @@ prime: with \(V_5=\Sym^5V_5(E)(-2)\), the cycles \(A\) and \(B\) form a
 (Theorem~\ref{thm:selmer-basis-5}). The reciprocity argument
 gives rank zero at \(29\) for the three companion twists
 through a common family of abelian extensions
-(Corollary~\ref{cor:companion-rank}). The exact rank at \(29\)
+(Corollary~\ref{cor:companion-rank}).
+
+Testing at \(971\) too gives saturation at \(29\)
+(Theorem~\ref{thm:saturated-29}). Packing unit logarithms in degree
+\(840\) bounds the residual dimension by \(179\), or \(174\)
+using the Dedekind zero theorem (Theorem~\ref{thm:selmer-29-bounds}).
+There is another route. A first derivative along a torsion line
+takes all but at most two residual dimensions into an elliptic
+Selmer group over a field of degree \(210\). Combining OpenAI's
+number-field leading term formula \cite{OAI-BSD} with an additional
+half-plane inequality gives \(n\le89\)
+(Theorem~\ref{thm:relative-bound}), where \(n\) is the residual
+dimension. For the lifting question in
+Section~\ref{subsec:rank-tests}, we retain a second digit of the
+same projection. For classes trivial at \(29\) with zero evaluation
+at \(1741\), Theorem~\ref{thm:strict-gluing} tests whether a lift
+modulo \(29^2\) is still possible with trivial localization at \(29\).
+For varying curves Theorem~\ref{thm:quadratic-transfer} uses two
+nonzero central values to force Selmer vanishing over imaginary
+quadratic fields at \(29\) and primes \(\ell\equiv1\bmod13\)
+under its reduction, image and ramification hypotheses.
+The exact rank at \(29\)
 for \(E\) and the leading coefficient formula remain open.
 
 \clearpage

@@ -1,0 +1,21 @@
+   966 gluing_digits.json
+   164 gluing_orbits.json
+  1171 line_field.json
+   263 relative_bounds.json
+   263 relative_deeper.json
+   262 relative_long.json
+   906 relative_primes.json
+   196 traces.json
+  1457 check.py
+  2013 gluing_digits.py
+  3273 gluing_orbits.py
+  2366 line_field.py
+   916 prime_traces.py
+  2113 relative_bounds.py
+  2303 relative_check.py
+  2673 relative_long.py
+  3674 relative_primes.py
+  1636 traces.py
+  1346 replay.sh
+638112 matches.xz
+666073 total

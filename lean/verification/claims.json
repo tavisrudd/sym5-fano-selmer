@@ -1023,6 +1023,86 @@
       "conclusion": "Each step ramifies at one place over a common new prime. The bases and zero discrete quotients persist in all finite subfields. Nontrivial character twists have zero discrete group over each step’s base.",
       "cautions": "No Galois or control assertion over the union. Outside Lean.",
       "statement_digest": "ce39fa6d2b6a7c18b3f913984155afde9e060ca5dd0de45b26bdb4518681acbe"
+    },
+    {
+      "manuscript_label": "thm:elliptic-descent",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The residual symmetric fifth and the quadratic twist over the line extension.",
+      "hypotheses": "Use the subspace of break at most one and finiteness for the final inequality.",
+      "conclusion": "Contraction injects precisely the low-break subspace into the elliptic Selmer eigenspace and bounds the residual dimension.",
+      "cautions": "The two Mordell–Weil ranks and Shafarevich–Tate lengths are not evaluated. Outside Lean.",
+      "statement_digest": "afcedc8f3520de0fdccce77ec2fed85d38affbc060a9fbeb54caf14d032de54d"
+    },
+    {
+      "manuscript_label": "lem:descent-fields",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The degree-30 line field and its cyclic septic extension.",
+      "hypotheses": "Use the residual action for 176c2 at 29.",
+      "conclusion": "The extension is unramified. The field signature, discriminant, splitting and twist conductor are specified.",
+      "cautions": "The conductor is for the auxiliary elliptic product. Outside Lean.",
+      "statement_digest": "0334873d6094fa46489dc784cad454027d0e9cf984bfffa2d13dd095ee613d52"
+    },
+    {
+      "manuscript_label": "lem:descent-kummer",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Local Kummer homomorphisms over the torsion field.",
+      "hypotheses": "Use good supersingular reduction and the formal parameter identification.",
+      "conclusion": "Break at most 28 suffices and the leading maps at 57 and 85 are residue-field linear.",
+      "cautions": "The leading test only concerns the indicated grades. Outside Lean.",
+      "statement_digest": "9bd738fbaf75e961197b86283c1800e2f59f142ea135396ebbd609def8587370"
+    },
+    {
+      "manuscript_label": "thm:relative-bound",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The relative elliptic product and residual Selmer dimension at 29.",
+      "hypotheses": "Assume the stated half-plane lower bound in addition to number-field BSD.",
+      "conclusion": "The rank increment divided by six is at most 13 and the dimension at most 89, or 67 without rank growth.",
+      "cautions": "The additional analytic inequality is open. Outside Lean.",
+      "statement_digest": "18144d7a49b6ea2413b0803f710a4811dc480b473c4f8baae76b587218e14259"
+    },
+    {
+      "manuscript_label": "prop:relative-height",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The elliptic relative leading term and 29-length increment.",
+      "hypotheses": "Use number-field BSD with heights summed over the field.",
+      "conclusion": "Local heights and the common norm index give an upper bound on the length increment in terms of the leading term.",
+      "cautions": "This uses the real leading coefficient, including local factors. Outside Lean.",
+      "statement_digest": "3978df3df858ceeb5c6b6b558590de8fcb96286e208eb16aa98eb0bcc6c2d774"
+    },
+    {
+      "manuscript_label": "prop:relative-spectrum",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The positive measure of a shifted logarithmic derivative.",
+      "hypotheses": "Use the half-plane lower bound and number-field BSD.",
+      "conclusion": "Signed prime sums bound the central mass and the logarithm of the leading term.",
+      "cautions": "The prime sums do not establish positivity. Outside Lean.",
+      "statement_digest": "fdb1844169cdb1886a0b8ab305c699cca8b7ebf767524469fb9c1b0a4a0a1ae4"
+    },
+    {
+      "manuscript_label": "thm:strict-gluing",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Strict lifting to the symmetric fifth modulo 841.",
+      "hypotheses": "Test the strict residual kernel at 1741 with common corrections.",
+      "conclusion": "The line lift and the gluing obstruction detect strict lifts and give the rank formula.",
+      "cautions": "No global obstruction rank is evaluated. Outside Lean.",
+      "statement_digest": "aa2e155edbb0a3c360fe124c9b7bc114fe760a88d7888aa2753acb22873b9018"
+    },
+    {
+      "manuscript_label": "thm:gluing-local-ambiguity",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Coinvariants of the induced first-order data.",
+      "hypotheses": "Use the specified Frobenius filter and fixed reduction.",
+      "conclusion": "Local changes fill the obstruction quotient except at the indicated prime-to-29 lifts.",
+      "cautions": "No global independence follows. Outside Lean.",
+      "statement_digest": "38c51dab6153e9f4e86cfb3a865b8d5cde97646887157a6adb46e9c42fbb973e"
     }
   ],
   "machinery": [

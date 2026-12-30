@@ -1,7 +1,10 @@
 # Claim audit
 
-Of 80 claims, 67 are absent, 11 are fragments, 0 are conditional deductions
+Of 88 claims, 75 are absent, 11 are fragments, 0 are conditional deductions
 and 2 are complete. Of 219 reviewer terminals, 101 are auxiliary results.
+
+The eight statements on elliptic descent, the relative product and
+strict lifting have no Lean coverage.
 
 The four statements on stability in cyclic extensions and the exact
 index at five have no Lean proofs in this package.

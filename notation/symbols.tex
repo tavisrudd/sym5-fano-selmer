@@ -1090,7 +1090,7 @@
 \ReaderSymbol{sec:independence}{\Lambda_p}
   {Cohomological graph functional}
   {Map}
-  {The point-valued functional on global cohomology classes whose value on a cycle class agrees with the graph functional of its reduction. The scalar formula in the proof gives its discrete logarithm in the chosen generator.}
+  {For $E'$ with eligible good reduction at $p$, the point-valued map on global cohomology. On codimension-three cycles over $\Q$ with seven-local coefficients fixed by the projector, it agrees with the graph functional after reduction. The scalar formula in the proof gives its discrete logarithm in the chosen generator.}
   {}
   {thm:graph-functional}
 \ReaderAlias{sec:independence}{\Lambda_p}{\Lambda_{23},\Lambda_{97},\Lambda_{653}}
@@ -4259,3 +4259,347 @@
   {The chosen place of $k$ above $q$. Its completion is $\Q_q$ and the next step is totally ramified there.}
   {}
   {proof-cor:stability-tower}
+\ReaderUse{sec:elliptic-descent}{paper-start}{E}
+\ReaderUse{sec:elliptic-descent}{paper-start}{\Q}
+\ReaderUse{sec:elliptic-descent}{paper-start}{\Sym}
+\ReaderUse{sec:elliptic-descent}{paper-start}{(-2)}
+\ReaderUse{sec:elliptic-descent}{sec:introduction}{H^1}
+\ReaderUse{sec:elliptic-descent}{sec:questions}{\Gal}
+\ReaderUse{sec:elliptic-descent}{sec:independence}{\F_p}
+\ReaderAlias{sec:elliptic-descent}{\F_p}{\F_{29},\mathbf F_{29}}
+\ReaderUse{sec:elliptic-descent}{sec:bounds-29}{\Q_p}
+\ReaderUse{sec:elliptic-descent}{sec:bounds-29}{K}
+\ReaderUse{sec:elliptic-descent}{thm:selmer-29-bounds}{S[p]}
+\ReaderSymbol{sec:elliptic-descent}{r}
+  {Rational Selmer rank}{Dimension}
+  {The dimension over $\Q_p$ of the finite Selmer group for $(\Sym^5 T_p(E)(-2))[1/p]$.}{}{thm:selmer-29-bounds}
+\ReaderUse{sec:elliptic-descent}{thm:selmer-29-bounds}{n}
+\ReaderUse{sec:elliptic-descent}{thm:selmer-29-bounds}{p}
+\ReaderSymbol{sec:elliptic-descent}{V}
+  {Elliptic torsion}
+  {Module}
+  {The two-dimensional space of geometric points of $E$ killed by $p=29$, with the Galois action.}
+  {}
+  {sec:elliptic-descent}
+\ReaderAlias{sec:elliptic-descent}{V}{E[p]}
+\ReaderSymbol{sec:elliptic-descent}{M}
+  {Residual fifth power}
+  {Module}
+  {The fifth symmetric power of $E[29]$ twisted by the inverse square of the determinant.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{A}
+  {Quadratic twist at 29}
+  {Elliptic curve}
+  {The twist of $E$ by the positive square class of $29$.}
+  {}
+  {sec:elliptic-descent}
+\ReaderAlias{sec:elliptic-descent}{A}{E^{(29)}}
+\ReaderSymbol{sec:elliptic-descent}{A[p]}
+  {Torsion of the twist}
+  {Module}
+  {The geometric points killed by $29$ on the quadratic twist $A$.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{S_1}
+  {Residual classes at 29}
+  {Group}
+  {The $29$-torsion of the discrete Selmer group, viewed inside $H^1(\Q,M)$ with the induced conditions.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{\ell}
+  {Chosen line}
+  {Subspace}
+  {A one-dimensional subspace of $V$ defined over $K$.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{G_K}
+  {Line stabilizer}
+  {Group}
+  {The absolute Galois group of $K$, preserving the chosen line in $V$.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{a}
+  {Line character}
+  {Character}
+  {The character by which $G_K$ acts on the chosen line.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{b}
+  {Quotient character}
+  {Character}
+  {The character by which $G_K$ acts on the quotient of $V$ by the line.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{\delta}
+  {Ratio on the line}
+  {Character}
+  {The ratio $a/b$ of the characters on the line and the quotient. Scalars act trivially through it.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{\chi}
+  {Descent character}
+  {Character}
+  {The order-seven character $\delta^{16}$ on $G_K$ through which the contraction to $A[p]$ transforms.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{F}
+  {Field of the descent character}
+  {Field}
+  {The extension of $K$ cut out by $\chi$, cyclic of degree seven and unramified everywhere.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{W}
+  {Local torsion field}
+  {Field}
+  {The field $\Q_{29}(E[29])$ over which the residual local cocycles are homomorphisms.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{U}
+  {Classes of small break}
+  {Subspace}
+  {The classes of $S_1$ whose restrictions over $W$ have upper break at most one, including zero.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{\Sel_p}
+  {Elliptic Selmer group}
+  {Group}
+  {The subgroup of the cohomology of $A[p]$ whose classes come locally from points by the Kummer map.}
+  {}
+  {thm:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{\Sel_p(A/F)^\chi}
+  {Descent eigenspace}
+  {Subspace}
+  {The part of the elliptic Selmer group over $F$ on which $\Gal(F/K)$ acts through $\chi$.}
+  {}
+  {thm:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{r_D}
+  {Elliptic rank}
+  {Integer}
+  {The Mordell--Weil rank of $A$ over $D=K$ or $F$.}
+  {}
+  {thm:elliptic-descent}
+\ReaderAlias{sec:elliptic-descent}{r_D}{r_F,r_K}
+\ReaderSymbol{sec:elliptic-descent}{s_D}
+  {Length at 29}
+  {Integer}
+  {The exponent of $29$ in the order of the finite $29$-primary Shafarevich--Tate group of $A$ over $D$.}
+  {}
+  {thm:elliptic-descent}
+\ReaderAlias{sec:elliptic-descent}{s_D}{s_F,s_K}
+\ReaderSymbol{sec:elliptic-descent}{\mathrm{Sha}}
+  {Shafarevich--Tate group}
+  {Group}
+  {The group of torsors under the elliptic curve with points over every completion of the base field.}
+  {}
+  {thm:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{m}
+  {Multiplicity of the rational character orbit}
+  {Integer}
+  {The increase in Mordell--Weil rank from $K$ to $F$ divided by six.}
+  {}
+  {thm:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{C}
+  {Absolute conductor}
+  {Integer}
+  {The norm of the conductor of $A/K$ times the square of the absolute field discriminant.}
+  {}
+  {lem:descent-fields}
+\ReaderSymbol{sec:elliptic-descent}{k}
+  {Residue field of the torsion field}
+  {Field}
+  {The field of $841$ elements identified with $V$ by the leading term in a formal parameter.}
+  {}
+  {lem:descent-kummer}
+\ReaderAlias{sec:elliptic-descent}{k}{\F_{841}}
+\ReaderSymbol{subsec:descent-kummer}{D}
+  {Kernel line}
+  {Subgroup}
+  {An order-$29$ subgroup of $E[29]$ over the local torsion field $W$.}
+  {}
+  {lem:descent-kummer}
+\ReaderSymbol{subsec:descent-kummer}{f}
+  {Quotient isogeny}
+  {Morphism}
+  {The map $E\to E/D$ with the chosen kernel line, of degree $29$.}
+  {}
+  {lem:descent-kummer}
+\ReaderSymbol{subsec:descent-kummer}{i}
+  {Formal parameter order}
+  {Integer}
+  {The formal filtration index in $W$. Deep in the filtration the isogeny shifts it by $p-1$. For a parameter of valuation $1\le i\le812$ prime to $29$, division by $p$ gives break $841-i$.}
+  {}
+  {lem:descent-kummer}
+\ReaderSymbol{subsec:descent-kummer}{j}
+  {Ramification break}
+  {Integer}
+  {The highest upper break of the homomorphism, measured on the unit filtration by local reciprocity.}
+  {}
+  {lem:descent-kummer}
+\ReaderSymbol{subsec:descent-map}{\lambda}
+  {Form vanishing on the line}
+  {Linear map}
+  {A nonzero linear form on $V$ whose kernel is the chosen line.}
+  {}
+  {subsec:descent-map}
+\ReaderSymbol{subsec:descent-map}{\alpha}
+  {Fourfold contraction}
+  {Linear map}
+  {The map on symmetric tensors taking $v^5$ to $\lambda(v)^4v$ in the chosen bases.}
+  {}
+  {subsec:descent-map}
+\ReaderSymbol{subsec:descent-map}{X}
+  {First inertia eigenvector}
+  {Vector}
+  {An inertia eigenvector of weight one in the scalar extension of $V$ to $k$.}
+  {}
+  {subsec:descent-map}
+\ReaderSymbol{subsec:descent-map}{Y}
+  {Second inertia eigenvector}
+  {Vector}
+  {An inertia eigenvector of weight $29$ in the scalar extension of $V$ to $k$.}
+  {}
+  {subsec:descent-map}
+\ReaderSymbol{sec:elliptic-descent}{\Z}
+  {Integers}
+  {Ring}
+  {The rational integers, also the normalized valuation group used over $W$.}
+  {}
+  {subsec:descent-kummer}
+\ReaderSymbol{sec:elliptic-descent}{\Z_p}
+  {Integers at 29}
+  {Ring}
+  {The ring of $29$-adic integers, containing all seventh roots of unity.}
+  {}
+  {sec:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{A(F)}
+  {Points over the larger field}
+  {Group}
+  {The Mordell--Weil group of $A$ over $F$, with the natural action of $\Gal(F/K)$.}
+  {}
+  {thm:elliptic-descent}
+\ReaderSymbol{sec:elliptic-descent}{\ord_p}
+  {Valuation at 29}
+  {Function}
+  {The exponent of the prime $29$ in a positive integer.}
+  {}
+  {thm:elliptic-descent}
+\ReaderSymbol{subsec:descent-kummer}{v_W}
+  {Integer valuation on the torsion field}
+  {Valuation}
+  {The valuation that gives a uniformizer of $W$ value one and gives $29$ value $840$.}
+  {}
+  {subsec:descent-kummer}
+\ReaderSymbol{subsec:descent-kummer}{e}
+  {Index of the division extension}
+  {Integer}
+  {The ramification index over $W$ of the extension generated by a division point.}
+  {}
+  {lem:descent-kummer}
+\ReaderSymbol{subsec:descent-map}{\chi^{-1}}
+  {Contragredient character}
+  {Character}
+  {The inverse of $\chi$, distinct from it and paired with it by the finite Cassels--Tate pairing.}
+  {}
+  {subsec:descent-map}
+\ReaderSymbol{sec:strict-gluing}{p}
+  {Coefficient prime}{Prime}
+  {The prime $29$ throughout this section.}{}{sec:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{M}
+  {Residual symmetric-fifth module}{Galois module}
+  {The module $\operatorname{Sym}^5 E[p]\det^{-2}$.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{T_2}
+  {Level-two symmetric-fifth module}{Galois module}
+  {The module $\operatorname{Sym}^5 E[p^2]\det^{-2}$.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{G}
+  {Rational Galois group}{Group}
+  {The Galois group unramified outside $\{2,11,p,\infty\}$.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{B}
+  {Line-field Galois group}{Group}
+  {The subgroup over the degree-thirty line field, with induced ramification condition.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{L}
+  {Strict kernel at 1741}{Vector space}
+  {The residual classes strict at $p$ whose unramified evaluation at $1741$ is zero.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{\beta_2}
+  {Strict connecting map}{Map}
+  {The connecting map for the level-two coefficient sequence in the shifted cone of restriction at $p$ alone.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{J}
+  {Old-line jet}{Galois module}
+  {The order-$p^3$ quotient retaining a value modulo $p^2$ and its derivative modulo $p$.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{\theta}
+  {Scalar value character}{Character}
+  {The character $d^5\Delta^{-2}$ modulo $p$ on the line stabilizer.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{P}
+  {Residual derivative quotient}{Galois module}
+  {The two-dimensional quotient $J/pJ$, identified with $A[p]\chi^{-1}$. In the repeated-root calculation $P$ instead denotes the polynomial correcting the slope.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{Q}
+  {Gluing coefficient module}{Galois module}
+  {The 24-dimensional quotient $I/M$; its global cohomology may have larger dimension.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{I}
+  {Induced scalar module}{Galois module}
+  {The module induced from $\theta$ on the line-field Galois group. In $-I$ the letter denotes the identity matrix.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{N}
+  {Induced derivative module}{Galois module}
+  {The module induced from $P$ on the line-field Galois group.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{Z}
+  {Induced jet module}{Galois module}
+  {The module induced from the old-line jet $J$. The ring $\Z/p^2$ in the scalar lift consists of integers modulo $p^2$.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{b_1}
+  {First obstruction rank}{Integer}
+  {The rank on $L$ of the strict old-line lifting obstruction.}{}{thm:strict-gluing}
+\ReaderSymbol{sec:strict-gluing}{b_2}
+  {Gluing obstruction rank}{Integer}
+  {The rank on the first obstruction's kernel after quotienting by strict corrections.}{}{thm:strict-gluing}
+\ReaderUse{sec:relative-bound}{sec:elliptic-descent}{A}
+\ReaderUse{sec:relative-bound}{sec:elliptic-descent}{F}
+\ReaderUse{sec:relative-bound}{sec:bounds-29}{K}
+\ReaderUse{thm:relative-bound}{thm:selmer-29-bounds}{n}
+\ReaderUse{sec:relative-bound}{thm:selmer-29-bounds}{r}
+\ReaderUse{sec:relative-bound}{sec:elliptic-descent}{m}
+\ReaderSymbol{sec:relative-bound}{s}
+  {Relative length}{Integer}
+  {The increase in the $29$-adic valuation of the order of the elliptic Shafarevich--Tate group from $K$ to $F$.}{}{prop:relative-height}
+\ReaderSymbol{sec:relative-bound}{d}
+  {Half the rank increase}{Integer}
+  {The central order of the relative product divided by two, equal to $3m$. In integrals the differential sign denotes integration.}{}{sec:relative-bound}
+\ReaderSymbol{sec:relative-bound}{H}
+  {Relative elliptic product}{Function}
+  {The ratio of the Hasse--Weil functions of $A$ over $F$ and $K$. Separately $H^1$ denotes first group cohomology.}{}{sec:relative-bound}
+\ReaderSymbol{sec:relative-bound}{C}
+  {Twist conductor}{Integer}
+  {The absolute conductor $2^{120}11^{58}29^{58}$ of each of the six nontrivial twists over $K$.}{}{lem:descent-fields}
+\ReaderSymbol{sec:relative-bound}{\Xi}
+  {Completed relative product}{Function}
+  {The relative product centered at one, with conductor and gamma factors. The half-plane inequality is an additional assumption.}{}{thm:relative-bound}
+\ReaderSymbol{sec:relative-bound}{B}
+  {Half logarithm of the leading term}{Real number}
+  {Half the logarithm of the absolute value of the first nonzero Taylor coefficient of $H$ at one.}{}{prop:relative-height}
+\ReaderSymbol{proof-prop:relative-height}{h}
+  {Canonical height}{Function}
+  {The absolute height for the divisor of the origin, half the limiting $x$-height.}{}{prop:relative-height}
+\ReaderSymbol{sec:relative-bound}{\Omega_K}
+  {Absolute period}{Real number}
+  {The product of archimedean volumes and finite differential factors divided by the square root of the absolute field discriminant.}{}{prop:relative-height}
+\ReaderSymbol{sec:relative-bound}{c_K}
+  {Tamagawa product}{Integer}
+  {The product of the finite component numbers of $A$ over $K$.}{}{prop:relative-height}
+\ReaderSymbol{sec:relative-bound}{\Lambda}
+  {Mordell--Weil lattice}{Lattice}
+  {The group of $F$-points of $A$ modulo torsion, with the height pairing summed over $F$.}{}{prop:relative-height}
+\ReaderSymbol{sec:relative-bound}{N}
+  {Norm kernel}{Lattice}
+  {The kernel of the sum of the seven automorphisms on the Mordell--Weil lattice. In the local height formula $N(v)$ is the size of the residue field.}{}{prop:relative-height}
+\ReaderSymbol{sec:relative-bound}{R}
+  {Support radius}{Real number}
+  {The logarithm of the prime-power cutoff for the chosen test.}{}{prop:relative-spectrum}
+\ReaderSymbol{sec:relative-bound}{\mu}
+  {Representing measure}{Measure}
+  {The positive measure for the shifted real part of the half logarithmic derivative. Its atom at zero has mass $d$.}{}{prop:relative-spectrum}
+\ReaderSymbol{sec:relative-bound}{b_n}
+  {Prime-power coefficient}{Real number}
+  {The coefficient of $n^{-t}$ in the negative half logarithmic derivative of $H(1+t)$.}{}{prop:relative-spectrum}
+\ReaderUse{sec:strict-gluing}{paper-start}{E}
+\ReaderUse{sec:strict-gluing}{sec:bounds-29}{K}
+\ReaderUse{sec:strict-gluing}{sec:elliptic-descent}{A}
+\ReaderUse{sec:strict-gluing}{sec:elliptic-descent}{\chi}
+\ReaderUse{sec:strict-gluing}{sec:introduction}{H^1}

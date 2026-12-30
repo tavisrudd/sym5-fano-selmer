@@ -6,7 +6,7 @@ Tavis Rudd — December 2026.
 
 ## Read the paper
 
-[**Open the paper (PDF) →**](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf) · [Proof map (pp. 3–4)](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf#page=3) · [Visual guide (PDF)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · [Related papers](#related-papers)
+[**Open the paper (PDF) →**](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf) · [Proof map (pp. 3–5)](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf#page=3) · [Visual guide (PDF)](https://tavisrudd.github.io/sym5-fano-selmer/visual_proof/selmer_visual_proof.pdf) · [Related papers](#related-papers)
 
 Let `E` be the elliptic curve `y^2 = x^3 - x^2 - 77x + 289` over the
 rationals (conductor 176, Cremona label 176c2). We prove that the central order
@@ -24,6 +24,15 @@ characters of a cyclic extension. If the kernel of localization at 29
 stops growing from level one to level two, two residual local images
 distinguish rank two from rank three. Applying this test to the curve
 remains open. The proofs are computer-assisted.
+
+**Elliptic descent at 29.** A derivative on a torsion line puts a subspace
+of codimension at most two into an elliptic Selmer group over a field of
+degree 210. With the number-field Birch–Swinnerton-Dyer formula and an
+additional half-plane inequality for a relative logarithmic derivative,
+the residual dimension is at most **89**. The inequality remains open.
+For strict classes with zero evaluation at 1741, a separate test
+decides whether a strict lift modulo 841 exists. The lifts on all
+thirty lines must agree.
 
 **Stability in cyclic extensions (§9).** Fix a positive exponent m and
 take the degree pᵐ subfield of the cyclotomic field of prime conductor
@@ -197,7 +206,7 @@ over ℤ₂₉ and zero discrete quotient over ℚ. Both remain open.
 
 ## Related papers
 
-**Frobenius ratios and geometric classes.** The local construction in Section 6
+**Frobenius ratios and geometric classes.** The local construction in Section 7.7
 chooses Frobenius eigenvalues while controlling their ratios.
 [Forced Frobenius Ratios in Conjugate-Orthogonal Weil Representations](https://github.com/tavisrudd/frobenius-avoidance)
 treats the general obstruction to those choices. We give the calculation

@@ -1,0 +1,290 @@
+\section{Elliptic descent at 29}\label{sec:elliptic-descent}
+
+Evaluation on a line gave a class group bound in
+Section~\ref{sec:bounds-29}. Keeping the first derivative as well
+gives a point of comparison with the Selmer group of an elliptic
+curve. The cost is local. Of the three possible ramification
+breaks at \(29\), only the first survives the elliptic Kummer
+condition. Thus we lose at most two dimensions.
+
+Here \(p=29\) and we now use \(V\) for \(E[p]\). Put
+\(M=\Sym^5 V(-2)\) and \(A=E^{(29)}\),
+the quadratic twist by \(+29\). Keep \(S_1=S[p]\), \(n=\dim_{\F_p}S_1\)
+and \(r\) from Theorem~\ref{thm:selmer-29-bounds}.
+Let \(K\) be the field of a line \(\ell\subset V\). Write \(a,b\)
+for the characters on \(\ell,V/\ell\) over \(K\), respectively.
+Define
+\[
+ \delta=a/b,\qquad \chi=\delta^{16},\qquad
+ F=\overline{\Q}^{\,\ker(\chi:G_K\to\F_p^\times)} .
+\]
+Over \(W=\Q_p(E[p])\) a local residual class is a homomorphism
+to \(M\). Let \(U\subset S_1\) consist of classes for which this
+homomorphism vanishes on every upper ramification group of index
+greater than one. We include the zero homomorphism.
+
+\begin{theorem}[Elliptic descent]\label{thm:elliptic-descent}
+\coverage{absent}\uses{lem:elliptic-image-29,lem:bounds-local,prop:cyclic-233,thm:selmer-29-bounds,lem:descent-fields,lem:descent-kummer}
+\imports{rank-pairing}\ReaderCites{MorganSmithFinite}
+Restriction and contraction on four slots give an injection
+\[
+                 U\hookrightarrow\Sel_p(A/F)^\chi .
+\]
+Among the classes of \(S_1\), precisely those in \(U\) map to
+the elliptic Selmer group. For \(D=K,F\) put
+\(r_D=\operatorname{rank} A(D)\) and, under \(p\)-primary finiteness,
+\(s_D=\ord_p\#\mathrm{Sha}(A/D)[p^\infty]\).
+With \(m=(r_F-r_K)/6\) we have
+\[
+ 2\le r\le n\le 2+\dim_{\F_p}\Sel_p(A/F)^\chi
+                 \le 2+m+(s_F-s_K)/2 .
+\]
+The last inequality assumes finiteness of both \(p\)-primary
+Shafarevich--Tate groups.
+\end{theorem}
+
+\subsection{The two fields}\label{subsec:descent-fields}
+
+The scalar subgroup fixes the ratio of the two characters.
+This lets us work throughout with the action on thirty lines.
+
+\begin{lemma}\label{lem:descent-fields}
+\coverage{absent}\uses{lem:elliptic-image-29,lem:sym5-local,prop:cyclic-233,lem:bounds-local}
+\imports{analytic-tate}\ReaderCites{Tate}
+The field \(K\) has degree \(30\), signature \((2,14)\) and
+absolute discriminant \(2^{20}11^{28}29^{29}\). The extension
+\(F/K\) is cyclic of degree seven and everywhere unramified.
+All places above \(2\) and \(29\) split completely in \(F\).
+The absolute conductor of \(A/K\), also after any complex character
+twist through \(\Gal(F/K)\), is
+\[
+                C=2^{120}11^{58}29^{58}.
+\]
+\end{lemma}
+
+\begin{proof}
+The full image in Lemma~\ref{lem:elliptic-image-29} gives the
+degree of \(K\) and makes \(\delta\) surjective. Complex conjugation
+fixes just its two eigenlines. From the proof of
+Proposition~\ref{prop:cyclic-233}, inertia at \(29\) acts on
+\(V\) through \(\F_{p^2}^{\times}\) by multiplication.
+It is transitive on lines with scalar stabilizer.
+The decomposition group normalizes this torus, so the line
+stabilizer modulo scalars has order at most two. Both \(\chi\)
+and \(\delta^{14}=(ab)^{14}\) are trivial on the stabilizer.
+The unique place has ramification index \(30\) and residue
+degree one. The quadratic character \((ab)^{14}\) cuts out
+\(\Q(\sqrt{29})\) by the Weil pairing and the quadratic Gauss sum.
+Thus \(A\) is isomorphic to \(E\) locally there and has good
+supersingular reduction.
+
+At \(11\) the Tate parameter has valuation three. The residual
+transvections have one fixed line and one orbit of length \(29\).
+Hence the two places have indices \(1,29\) and residue degrees
+one. Their inertia acts trivially through \(\chi\).
+The multiplicative reduction of Lemma~\ref{lem:sym5-local}
+persists under the unramified quadratic twist, giving conductor
+exponent one at both places.
+
+At two, projective inertia is cyclic of order three with no
+fixed line, by the proof of Lemma~\ref{lem:bounds-local}.
+Frobenius interchanges its two eigenlines over \(\F_{p^2}\)
+and squares to a scalar. Thus the projective decomposition
+group has order six and acts freely on lines, since each
+Frobenius coset element squares to the nonsquare \(-2\)
+times the identity on \(V\). Each of the five completions
+has ramification index three and residue degree two. The
+character \(\chi\) is trivial there. Elsewhere good reduction
+away from \(p\) gives unramified action, and real places split
+by odd degree. The three tame contributions to the field
+discriminant have exponents \(5\cdot2\cdot2,28,29\), respectively
+at \(2,11,29\).
+
+At a dyadic place the tame part of the representation in the
+proof of Lemma~\ref{lem:sym5-local} becomes unramified over
+the extension of ramification index three. The twist by \(29\)
+is unramified
+at two. The remaining inertia acts by the sign of the extension
+obtained by adjoining \(i=\sqrt{-1}\). Its break over \(\Q_2\)
+is one and becomes three by tame base change of index three.
+Thus the two-dimensional representation has conductor exponent
+\(2(1+3)=8\).
+The monodromy term in \cite[(4.1.6)]{Tate} vanishes here
+since inertia has finite image.
+Multiplying the conductor norm \(2^{80}11^2\) by the square
+of the field discriminant gives \(C\). Unramified character
+twists preserve all conductor exponents.
+\uses{lem:elliptic-image-29,lem:sym5-local,prop:cyclic-233,lem:bounds-local}
+\imports{analytic-tate}\end{proof}
+
+\subsection{The elliptic Kummer condition}\label{subsec:descent-kummer}
+
+Over \(W\) both curves are isomorphic and the torsion is constant.
+We can recognize Kummer classes there by the way translations
+by torsion move a division point. We normalize the valuation
+of \(W\) to have value group \(\Z\).
+
+\begin{lemma}\label{lem:descent-kummer}
+\coverage{absent}\uses{prop:cyclic-233,lem:bounds-local}
+In \(H^1(W,V)\) all homomorphisms of break at most \(28\)
+are Kummer classes. Identify \(V\) with the residue field
+\(k=\F_{841}\) by dividing the formal parameter by a uniformizer
+and reducing. For a Kummer class of highest break \(j=57\)
+or \(85\), the induced map from the \(j\)-th unit grade to
+\(V\) under local reciprocity is \(k\)-linear. We use the same
+uniformizer to identify the unit grade with \(k\).
+\end{lemma}
+
+\begin{proof}
+The proof of Proposition~\ref{prop:cyclic-233} gives
+\(v_W(p)=840\), residue degree two and valuation one for
+all nonzero torsion parameters in \(V\). Inertia acts on
+these leading terms through the fundamental character of
+order \(840\). The formal group law identifies addition
+on the leading terms with addition in \(k\).
+
+\emph{Small breaks.}
+For a line \(D\subset V\) take the quotient isogeny
+\(f:E\to E/D\). The quotient has good reduction by isogeny
+invariance. The reduction of \(f\) is purely inseparable of
+degree \(p\) by supersingularity, hence bijective on residue
+points. In formal parameters its reduction starts in degree
+\(p\). Weierstrass preparation gives \(v_W(f'(0))=p-1\)
+from the \(p-1\) nonzero kernel parameters. Deep in the
+formal group the logarithm therefore identifies the image
+of filtration level \(i\) with level \(i+p-1\) in the target.
+Accounting for the kernel above that level gives
+\[
+                 |(E/D)(W)/fE(W)|=p\,841^{p-1}.
+\]
+
+A preimage of a rational point generates a trivial or cyclic
+degree-\(p\) extension since \(D\) is constant. In the ramified
+case subtract a \(W\)-point lifting the reduction of the preimage.
+Its new formal parameter has positive valuation and each
+nonidentity conjugate differs from it by an element of valuation
+\(p\) upstairs, by translation by a nonzero point of \(D\).
+The lower break is at most \(p-1\), hence so is the upper break.
+By local reciprocity there are exactly \(p\,841^{p-1}\)
+homomorphisms into \(D\) with this bound. The valuation gives
+one factor \(p\) and the first \(p-1\) unit grades give the
+others, since principal units have trivial \(p\)-th powers
+in this quotient. Thus all such homomorphisms come from \(f\).
+The dual isogeny puts them in the Kummer image for \([p]\).
+Take two complementary lines to obtain the first assertion.
+
+\emph{Higher breaks.}
+Take a formal point of parameter valuation \(i\), where
+\(1\le i\le812\) and \(p\nmid i\). Its formal \(p\)-division
+point has parameter valuation \(i/841\). Indeed the multiplication
+series descends to \(\Z_p\) and starts in degree \(841\)
+modulo \(p\), so all lower terms have coefficients of valuation
+at least \(840\). The denominator and the size of \(V\) force a
+totally ramified extension of degree \(841\). Upstairs the
+parameter has valuation \(i\) and all nonidentity conjugate
+differences have valuation \(841\). Form a uniformizer by
+multiplying a power of the parameter by a power of a base
+uniformizer. The first exponent is prime to \(p\), so the
+relative difference has valuation \(841-i\). All nonidentity
+translations therefore have the same lower and upper break
+\(j=841-i\).
+
+A formal point of parameter valuation greater than \(i\) gives a
+class of break less than \(j\). Its division parameter has
+valuation greater than \(i/841\) by the same series. If the
+ramification index is \(e\), nontrivial inertia translations
+move this parameter by elements of valuation \(e\) upstairs.
+An element of lower group \(h\) moves an element of positive
+valuation \(d\) by one of valuation at least \(d+h\), by
+expansion over the maximal unramified subfield. Thus
+\(h<e(1-i/841)\le j\), and upper breaks are at most lower ones.
+
+Two independent leading residues at each \(i\) now give two
+independent classes on grade \(j\). Together with the small
+breaks they exhaust the Kummer group, since
+\[
+ 2(1+2\cdot28)+2(812-28)=1682=[W:\Q_p]+2 .
+\]
+The last dimension comes from the formal logarithm on an open
+subgroup and the rational \(p\)-torsion. Hence the leading
+Kummer image at \(j\) comes from the formal quotient at \(i\).
+This map of grades commutes with inertia.
+
+The source of this last map has weights \(i,29i\) modulo \(840\).
+Its target consists of maps \(z\mapsto c z+d z^{29}\) from unit
+grade \(j\) to \(V\), with \(c,d\in k\). The second summand
+has weights \(1-29j,29-j\). Since \(i\equiv1-j\), a match
+would require \(28j\equiv0\bmod840\) or \(28\equiv0\bmod840\).
+Neither holds for \(j=57,85\), so \(d=0\) at both grades.
+\uses{prop:cyclic-233,lem:bounds-local}\end{proof}
+
+\subsection{Contraction and descent}\label{subsec:descent-map}
+
+Choose a nonzero linear form \(\lambda\) on \(V\) killing \(\ell\).
+After choosing a determinant basis, the map
+\[
+             \alpha:M\longrightarrow V,\qquad
+             v^5\longmapsto\lambda(v)^4v
+\]
+is contraction in four slots, averaged over the free slot.
+It is onto since the vectors off the line span \(V\). As \(g\)
+ranges over \(G_K\), conjugation multiplies \(\alpha\) by
+\((ab)^2 b^{-4}=\delta^2\). Changing the target to \(A[p]\)
+multiplies this character by \(\delta^{14}\). Thus \(\alpha\)
+is equivariant over \(F\) and carries restricted rational
+classes to the \(\chi\)-eigenspace.
+
+\begin{proof}[Proof of Theorem~\ref{thm:elliptic-descent}]
+Over \(\Q(E[p])\) a nonzero class restricts to a nonzero
+homomorphism, since the central \(-I\) kills positive cohomology
+of the residual image on \(M\). Its image is all of \(M\)
+by irreducibility, so contraction preserves nonvanishing.
+Here \(\Q(E[p])\) contains \(F\) and trivializes both modules.
+At good places away from \(p\) unramified classes satisfy
+the elliptic Kummer condition by reduction to the residue field.
+At real places cohomology vanishes since \(p\) is odd.
+At two and eleven the input
+vanishes by the proof of Lemma~\ref{lem:bounds-local}.
+At \(p\) the completion of \(F\) embeds in \(W\) and the
+degree upstairs is prime to \(p\). Kummer membership descends
+by restriction and corestriction on \(H^1\) of the curve.
+
+By the proof of Lemma~\ref{lem:bounds-local}, the finite
+condition over \(\Q_p\) has three one-dimensional unit grades
+\(1,57,85\) over \(W\). Thus \(U\) has codimension at most two,
+and its image is Kummer by Lemma~\ref{lem:descent-kummer}.
+For the converse choose inertia eigenvectors \(X,Y\) on
+\(V\) over \(k\) of weights \(1,29\), respectively.
+The weights on \(X^{5-i}Y^i\) in \(M\) are \(-55+28i\).
+At highest break \(57\) or \(85\) the weight-\(j\) line of
+unit grade \(j\) must map nontrivially to \(XY^4\) or \(Y^5\),
+respectively, since the two source lines are conjugate.
+Neither eigenvector is killed by the rational form \(\lambda\).
+The \(Y\)-coordinate of the contraction in these two cases is
+\(4\lambda(X)\lambda(Y)^3/5\) or \(\lambda(Y)^4\).
+This sends part of the identity embedding of \(k\) into the
+conjugate embedding, contradicting \(k\)-linearity.
+The argument applies to every conjugate line.
+
+Finally \(-I\) fixes \(F\) and acts negatively on \(A[p]\).
+Thus \(A(F)[p]=0\). The sole nontrivial irreducible rational
+representation of \(\Gal(F/K)\) has dimension six, and its
+characters split over \(\Z_p\). Hence \(A(F)/pA(F)\) contributes
+\(m\) dimensions to the \(\chi\)-part of the Kummer sequence.
+Restriction identifies the invariant \(p\)-primary
+Shafarevich--Tate group with that over \(K\) by averaging.
+Under finiteness, choose \(i\) killing the \(p\)-primary group
+by \(p^i\). The finite Cassels--Tate pairing on
+\(\Sel_{p^i}(A/F)\) has kernels the image of
+\(p^i\Sel_{p^{2i}}(A/F)\) by
+\cite[Theorem~1.3 and Example~1.4]{MorganSmithFinite}.
+This is exactly the Kummer image of \(A(F)/p^i A(F)\),
+since the map on the Shafarevich--Tate quotient is multiplication
+by \(p^i\). The induced perfect pairing is Galois invariant
+by the naturality of cup products and the sum of local invariants.
+Thus \(\chi\) and \(\chi^{-1}\) have equal lengths, and they
+are distinct. The \(\chi\)-part killed by \(p\) has dimension
+at most \((s_F-s_K)/2\), which proves the bound.
+\proves{thm:elliptic-descent}
+\uses{lem:elliptic-image-29,lem:bounds-local,prop:cyclic-233,thm:selmer-29-bounds,lem:descent-fields,lem:descent-kummer}
+\imports{rank-pairing}\end{proof}

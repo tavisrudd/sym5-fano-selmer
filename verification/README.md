@@ -6,6 +6,16 @@ folder accompanies the current manuscript. The DOI 10.5281/zenodo.24802771
 resolves to the latest released version. Each released version has its
 own DOI and version label.
 
+The [relative product and strict lifting tests](relative29/README.md)
+give the conditional bound 89 and the local ambiguity counts. From
+the paper root run
+
+    uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh check
+
+The compact test takes the signed prime tables and trace stream as
+inputs. The full instructions regenerate them. The new statements
+have no Lean coverage. Neither replay proves the half-plane inequality.
+
 The [upper bounds at 29](bounds29/README.md) have a Rust replay with
 FLINT interval arithmetic and separate regeneration of the trace tables.
 From the paper root use `make -C verification/bounds29 check`.

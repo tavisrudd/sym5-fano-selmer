@@ -1,0 +1,428 @@
+\section{An upper bound from a relative product}\label{sec:relative-bound}
+
+We can bound the two terms of the elliptic descent together.
+If points appear over \(F\), the regulator in the leading term
+grows with their heights. We exploit this growth even though
+we do not know the rank of \(A(F)\).
+
+For each field \(L=K,F\) of Section~\ref{sec:elliptic-descent}, let
+\(r_L=\operatorname{rank} A(L)\) and
+\(s_L=\ord_{29}\#\mathrm{Sha}(A/L)\).
+Write \(m=(r_F-r_K)/6,\ d=3m,\ s=s_F-s_K\). Define
+\[
+ H(w)=\frac{L(A/F,w)}{L(A/K,w)},\qquad
+ C=2^{120}11^{58}29^{58},\qquad
+ \Xi(z)=C^{3z}\left(\frac{\Gamma(1+z)}{(2\pi)^z}\right)^{180}H(1+z).
+\]
+The six nontrivial characters of \(\Gal(F/K)\) account for the
+exponents here. Each twist has conductor \(C\) over \(\Q\) and
+thirty complex gamma factors. We use OpenAI's number-field
+Birch--Swinnerton-Dyer theorem \cite[Theorem~1.1]{OAI-BSD}.
+In particular \(\Xi\) is holomorphic and zero-free on
+\(\Re z>0\) and has order \(2d\) at zero.
+
+\begin{theorem}[Relative upper bound]\label{thm:relative-bound}
+\coverage{absent}\uses{thm:elliptic-descent,thm:selmer-29-bounds,prop:relative-height,prop:relative-spectrum}
+\imports{relative-bsd}\evidence{relative29}
+Suppose that
+\begin{equation}\label{eq:half-plane}
+ \Re\frac{\Xi'(z)}{2\Xi(z)}\ge -4\qquad(\Re z>0).
+\end{equation}
+Then \(m\le13\) and the dimensions of
+Theorem~\ref{thm:selmer-29-bounds} satisfy
+\(2\le r\le n\le89\). If \(r_F=r_K\), then \(n\le67\).
+\end{theorem}
+
+Condition~\eqref{eq:half-plane} is additional. For example,
+it holds with zero in place of \(-4\) if \(\Xi\) extends
+to an entire function of order one with
+\(\Xi(-z)=\pm\Xi(z)\). Indeed all its zeros would then lie
+on the imaginary axis. Pairing opposite zeros in the Hadamard
+product removes the linear exponential by reflection, and
+each logarithmic derivative \(1/(z-i\gamma)\) has positive
+real part on the right. The central formula alone makes no
+such assertion \cite[discussion following Theorem~1.6]{OAI-IV}.
+
+Put \(B=\tfrac12\log|H^*(1)|\), where the star takes the first
+nonzero Taylor coefficient. We first give the cost in \(B\)
+of additional Selmer classes. Then we bound \(B\) using two
+tests on the same positive measure. The first bounds its atom
+at zero. The second retains that atom exactly when estimating
+the leading term.
+
+\subsection{The arithmetic cost}
+
+\begin{proposition}\label{prop:relative-height}
+\coverage{absent}\uses{thm:elliptic-descent}
+\imports{relative-bsd,relative-heights}\evidence{relative29}\ReaderCites{OAI-BSD,SilvermanAdvanced}
+Without assuming~\eqref{eq:half-plane},
+\begin{equation}\label{eq:relative-arithmetic}
+ \frac{s}{2}\log29
+ \le B+3(63.33)+\frac m2\log7
+       +\log((d+1)!)-d\log(72.6\pi/2).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Use the period \(\Omega_L\) and regulator of
+\cite[Theorem~1.1]{OAI-BSD}, and let \(c_L\) be the product
+of the finite Tamagawa numbers. The unramified extension
+of degree seven gives \(\Omega_F=\Omega_K^7\), since real
+places split, the relative different is trivial and minimal
+differentials stay minimal. We claim that
+\begin{equation}\label{eq:relative-period}
+ c_F=c_K^7,\qquad \log(\Omega_K c_K)>-63.33 .
+\end{equation}
+
+\emph{Local factors.}
+At \(29\) the twist becomes trivial over \(K_v\) and the
+reduction is good. The two places over \(11\) have ramification
+indices \(1,29\) and residue degree one. Since \(29\) is
+nonsquare modulo \(11\), the reduction is nonsplit
+multiplicative. It stays so in odd residue degree. The minimal
+discriminant valuations \(3,87\) are odd, so both component
+numbers are one.
+
+Each dyadic completion of \(K\) has degree six and realizes
+the full projective decomposition group \(S_3\).
+Its cubic subfield fixed by an involution is totally ramified.
+A uniformizer there has cube twice a unit, and that unit
+has a cube root by Hensel's lemma. Thus we can use
+\(\pi_2^3=2\). Write \(a=29\). Substitute
+\(x=a+\pi_2^2 X,\ y=\pi_2^3(Y+1)\) in the twist with
+coefficients \(a_2=-a,\ a_4=-77a^2,\ a_6=289a^3\).
+The resulting coefficients in Weierstrass order are
+\[
+ 0,\quad \pi_2 a,\quad 2,\quad -19\pi_2^2 a^2,\quad 53a^3-1.
+\]
+In Tate's algorithm \cite[Ch.~IV, \S9]{SilvermanAdvanced}
+the cubic \(T^3+T^2+T\) splits with distinct roots over
+\(\F_4\). This is a minimal model of type \(I_0^*\) with
+discriminant valuation \(12\). The component group has order
+four and exponent two. All five places split in \(F\).
+
+Take the differential \(dx/(2y)\) on the rational twist.
+Each dyadic substitution gives a factor four in the period.
+Scaling to \(E\) at \(29\) contributes \(29^{15}\), canceling
+the factor \(29^{-15}\) at infinity. Elsewhere the rational
+model is minimal. In particular \(c_K=4^5\).
+
+\emph{Periods.}
+Choose a negative nome \(q_0\) with \(j(q_0)=j(E)\).
+Put \(L_0=-\log|q_0|\), \(l=\log149000,\ u=\log151000\).
+We may take \(l<L_0<u\). Indeed for \(x=|q_0|\),
+\[
+ |E_4(q_0)-1|\le \frac{240x(1+4x+x^2)}{(1-x)^5},
+ \qquad
+ \left|\log\left|\frac{\Delta(q_0)}{q_0}\right|\right|
+ \le\frac{24x}{(1-x)^2}
+\]
+by the Fourier series and product for the normalized modular
+forms \cite[Ch.~I]{SilvermanAdvanced}. At the two endpoints
+these bounds bracket \(|j(E)|=(128\cdot29)^3/(2^8 11^3)\).
+The lattice discriminant gives for the first period length
+\(\omega\) of \(E\)
+\[
+ \log\omega\ge\log(2\pi)-
+ \frac{u+24\cdot149000/148999^2+8\log2+3\log11}{12}.
+\]
+It is a shortest vector since \(L_0/(2\pi)>1\).
+The real period is at least \(\omega\) and the complex
+volume with measure \(2\,dx\,dy\) is \(\omega^2 L_0/\pi\).
+Using the two real and fourteen complex places gives
+\[
+ \log(\Omega_K c_K)\ge
+ 30\log\omega+14\log(l/\pi)
+ -\tfrac12\log(2^{20}11^{28}29^{29})+20\log2,
+\]
+which proves~\eqref{eq:relative-period}.
+
+\emph{Heights.}
+Let \(h\) be the absolute canonical height for the divisor
+of the origin, half the limiting \(x\)-height. The positive
+diagonal of the Poincar\'e pairing over \(F\) is \(420h\).
+Indeed restricting the bundle to the diagonal gives
+\([2]^*\mathcal O(0)\otimes\mathcal O(0)^{-2}\) under the
+positive sign convention, and the heights are summed over
+\(F\). We show that \(420h(P)>72.6\) for every nontorsion
+\(P\in A(F)\).
+
+Use discriminant-normalized local heights
+\cite[Ch.~VI, \S\S3--4]{SilvermanAdvanced}.
+At finite places of integral \(j\) they are nonnegative
+by passage to good reduction. On the identity component
+the local lower bound is \(v(\Delta_{\min})\log N(v)/12\)
+before dividing by the field degree. At \(11\) this gives
+\(\log(11)/4\) after averaging. At \(2\) the point \(2P\)
+lies in the identity component, giving the additional
+\(35\log(4)/210=\log(2)/3\) for \(2P\).
+
+At each archimedean embedding represent \(P\) by \(z\) modulo
+\(q_0^{\Z}\), using inversion to write \(|z|=e^{-L_0 b}\)
+with \(0\le b\le1/2\). Put \(t=1/2-b\). The local height is
+\[
+ \frac{L_0}2(t^2-1/12)-\log|1-z|
+ -\sum_{j\ge1}\log|(1-q_0^jz)(1-q_0^j/z)|.
+\]
+With \(v=e^{-l/2}\) a lower bound is
+\[
+ f(t)=lt^2/2-u/24-\log(1+2v\cosh(lt)+v^2)
+                    -v^2(1+v^2)/(1-v^2).
+\]
+For the factors at \(z,q_0/z\) take one plus the modulus.
+For the remaining logs sum the geometric bound using
+\(|z|+|q_0/z|\le 1+v^2\). Doubling replaces \(t\) by
+\(|1/2-2t|\). Combine the estimates using
+\(4h(P)+h(2P)=8h(P)\). On \(10000\) equal subintervals of
+\([0,1/2]\), bounding the square from below and the hyperbolic
+cosine from above at endpoints gives
+\[
+ \frac{420}8\left(\tfrac54\log11+4f(t)+f(|1/2-2t|)
+                                  +\tfrac13\log2\right)>72.6.
+\]
+The turning point is a mesh point. The interval calculations
+here and in~\eqref{eq:relative-period} use outward rounding.
+
+\emph{The common index.}
+There is no \(29\)-torsion by the action of \(-I\).
+The remaining torsion embeds by reduction at \(29\)
+in a group of order \(30\). Hence it has order prime to
+seven and \(G=\Gal(F/K)\) acts trivially on it.
+Put \(\Lambda=A(F)/A(F)_{\rm tors}\), \(U=\Lambda^G\) and
+\(N=\ker(\sum_{\sigma\in G}\sigma\mid\Lambda)\).
+The fixed lattice is \(A(K)\) modulo torsion, since torsion
+has vanishing positive \(G\)-cohomology. The summands are
+orthogonal. Write \(i=[\Lambda:U+N]\). Norm identifies the
+quotient with \(\operatorname{Norm}\Lambda/7U\), so
+\(i\le7^{r_K}\). For a generator \(\sigma\), the absolute
+determinant of \(\sigma-1\) on \(N\) is \(7^m\) by the seventh
+cyclotomic polynomial. Since
+\([(\sigma-1)\Lambda:(\sigma-1)N]=i\), we have
+\[
+ \#H^1(G,A(F))=[N:(\sigma-1)\Lambda]=7^m/i.
+\]
+This bounds the kernel of restriction on Shafarevich--Tate
+groups by inflation--restriction. The cokernel has \(29\)-part
+of order \(29^s\). Thus
+\[
+ \frac{\#\mathrm{Sha}(A/F)}{\#\mathrm{Sha}(A/K)}
+ \ge 29^s i/7^m,\qquad
+ \frac{\operatorname{Reg}_F}{\operatorname{Reg}_K}
+ =\frac{7^{r_K}}{i^2}\operatorname{Reg}(N).
+\]
+The factor \(7^{r_K}\) accounts for the height normalization
+on \(U\). Together the two ratios give at least
+\(29^s\operatorname{Reg}(N)/7^m\).
+
+The lattice \(N\) has dimension \(2d\). Translate
+\(\max(0,1-2|x|^2/72.6)\) by its points. The translates
+sum to at most one, since for any \(k\) contributing centers
+\(x_i\) the sum of squared pairwise distances is at least
+\(72.6\binom{k}{2}\) and at most \(k\sum_i|x-x_i|^2\).
+Integration over a fundamental domain gives
+\[
+ \sqrt{\operatorname{Reg}(N)}\ge(72.6\pi/2)^d/(d+1)! .
+\]
+This also holds in rank zero. The torsion factors cancel.
+Take half logarithms in the ratio of the two leading terms
+to obtain~\eqref{eq:relative-arithmetic}.
+\uses{thm:elliptic-descent}
+\end{proof}
+
+\subsection{Two tests on the same measure}
+
+\begin{proposition}\label{prop:relative-spectrum}
+\coverage{absent}\uses{thm:elliptic-descent}\imports{relative-bsd,relative-poisson}\evidence{relative29}\ReaderCites{OAI-BSD,RudinRCA}
+Assume~\eqref{eq:half-plane}. Then \(m\le13\) and, with
+\(R=26\log2\),
+\[
+ B\le 30.002+\frac4{13}+d(\log R-0.48359).
+\]
+\end{proposition}
+
+\begin{proof}
+Write \(D(z)=\Xi'(z)/(2\Xi(z))\) and
+\[
+ G(t)=\tfrac32\log C-90\log(2\pi)+90\psi(1+t),
+ \qquad G(0)<409,
+\]
+where \(\psi=\Gamma'/\Gamma\). For \(t>0\) put
+\(Z(t)=\tfrac12\log H(1+t)\), using positivity on the real
+ray by continuation. Thus \(D(t)=G(t)+Z'(t)\). Write
+\(-Z'(t)=\sum_n b_n e^{-t\log n}\) for \(t>1/2\).
+
+\emph{The measure.}
+By the Poisson representation for positive harmonic functions
+\cite[Ch.~11]{RudinRCA}, applied after mapping the right
+half-plane to the disk,
+\[
+ \Re D(t+iu)+4=\int_{\mathbb R}\frac{t}{t^2+(u-y)^2}\,d\mu(y),
+ \qquad \int_{\mathbb R}\frac{d\mu(y)}{1+y^2}<\infty .
+\]
+Indeed the boundary point at infinity would contribute a
+multiple of \(t\), excluded by \(D(t)=O(\log t)\) as
+\(t\to\infty\). Multiplying by \(t\) at \(u=0\) and letting
+\(t\downarrow0\) gives \(\mu(\{0\})=d\) by dominated
+convergence and the order of the central zero.
+
+For the even, continuous, piecewise smooth tests of compact
+support below use \(\widehat g(y)=\int g(x)e^{iyx}\,dx\).
+We have
+\begin{equation}\label{eq:relative-explicit}
+\begin{split}
+ \int\widehat g\,d\mu
+ &=2(G(0)+4)g(0)
+    +180\int_0^\infty\frac{g(0)-g(x)}{e^x-1}\,dx\\
+ &\qquad -2\sum_n b_n g(\log n).
+\end{split}
+\end{equation}
+To see this, fix \(c>1/2\), put \(h(x)=e^{c|x|}g(x)\)
+and integrate the representation at \(t=c\) against
+\(\widehat h(u)\,du/\pi\). The Poisson kernel cancels
+the exponential in \(h\). Absolute interchange follows since
+\(\widehat h(u)=O((1+u^2)^{-1})\) and convolution with the
+kernel preserves that bound. Fourier inversion gives the prime
+sum. For the gamma term use
+\[
+ \psi(1+z)-\psi(1)=
+ \int_0^\infty\frac{1-e^{-zx}}{e^x-1}\,dx .
+\]
+The absolute integral at \(z=c+iu\) is
+\(O_c(\log(2+|u|))\) by splitting at \(1/(1+|u|)\).
+
+\emph{Order.}
+Take \(g(x)=(1-|x|/R)_+\). Its transform is nonnegative
+with value \(R\) at zero. The integral on the right of
+\eqref{eq:relative-explicit} is at most \(\pi^2/(6R)\).
+Consequently
+\begin{equation}\label{eq:relative-order}
+ 3mR\le826+30\pi^2/R-2\sum_n b_n(1-\log(n)/R)_+ .
+\end{equation}
+
+\emph{Leading coefficient.}
+For \(t>0\) take
+\[
+ g_t(x)=\frac{\sinh(t(R-|x|)_+)}{2(\cosh(tR)+1)},\qquad
+ \widehat g_t(y)=\frac{t}{t^2+y^2}
+       \frac{\cosh(tR)-\cos(yR)}{\cosh(tR)+1}.
+\]
+The second factor is at most one. At zero it is exactly
+\(v^2\), where \(v=\tanh(tR/2)\). Thus
+\[
+ D(t)+4\ge \int\widehat g_t\,d\mu+d(1-v^2)/t.
+\]
+Since \(2g_t(0)=v\) and \(2g_t(x)\le ve^{-tx}\) for \(x>0\),
+the first two terms on the right of~\eqref{eq:relative-explicit}
+sum to at least \(v(G(t)+4)\). Integrate using
+\[
+ B=\int_0^\infty\left(-Z'(t)+\frac d t\mathbf 1_{t<1}\right)dt,
+ \qquad G(t)\le G(0)+90(\pi^2/6)t.
+\]
+The digamma series gives the last inequality. Integrating
+\(1-v=2/(e^{tR}+1)\) and its first moment yields
+\begin{equation}\label{eq:relative-coefficient}
+ B\le (G(0)+4)\frac{2\log2}{R}
+ +90\left(\frac{\pi^2}{6R}\right)^2
+ +\sum_{n<e^R} b_n w(\log n)+d(\log R+J),
+\end{equation}
+where
+\[
+ w(x)=\int_0^\infty 2g_t(x)\,dt,\qquad
+ J=\int_0^\infty\frac{\tanh^2(y/2)-\mathbf 1_{y\ge1}}y\,dy
+ <-0.48359.
+\]
+For this last bound omit the negative tail beyond \(12\).
+On the first interval of length \(10^{-4}\) bound
+\(\tanh(y/2)\) by \(y/2\), then integrate \(dy/y\) exactly
+with the numerator at the right endpoint of each interval
+of the same length, taking the left limit at one.
+
+\emph{Signed sums.}
+For \(n=q^j\) write \(b_n=c_n\log(q)/n\). At good rational
+primes \(q\ne29\) multiply the trace of the \(j\)th Frobenius
+power on \(A\) by half the character of the representation
+induced from the sum of the six nontrivial characters over \(K\).
+Indeed Artin induction for the permutation representations
+of the two fields gives their difference in the quotient \(H\).
+For each line fixed by this power on \(E[29]\), sum the
+six characters on its stabilizer. The contribution before
+halving is \(6\) if the eigenvalue ratio has fourth power
+one, and \(-1\) otherwise. Thus the factors for scalar,
+nontrivial Jordan and nonsplit regular elements are
+\(90,3,0\), respectively. In the split regular case they
+are \(6\) for ratios of order two or four and \(-1\) otherwise.
+
+We compute the elliptic traces from the first trace by the
+quadratic recurrence, twisting by the quadratic symbol of
+\(29\) at \(q\). For distinct roots the companion matrix
+determines every power. In the repeated-root case a scalar
+first power requires \(29^2\mid a_q^2-4q\), by writing the
+integral matrix as a scalar plus \(29\) times a matrix.
+In that case we count roots of the line polynomial of
+\(\sum_{j=1}^{14} x(jP)\) for a generator \(P\) of a line,
+checking separability modulo \(q\). Its roots correspond
+to the thirty lines by the division-polynomial calculation
+in the supplement. One rational root means Jordan, thirty
+mean scalar. The character computation also uses the
+power of a Jordan matrix if its nilpotent part disappears.
+
+At two \(c_n=0\). At eleven both characters of the two
+local Frobenius elements under the defining order-seven
+map have order seven, since \(11^4\not\equiv1\bmod29\).
+Nonsplit multiplicative reduction gives
+\(c_{11^j}=(-1)^j(7\mathbf 1_{7\mid j}-1)\).
+At \(29\) the single place splits completely in \(F/K\).
+The supersingular trace is zero, so \(c_{29^j}\) is zero
+for odd \(j\) and \(6(-29)^{j/2}\) for even \(j\).
+
+Sieving all good primes other than \(29\) below \(2^{31}\)
+gives \(105097562\) primes. Evaluating the fixed lines and,
+independently, using the eigenvalue ratios gives the same
+\(54296954\) nonzero good terms. With the bad terms added,
+interval summation for \(R=31\log2\) gives
+\[
+ \sum_n b_n(1-\log(n)/R)_+\ge -28.408907.
+\]
+Thus~\eqref{eq:relative-order} gives \(m<13.91\).
+
+For~\eqref{eq:relative-coefficient} use \(R=26\log2\).
+Put \(\Phi(y)=xw(x)\) for \(x=yR\), with \(\Phi(0)=1\).
+This function decreases to zero on \([0,1]\). Indeed
+substitution of \(u=tx\) gives the integral over \(u>0\) of
+\[
+ e^{-u}\frac{1-e^{-2u(1/y-1)}}{(1+e^{-u/y})^2},
+\]
+which decreases pointwise. For \(0\le k<104\) take an
+upper bound \(h_k\) for the running sum of \(b_n/\log n\)
+on \([k/104,(k+1)/104)\) in \(\log n/R\), including the
+value before the first jump. Partial summation gives
+\[
+ \sum_n b_n w(\log n)\le
+ \sum_{k=0}^{103} h_k\bigl(\Phi(k/104)-\Phi((k+1)/104)\bigr)
+ \le -2.208473 .
+\]
+For reproducibility, round the running sums upward to
+thousandths when recording a maximum. For \(0<y<1\)
+substitute \(v=e^{-Rt}\) to obtain
+\[
+ \Phi(y)=y\int_0^1\frac{v^{y-1}-v^{1-y}}{(1+v)^2}\,dv.
+\]
+Expand \((1+v)^{-2}\) in powers of \(1-v\) with coefficient
+\((i+1)/2^{i+2}\). Each integral after removing the
+coefficient is a difference of beta integrals times \(y\)
+in \([0,1]\). The tail from \(i=60\) is at most \(62/2^{61}\).
+These bounds and \(G(0)<408.980\) in
+\eqref{eq:relative-coefficient} give the assertion.
+\uses{thm:elliptic-descent}
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:relative-bound}]
+By Theorem~\ref{thm:elliptic-descent}, \(n\le 2+m+s/2\).
+Insert the two propositions into~\eqref{eq:relative-arithmetic}.
+The resulting upper bound is convex in the integer \(m\)
+since the only nonlinear term is \(\log((3m+1)!)\).
+At \(m=0,13\) the bounds are less than \(67.43,89.98\),
+respectively. Integrality gives the result.
+\proves{thm:relative-bound}
+\uses{thm:elliptic-descent,prop:relative-height,prop:relative-spectrum}
+\end{proof}
