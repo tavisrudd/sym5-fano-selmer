@@ -1,0 +1,142 @@
+\subsection{The period of a quotient}\label{subsec:quotient-period}\ReaderPartOf{thm:character-bound}
+
+Keep the elliptic descent on \(A\), but compute the leading term
+on a curve \(A'\) in its isogeny class. The complex period increases
+by a factor of three at each of the fourteen complex places of \(K\).
+In positive relative rank this costs us part of the regulator bound.
+The bound \(m\le10\) makes the gain in the periods larger than this loss.
+
+\emph{The quotient.}
+Write \(X=x-1/3\) on \(E\), so \(y^2=X^3-(232/3)X+7108/27\).
+The two points with \(X=4\) have \(y^2=484/27\) and tangent slopes
+of square \(12\). Doubling fixes the abscissa and interchanges
+the points. Their subgroup gives the quotient
+\[
+ E'\colon y'^2=x'^3-x'^2+3x'+1,\qquad \Delta(E')=-2^8\cdot11 .
+\]
+Indeed set
+\[
+ 9x'-3=u=X-\frac{176}{3(X-4)}+\frac{1936}{27(X-4)^2},
+ \qquad 27y'=v=y\frac{du}{dX}.
+\]
+Clearing denominators gives \(v^2=u^3+216u+1404\).
+The three poles of \(u\) are double, one at the origin and one
+at each of the two points. The map fixes the origin and pulls
+\(dx'/(2y')\) back to \(3\,dx/(2y)\).
+Twist by \(a=29\) to obtain \(A\to A'\) with the same differential
+ratio on the rational twist equations. The isogeny preserves
+the \(L\)-functions and ranks, and its dual gives an inverse
+up to multiplication by three on the \(29\)-primary
+Shafarevich--Tate groups. Thus \(B,m,s\) are unchanged.
+
+\emph{Which period is real?}
+Use \(q_0,L_0,\omega\) from Section~\ref{sec:relative-bound}
+and \(l=\log150800,\ u_0=\log150900\) for the sharper bounds
+on \(L_0\) from Section~\ref{sec:two-tests}.
+Write the lattice of \(E\) for \(dx/(2y)\) as
+\(\alpha(\Z+\tau\Z)\) with \(\tau=1/2+iL_0/(2\pi)\)
+and \(|\alpha|=\omega\). The lattice invariants give
+\[
+ 3712=(2\pi/\alpha)^4 E_4(q_0),\qquad
+ -227456=(2\pi/\alpha)^6 E_6(q_0).
+\]
+Both Eisenstein series are positive. For \(E_4\) use the previous
+estimate, and for \(x=|q_0|\) use
+\[
+ |E_6(q_0)-1|
+ \le 504\sum_{n\ge1}\frac{n^5x^n}{1-x^n}
+ \le \frac{504x(1+26x+66x^2+26x^3+x^4)}{(1-x)^7}<1 .
+\]
+Thus \(\alpha\) is purely imaginary. The primitive real period
+has length \(|\alpha(2\tau-1)|=\omega L_0/\pi\).
+
+Both real loci are connected, and the kernel is real. The degree
+three on the real circles cancels the differential factor three,
+so the real period stays fixed. On complex area the ratio is
+\(3^2/3=3\). The positive twist preserves both ratios.
+At \(11\) the reduction of \(A'\) is again nonsplit multiplicative,
+with discriminant valuations \(1,29\) over \(K\), so the component
+numbers remain one even after the odd residue extensions to \(F\).
+At \(29\) the twist again scales to good reduction.
+At \(2\) use the dyadic substitution of
+Proposition~\ref{prop:relative-height} on the twist with
+coefficients \(-a,3a^2,a^3\) in degrees \(2,4,6\). This gives
+\[
+ [0,\pi_2 a,2,\pi_2^2 a^2,a^3-1].
+\]
+Here \(v(a^3-1)=6\) for \(v(\pi_2)=1\).
+The same cubic \(T^3+T^2+T\) in Tate's algorithm gives split
+\(I_0^*\) with discriminant valuation twelve. All other places
+are good. Thus the finite differential and component factors
+are unchanged. We may replace \(p_*\) of Section~\ref{sec:two-tests}
+by
+\[
+ p_*'=p_*+2\log(L_0/\pi)+14\log3 .
+\]
+The seventh-power rules for the period and component products
+still apply. The absence of \(29\)-torsion transfers by the isogeny,
+and the reduction groups at \(29\) still have order \(30\).
+Hence the torsion cancellation and the common index argument of
+Proposition~\ref{prop:relative-height} apply to \(A'\) as well.
+
+\emph{The new height constants.}
+In the height estimate of Section~\ref{sec:two-tests}, the term
+at \(11\) becomes \((\log11)/12\). The dyadic estimate persists.
+Indeed off the identity component the new coefficients still
+give \(v(X)\ge1,\ v(Y)\ge2\) in the dyadic coordinates, and
+the residue \(T\) of \(X/\pi_2\) satisfies \(T^3+T^2+T=0\).
+The tangent numerator divided by \(\pi_2^2\) reduces to
+\(T^2+1\ne0\), and the denominator has valuation three.
+The same duplication formula gives local height \((\log4)/2\).
+The subgroup indices remain \(4,16,64\), and the index at
+\(29\) remains \(30\). Consequently the finite constants are
+\[
+ c'=\frac{\log11}{12}+\frac{45\log2}{192}+\frac{\log29}{900},
+ \qquad C_0'=\frac{\log11}{12}+\log2+\frac{\log29}{30}.
+\]
+
+In the coordinates with periods \(2\pi i,-L_0+\pi i\), the quotient
+adjoins the real period \(2L_0/3\). Up to homothety its lattice
+therefore has basis \(2\pi i,-L_0/3+\pi i\). Put
+\(\xi=\exp(-L_0/3)<1/53\).
+For the new negative nome the odd factors in the harmonic
+constant contribute negatively. Bounding the even factors by
+the geometric series gives
+\[
+ h_{\rm new}(0)\le u_0/36+
+ \frac{2(\xi)^2}{(1-(\xi)^2)^2}<1/3+1/1000 .
+\]
+Take disks of radius \(\rho'=3/20\). Twice this radius is smaller
+than any nonzero period length. The double average and the
+Fourier positivity argument now use \(L_0/3\) in place of \(L_0\).
+Thus we may take
+\[
+ M'=420\left(c'-\frac{3(\rho')^2}{4l}\right),\qquad
+ D_*'=\frac{420}{M'}\left(C_0'+\frac13+\frac1{1000}
+                                  -\log\rho'+\frac14\right).
+\]
+For \(d>0\) both covolume bounds of Section~\ref{sec:two-tests}
+are proportional to \(M^d/D_*\) at fixed \(d\), so
+\(V'_d/V_d=(M'/M)^dD_*/D_*'\). For \(d=0\) both bounds equal one.
+
+\emph{Comparison.}
+Use number-field BSD for \(A'\) over \(K,F\) and retain
+the same analytic bound \(B_d\) from the proof of Theorem~\ref{thm:two-tests}.
+For \(0\le m\le10\) the largest outward upper bound for
+\[
+ 2+m+\frac{B_d-3p_*+(m/2)\log7-\log V_d}{\log29}
+\]
+is \(68.229379\), attained in the interval calculation at \(m=10\).
+Replacing \(p_*,V_d\) by \(p_*',V_d'\) decreases this expression by
+\begin{align*}
+ &\frac{42\log3+6\log(L_0/\pi)+\log(V'_d/V_d)}{\log29}\\
+ &\qquad >
+ \frac{42\log3+6\log3.78+30\log(0.3645/0.763)
+                     +\log(4.73/9.57)}{\log29}
+ >9.28 .
+\end{align*}
+Here \(d\le30\), \(L_0/\pi>3.78\), and direct substitution gives
+\(M/420<0.763,\ M'/420>0.3645,\ D_*>4.73,\ D_*'<9.57\).
+Since \(s\) is even, we obtain \(2+m+s/2\le58\).
+The proof of Corollary~\ref{cor:paired-budget} now gives
+\(\dim Y\le56\) and \(n_5+n_3\le58\).

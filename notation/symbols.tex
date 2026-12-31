@@ -4673,3 +4673,331 @@
 \ReaderSymbol{sec:two-tests}{V_d}
   {Covolume bound}{Real number}
   {A lower bound for the square root of the regulator on the norm lattice of rank $2d$.}{}{thm:two-tests}
+
+% Signs, character estimates and odd powers
+\ReaderUse{sec:characters}{sec:elliptic-descent}{A}
+\ReaderUse{sec:characters}{sec:elliptic-descent}{F}
+\ReaderUse{sec:characters}{sec:bounds-29}{K}
+\ReaderUse{sec:characters}{sec:elliptic-descent}{m}
+\ReaderUse{sec:characters}{thm:selmer-29-bounds}{r}
+\ReaderUse{sec:characters}{paper-start}{E}
+\ReaderSymbol{thm:character-bound}{A_F}
+  {Base change of the twist}{Curve}
+  {The positive quadratic twist $A$ by $29$ considered over $F$.}{}{thm:character-bound}
+\ReaderUse{sec:characters}{paper-start}{\Q}
+\ReaderUse{sec:characters}{sec:introduction}{\Z}
+\ReaderUse{sec:characters}{sec:questions}{\Gal}
+\ReaderUse{sec:characters}{sec:relative-bound}{C}
+\ReaderUse{sec:characters}{sec:relative-bound}{\Xi}
+\ReaderUse{subsec:quotient-period}{sec:relative-bound}{B}
+\ReaderUse{subsec:quotient-period}{sec:relative-bound}{d}
+\ReaderUse{subsec:quotient-period}{sec:two-tests}{V_d}
+\ReaderUse{sec:characters}{sec:paired}{n_j}
+\ReaderAlias{sec:characters}{n_j}{n_3,n_5}
+\ReaderUse{thm:character-bound}{sec:two-tests}{Y}
+\ReaderUse{sec:characters}{proof-prop:bounds-euler}{\Gamma}
+\ReaderUse{sec:characters}{paper-start}{\Sym}
+\ReaderUse{sec:characters}{sec:analytic}{\Gamma_\C}
+\ReaderUse{proof-prop:odd-orders}{subsec:sym5-local}{\nu}
+\ReaderUse{proof-prop:odd-orders}{subsec:sym5-local}{\chi}
+\ReaderUse{proof-prop:odd-orders}{proof-prop:bounds-euler}{\psi}
+\ReaderSymbol{sec:characters}{\F_{29}}
+  {Field of diagonal ratios}{Field}
+  {The field of $29$ elements on which the diagonal ratios are computed.}{}{subsec:three-estimates}
+\ReaderSymbol{sec:characters}{\F_q}
+  {Field of reduction}{Field}
+  {The finite field with $q$ elements used to count points at the good prime $q$.}{}{subsec:three-estimates}
+\ReaderSymbol{sec:characters}{\mathrm{P}}
+  {Projector hypothesis}{Assumption}
+  {The specified odd-weight summands have entire completions of order at most one, the stated reflection and zeros only on the central line.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{w}
+  {Weight and signs}{Notation}
+  {In the reflection formula $w$ is the weight. In $w(A/K)$ and $w(V)$ it denotes the root number.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{H^1}
+  {First cohomology}{Vector space}
+  {The first cohomology of the elliptic curve or Weil restriction, retaining the Galois action at ramified primes.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{s}
+  {Complex argument}{Variable}
+  {The argument of the finite $L$-function. In the isogeny comparison $s$ denotes the relative length at $29$.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{L}
+  {Finite L-function}{Function}
+  {The Euler product before adjoining the conductor and archimedean factors.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{i}
+  {Imaginary unit}{Number}
+  {The complex square root of $-1$ used in the characters, period lattice and local constants.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{\pi}
+  {Circle constant}{Number}
+  {The ratio of a circle's circumference to its diameter.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{J}
+  {Logarithmic width}{Real number}
+  {The natural logarithm of the cutoff $X$ in the triangle estimate.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{X}
+  {Prime-power cutoff}{Integer}
+  {Only prime powers strictly below $X$ enter the triangle sum.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{q}
+  {Rational prime}{Prime}
+  {The base of a prime power in the explicit formula.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{q^j}
+  {Prime power}{Integer}
+  {The power of a rational prime occurring in the logarithmic derivative.}{}{sec:characters}
+\ReaderSymbol{sec:characters}{T_a}
+  {Character sum}{Real number}
+  {The triangularly weighted prime sum for the twist indexed by $a$, evaluated at the centre.}{}{sec:characters}
+\ReaderSymbol{subsec:common-order}{G}
+  {Relative Galois group}{Group}
+  {The cyclic group of order seven acting on the seven embeddings of $F$ over $K$.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{g}
+  {Group element}{Element}
+  {An element of the cyclic Galois group used in the character average.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{\chi}
+  {Nontrivial character}{Character}
+  {One of the six nontrivial complex characters of the cyclic extension $F/K$.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{e_\chi}
+  {Character idempotent}{Endomorphism}
+  {The average of the permutations weighted by the inverse character, acting on the first cohomology of the Weil restriction.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{\zeta_7}
+  {Seventh root of unity}{Number}
+  {A primitive seventh root of unity generating the coefficient field.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{\ell}
+  {Auxiliary prime}{Prime}
+  {The prime for the Tate module and finite coefficient cohomology.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{j}
+  {Coefficient exponent}{Integer}
+  {The positive exponent in the coefficient ring $\Z/\ell^j$.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{\Xi_\chi}
+  {Completed character factor}{Function}
+  {The shifted twist centred at zero with its conductor and thirty gamma factors.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{z}
+  {Centred argument}{Variable}
+  {The shift of the complex argument from one.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{V}
+  {Dyadic representation}{Representation}
+  {The local representation over the totally ramified cubic field before the unramified quadratic extension.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{\eta}
+  {Quadratic twist}{Character}
+  {The unramified quadratic character of that cubic field.}{}{subsec:common-order}
+\ReaderSymbol{subsec:common-order}{b}
+  {Additive character exponent}{Integer}
+  {The exponent of the additive character in the unramified twist formula.}{}{subsec:common-order}
+\ReaderSymbol{subsec:three-estimates}{z}
+  {Centred argument}{Variable}
+  {The complex variable with real part $t$ and imaginary part $u$.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{t}
+  {Real coordinate}{Real number}
+  {The positive real part of the centred variable in the logarithmic derivative.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{u}
+  {Imaginary coordinate}{Real number}
+  {The imaginary part of the centred variable.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{y}
+  {Zero ordinate}{Real number}
+  {The ordinate of a zero on the central line, counted with multiplicity, and the Fourier variable of the triangle.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{a}
+  {Character index}{Integer}
+  {One of $1,2,3$, indexing the three inverse pairs of nontrivial characters.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{j}
+  {Prime-power exponent}{Integer}
+  {The positive power of Frobenius used in the logarithmic derivative.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{g}
+  {Frobenius matrix}{Linear map}
+  {The action of Frobenius at $q$ on the two-dimensional space $E[29]$.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{h}
+  {Discrete logarithm}{Integer}
+  {An exponent of $2$ modulo $29$ giving the diagonal ratio, up to inversion for a pair of lines.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{c_a(q^j)}
+  {Twisted power trace}{Number}
+  {The coefficient of $q^{-js}$ in the negative logarithmic derivative divided by $\log q$, for character index $a$.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{x}
+  {Triangle variable}{Real number}
+  {The variable of the compactly supported triangle and its gamma correction.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{\gamma}
+  {Euler's constant}{Real number}
+  {The constant from the gamma derivative at one.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:three-estimates}{a_q}
+  {Elliptic trace}{Integer}
+  {The trace $q+1-\#E(\F_q)$ of the original curve at a good prime.}{}{subsec:three-estimates}
+\ReaderSymbol{subsec:quotient-period}{A'}
+  {Isogenous twist}{Elliptic curve}
+  {The positive twist by $29$ of the degree-three quotient $E'$. It has the same ranks over $K$ and $F$ as $A$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{E'}
+  {Degree-three quotient}{Elliptic curve}
+  {The quotient of $E$ by the subgroup generated by either point with $X=4$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{x}
+  {Original abscissa}{Coordinate}
+  {The first affine coordinate on $E$. In the Eisenstein series estimate $x$ is the positive number $|q_0|$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{y}
+  {Original ordinate}{Coordinate}
+  {The second affine coordinate on $E$, used in the formula for the quotient map.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{x'}
+  {Quotient abscissa}{Coordinate}
+  {The first affine coordinate on the rational model of the quotient $E'$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{y'}
+  {Quotient ordinate}{Coordinate}
+  {The second affine coordinate on the rational model of $E'$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{X}
+  {Shifted abscissa}{Coordinate}
+  {The coordinate $x-1/3$ in the equation of $E$. In the local height estimate $X$ is the new dyadic abscissa.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{Y}
+  {Dyadic ordinate}{Coordinate}
+  {In the local model this is the second dyadic coordinate. In $\dim Y$ it is the elliptic Selmer eigenspace for $\delta^{16}$ over $F$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{u}
+  {Scaled quotient abscissa}{Coordinate}
+  {The rational function of $X$ equal to $9x'-3$ on the quotient.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{v}
+  {Scaled ordinate and valuation}{Notation}
+  {The function $27y'$ in the quotient map. In the dyadic calculation $v$ is the valuation normalized by $v(\pi_2)=1$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{a}
+  {Twist parameter}{Integer}
+  {The positive twist parameter $29$ in the local models.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{q_0}
+  {Negative nome}{Real number}
+  {The negative nome of the original lattice of $E$, with $j(q_0)=j(E)$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{L_0}
+  {Logarithmic period parameter}{Real number}
+  {The number $-\log |q_0|$ controlling the imaginary part of the period ratio.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\omega}
+  {Short period length}{Real number}
+  {The absolute value of the first generator $\alpha$ of the lattice for $dx/(2y)$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\alpha}
+  {Lattice generator}{Complex number}
+  {The purely imaginary generator with absolute value $\omega$ in the chosen basis of periods.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\tau}
+  {Period ratio}{Complex number}
+  {The parameter $1/2+iL_0/(2\pi)$ of the original lattice.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{l}
+  {Lower period bound}{Real number}
+  {The lower estimate $\log150800$ for $L_0$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{u_0}
+  {Upper period bound}{Real number}
+  {The upper estimate $\log150900$ for $L_0$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\pi_2}
+  {Cubic uniformizer}{Local element}
+  {A uniformizer with cube two in the dyadic substitution.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{T}
+  {Dyadic residue}{Field element}
+  {The residue of $X/\pi_2$ in the cubic from Tate's algorithm.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{p_*}
+  {Original period estimate}{Real number}
+  {The lower bound for the logarithm of the product of the period and component factors of $A$ over $K$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{p_*'}
+  {Quotient period estimate}{Real number}
+  {The corresponding bound for $A'$ after adjusting the two real periods and fourteen complex areas.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\xi}
+  {Absolute nome after quotient}{Real number}
+  {The positive number $\exp(-L_0/3)$, the modulus of the new negative nome.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\rho'}
+  {Averaging radius}{Real number}
+  {The disk radius $3/20$ in the new period coordinates.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{c'}
+  {Averaged finite height constant}{Real number}
+  {The sum of the three finite contributions in the quotient height estimate with subgroup averaging.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{C_0'}
+  {Finite height constant}{Real number}
+  {The finite contribution for the quotient before attenuation by subgroup averages.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{M'}
+  {Adjusted height parameter}{Real number}
+  {The finite average for $A'$ reduced by the disk correction and scaled by $420$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{D_*'}
+  {Quotient height constant}{Real number}
+  {The parameter in the denominator of the positive-rank covolume bound for the isogenous twist.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{M}
+  {Original height parameter}{Real number}
+  {The scaled finite average after the disk correction for $A$ in the two-test estimate.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{D_*}
+  {Original height constant}{Real number}
+  {The parameter in the denominator of the original positive-rank covolume bound.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{V'_d}
+  {New covolume bound}{Real number}
+  {The lower bound on the square root of the norm lattice regulator for $A'$ in rank $2d$.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{B_d}
+  {Analytic upper estimate}{Real number}
+  {The two-test upper bound for the half logarithm of the relative leading term at $d=3m$.}{}{subsec:quotient-period}
+\ReaderSymbol{sec:characters}{N_n}
+  {Symmetric power conductor}{Integer}
+  {The conductor of the $n$-th symmetric power of $E$ for positive odd $n$.}{}{prop:odd-orders}
+\ReaderSymbol{sec:characters}{w_n}
+  {Global sign}{Sign}
+  {The root number of the odd symmetric power with exponent $n$.}{}{prop:odd-orders}
+\ReaderSymbol{prop:odd-orders}{n}
+  {Odd exponent}{Integer}
+  {The positive odd degree of the symmetric power of $H^1(E)$.}{}{prop:odd-orders}
+\ReaderSymbol{prop:odd-orders}{k}
+  {Half-dimension}{Integer}
+  {Half the dimension of the symmetric power, equal to $(n+1)/2$.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{n}
+  {Symmetric power degree}{Integer}
+  {The positive odd exponent in the sign and conductor calculation.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{k}
+  {Number of opposite pairs}{Integer}
+  {The number $(n+1)/2$ of pairs of monomials with opposite exponent differences.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{\theta}
+  {Inducing character}{Character}
+  {The order-six character of the unramified quadratic extension of $\Q_2$ inducing the untwisted local pair.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{N}
+  {Local norm}{Map}
+  {The norm from the unramified quadratic extension of $\Q_2$ to $\Q_2$.}{}{proof-prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{\zeta}
+  {Teichmüller representative}{Unit}
+  {The lift of a nonzero residue class in $\F_4$ to a cube root of unity.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{t}
+  {Residual summation variable}{Field element}
+  {An element of $\F_4$ lifted to write a unit modulo four as $\zeta(1+2t)$.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{j}
+  {Local index}{Integer}
+  {An archimedean gamma or sign index, then a positive odd exponent difference at two. In the finite sum it is the exponent of a prime power.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{g}
+  {Signed permutation}{Automorphism}
+  {A permutation of the factors of $E^n$ with independent inversions.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{T}
+  {Symmetric power sum}{Real number}
+  {The weighted sum over prime powers for $\Sym^n H^1(E)$ divided termwise by $q^{jk}$ before applying the triangle weight.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{c_n}
+  {Symmetric power trace}{Number}
+  {The trace on the $n$-th symmetric power for the given Frobenius power, with the prescribed local values at $2$ and $11$.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{d}
+  {Gamma argument}{Integer}
+  {The central argument of a complex gamma factor, ranging from one to $k$.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{l}
+  {Series index}{Integer}
+  {The integer starting at $d$ in the tail of the reciprocal-square series.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{x}
+  {Integration variable}{Real number}
+  {The positive variable in the bound for the gamma correction.}{}{prop:odd-orders}
+
+\ReaderSymbol{subsec:quotient-period}{E_4}
+  {Normalized Eisenstein series}{Function}
+  {The weight-four series at the original nome, used with the weight-six series to determine the direction of the shortest period.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{E_6}
+  {Normalized Eisenstein series of weight six}{Function}
+  {The series with constant term one whose sign at $q_0$ determines whether $\alpha$ is real or purely imaginary.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{n}
+  {Series index}{Integer}
+  {The positive exponent in the geometric bound for the Eisenstein series of weight six.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{I_0^*}
+  {Kodaira type}{Reduction type}
+  {The split additive fibre at the dyadic places after the stated change of coordinates.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{h_{\rm new}}
+  {New harmonic correction}{Function}
+  {The local harmonic term for the lattice of the degree-three quotient at the origin.}{}{subsec:quotient-period}
+\ReaderSymbol{subsec:quotient-period}{\Delta}
+  {Weierstrass discriminant}{Integer}
+  {The discriminant of the displayed equation of the quotient curve $E'$.}{}{subsec:quotient-period}
+\ReaderSymbol{proof-prop:odd-orders}{I}
+  {Identity matrix}{Matrix}
+  {The identity on the two-dimensional representation on which each ramification involution acts by negation.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{c}
+  {Conjugation and traces}{Notation}
+  {The superscript in $\theta^c$ is the nontrivial automorphism of the unramified quadratic extension. In the indexed sequence $c_h$ the subscript is the symmetric degree.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{c_h}
+  {Power trace recurrence}{Number}
+  {At a good prime this is the trace on the $h$-th symmetric power of the $j$-th power of Frobenius.}{}{prop:odd-orders}
+\ReaderAlias{proof-prop:odd-orders}{c_h}{c_0,c_1,c_{h-1},c_{h+1}}
+\ReaderSymbol{proof-prop:odd-orders}{\Q_2}
+  {Dyadic base field}{Field}
+  {The completion of the rational numbers at two.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{\F_4}
+  {Dyadic residue field}{Field}
+  {The residue field of the unramified quadratic extension of $\Q_2$.}{}{prop:odd-orders}
+\ReaderSymbol{proof-prop:odd-orders}{e}
+  {Exponential base}{Number}
+  {The base of the natural logarithm in the archimedean integral.}{}{prop:odd-orders}
+\ReaderUse{subsec:three-estimates}{proof-prop:odd-orders}{e}

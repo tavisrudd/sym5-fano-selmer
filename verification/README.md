@@ -6,6 +6,19 @@ folder accompanies the current manuscript. The DOI 10.5281/zenodo.24802771
 resolves to the latest released version. Each released version has its
 own DOI and version label.
 
+For §15, see bounds29/powers/README.md. From the paper root run
+
+    make -C verification/bounds29/powers check
+    make -C verification/bounds29/powers direct
+
+The first checks the estimate of 58 from stored prime sums. The second
+regenerates the direct odd-power bounds. Neither checks the projector
+or equivariant order assumptions. Their source specifications are
+constantterm/gln at 2e2c0bfdd88e (Results/Main.lean, lines 223–230,
+Challenge.lean, lines 19564–19584 and 24390–24453) and openai/math
+at 0364b3e06d1c (family 387, EquivariantBSDRank.lean). Both are
+external to the formal companion.
+
 The [two signed tests](new69/README.md) bound the sum of the fifth
 and third residual dimensions by 69 under the analytic assumptions
 of §14. From the paper root run

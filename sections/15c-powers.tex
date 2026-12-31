@@ -1,0 +1,96 @@
+\subsection{The odd powers of the original curve}\label{subsec:direct-powers}
+
+The same triangle applies directly to \(E\). Here the sign
+calculation is independent of \(\mathrm{P}\).
+
+\begin{proposition}[Odd powers of \(176\mathrm{c}2\)]\label{prop:odd-orders}
+\coverage{absent}\uses{lem:sym5-local,lem:sym5-analytic,thm:analytic-order,prop:relative-spectrum}
+\imports{analytic-tate,analytic-automorphy,projector-input}\evidence{odd-powers}
+\ReaderCites{GLN,Tate,NewtonThorne}
+For \(n=2k-1\), \(k\ge1\), the conductor and root number of
+\(\Sym^n H^1(E)\) are
+\[
+ N_n=2^{4k}11^n,\qquad w_n=(-1)^{1+k+k(k+1)/2}.
+\]
+Assume \(\mathrm{P}\) for these powers through eleven. Their central
+orders for \(n=3,5,7,9,11\) are respectively \(0,2,1,1,0\).
+The fifth-power order already follows from Theorem~\ref{thm:analytic-order}
+independently of \(\mathrm{P}\).
+\end{proposition}
+
+\begin{proof}
+The argument of Lemma~\ref{lem:sym5-analytic} applies to every odd
+power by \cite[Theorem~A]{NewtonThorne}. At \(11\) the single
+monodromy block has length \(n+1\), giving exponent \(n\),
+Euler factor \((1-11^{-s})^{-1}\) and sign \((-1)^n\).
+At infinity the gamma factors are \(\Gamma_\C(s-j)\) for
+\(0\le j<k\), and the sign is \(\prod_{j=1}^k i^{2j}\).
+
+Over any finite extension of \(\Q_2\), an elliptic curve of conductor
+exponent at least three has positive Swan conductor. For an odd
+auxiliary prime each nontrivial positive ramification image is a
+finite \(2\)-group by reduction on a stable lattice. The determinant
+is unramified, so an involution must be \(-I\). Thus every such
+image, and full inertia too, fixes nothing on any odd power.
+All codimensions in the conductor formula scale by \(k\), giving
+\(4k\) here and trivial Euler factor.
+
+Use \(\chi,\theta,\nu\) of Lemma~\ref{lem:sym5-local} at \(2\).
+First compute the sign of \(\chi\otimes\Ind\theta\).
+With a conductor-zero additive character the induction constant
+is one, since induction of the trivial character is the sum of
+two unramified characters. The inducing character
+\(\theta\cdot(\chi\circ N)\) has conductor exponent two and value one
+at \(4\), where \(N\) denotes the norm from the unramified quadratic
+field. In its Gauss sum modulo \(4\) write each unit as
+\(\zeta(1+2t)\), with \(\zeta\) a Teichm\"uller unit and
+\(t\in\F_4\) lifted arbitrarily. The tame part is constant in \(t\).
+The norm twist contributes \((-1)^{\operatorname{tr}(t)}\)
+by reducing the norm modulo four. The additive character gives
+\(i^{\Tr(\zeta)}(-1)^{\operatorname{tr}(\zeta t)}\) up to conjugation,
+where the two traces are integral and residual, respectively.
+Summing over \(t\) leaves only \(\zeta=1\), and the four terms
+cancel the normalization \(1/4\), leaving \(i^2=-1\).
+
+Pair the monomials of opposite exponent differences \(\pm j\)
+for \(j=1,3,\ldots,n\). Before twisting, each pair gives
+\(\Ind\theta^j\) since \(\theta^c=\theta^{-1}\) and Frobenius
+interchanges the lines with square \(-1\). For \(3\nmid j\)
+this recovers \(\Ind\theta\). Otherwise after twisting we obtain
+\(\chi\nu\oplus\chi\nu^{-1}\), again of sign \(\chi(-1)=-1\).
+This gives the dyadic sign \((-1)^k\) and proves the formula.
+
+For the analytic hypothesis use the signed permutations \(g\)
+on \(E^n\) with weights \(\det(g)/(2^n n!)\). This character
+idempotent first selects degree one in every factor by inversion.
+In the K\"unneth tensor product the permutation sign cancels the
+Koszul sign, leaving precisely \(\Sym^n H^1(E)\).
+The calculation commutes with reduction for the free finite
+coefficient groups before passing to the limit and rationalizing
+to apply the idempotent.
+
+In the triangle calculation replace \(T_a\) by \(T\) with
+denominator \(q^{jk}\) and power trace \(c_n\). At good primes
+start with \(c_0=1\) and \(c_1\) the elliptic trace of the
+\(j\)-th power of Frobenius, then set
+\(c_{h+1}=c_1c_h-q^j c_{h-1}\). Use zero at \(2\) and one at \(11\).
+The factor with central argument \(d\) contributes a correction
+bounded by integrating \(xe^{-dx}/(J(1-e^{-x}))\) on the positive
+axis. Thus the central order is at most
+\[
+ \frac1J\left(\log N_n-2T+
+ 2\sum_{d=1}^k\left(\psi(d)-\log(2\pi)+
+ \frac1J\sum_{l=d}^\infty l^{-2}\right)\right).
+\]
+Interval evaluation gives the following upper bounds.
+\[
+\begin{array}{crrrrr}
+ n&3&5&7&9&11\\ \hline
+ X&403&403&2^{20}&2^{16}&2^{26}\\
+ \text{bound}&0.435391&2.565988&1.633954&1.552962&1.825866
+\end{array}
+\]
+Parity determines each order except the fifth, for which we use
+Theorem~\ref{thm:analytic-order}.
+\uses{lem:sym5-local,lem:sym5-analytic,thm:analytic-order,prop:relative-spectrum}
+\end{proof}

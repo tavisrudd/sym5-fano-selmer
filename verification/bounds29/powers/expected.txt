@@ -1,0 +1,3 @@
+{"d_upper": 36, "maximum": 69944132, "dimensions": 13}
+Order ceilings in millionths 13791832 11931105 12579168
+Ceilings for m = 0, 2, ..., 12 51 51 52 53 56 58 61

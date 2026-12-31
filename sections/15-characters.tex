@@ -1,0 +1,171 @@
+\section{Separate character bounds under a projector hypothesis}\label{sec:characters}
+
+The three inverse pairs in the relative product have the same
+central order. Their prime sums differ. At the cutoff of
+Section~\ref{sec:two-tests} the mean of the three upper estimates
+exceeds twelve, but one estimate falls below twelve.
+
+\paragraph{Analytic hypothesis.}
+Write \(\mathrm{P}\) for the following mathematical form of the
+endomorphism clause of \cite[Projector.Result]{GLN}.
+For the odd-weight images of idempotents on smooth projective
+varieties used below, assume that the completed \(L\)-function
+is entire of order at most one, satisfies the functional equation
+with the usual local constants and has all its zeros on the
+central line. We use geometric Frobenius on inertia invariants,
+Artin conductors including the field discriminant, and the gamma
+factors of the Hodge types. Reflection in weight \(w\) sends
+\(s\) to \(w+1-\bar s\) and conjugates the value up to a constant
+of modulus one.
+
+We take this interpretation as a hypothesis.
+In the cited specification the endomorphism algebra allows
+number-field coefficients. The common realization data let us
+choose an auxiliary prime different from each residue characteristic
+in turn. Odd weight excludes a Tate pole. The strip bounds for
+the finite function and Stirling's formula give the order estimate
+on combining a fixed central strip with the absolutely convergent
+Euler product to the right and reflection to the left.
+The interval calculations do not verify the external theorems
+or their translation.
+
+\begin{theorem}[Individual characters]\label{thm:character-bound}
+\coverage{absent}\uses{thm:two-tests,prop:relative-height,cor:paired-budget,thm:elliptic-descent,prop:relative-spectrum,lem:descent-fields}
+\imports{projector-input,twisted-order,relative-bsd,relative-heights,analytic-tate}
+\evidence{two-tests-69,relative29,odd-powers}
+\ReaderCites{GLN,EquivariantOrder,OAI-BSD,Tate,SilvermanAdvanced}
+Assume \(\mathrm{P}\) for the six nontrivial summands of
+\(H^1(\operatorname{Res}_{F/K} A_F)\), the number-field BSD
+formula of Section~\ref{sec:relative-bound} for the isogeny class
+of \(A\) and the equivariant order formula \cite{EquivariantOrder}
+for \(A\) over \(F/K\). Then
+\[
+ m\le10,\qquad \dim Y\le56,\qquad
+ 2\le r\le n_5\le n_5+n_3\le58 .
+\]
+\end{theorem}
+
+\subsection{A common order}\label{subsec:common-order}\ReaderPartOf{thm:character-bound}
+Put \(G=\Gal(F/K)\). Over a separable closure the Weil restriction
+is the product of seven copies of \(A\), indexed by the embeddings
+of \(F\) over \(K\). Their regular permutations commute with
+Galois since \(G\) is abelian. For a nontrivial character \(\chi\)
+use the idempotent
+\[
+ e_\chi=\frac17\sum_{g\in G}\chi(g)^{-1}[g]
+ \quad\text{over }\Q(\zeta_7).
+\]
+On first cohomology the permutation representation tensored with
+\(H^1(A)\) gives the six twists after removing the trivial part.
+Indeed the multiplication covers identify first cohomology with
+coefficients \(\Z/\ell^j\) with homomorphisms from the
+Tate module to \(\Z/\ell^j\). These identifications commute with
+pullback and reduction, hence pass to the inverse limit and then
+to rational coefficients. Thus we retain the inertia action.
+Index by the character on cohomology to absorb any inversion
+from pullback.
+
+The character is unramified at finite places and trivial at
+infinity. The signature \((2,14)\) gives thirty complex
+gamma factors. At the five dyadic places of residue degree two
+the conductor exponent is eight, at the two places above \(11\)
+it is one, and there is good reduction elsewhere. Thus
+\[
+ C=|\operatorname{disc}K|^2\,2^{80}11^2,\qquad
+ \Xi_\chi(z)=C^{z/2}
+ \left(\frac{\Gamma(1+z)}{(2\pi)^z}\right)^{30}
+ L(A/K,\chi,1+z).
+\]
+Their product is \(\Xi(z)\) by induction, including the bad factors.
+The equivariant order formula uses the same twists before taking
+inertia invariants. Its multiplicity is \(m\) for every nontrivial
+character since the augmentation representation of \(G\) is
+irreducible over \(\Q\) and \(A(F)^G=A(K)\).
+
+In fact \(m\) is even. First \(w(A/K)=1\). There are sixteen
+archimedean signs \(-1\), and the two multiplicative places are
+nonsplit. Each dyadic field is unramified quadratic over the
+cubic field in Section~\ref{sec:relative-bound}. For the representation
+\(V\) downstairs and the unramified quadratic character \(\eta\),
+inductivity in degree zero gives the upstairs sign
+\(w(V)w(V\otimes\eta)\), since \(w(1\oplus\eta)^2=1\).
+The exponent downstairs is also eight. The unramified twist rule
+of \cite[(3.4.5), (3.4.8)]{Tate} makes the product
+\((-1)^{8+2b}=1\) for additive character exponent \(b\).
+The same rule shows that twisting over \(K\) by \(\chi\) changes
+the global sign by a seventh root of unity. The coefficients
+over rational primes are real by the inverse pairing on lines
+computed below. Hence the sign is real and must be \(+1\).
+Reflection now gives the asserted parity.
+
+\subsection{Three estimates}\label{subsec:three-estimates}\ReaderPartOf{thm:character-bound}
+For a completion as in \(\mathrm{P}\) in the centred variable
+\(z=t+iu\), the real part of its logarithmic derivative for
+\(t>0\) is \(\sum_y t/(t^2+(u-y)^2)\), where \(iy\) runs
+over the zeros with multiplicity. Indeed the convergence
+corrections in the genus-one product are purely imaginary.
+After removing the central zero, reflection makes the logarithmic
+derivative at zero purely imaginary too. Thus the measure for
+\(\Xi'/(2\Xi)\) is positive, with half the multiplicities.
+This supplies~\eqref{eq:signed-poisson} directly in place of the
+continuation argument of Section~\ref{sec:two-tests}. Both tests in \eqref{eq:two-signed-tests} hold with zero on the right.
+
+Let the character indexed by \(a=1,2,3\) send the diagonal ratio
+\(2\), a generator of \(\F_{29}^\times\), to \(\exp(2\pi i a/7)\).
+Write \(c_a(q^j)\log q\) for the coefficient of \(q^{-js}\) in
+the negative logarithmic derivative of its finite \(L\)-function.
+For \(J=\log X\) put
+\[
+ T_a=\sum_{q^j<X}\frac{c_a(q^j)\log q}{q^j}
+       \left(1-\frac{j\log q}{J}\right).
+\]
+The triangle \((1-|x|/J)_+\) has transform
+\(J(\sin(Jy/2)/(Jy/2))^2\). Apply the calculation of
+Proposition~\ref{prop:relative-spectrum} to one logarithmic
+derivative, without the factor \(1/2\). The centre contributes
+\(mJ\) and all other zero contributions are nonnegative.
+The gamma correction is at most
+\(60\int_0^\infty x/(J(e^x-1))\,dx=10\pi^2/J\).
+Thus, with Euler's constant \(\gamma\),
+\begin{equation}\label{eq:single-triangle}
+ m\le\frac{\log C-60(\log(2\pi)+\gamma)+10\pi^2/J-2T_a}{J}.
+\end{equation}
+
+At a good prime \(q\ne29\), multiply the elliptic power trace
+of \(A\) by the sum of character values over the lines fixed
+by \(g^j\), where \(g\) is Frobenius on \(E[29]\). Each
+orbit of length dividing \(j\) contributes once for every line
+in it, with the character evaluated on the returning power.
+For zero, one or thirty lines the sums are respectively zero,
+one or thirty. For two distinct eigenlines with ratio \(2^h\)
+the sum is \(2\cos(2\pi ah/7)\). Test splitting before computing
+\(2^h+2^{-h}=(\Tr g^j)^2/q^j-2\) in \(\F_{29}\).
+A nonsplit nonscalar power can also have ratio \(-1\).
+For distinct initial roots the recurrence modulo the characteristic
+polynomial detects scalar powers. For a repeated initial root
+the power remains scalar or nonscalar as at the first step,
+since \(j<29\) here. Distinguish the two by the line count of
+Section~\ref{sec:relative-bound} when \(29^2\mid a_q^2-4q\),
+a necessary condition for a scalar by lifting the matrix modulo
+\(29^2\). Here \(a_q=q+1-\#E(\F_q)\).
+
+At \(2\) the coefficient vanishes. At \(11\) use the two
+inverse ratios \(11^{\pm1}\), giving
+\(2(-1)^j\cos(2\pi ajh/7)\) for \(2^h=11\) in \(\F_{29}\).
+At \(29\) the character is trivial and the coefficient is zero
+for odd \(j\) and \(2(-29)^{j/2}\) otherwise.
+The inverse pairing proves reality for every power. Only the
+finite computation uses \(j<29\). When \(29\mid j\), a Jordan
+block becomes scalar and all thirty weights equal one.
+
+For \(X=12\cdot2^{30}\) interval arithmetic gives
+\[
+\begin{array}{lrrr}
+ a&1&2&3\\ \hline
+ T_a\ \text{rounded down}&-22.085833&-0.427601&-7.970830\\
+ \text{upper bound}&
+ 13.791832&11.931105&12.579168
+\end{array}
+\]
+The bounds use the unrounded intervals. The middle one excludes
+\(m=12\), hence \(m\le10\) by parity.

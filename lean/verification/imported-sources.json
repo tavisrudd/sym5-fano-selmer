@@ -935,6 +935,30 @@
           "matched": "Use the two Weil restrictions with argument 1+z, half the difference of logarithmic derivatives and the explicit gamma completion. No continuation of a single-valued quotient is assumed."
         }
       ]
+    },
+    "projector-input": {
+      "citation": "GLN",
+      "pinpoint": "Results/Main.lean lines 223–230 and Challenge.lean lines 24421–24453, 19564–19584",
+      "used": "Explicit analytic hypothesis on odd-weight endomorphism summands, including the functional equation, growth and zeros.",
+      "conventions": [
+        {
+          "aspect": "Domain and normalization",
+          "requirement": "Use smooth projective varieties, number-field coefficients, full inertia invariants and compatible auxiliary realizations.",
+          "matched": "The Weil restriction and elliptic products carry character idempotents with the stated cohomology images. Choose an auxiliary prime away from each finite place."
+        }
+      ]
+    },
+    "twisted-order": {
+      "citation": "EquivariantOrder",
+      "pinpoint": "Family 387, EquivariantBSDRank.lean lines 99–107 and 172–189",
+      "used": "Central order equals the multiplicity of a character in the Mordell–Weil representation.",
+      "conventions": [
+        {
+          "aspect": "Domain and normalization",
+          "requirement": "Tensor by the finite character before taking inertia invariants.",
+          "matched": "The six summands have precisely those local factors, and rationality makes the multiplicities equal."
+        }
+      ]
     }
   }
 }

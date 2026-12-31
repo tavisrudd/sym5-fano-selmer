@@ -212,6 +212,14 @@
         "cd verification/new69 && uv run --no-project --with python-flint==0.9.0 bash replay.sh check",
         "cd verification/new69 && uv run --no-project --with python-flint==0.9.0 bash replay.sh full"
       ]
+    },
+    "odd-powers": {
+      "role": "Individual prime sums, quotient comparison and odd symmetric power triangles.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "make -C verification/bounds29/powers check direct",
+        "make -C verification/bounds29/powers full"
+      ]
     }
   }
 }

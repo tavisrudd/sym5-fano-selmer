@@ -25,7 +25,7 @@ stops growing from level one to level two, two residual local images
 distinguish rank two from rank three. Applying this test to the curve
 remains open. The proofs are computer-assisted.
 
-**Paired descent (§§10–14).** Two adjacent odd powers share a local
+**Paired descent (§§10–15).** Two adjacent odd powers share a local
 subspace for descent to an elliptic Selmer group. At 29 it has
 codimension two for the fifth and third powers together. They lose at
 most two global dimensions in passing to an eigenspace over a field
@@ -36,7 +36,15 @@ Using the number-field Birch–Swinnerton-Dyer formula and continuation
 estimates, we bound the **sum** of the two residual dimensions by **69**
 under two additional integral inequalities for a relative logarithmic
 derivative. The half-plane bound in §11 implies both inequalities.
-They remain open. So does rank two at 29.
+With the projector hypothesis of §15 and the equivariant order
+formula, estimating the characters separately and changing the
+curve within its isogeny class gives **58**. Rank two at 29 remains open.
+
+The root number of every odd symmetric power is negative precisely
+for exponents congruent to 1 or 7 modulo 8. Under the projector
+hypothesis the analytic orders for exponents 3, 5, 7, 9 and 11 are
+0, 2, 1, 1 and 0. The fifth-power proof in §6 is independent of
+that hypothesis.
 
 For strict classes with zero evaluation at 1741, a separate test
 decides whether a strict lift modulo 841 exists. The lifts on all

@@ -1161,8 +1161,28 @@
       "objects": "The relative derivative, signed boundary measure and paired Selmer groups.",
       "hypotheses": "Number-field leading term and continuation results, and the two additional inequalities or the half-plane condition.",
       "conclusion": "The rank increment parameter is at most 12, the eigenspace dimension at most 67 and the sum of residual dimensions at most 69.",
-      "cautions": "The extra inequalities remain open. Computations use signed prime sums. Outside Lean.",
+      "cautions": "The separate projector hypothesis suffices for the two inequalities. Computations use signed prime sums. Outside Lean.",
       "statement_digest": "d4aa1bbfc9c7c63a61766ad3584ee4d8864c46c1e11ff86ad8432db97b1ccfb1"
+    },
+    {
+      "manuscript_label": "thm:character-bound",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Individual twists over the line field and residual dimensions at 29.",
+      "hypotheses": "The projector hypothesis for the six twists, equivariant order and number-field BSD for the isogeny class.",
+      "conclusion": "The common multiplicity is at most ten and the sum of residual dimensions at most 58.",
+      "cautions": "The estimates use finite interval computations and external assumptions. No formal coverage.",
+      "statement_digest": "b0c4e7865593a50dc2636ae91c6993decad644c86858575f0d73ad59cc8a2750"
+    },
+    {
+      "manuscript_label": "prop:odd-orders",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Odd symmetric powers of the curve of conductor 176.",
+      "hypotheses": "All positive odd exponents for the local formulas. The analytic order table uses the projector hypothesis through eleven.",
+      "conclusion": "Conductor and root number formulas and orders 0, 2, 1, 1, 0 for exponents three to eleven by twos.",
+      "cautions": "The order at five is independent of the projector input. No inference of Selmer equality at 29 or formal coverage.",
+      "statement_digest": "8b2e8b4fded8a1513e40897f707a98c31641ba6659a47cc5299b3f61dd953bef"
     }
   ],
   "machinery": [

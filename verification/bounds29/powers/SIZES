@@ -1,0 +1,20 @@
+ 2562 ../../new69/SHA256SUMS
+ 4585 README.md
+  111 Makefile
+ 2023 check.py
+  163 expected.txt
+  218 odd_direct.json
+ 1270 odd_direct.py
+ 1234 odd_direct_check.py
+   53 odd_direct_check.txt
+ 1382 odd_eleven.py
+   25 odd_eleven.txt
+  920 odd_eleven_check.py
+   28 odd_eleven_check.txt
+ 2328 relative_character.jsonl
+ 4623 relative_character.py
+ 2914 relative_character_cross.py
+   48 relative_character_cross.txt
+  131 relative_two_tests.json
+  977 replay.sh
+25595 total
