@@ -899,6 +899,42 @@
           "matched": "Transport the right half-plane by a Cayley transform after adding four. Growth on the positive ray excludes an atom at infinity."
         }
       ]
+    },
+    "odd-ddr": {
+      "citation": "DDR",
+      "pinpoint": "Sections 2 and 8.2, (10) and (11)",
+      "used": "Identify the smaller break of a class in the indicated crystalline line.",
+      "conventions": [
+        {
+          "aspect": "labelled weights and filtration",
+          "requirement": "Primitive generic Case I with ordered digits and the index reversal for the dual basis.",
+          "matched": "The digits t−1 and p−t+1 are strictly increasing for 2 ≤ t ≤ (p−1)/2. Column two gives J={0}. The filtration index is one plus the break, which scales by p²−1 on restriction."
+        }
+      ]
+    },
+    "odd-cegm": {
+      "citation": "CEGM",
+      "pinpoint": "Section 3.3, Definition 3.4.1 and Theorem 3.5.3",
+      "used": "Identify the reducibly liftable extension space with the explicit line.",
+      "conventions": [
+        {
+          "aspect": "labelled weights and filtration",
+          "requirement": "Use a reducible crystalline lift and the correct labelled differences and maximal set.",
+          "matched": "Over the unramified quadratic extension the monomial projection gives an integral lift with differences (t,1−t). Reversing indices modulo two preserves them. The character is neither trivial nor cyclotomic."
+        }
+      ]
+    },
+    "signed-continuation": {
+      "citation": "OAI-IV",
+      "pinpoint": "Theorems 1.6 and 41.4, Lemma 41.2 and §42.1",
+      "used": "Meromorphic logarithmic derivatives with real residues, local partial fractions and absolute area control.",
+      "conventions": [
+        {
+          "aspect": "Base and variable",
+          "requirement": "Apply the continuation estimates to abelian varieties over the rationals in the shifted variable.",
+          "matched": "Use the two Weil restrictions with argument 1+z, half the difference of logarithmic derivatives and the explicit gamma completion. No continuation of a single-valued quotient is assumed."
+        }
+      ]
     }
   }
 }

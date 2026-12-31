@@ -6,6 +6,17 @@ folder accompanies the current manuscript. The DOI 10.5281/zenodo.24802771
 resolves to the latest released version. Each released version has its
 own DOI and version label.
 
+The [two signed tests](new69/README.md) bound the sum of the fifth
+and third residual dimensions by 69 under the analytic assumptions
+of §14. From the paper root run
+
+    (cd verification/new69 && uv run --no-project --with python-flint==0.9.0 bash replay.sh check)
+
+This checks the minorant, Gaussian signs and interval estimates from
+stored prime sums. Use the full mode to regenerate the prime data. Neither
+calculation proves the two signed inequalities. The paired descent
+and signed tests are outside the formalization.
+
 The [relative product and strict lifting tests](relative29/README.md)
 give the conditional bound 89 and the local ambiguity counts. From
 the paper root run

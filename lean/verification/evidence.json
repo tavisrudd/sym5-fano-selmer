@@ -204,6 +204,14 @@
         "uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh long",
         "uv run --no-project --with python-flint==0.9.0 bash verification/relative29/replay.sh deeper"
       ]
+    },
+    "two-tests-69": {
+      "role": "Signed prime sums, spectral minorant, Gaussian signs, period and all thirteen conditional endpoints.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "cd verification/new69 && uv run --no-project --with python-flint==0.9.0 bash replay.sh check",
+        "cd verification/new69 && uv run --no-project --with python-flint==0.9.0 bash replay.sh full"
+      ]
     }
   }
 }

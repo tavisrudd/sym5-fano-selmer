@@ -1,0 +1,388 @@
+\section{Two signed tests for the relative bound}\label{sec:two-tests}
+
+The half-plane bound controls every nonnegative test on the
+boundary. We need only two. The first bounds the order and the
+second measures the error in the estimate of the leading term.
+To use a signed measure we give the boundary argument explicitly.
+
+\subsection{The boundary measure}
+Keep \(D=\Xi'/(2\Xi)\), \(d=3m\) and \(B=\tfrac12\log|H^*(1)|\)
+from Section~\ref{sec:relative-bound}. We use
+\cite[Theorems~1.6 and 41.4, Lemma~41.2 and \S42.1]{OAI-IV}
+for the two Weil restrictions from \(F\) and \(K\) to \(\Q\).
+Their \(L\)-functions agree with the number-field ones by induction.
+Take half the difference of their logarithmic derivatives and
+add \(G(z)\) as in Section~\ref{sec:relative-bound}.
+Thus \(D\) is holomorphic on the right half-plane by the
+number-field result of \cite{OAI-BSD}, and continues meromorphically
+with simple poles of real residue. We need this continuation only
+for the derivative.
+
+Define an even signed measure \(\sigma\) by the density
+\(\Re D(iy)/\pi\) and an atom of mass \(\rho\) at each ordinate
+of an axial pole with residue \(\rho\). The principal part on the
+axis is purely imaginary, so the density extends through each pole.
+We claim that
+\begin{equation}\label{eq:signed-poisson}
+ \Re D(x+it)=\int_{\mathbb R}\frac{x}{x^2+(t-y)^2}\,d\sigma(y)
+ \quad(x>0),\qquad \sigma(\{0\})=d .
+\end{equation}
+
+First \( |\sigma|([-T,T])\ll T\log(2+T)\) for \(T\ge2\).
+Cover the interval by \(O(T/h)\) intervals of length
+\(h=C_1\log(2+T)\) for large \(T\) and a sufficiently large
+constant \(C_1\). On the disk of radius \(h\) about each centre
+on the axis, the local partial fractions of \cite[Lemma~41.2]{OAI-IV}
+have holomorphic remainder \(O(h)\). The poles within twice
+the radius have total absolute residue \(O(h^2)\), by the same
+estimate at doubled radius. Our choice of \(h\) exceeds the
+required power of the iterated logarithm for large \(T\).
+For an off-axis pole \(\lambda\) the absolute real part of
+\(1/(iy-\lambda)\) integrates to \(\pi\) over the line.
+Axial poles contribute their atoms. Including the gamma term
+by Stirling's formula gives variation \(O(h^2)\) per interval.
+
+Write \(\mathcal P\) for the integral operator in
+\eqref{eq:signed-poisson} and \(\eta\) for the negative part
+of \(\sigma\). Then \(U=\Re D+\mathcal P\eta\) has nonnegative
+lower boundary limits. Indeed each negative principal part
+cancels exactly. Locally the continuous density gives its boundary
+value times \(\pi\), and the distant tail tends to zero by
+integrability against \((1+y^2)^{-1}\). This also bounds \(U\)
+below locally at positive poles.
+
+By \cite[Theorem~1.6]{OAI-IV} the integral of \(|D|\) over
+the right half-disk of radius \(T\) is \(O(T^3)\), including
+the smaller gamma contribution. Averaging over radii in
+\([T/2,T]\) gives semicircles of radii \(a\to\infty\) with
+arc integral \(O(a^2)\), avoiding poles at the endpoints.
+At a fixed \(z=x+it\) with \(a>2|z|\) the harmonic measure
+density on the arc is \(O(x/a^2)\), by subtracting the reflected
+disk Poisson kernel. Compare \(U\) with boundary data zero on
+the diameter and \(-|D|\) on the arc. The local lower bounds
+allow the maximum principle, or one can indent at the finitely
+many poles and let the indents shrink. Hence \(U\ge-C_2x\)
+with an absolute constant for these two fields.
+
+The positive harmonic function \(U+C_2x\) has boundary measure
+\(\sigma+\eta\) by local weak limits. Its only further term is a
+multiple of \(x\), as in Proposition~\ref{prop:relative-spectrum}.
+Since \(D(x)=O(\log x)\) at infinity and
+\(\mathcal P\eta(x)/x\to0\) by dominated convergence, the
+coefficient is \(C_2\). Subtraction proves the formula, with
+central mass given by the order \(2d\).
+
+\subsection{Two tests}
+Use \(\operatorname{sinc} z=\sin(z)/z\) with value one at zero.
+Write \(\sigma^\circ=\sigma-d\delta_0\), put
+\[
+ J=\log 12884901888,\quad R=26\log2,\quad v=Ry/2,\quad
+ T(y)=\operatorname{sinc}^2(Jy/2),
+\]
+and define
+\[
+ \begin{gathered}\mathcal K(v)=\cos^2(v)\int_0^\infty\frac{u\operatorname{sech}^2u}{u^2+v^2}\,du,\\
+  P(v)=\sum_{i=1}^{33}a_i(1-\cos(iv/13)),\quad
+ a_i=\frac{\beta_i}{10^{10}}-\frac1{110000},\quad
+ Q(y)=\mathcal K(v)-\frac{P(v)}{v^2}.\end{gathered}
+\]
+The exact integers \(\beta_i\) are the entries of \texttt{minor33.txt}
+in the supplement.
+We prove \(Q\ge0\) below. Both tests converge absolutely since
+the kernels decay quadratically at infinity, and \(Q\) has at worst a
+logarithmic singularity at zero against the bounded regular density.
+
+\begin{theorem}[Two signed tests]\label{thm:two-tests}
+\coverage{absent}\uses{thm:elliptic-descent,thm:selmer-29-bounds,thm:paired-descent,cor:paired-budget,prop:relative-height}\imports{relative-bsd,relative-heights,relative-poisson,signed-continuation}
+\evidence{two-tests-69,relative29}
+\ReaderCites{OAI-BSD,OAI-IV,SilvermanAdvanced,CohnElkies}
+Assume the number-field BSD and continuation inputs above and
+\begin{equation}\label{eq:two-signed-tests}
+ \int T\,d\sigma^\circ\ge-0.65,\qquad
+ \int Q\,d\sigma^\circ\ge-0.60.
+\end{equation}
+Then \(m\le12\), \(2\le r\le n\le69\), \(\dim Y\le67\) and
+\(n_5+n_3\le69\). The same conclusions hold under the half-plane
+condition~\eqref{eq:half-plane}.
+\end{theorem}
+
+\begin{proof}
+The signed explicit formula is \eqref{eq:relative-explicit} with the
+shift four omitted and \(\mu\) replaced by \(\sigma\). For the triangle
+of width \(J\), its left side divided by \(J\) is \(\int T\,d\sigma\).
+The certified prime sum is at least \(-30.484263\), and the resulting
+upper bound is \(38.302104\). The first hypothesis therefore gives
+\(d\le38.952104\). Since \(d\) is a multiple of three, \(d\le36\).
+
+Let \(g_t\) be the test in Section~\ref{sec:relative-bound}, and let
+\(E(t)\) be the right side of its signed explicit formula. Subtracting
+its transform from the Poisson kernel before estimating either term gives
+\[
+ D(t)=E(t)+\frac{d}{t}\operatorname{sech}^2(tR/2)
+ +\int\frac{t\operatorname{sech}^2(tR/2)\cos^2(yR/2)}{t^2+y^2}
+       \,d\sigma^\circ(y).
+\]
+Consequently
+\begin{equation}\label{eq:signed-leading}
+ B=\int_0^\infty\left(G(t)-E(t)+\frac d t
+ [\mathbf 1_{t<1}-\operatorname{sech}^2(tR/2)]\right)dt
+ -\int \mathcal K(Ry/2)\,d\sigma^\circ(y).
+\end{equation}
+Truncation and dominated convergence justify the interchange using
+\eqref{eq:signed-poisson} and the bounded regular density at zero. By
+the second hypothesis the last integral is at least
+\(\int P(v)/v^2\,d\sigma^\circ-0.60\). Each summand is a triangle
+explicit formula, since
+\[
+ \frac{1-\cos(iv/13)}{v^2}
+ =\frac{i^2}{338}\operatorname{sinc}^2(i(\log2)y/2).
+\]
+Thus the signed triangle sums determine it, including the subtraction
+of the atom \(d\).
+
+
+\emph{The minorant.}
+Here are the checks that make the sign and magnitude of the saving
+effective. To show \(P(v)\le v^2 \mathcal K(v)\), fold \(v\) into
+\([0,13\pi]\) by reflection and translation by \(26\pi\).
+The trigonometric factors are unchanged and the remaining
+factor \(v^2/(u^2+v^2)\) increases with \(|v|\). Up to \(1/4\)
+compare the Taylor upper bound
+\(\sum_i(a_i(i/13)^2/2+|a_i|(i/13)^4/384)\) for \(P(v)/v^2\)
+with the lower bound
+\(\cos^2(1/4)(16/17)(\tanh 1-\log\cosh 1)\)
+from \(0\le u\le1\).
+On each subinterval \([a,b]\) of a bisection of \([1/4,41]\),
+replace \(v^2/(u^2+v^2)\) by its value at \(a\) and at the
+right endpoint of each \(u\)-step of length \(1/2048\) up to
+\(8\). Integrate \(u/\cosh^2u\) by its primitive
+\(u\tanh u-\log\cosh u\), discarding the tail. If the result
+is \(I\), the second derivative of \(I\cos^2v-P(v)\) is bounded
+in modulus by \(2\log2+\sum_i |a_i|(i/13)^2<5\).
+The endpoint values exceed \(5(b-a)^2/8\) on each of the
+\(751\) final intervals, so linear interpolation proves the sign.
+
+Put \(L=\log2,\ J_i=iL\) and
+\(T_i=\sum_n b_n(1-\log(n)/J_i)_+\) in the notation of
+Section~\ref{sec:relative-bound}. The saving before paying
+\(0.60\) is
+\[
+ U_d=\sum_{i=1}^{33}\frac{a_i i^2}{338}
+ \left(\frac{2G(0)+180(\pi^2/6-\operatorname{Li}_2(2^{-i}))/J_i-2T_i}{J_i}
+ -d\right).
+\]
+Indeed integration of the geometric series for \(1/(e^x-1)\)
+gives the dilogarithm term. For a lower bound \(\underline U_d\),
+use the upper endpoint of each interval of width \(10^{-6}\)
+for \(T_i\) when \(a_i>0\), the lower otherwise.
+
+\emph{Integrating the gamma term.}
+With \(w\) as in~\eqref{eq:relative-coefficient}, write
+\(Rw(Rz)=1/z-D_0(z)\) for \(0<z\le1\). The exponential
+form of \(g_t\) gives
+\[
+ D_0(z)=\int_0^\infty
+ \frac{(2e^{-u}+e^{-2u})e^{-zu}+e^{-(2-z)u}}{(1+e^{-u})^2}\,du .
+\]
+Integration and integration by parts give \(D_0(0)=2L\)
+and \(D_0'(0)=-2L\). Twice differentiating, then using
+\(e^{-(2-z)u}\ge e^{-(2+z)u}\), gives
+\[
+ D_0''(z)\ge\int_0^\infty\frac{2u^2 e^{-zu}}{1+e^u}\,du
+ \ge\frac4{(1+z)^3}-\frac4{(2+z)^3}\ge 3.5-12z .
+\]
+Consequently \(w(x)-1/x+2L/R\) is bounded above by
+\((2Lz-1.75z^2+2z^3)/R\) for \(z=x/R>0\), also beyond
+one where \(w=0\).
+
+In~\eqref{eq:signed-leading} the integrated gamma and conductor
+terms are
+\[
+ \frac{G(0)}{13}+90\int_0^\infty
+ \frac{w(x)-1/x+2L/R}{e^x-1}\,dx .
+\]
+Indeed before integration in \(t\) the numerator is
+\(1-\tanh(tR/2)-e^{-tx}+2g_t(x)\).
+Up to \(R\) it vanishes at \(x=0\) and has absolute derivative
+at most \(4te^{-tR}\) by the exponential formula. Beyond \(R\)
+the terms are absolutely integrable with the displayed weight.
+This justifies the interchange.
+
+For the prime term interpolate \(1-zD_0(z)\) at \(4097\) equally
+spaced nodes of \([0,1]\), using the series for \(xw(x)\) from
+Section~\ref{sec:relative-bound}. Dropping the denominator in
+the integral bounds \(|D_0'|\) by \(3.25\) and \(|D_0''|\) by
+\(6.25\). Charge \(14/(8\cdot4096^2)\) times the absolute
+weights \(|b_n|/\log n\) for interpolation. The resulting
+prime term lies in \([-2.338140,-2.337980]\).
+Integrating the polynomial bound and using the central integral
+from~\eqref{eq:relative-coefficient} now gives
+\begin{align*}
+ B&\le B_d:=G(0)/13+
+ 90\left(\frac{\pi^2L}{3R^2}-\frac{3.5\zeta(3)}{R^3}
+ +\frac{2\pi^4}{15R^4}\right)-2.337980\\
+ &\qquad +d(\log R-0.48359)-\underline U_d+0.60 .
+\end{align*}
+
+\emph{A height inequality on the norm lattice.}
+Let \(N\) be the rank \(2d\) lattice in the proof of
+Proposition~\ref{prop:relative-height}. Lift a basis to \(A(F)\)
+and extend additively. We construct a positive definite function
+\(\Psi\) on \(N\) such that
+\[
+ |x|^2\ge M+\Psi(x)\quad(0\ne x\in N),\qquad
+ 1+\Psi(0)/M\le D_* .
+\]
+The correction \(\Psi\) may take negative values. Its advantage
+is that sums over all differences are nonnegative.
+
+Use the same local heights and the same contribution
+\((\log11)/4\) at \(11\) as before. At each dyadic place,
+divide the local height by \(\log4\). For \(P\ne0\) we have
+\[
+ \lambda(P)/\log4\ge\tfrac12+\tfrac12\mathbf 1_{A_0}(P)
+ +\mathbf 1_{A_1}(P)+\mathbf 1_{A_2}(P),
+\]
+where \(A_0\) is the identity component and the next two
+subgroups are the formal filtration. On \(A_0\) this follows
+from the discriminant valuation \(12\) and the formal parameter.
+Otherwise \((X,Y)\) on the dyadic model of
+Section~\ref{sec:relative-bound} reduces to \((0,0)\).
+With \(v(\pi_2)=1\), the constant \(53a^3-1\) is divisible by
+\(8\), so \(v(Y)\ge2\). Dividing the equation by \(\pi_2^3\)
+and reducing gives \(T^3+T^2+T=0\) for \(T=\overline{X/\pi_2}\).
+In particular \(T\ne1\). The tangent numerator divided by
+\(\pi_2^2\) reduces to \(T^2+1\) and the denominator \(2Y+2\)
+has valuation three. Thus \(v(X(2P))=-2\) and
+\(\lambda(2P)/\log4=2\). The duplication correction
+\(v(2Y+2)-12/4\) vanishes, giving the asserted half.
+
+The subgroup indices are \(4,16,64\) by the component group,
+additive reduction over \(\F_4\) and the first formal quotient.
+At each of the seven places above \(29\) the reduction group
+has order \(30\) and the kernel contributes at least \(\log29\)
+before normalization. Subtract the reciprocal index from each
+indicator. The remainder is positive definite by character
+orthogonality, also on pullback. Weighting the \(35\) dyadic
+places and the seven places at \(29\) by \(1/210\) each gives,
+including \(11\), constant term \(c\) and diagonal total \(C_0\)
+where
+\[
+ c=\frac{\log11}{4}+\frac{45\log2}{192}+\frac{\log29}{900},
+ \qquad C_0=\frac{\log11}{4}+\log2+\frac{\log29}{30}.
+\]
+
+At infinity sharpen the nome bounds to \(l<L_0<u\) with
+\(l=\log150800,\ u=\log150900\). At both endpoints isolate
+\(-240x\) in \(E_4(-x)-1\), subtracting \(240x\) from the
+absolute series bound in Section~\ref{sec:relative-bound}.
+The resulting \(j\)-intervals bracket \(j(E)\), and we denote
+the lower bound for the log period times the Tamagawa product
+in that calculation by \(p_*\), so \(\log(\Omega_Kc_K)\ge p_*>-63.313847\).
+
+On the plane of periods \(2\pi i,-L_0+\pi i\) let \(H_0\)
+denote the archimedean kernel. Its Tate product gives near zero
+\[
+ H_0(w)=-\log|w|+\frac{(\Re w)^2}{2L_0}+h(w),\qquad
+ h(0)=\frac{L_0}{12}-2\sum_{j\ge1}\log|1-q_0^j|
+\]
+with \(h\) harmonic up to the next lattice point. The quadratic
+comes from the Bernoulli term. The remaining logarithms are
+harmonic off their zeros. Thus the Laplacian is \(1/L_0\)
+minus \(2\pi\) times the period lattice masses. The mean is
+zero by the product, so the nonconstant Fourier coefficients
+are positive.
+
+Average \(H_0(w+z-z')\) over independent uniform disks of
+radius \(\rho=0.38\). The average is continuous by local
+integrability and positive definite since each Fourier coefficient
+is multiplied by a squared modulus (take Fej\'er means).
+After subtracting the quadratic the kernel is superharmonic.
+The disk inequality applied twice therefore bounds the average
+by \(H_0(w)+\rho^2/(4L_0)\). At zero its value is
+\(h(0)-\log\rho+1/4+\rho^2/(4L_0)\), since the angular mean
+of \(\log|z-z'|\) is the logarithm of the larger radius.
+Take \(\Psi\) to be \(420\) times the weighted sum of these
+averages and the centred finite terms. The quadratic cost
+cancels on the diagonal, so we may take
+\[
+ M=420(c-\rho^2/(4l)),\qquad
+ D_*=\frac{420}{M}\left(C_0+u/12-\log\rho+1/4+2/148999\right).
+\]
+
+\emph{From heights to covolume.}
+Write \(V_d\) for the following lower bounds on
+\(\sqrt{\operatorname{Reg}(N)}\). Take \(V_0=1\).
+For \(0<d<18\) use
+\(V_d=(\pi M/2)^d/(D_*(d+1)!)\).
+Indeed for \(k\) lattice points with displacements \(x_i\)
+from any centre,
+\[
+ 2k\sum_i|x_i|^2\ge\sum_{i,j}|x_i-x_j|^2
+ \ge Mk^2-k(M+\Psi(0)).
+\]
+Thus the translates of \((1-2|x|^2/M)_+\) sum to at most
+\(D_*\). Integrate over a fundamental domain.
+
+For \(d\ge18\) use the Gaussian linear programming method
+of Cohn and Elkies \cite{CohnElkies}, retaining the correction.
+Put \(q=4m+12,\ X=2\pi|z|^2\),
+\(G_0(z)=e^{-X/2}g(X)\), \(F_0(z)=(q-X)G_0(z)\).
+Use the Fourier kernel \(e^{-2\pi i z\cdot\xi}\).
+The supplied polynomials give
+\(G_0,\widehat G_0,\widehat F_0\ge0\), with
+\(G_0(0),\widehat F_0(0)>0\).
+For \(a^2=q/(2\pi M)\) and \(x\ne0\) we have
+\[
+ F_0(ax)+q\Psi(x)G_0(ax)/M\le0.
+\]
+The second term summed over the entire lattice is nonnegative.
+The product is positive definite by the Schur product theorem.
+Sum its matrix over growing boxes in lattice coordinates and
+divide by the box cardinality. Each fixed difference has limiting
+weight one, and \(|\Psi(x)|\le\Psi(0)\) gives absolute summability.
+Poisson summation for \(F_0\) now permits
+\[
+ V_d=(2\pi M/q)^d\frac{\widehat F_0(0)}{D_*qG_0(0)}.
+\]
+
+For the sign checks use
+\(R_j=L_j^{d-1}/\binom{j+d-1}{j}\) in the Laguerre basis.
+The Fourier eigenvalues including the Gaussian are \((-1)^j\):
+Gaussian transformation replaces the generating parameter
+by its negative in
+\((1-u)^{-d}\exp(-\pi|z|^2(1+u)/(1-u))\).
+Multiplication uses
+\(XR_j=(2j+d)R_j-(j+d)R_{j+1}-jR_{j-1}\).
+For each resulting polynomial \(\sum p_j X^j\) of degree \(b\),
+the change \(X=u/(1-u)\) and multiplication by \((1-u)^b\)
+give Bernstein controls \(p_j/\binom bj\).
+Exact subdivision until all controls are nonnegative certifies
+the signs for the seven supplied dyadic vectors.
+
+\newpage
+\emph{Comparison.}
+The regulator and Shafarevich--Tate ratios in
+Proposition~\ref{prop:relative-height} give
+\[
+ 2+m+s/2\le
+ 2+m+\frac{B_d-3p_*+(m/2)\log7-\log V_d}{\log29}.
+\]
+Outward interval evaluation for \(m=0,\ldots,12\) bounds the
+right side by \(69.944132\). Thus, since inverse characters pair and \(s\) is even, the integer \(2+m+s/2\)
+is at most \(69\), and the proof of Corollary~\ref{cor:paired-budget}
+gives \(\dim Y\le m+s/2\) and the claims.
+
+Under~\eqref{eq:half-plane} the measure \(\sigma+4\,dy/\pi\)
+is positive by boundary limits. The first test costs at most
+\(8/J<0.65\). For the second, integrating first in \(v\)
+uses \(\int_{\mathbb R}\cos^2v/(u^2+v^2)\,dv
+=\pi(1+e^{-2u})/(2u)\). Hence
+\[
+ \int \mathcal K(Ry/2)\,\frac{dy}{\pi}=\frac{2\log2}{R},\qquad
+ 4\int Q(y)\,\frac{dy}{\pi}
+ =4\left(\frac1{13}-\sum_i\frac{a_i i^2}{169J_i}\right)<0.60 .
+\]
+This proves both tests.
+\uses{thm:elliptic-descent,thm:selmer-29-bounds,thm:paired-descent,cor:paired-budget,prop:relative-height}
+\end{proof}

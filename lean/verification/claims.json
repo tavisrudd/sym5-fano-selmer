@@ -1103,6 +1103,66 @@
       "conclusion": "Local changes fill the obstruction quotient except at the indicated prime-to-29 lifts.",
       "cautions": "No global independence follows. Outside Lean.",
       "statement_digest": "38c51dab6153e9f4e86cfb3a865b8d5cde97646887157a6adb46e9c42fbb973e"
+    },
+    {
+      "manuscript_label": "thm:paired-descent",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Two adjacent centrally twisted symmetric powers and the elliptic eigenspace.",
+      "hypotheses": "Good supersingular p ≥ 5, full image, odd N=2k+1 through p−2 and the stated pole restrictions.",
+      "conclusion": "Joint injection in cohomology and one local codimension k for the two finite groups.",
+      "cautions": "Use the extra pole congruences or restrict the lower group as stated. Outside Lean.",
+      "statement_digest": "d3ae22710c7b27d4ee6fdab0974a1dff8fa306454c2494bf87489dd2d9adea20"
+    },
+    {
+      "manuscript_label": "lem:odd-grades",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Local finite cohomology of the twisted odd power.",
+      "hypotheses": "The supersingular local setup including degree one.",
+      "conclusion": "The grades are 1 and 1+t(p−1) for 2 ≤ t ≤ k+1, all simple.",
+      "cautions": "Over the full local torsion field with propagated finite conditions. Outside Lean.",
+      "statement_digest": "db0a3e7a279939a186baf1edf1683912e330a326ac8f02a5b60d801cf26f6240"
+    },
+    {
+      "manuscript_label": "lem:odd-kummer",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Kummer classes over the local torsion field.",
+      "hypotheses": "The indicated unit grades and compatible uniformizer coordinates.",
+      "conclusion": "Low breaks are Kummer. At the higher listed grades the leading maps are precisely residue-field linear.",
+      "cautions": "No claim about all grades. Outside Lean.",
+      "statement_digest": "ef5917df3ae88ba7e2474922a6e7c7f8eb60024b04530941350af2c886c710cb"
+    },
+    {
+      "manuscript_label": "cor:paired-budget",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Characters of common order D in the field of a torsion line.",
+      "hypotheses": "The stated pole restrictions and finiteness for the length bound.",
+      "conclusion": "The excess dimensions share half the exact-order length, with three paired inequalities at 29.",
+      "cautions": "No lower bound on the cubic group. Outside Lean.",
+      "statement_digest": "2f0fc78fbe509c182653fbb559b17c261b9568c71ff6d2f212cf336242b62a39"
+    },
+    {
+      "manuscript_label": "thm:involutions",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Elliptic classes in the selected eigenspace at 29.",
+      "hypotheses": "Compatible transport over the full torsion field.",
+      "conclusion": "Quartic interpolation detects the joint cohomological image using at most the ceiling of one twelfth of its codimension in Y.",
+      "cautions": "Existence only. The rational preimages have no finite conditions. Outside Lean.",
+      "statement_digest": "b19e4fc0dd1149e1004269f78416548cab84a36773aa09666016c763d236ef52"
+    },
+    {
+      "manuscript_label": "thm:two-tests",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The relative derivative, signed boundary measure and paired Selmer groups.",
+      "hypotheses": "Number-field leading term and continuation results, and the two additional inequalities or the half-plane condition.",
+      "conclusion": "The rank increment parameter is at most 12, the eigenspace dimension at most 67 and the sum of residual dimensions at most 69.",
+      "cautions": "The extra inequalities remain open. Computations use signed prime sums. Outside Lean.",
+      "statement_digest": "d4aa1bbfc9c7c63a61766ad3584ee4d8864c46c1e11ff86ad8432db97b1ccfb1"
     }
   ],
   "machinery": [

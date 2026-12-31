@@ -25,11 +25,19 @@ stops growing from level one to level two, two residual local images
 distinguish rank two from rank three. Applying this test to the curve
 remains open. The proofs are computer-assisted.
 
-**Elliptic descent at 29.** A derivative on a torsion line puts a subspace
-of codimension at most two into an elliptic Selmer group over a field of
-degree 210. With the number-field Birch–Swinnerton-Dyer formula and an
-additional half-plane inequality for a relative logarithmic derivative,
-the residual dimension is at most **89**. The inequality remains open.
+**Paired descent (§§10–14).** Two adjacent odd powers share a local
+subspace for descent to an elliptic Selmer group. At 29 it has
+codimension two for the fifth and third powers together. They lose at
+most two global dimensions in passing to an eigenspace over a field
+of degree 210. A test at Frobenius elements of order two on
+the torsion detects which elliptic classes come from the pair.
+
+Using the number-field Birch–Swinnerton-Dyer formula and continuation
+estimates, we bound the **sum** of the two residual dimensions by **69**
+under two additional integral inequalities for a relative logarithmic
+derivative. The half-plane bound in §11 implies both inequalities.
+They remain open. So does rank two at 29.
+
 For strict classes with zero evaluation at 1741, a separate test
 decides whether a strict lift modulo 841 exists. The lifts on all
 thirty lines must agree.

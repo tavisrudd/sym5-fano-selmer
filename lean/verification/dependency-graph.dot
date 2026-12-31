@@ -8,6 +8,7 @@ digraph manuscript {
   "cor:delta-zero" [fillcolor="#fde8c8", tooltip="fragment"];
   "cor:independence" [fillcolor="#fde8c8", tooltip="fragment"];
   "cor:kummer" [fillcolor="#ffffff", tooltip="absent"];
+  "cor:paired-budget" [fillcolor="#ffffff", tooltip="absent"];
   "cor:stability-tower" [fillcolor="#ffffff", tooltip="absent"];
   "cor:two-plus-delta" [fillcolor="#fde8c8", tooltip="fragment"];
   "def:cycles-AB" [fillcolor="#ffffff", tooltip="absent"];
@@ -33,6 +34,8 @@ digraph manuscript {
   "lem:marking-swap" [fillcolor="#ffffff", tooltip="absent"];
   "lem:models" [fillcolor="#cdeccd", tooltip="complete"];
   "lem:odd-functional" [fillcolor="#ffffff", tooltip="absent"];
+  "lem:odd-grades" [fillcolor="#ffffff", tooltip="absent"];
+  "lem:odd-kummer" [fillcolor="#ffffff", tooltip="absent"];
   "lem:ordinary" [fillcolor="#ffffff", tooltip="absent"];
   "lem:overgroup" [fillcolor="#ffffff", tooltip="absent"];
   "lem:packing" [fillcolor="#fde8c8", tooltip="fragment"];
@@ -80,6 +83,8 @@ digraph manuscript {
   "thm:fano-class-29" [fillcolor="#ffffff", tooltip="absent"];
   "thm:gluing-local-ambiguity" [fillcolor="#ffffff", tooltip="absent"];
   "thm:graph-functional" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:involutions" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:paired-descent" [fillcolor="#ffffff", tooltip="absent"];
   "thm:quadratic-transfer" [fillcolor="#ffffff", tooltip="absent"];
   "thm:relative-bound" [fillcolor="#ffffff", tooltip="absent"];
   "thm:saturated-29" [fillcolor="#ffffff", tooltip="absent"];
@@ -89,6 +94,7 @@ digraph manuscript {
   "thm:sha-seven" [fillcolor="#ffffff", tooltip="absent"];
   "thm:stability" [fillcolor="#ffffff", tooltip="absent"];
   "thm:strict-gluing" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:two-tests" [fillcolor="#ffffff", tooltip="absent"];
   "thm:upper-bound" [fillcolor="#fde8c8", tooltip="fragment"];
   "analytic-allen" [shape=note, fillcolor="#eeeeee"];
   "analytic-automorphy" [shape=note, fillcolor="#eeeeee"];
@@ -164,6 +170,8 @@ digraph manuscript {
   "cyclic-duality" [shape=note, fillcolor="#eeeeee"];
   "cyclic-finite" [shape=note, fillcolor="#eeeeee"];
   "cyclic-ramification" [shape=note, fillcolor="#eeeeee"];
+  "odd-cegm" [shape=note, fillcolor="#eeeeee"];
+  "odd-ddr" [shape=note, fillcolor="#eeeeee"];
   "rank-comparison" [shape=note, fillcolor="#eeeeee"];
   "rank-pairing" [shape=note, fillcolor="#eeeeee"];
   "relative-bsd" [shape=note, fillcolor="#eeeeee"];
@@ -174,7 +182,9 @@ digraph manuscript {
   "selmer5-descent" [shape=note, fillcolor="#eeeeee"];
   "selmer5-family" [shape=note, fillcolor="#eeeeee"];
   "selmer5-fano" [shape=note, fillcolor="#eeeeee"];
+  "signed-continuation" [shape=note, fillcolor="#eeeeee"];
   "two-markings-29" [shape=note, fillcolor="#eeeeee"];
+  "two-tests-69" [shape=note, fillcolor="#eeeeee"];
   "analytic-allen" -> "cor:companion-rank" [style=dotted];
   "analytic-allen" -> "lem:fixed-annihilator" [style=dotted];
   "analytic-allen" -> "thm:quadratic-transfer" [style=dotted];
@@ -192,6 +202,7 @@ digraph manuscript {
   "analytic-cogdell" -> "lem:sym5-analytic" [style=dotted];
   "analytic-continuation" -> "cor:companion-rank" [style=dotted];
   "analytic-continuation" -> "thm:quadratic-transfer" [style=dotted];
+  "analytic-crystalline" -> "lem:odd-grades" [style=dotted];
   "analytic-crystalline" -> "thm:actual-packet-comparison" [style=dotted];
   "analytic-dalal" -> "lem:spherical-globalization-29" [style=dotted];
   "analytic-derivative" -> "lem:central-derivative" [style=dotted];
@@ -243,6 +254,7 @@ digraph manuscript {
   "analytic-standard" -> "lem:sym5-analytic" [style=dotted];
   "analytic-tate" -> "lem:descent-fields" [style=dotted];
   "analytic-tate" -> "lem:sym5-local" [style=dotted];
+  "analytic-tate" -> "thm:paired-descent" [style=dotted];
   "analytic-traces" -> "thm:fano-class-29" [style=dotted];
   "analytic-twists" -> "cor:companion-rank" [style=dotted];
   "analytic-twists" -> "thm:analytic-order" [style=dotted];
@@ -323,9 +335,12 @@ digraph manuscript {
   "cor:kummer" -> "prop:unit-kernel" [style=dashed];
   "cor:kummer" -> "thm:sha-seven" [style=solid];
   "cor:kummer" -> "thm:upper-bound" [style=dashed];
+  "cor:paired-budget" -> "thm:two-tests" [style=dashed];
+  "cor:paired-budget" -> "thm:two-tests" [style=solid];
   "cor:two-plus-delta" -> "thm:upper-bound" [style=solid];
   "cyclic-duality" -> "prop:cyclic-233" [style=dotted];
   "cyclic-finite" -> "lem:bounds-local" [style=dotted];
+  "cyclic-finite" -> "lem:odd-grades" [style=dotted];
   "cyclic-finite" -> "prop:cyclic-233" [style=dotted];
   "cyclic-finite" -> "prop:stability-local" [style=dotted];
   "cyclic-finite" -> "prop:strict-stop" [style=dotted];
@@ -378,8 +393,12 @@ digraph manuscript {
   "lem:calibration" -> "thm:fano-class-29" [style=solid];
   "lem:calibration" -> "thm:saturated-29" [style=solid];
   "lem:central-derivative" -> "thm:analytic-order" [style=solid];
+  "lem:descent-fields" -> "cor:paired-budget" [style=dashed];
+  "lem:descent-fields" -> "cor:paired-budget" [style=solid];
   "lem:descent-fields" -> "thm:elliptic-descent" [style=dashed];
   "lem:descent-fields" -> "thm:elliptic-descent" [style=solid];
+  "lem:descent-kummer" -> "lem:odd-kummer" [style=dashed];
+  "lem:descent-kummer" -> "lem:odd-kummer" [style=solid];
   "lem:descent-kummer" -> "thm:elliptic-descent" [style=dashed];
   "lem:descent-kummer" -> "thm:elliptic-descent" [style=solid];
   "lem:detector" -> "prop:independence" [style=solid];
@@ -431,6 +450,10 @@ digraph manuscript {
   "lem:odd-functional" -> "prop:integral-reciprocity" [style=dashed];
   "lem:odd-functional" -> "prop:integral-reciprocity" [style=solid];
   "lem:odd-functional" -> "thm:quadratic-transfer" [style=solid];
+  "lem:odd-grades" -> "thm:paired-descent" [style=dashed];
+  "lem:odd-grades" -> "thm:paired-descent" [style=solid];
+  "lem:odd-kummer" -> "thm:paired-descent" [style=dashed];
+  "lem:odd-kummer" -> "thm:paired-descent" [style=solid];
   "lem:ordinary" -> "cor:two-plus-delta" [style=solid];
   "lem:ordinary" -> "thm:sha-seven" [style=solid];
   "lem:overgroup" -> "cor:delta-zero" [style=dashed];
@@ -498,6 +521,8 @@ digraph manuscript {
   "lem:vertex-scalar" -> "lem:test-boundary" [style=solid];
   "lem:vertex-scalar" -> "prop:integral-reciprocity" [style=dashed];
   "lem:vertex-scalar" -> "thm:quadratic-transfer" [style=solid];
+  "odd-cegm" -> "lem:odd-grades" [style=dotted];
+  "odd-ddr" -> "lem:odd-grades" [style=dotted];
   "prop:bounds-euler" -> "prop:bounds-packing" [style=dashed];
   "prop:bounds-euler" -> "prop:bounds-packing" [style=solid];
   "prop:bounds-euler" -> "thm:selmer-29-bounds" [style=dashed];
@@ -566,8 +591,12 @@ digraph manuscript {
   "prop:reciprocal-pair" -> "prop:independence" [style=solid];
   "prop:reciprocal-pair" -> "thm:saturated-29" [style=dashed];
   "prop:reciprocal-pair" -> "thm:selmer-basis" [style=dashed];
+  "prop:relative-height" -> "cor:paired-budget" [style=dashed];
+  "prop:relative-height" -> "cor:paired-budget" [style=solid];
   "prop:relative-height" -> "thm:relative-bound" [style=dashed];
   "prop:relative-height" -> "thm:relative-bound" [style=solid];
+  "prop:relative-height" -> "thm:two-tests" [style=dashed];
+  "prop:relative-height" -> "thm:two-tests" [style=solid];
   "prop:relative-spectrum" -> "thm:relative-bound" [style=dashed];
   "prop:relative-spectrum" -> "thm:relative-bound" [style=solid];
   "prop:stability-count" -> "cor:stability-tower" [style=dashed];
@@ -599,22 +628,28 @@ digraph manuscript {
   "rank-comparison" -> "prop:rank-support" [style=dotted];
   "rank-comparison" -> "prop:stability-local" [style=dotted];
   "rank-comparison" -> "prop:strict-stop" [style=dotted];
+  "rank-pairing" -> "cor:paired-budget" [style=dotted];
   "rank-pairing" -> "prop:strict-stop" [style=dotted];
   "rank-pairing" -> "thm:elliptic-descent" [style=dotted];
   "relative-bsd" -> "prop:relative-height" [style=dotted];
   "relative-bsd" -> "prop:relative-spectrum" [style=dotted];
   "relative-bsd" -> "thm:relative-bound" [style=dotted];
+  "relative-bsd" -> "thm:two-tests" [style=dotted];
   "relative-heights" -> "prop:relative-height" [style=dotted];
+  "relative-heights" -> "thm:two-tests" [style=dotted];
   "relative-poisson" -> "prop:relative-spectrum" [style=dotted];
+  "relative-poisson" -> "thm:two-tests" [style=dotted];
   "relative29" -> "prop:relative-height" [style=dotted];
   "relative29" -> "prop:relative-spectrum" [style=dotted];
   "relative29" -> "thm:gluing-local-ambiguity" [style=dotted];
   "relative29" -> "thm:relative-bound" [style=dotted];
+  "relative29" -> "thm:two-tests" [style=dotted];
   "selmer5-class" -> "prop:five-class" [style=dotted];
   "selmer5-descent" -> "lem:five-local" [style=dotted];
   "selmer5-descent" -> "prop:five-upper" [style=dotted];
   "selmer5-family" -> "prop:five-family" [style=dotted];
   "selmer5-fano" -> "thm:selmer-basis-5" [style=dotted];
+  "signed-continuation" -> "thm:two-tests" [style=dotted];
   "thm:actual-packet-comparison" -> "lem:fixed-annihilator" [style=dashed];
   "thm:actual-packet-comparison" -> "lem:fixed-annihilator" [style=solid];
   "thm:actual-packet-comparison" -> "lem:odd-functional" [style=dashed];
@@ -636,6 +671,8 @@ digraph manuscript {
   "thm:elliptic-descent" -> "thm:relative-bound" [style=solid];
   "thm:elliptic-descent" -> "thm:strict-gluing" [style=dashed];
   "thm:elliptic-descent" -> "thm:strict-gluing" [style=solid];
+  "thm:elliptic-descent" -> "thm:two-tests" [style=dashed];
+  "thm:elliptic-descent" -> "thm:two-tests" [style=solid];
   "thm:fano-class-29" -> "lem:elliptic-image-29" [style=dashed];
   "thm:fano-class-29" -> "lem:elliptic-image-29" [style=solid];
   "thm:fano-class-29" -> "prop:cyclic-233" [style=dashed];
@@ -649,6 +686,12 @@ digraph manuscript {
   "thm:graph-functional" -> "thm:fano-class-29" [style=dashed];
   "thm:graph-functional" -> "thm:saturated-29" [style=dashed];
   "thm:graph-functional" -> "thm:selmer-basis-5" [style=solid];
+  "thm:paired-descent" -> "cor:paired-budget" [style=dashed];
+  "thm:paired-descent" -> "cor:paired-budget" [style=solid];
+  "thm:paired-descent" -> "thm:involutions" [style=dashed];
+  "thm:paired-descent" -> "thm:involutions" [style=solid];
+  "thm:paired-descent" -> "thm:two-tests" [style=dashed];
+  "thm:paired-descent" -> "thm:two-tests" [style=solid];
   "thm:saturated-29" -> "prop:cyclic-233" [style=dashed];
   "thm:saturated-29" -> "prop:cyclic-233" [style=solid];
   "thm:saturated-29" -> "prop:strict-stop" [style=dashed];
@@ -657,6 +700,8 @@ digraph manuscript {
   "thm:selmer-29-bounds" -> "thm:elliptic-descent" [style=dashed];
   "thm:selmer-29-bounds" -> "thm:elliptic-descent" [style=solid];
   "thm:selmer-29-bounds" -> "thm:relative-bound" [style=dashed];
+  "thm:selmer-29-bounds" -> "thm:two-tests" [style=dashed];
+  "thm:selmer-29-bounds" -> "thm:two-tests" [style=solid];
   "thm:selmer-basis" -> "cor:cycles-units" [style=solid];
   "thm:selmer-basis" -> "prop:stability-count" [style=dashed];
   "thm:selmer-basis" -> "prop:stability-local" [style=dashed];
@@ -674,4 +719,5 @@ digraph manuscript {
   "thm:upper-bound" -> "cor:cycles-units" [style=solid];
   "thm:upper-bound" -> "thm:selmer-basis" [style=solid];
   "two-markings-29" -> "thm:saturated-29" [style=dotted];
+  "two-tests-69" -> "thm:two-tests" [style=dotted];
 }

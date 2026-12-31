@@ -215,13 +215,26 @@ Testing at \(971\) too gives saturation at \(29\)
 (Theorem~\ref{thm:saturated-29}). Packing unit logarithms in degree
 \(840\) bounds the residual dimension by \(179\), or \(174\)
 using the Dedekind zero theorem (Theorem~\ref{thm:selmer-29-bounds}).
-There is another route. A first derivative along a torsion line
-takes all but at most two residual dimensions into an elliptic
-Selmer group over a field of degree \(210\). Combining OpenAI's
-number-field leading term formula \cite{OAI-BSD} with an additional
-half-plane inequality gives \(n\le89\)
-(Theorem~\ref{thm:relative-bound}), where \(n\) is the residual
-dimension. For the lifting question in
+
+A different projection retains the first derivative along a torsion
+line. It takes a subspace of codimension at most two into an elliptic
+Selmer group over a field of degree \(210\). Adding the symmetric cube
+leaves the local codimension at two. Indeed the two
+images can cancel locally even though they are independent globally.
+Theorem~\ref{thm:paired-descent} gives the construction for adjacent
+odd powers. Theorem~\ref{thm:involutions} tests the joint image
+by interpolation at Frobenius elements.
+
+Write \(n\) for the residual dimension at \(29\) and \(n_3\) for
+its analogue for the symmetric cube with twist \(-1\).
+Using OpenAI's number-field leading term formula \cite{OAI-BSD}
+and continuation estimates, Theorem~\ref{thm:two-tests} gives
+\(n+n_3\le69\) under two additional integral inequalities.
+Both follow from the half-plane inequality~\eqref{eq:half-plane}.
+The latter already gives \(n\le89\) by a shorter argument
+(Theorem~\ref{thm:relative-bound}).
+
+For the lifting question in
 Section~\ref{subsec:rank-tests}, we retain a second digit of the
 same projection. For classes trivial at \(29\) with zero evaluation
 at \(1741\), Theorem~\ref{thm:strict-gluing} tests whether a lift

@@ -1,0 +1,541 @@
+\section{Paired descent for odd symmetric powers}\label{sec:paired}
+
+The same two local conditions that give the fifth-power bound in
+Theorem~\ref{thm:elliptic-descent} also suffice for the sum of the
+fifth and third powers. Write \(n_j\) for the residual finite dimension
+in degree \(j\), with the central twist \((1-j)/2\). For \(176\mathrm{c}2\)
+at \(29\) we shall prove
+\[
+ n_5+n_3\le 2+\dim_{\F_{29}}\Sel_{29}(A/F)^{\delta^{16}} .
+\]
+We add the two contractions \emph{before} imposing the elliptic
+Kummer condition. The cube has one local obstruction, which can
+cancel one of the two from the fifth power. Whether the cube
+contributes any global classes remains open.
+
+\subsection{The two contractions}\label{subsec:paired-maps}
+
+For now let \(E/\Q\) be any elliptic curve with good supersingular
+reduction at \(p\ge5\) and full image \(\GL_2(\F_p)\) on \(V=E[p]\).
+Suppose every pole of \(j(E)\) has order prime to \(p\). Put
+\(N=2k+1\le p-2\), \(k\ge1\), and for odd \(j\) between 1 and \(N\) put
+\[
+ T_j=\Sym^j T_p(E)((1-j)/2),\qquad M_j=T_j/pT_j .
+\]
+Use the reduction of the inverse image in \(H^1(T_j)\) of the rational
+Bloch--Kato finite condition at each place. Write \(S^{(j)}\) for
+the resulting global group and \(n_j=\dim_{\F_p}S^{(j)}\). In degree
+one this is the elliptic Selmer group. At \(29\) we recover
+\(S^{(5)}=S[p]\) under \(M_5\simeq D[p]\) as in
+Section~\ref{subsec:rank-tests}. Indeed a rational finite class
+whose discrete image is killed by \(p\) becomes integral after
+multiplication by \(p\), so the inverse image condition at \(p\)
+is exactly reduction of the integral finite condition. There are
+no residual invariants globally or at \(p\), and the conditions
+elsewhere agree by local acyclicity at two and eleven and
+unramifiedness at the other good primes.
+
+For a line \(\ell=\F_p e\) let \(K\) be its field and \(\delta=a/b\)
+the ratio of the characters on \(\ell,V/\ell\). For \(\epsilon=0,1\)
+take
+\[
+ p^*=(-1)^{(p-1)/2}p,\quad A=E^{((p^*)^\epsilon)},\quad
+ \chi=\delta^{k+\epsilon(p-1)/2},\quad F=\overline{\Q}^{\,\ker(\chi:G_K\to\F_p^\times)} .
+\]
+Fix a determinant basis, put \(\lambda=\det(e,-)\), and in these
+coordinates define \(\alpha_e:M_N\to V\) and \(\beta_e:M_{N-2}\to V\) by
+\[
+ \alpha_e(v^N)=\lambda(v)^{N-1}v,\qquad
+ \beta_e(w^{N-2})=\lambda(w)^{N-2}e .
+\]
+Polarization is valid since \(N<p\). Both maps have degree \(2k\) in
+\(e\), so their relative normalization survives a change of generator.
+
+\begin{theorem}[Paired descent]\label{thm:paired-descent}
+\coverage{absent}\uses{lem:odd-grades,lem:odd-kummer}
+\imports{analytic-tate}\ReaderCites{Tate}
+Restriction and \(\alpha_e+\beta_e\) give an injection
+\[
+ H^1(\Q,M_N\oplus M_{N-2})\hookrightarrow H^1(F,A[p])^\chi .
+\]
+On \(S^{(N)}\) alone the preimage of \(\Sel_p(A/F)^\chi\) consists
+exactly of classes of upper break at most one over \(W=\Q_p(E[p])\),
+including zero. This condition cuts the local finite space from
+dimension \(k+1\) to one.
+
+For the pair suppose also that \(l^{2k}\ne1\bmod p\) at every pole
+\(l\) of \(j(E)\), or restrict the lower group to classes locally zero
+at the poles. The preimage on the two finite groups is then defined by
+a single local subspace at \(p\), independent of \(\ell,\epsilon\).
+It has codimension \(k\) in the sum of the local finite spaces.
+Its intersections with the two summands are the two lines of break
+at most one. Modulo these lines it has dimension \(k-1\).
+In particular, under the congruence hypothesis,
+\[
+ n_N+n_{N-2}\le k+\dim_{\F_p}\Sel_p(A/F)^\chi .
+\]
+\end{theorem}
+
+The main point is to count the obstructions in the elliptic quotient
+even after cancellation of the leading terms. We first determine the
+possible breaks of a finite class. The classification of crystalline
+extensions by explicit Serre weights selects the smaller of two
+breaks allowed by the inertia characters.
+
+\subsection{Finite classes over the torsion field}\label{subsec:odd-grades}
+
+Put \(q=p^2\) and \(d=q-1\). Normalize \(v_W(p)=d\).
+Indeed the formal multiplication series starts in degree \(q\)
+modulo \(p\), so all nonzero torsion parameters have valuation
+\(1/d\) over \(\Q_p\). Dividing them by one such parameter and
+reducing identifies \(V\) with \(\F_q\) by the leading equation
+\(z^q=z\). Inertia acts by scalars in \(\F_q^\times\), necessarily
+the full group by the denominator. Frobenius acts by a scalar times
+\(z\mapsto z^p\). Hence \(W\) has residue degree two and
+\(\Gal(W/\Q_p)\) has order \(2d\). By prime-to-\(p\) descent and
+local reciprocity we may read a local residual class as an
+equivariant homomorphism on \(W^\times\). Grade \(j>0\) means the
+quotient of classes of break at most \(j\) by those of smaller
+break, evaluated on the \(j\)-th principal unit quotient.
+
+\begin{lemma}[Finite grades]\label{lem:odd-grades}
+\coverage{absent}\imports{analytic-crystalline,cyclic-finite,odd-ddr,odd-cegm}
+\ReaderCites{BMSIntegral,BlochKato,DDR,CEGM}
+For \(M_N\) the nonzero local finite grades over \(W\) are
+\[
+                   1,\qquad 1+t(p-1)\quad(2\le t\le k+1),
+\]
+each of dimension one. This includes the case \(k=0\).
+\end{lemma}
+
+\begin{proof}
+\emph{An integral splitting.}
+Let \(B=T_p(E)\otimes\Q_p\) and let \(\eta\) be the unramified
+quadratic character. Supersingularity and the Hasse bound give
+\(a_p=0\). By crystalline comparison \cite[Theorem~14.6(i)]{BMSIntegral}
+the crystalline Frobenius has trace zero and determinant of odd
+valuation. If \(f\) spans the filtration line, \(f,\varphi f\)
+are therefore a basis. The diagonal operator with entries \(1,-1\)
+preserves the filtration and anticommutes with Frobenius. Full
+faithfulness gives an isomorphism \(B\simeq B\otimes\eta\).
+
+View this operator as a vector \(Q\) of character \(\eta\) in
+\(\operatorname{End}^0(B)=\Sym^2 B(-1)\), where trace zero follows
+by conjugating by a Frobenius lift. Scale it to be integral and
+primitive. Its reduction has invariant kernel and is nonzero,
+hence invertible by the inertia action above. Its square is a
+scalar unit. After unramified coefficient extension the eigenvalues
+differ by a unit and give an integral eigenbasis \(X,Y\) whose
+lines Galois permutes. In symmetric coordinates \(Q\) is a unit
+times \(XY\) with its determinant factor. Multiplication by \(Q^k\)
+thus embeds \(T_p(E)\otimes\eta^k\) as the two middle monomials
+of \(T_N\). Projection onto them descends since interchanging the
+eigenlines preserves both this pair and its complement.
+
+\emph{The middle pair.}
+In the unramified elliptic twist just obtained take the formal point
+of parameter \(p\). Its division parameter \(z\) has valuation \(d/q\)
+over \(W\) by the multiplication series. The denominator forces a
+totally ramified extension of degree \(q\), with all translations
+rational over \(W\). Upstairs \(z\) has valuation \(d\) and each
+nonzero translation changes it by an element of valuation \(q\).
+Thus \(\pi_W/z\), for a uniformizer \(\pi_W\), is a uniformizer
+upstairs moved by valuation two. This Kummer class has break one
+and remains nonzero by the splitting.
+
+Order the inertia eigencharacters on \(X,Y\) as \(1,p\) in exponent
+notation. The exponents on \(X^{N-i}Y^i(-k)\) are
+\begin{equation}\label{eq:odd-weights}
+              1+(i-k)(p-1)\pmod d,\qquad 0\le i\le N .
+\end{equation}
+They are distinct and nonzero. Thus the valuation contributes
+nothing, and \((T_N\otimes\Q_p)/T_N\) has no invariants.
+The integral finite group is saturated and torsion free.
+The \(k+1\) positive Tate weights give finite dimension \(k+1\)
+by \cite[Proposition~3.8 and Corollary~3.8.4]{BlochKato}.
+In particular the middle pair has just the finite line found above.
+On unit grade \(j\) the two exponents are \(j,pj\). When distinct
+they are interchanged by Frobenius, giving at most one equivariant
+dimension by \eqref{eq:odd-weights}. They are distinct at all
+listed grades since \(p+1\) cannot divide an odd \(j\).
+
+\emph{The other monomials.}
+Over the unramified quadratic subfield of \(W\) both eigenlines
+are stable. Extend the unramified coefficients to contain both
+embeddings. Each line is crystalline, with labelled weights
+\((1,0)\) on \(X\) and \((0,1)\) on \(Y\) after ordering the labels.
+Indeed each label contributes a zero and a one, and conjugation
+exchanges the lines and labels. Here cyclotomic weight is one,
+so the rank-one formula of \cite[\S2]{DDR} gives the fundamental
+characters \(\omega_0,\omega_0^p\) in that order. Reversing embedding
+indices as in \cite[\S2]{CEGM} does not change indices modulo two.
+
+Restriction and pushout by each integral monomial projection preserve
+rational crystallinity of the finite extension of \(\Z_p\) by \(T_N\).
+Its reduction therefore admits the reducible lift of
+\cite[\S3.3]{CEGM}. For \(2\le t\le k+1\) first take \(i=k+1-t\).
+The weights are \((t,1-t)\) and the exponent is
+\[
+ t+p(1-t)\equiv a_0+p a_1\pmod d,\qquad
+             a_0=t-1,\quad a_1=p-t+1 .
+\]
+Since \(t\le(p-1)/2\), \(1\le a_0<a_1<p\). This is primitive
+generic Case~I of Demb\'el\'e--Diamond--Roberts
+\cite[\S8.2, (10)]{DDR}. The second column has
+\(J=\{0\}\) and \(r=(t,t-1)=(a_0+1,p-a_1)\). Thus \(J\) is
+maximal and \(\mu(J)=J\), with signed differences \(r_0,-r_1\).
+The character is neither trivial nor cyclotomic. By
+Calegari--Emerton--Gee--Mavrides
+\cite[Definition~3.4.1 and Theorem~3.5.3]{CEGM}
+the reduction lies in the space \(L_0\) of \cite[\S8.2]{DDR}.
+
+By \cite[\S8.2, (11) and the preceding filtration dimensions]{DDR}
+a nonzero projection has upper break \((a_1+p a_0)/d\).
+The filtration index there is one plus the break. Tame base change
+to \(W\) multiplies the break by \(d\), giving \(j=1+t(p-1)\).
+The conjugate monomial has the same break. It is this conjugate,
+of index \(k+t\), that receives the identity embedding of the
+unit grade, by \eqref{eq:odd-weights}. The break of a direct sum
+is the largest break of its nonzero projections. The dimension
+count now forces every listed grade to occur.
+\imports{analytic-crystalline,cyclic-finite,odd-ddr,odd-cegm}\end{proof}
+
+\subsection{One local quotient for both powers}\label{subsec:paired-local}
+
+\begin{lemma}\label{lem:odd-kummer}
+\coverage{absent}\uses{lem:descent-kummer}
+In \(H^1(W,V)\) every homomorphism of break at most \(p-1\)
+is Kummer. At \(j=1+t(p-1)\), \(2\le t\le k+1\), the leading
+maps of Kummer classes of break at most \(j\) are precisely
+the \(\F_q\)-linear maps from unit grade \(j\) to \(V\), using
+the same uniformizer for both identifications with \(\F_q\).
+\end{lemma}
+
+\begin{proof}
+We give the counts in Lemma~\ref{lem:descent-kummer} for general
+\(p\). The isogeny with kernel a line in \(V\) is bijective on
+residue points and its differential has valuation \(p-1\) from
+the nonzero kernel parameters. The formal logarithm on deep
+subgroups therefore gives cokernel order \(p q^{p-1}\), including
+the kernel factor. In a ramified fibre the extension has degree
+\(p\). After subtracting a lift of the residue point the formal
+parameter changes by valuation \(p\) upstairs, so the break is
+at most \(p-1\). The valuation and the first \(p-1\) unit grades
+give exactly \(p q^{p-1}\) homomorphisms to the line by reciprocity.
+Use the dual isogeny and two complementary lines as in that lemma.
+
+For \(1\le u\le q-p\) prime to \(p\), a formal point of parameter
+valuation \(u\) has division parameter of valuation \(u/q\).
+The extension is totally ramified of degree \(q\) and translations
+change the parameter by valuation \(q\) upstairs. A uniformizer
+formed from powers of this parameter and \(\pi_W\) has first
+exponent prime to \(p\), giving common break \(j=q-u\).
+Deeper formal points give smaller breaks. Indeed their division
+parameters have valuation greater than \(u/q\). With ramification
+index \(e'\), an inertia translation changes such a parameter
+by valuation \(e'\) upstairs. An element of lower group \(h\)
+increases valuation by at least \(h\) on taking differences, so
+\(h<e'(1-u/q)\le j\).
+
+Thus each such formal grade supplies two independent leading
+classes. Together with the small breaks they exhaust the Kummer
+image, since the formal logarithm and rational torsion give
+\[
+ 2(1+2(p-1))+2(q-p-(p-1))=2q=[W:\Q_p]+2 .
+\]
+Every \(j\) in the statement above \(p-1\) occurs here.
+Formal grade \(u\) has inertia weights \(u,pu\). The summand
+\(z\mapsto c z^p\) of the leading maps has weights \(1-pj,p-j\).
+Since \(u\equiv1-j\bmod d\), a match would require \(p+1\mid j\)
+or \(d\mid p-1\). Neither holds. Equivariance thus confines both
+dimensions to the linear summand, proving equality.
+\uses{lem:descent-kummer}\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:paired-descent}]
+\emph{Global injection.}
+Conjugation by \(G_K\) acts on the two maps with characters
+\[
+ (ab)^k b^{-2k}=\delta^k,\qquad
+             a b^{-(2k-1)}(ab)^{k-1}=\delta^k .
+\]
+The twist contributes \((ab)^{\epsilon(p-1)/2}\) by the Weil
+pairing, giving \(\chi\) in both cases. The full image gives
+\([K:\Q]=p+1\) and \([F:K]=\ord(\chi)\).
+Restriction to \(\Q(E[p])\) detects rational classes by
+inflation--restriction, since central \(-I\) acts negatively.
+The two modules are nonisomorphic and absolutely simple. Indeed
+the diagonal torus separates the monomials and the two shears
+generate all monomials from any one since the degrees are below
+\(p-1\). The image of the restricted homomorphism is therefore
+the sum of the summands with nonzero projection. Neither
+contraction kills its whole summand.
+
+\emph{Away from \(p\).}
+At potentially good primes the finite inertia image has order
+dividing 24. Invariants lift by averaging, hence \(H^1(I,T_j)\)
+has no \(p\)-torsion and integral finite classes are unramified.
+In the elliptic target the component number is prime to \(p\)
+by the Kodaira types. Reduction and Lang's theorem on the
+connected component put unramified classes in the Kummer image.
+
+At a pole \(l\) pass to the at most quadratic field giving split
+multiplication. The pole order stays prime to \(p\), so the Tate
+parameter gives a nontrivial transvection modulo \(p\)
+\cite{Tate}. The inertia invariants in degree \(j\) are exactly
+the twisted power of the toric line. Indeed translation invariance
+in one variable forces independence of that variable in degrees
+below \(p\). Again invariants lift, so inflation--restriction gives
+an unramified representative valued in \(T_j^I\).
+The upper contraction preserves the toric line on this pure power.
+After also splitting the quadratic twist, the image of
+\(H^1(\mu_p)\) is Kummer by Tate uniformization. Corestriction
+descends membership since the added degree divides four.
+The lower contraction need not preserve this line. On the lower
+invariant power Frobenius acts by \(l^{fk}\), with residue degree
+\(f=1,2\), so \(l^{2k}\ne1\bmod p\) kills the unramified class.
+The alternative zero localization suffices as well.
+At infinity odd-primary cohomology vanishes.
+
+\emph{Individual obstructions at \(p\).}
+Kummer membership can be tested over \(W\) by prime-to-\(p\)
+restriction and corestriction. The twist becomes trivial there.
+Both maps satisfy, for their respective inputs \(x\),
+\[
+                 \alpha_{ge}(gx)=\det(g)^k g\alpha_e(x)
+\]
+and likewise for \(\beta\), by the determinant twists in the
+sources. Local inertia is transitive on lines, so all choices of
+line and completion give the same condition on rational local
+classes. The common factor matters for sums.
+
+By Lemma~\ref{lem:odd-kummer} the first grade is Kummer.
+At a higher leading grade \(j=1+t(p-1)\) of Lemma~\ref{lem:odd-grades},
+the identity embedding maps to \(X^{N-i}Y^i\), \(i=k+t\), up to a
+nonzero factor. Both embeddings occur by conjugacy. After contraction
+the \(Y\)-coordinate on this monomial is
+\[
+               \frac{i}{N}\lambda(X)^{N-i}\lambda(Y)^{i-1}\ne0 ,
+\]
+since a rational line is neither inertia eigenline. This is a
+conjugate-linear component, excluding Kummer membership.
+For the lower degree the leading map after \(\beta_e\) is again
+nonzero since \(\lambda\) kills neither eigenline. Its image is
+contained in \(\ell\), impossible for a nonzero \(\F_q\)-linear map.
+The two individual obstruction ranks are thus \(k\) and \(k-1\).
+
+\emph{The common obstruction.}
+Let \(H\subset\Gal(W/\Q_p)\) stabilize \(\ell\). It has order
+\(2(p-1)\) and its inertia consists of the scalars. Both maps
+land in \(H\)-invariants for the action on \(H^1(W,V)\) modified
+by \(\delta^{-k}\), since the two quadratic factors from \(A\)
+and \(\chi^{-1}\) cancel. The Kummer image is stable and taking
+invariants is exact.
+
+Filter the Kummer quotient through break \(1+(k+1)(p-1)\).
+A scalar \(c\) acts on unit grade \(j\) by \(c^j\) and on \(V\)
+by \(c\), so only \(j\equiv1\bmod p-1\) contributes. The valuation
+gives nothing, grade one is Kummer and grade \(p\) dies by taking
+\(p\)-th powers from grade one. At each of the remaining \(k\)
+grades the quotient consists of maps \(z\mapsto c z^p\) by
+Lemma~\ref{lem:odd-kummer}. A nonscalar element of \(H\) acts on
+\(c\) by \(c\mapsto u c^p\) for a fixed \(u\ne0\), since on both
+coordinates it acts by a scalar times residue Frobenius. This
+leaves at most one dimension per grade, even allowing lower terms
+after cancellation. The upper summand already attains \(k\).
+The common kernel therefore has dimension \((k+1)+k-k=k+1\),
+leaving \(k-1\) dimensions after removing the two individual lines.
+\proves{thm:paired-descent}
+\uses{lem:odd-grades,lem:odd-kummer}\imports{analytic-tate}\end{proof}
+
+If \(p\) divides a pole order, one may require zero localization
+there in each degree \(j\) used. The additional cost is at most
+\(\dim M_j^{G_{\Q_l}}\) per degree. Indeed over the splitting field
+the rational inertia invariant has Frobenius eigenvalue the residue
+cardinality to the power \((j+1)/2\). The rational finite condition
+and rational invariants vanish. The integral finite group is then
+the torsion of \(H^1(\Q_l,T_j)\), whose reduction has the indicated
+dimension by the multiplication-by-\(p\) sequence.
+
+\subsection{Characters of the same order}\label{subsec:paired-budget}
+
+Fix the line and twist. In the field cut out by \(\delta\) write
+\(K_d\) for the field of degree \(d\) over \(K\), for \(d\mid p-1\).
+Use \(r_d=\operatorname{rank} A(K_d)\) and, when finite,
+\(s_d=\ord_p\#\mathrm{Sha}(A/K_d)[p^\infty]\).
+For \(D\mid p-1\), \(D>2\), put
+\[
+ R_D=\sum_{d\mid D}\mu(D/d)r_d,\qquad
+ B_D=\sum_{d\mid D}\mu(D/d)s_d ,
+\]
+where \(\mu\) is the M\"obius function. Let \(\chi_k\) denote the
+character of Theorem~\ref{thm:paired-descent} as \(k\) varies.
+
+\begin{corollary}\label{cor:paired-budget}
+\coverage{absent}\uses{thm:paired-descent,lem:descent-fields,prop:relative-height}
+\imports{rank-pairing}\ReaderCites{MorganSmithFinite}
+Assume the prime-to-\(p\) pole hypothesis. Put \(h_k=n_{2k+1}\),
+or \(h_k=n_{2k+1}+n_{2k-1}\) whenever the additional pole
+congruences hold. If \(\mathrm{Sha}(A/K_D)[p^\infty]\) is finite,
+then, writing \(x_+=\max(x,0)\),
+\[
+ \sum_{\substack{1\le k\le(p-3)/2\\\ord(\chi_k)=D}}
+       \bigl(h_k-k-R_D/\varphi(D)\bigr)_+\le B_D/2 .
+\]
+For \(176\mathrm{c}2\) at \(29\) take the fields and twist of
+Theorem~\ref{thm:elliptic-descent}, \(F=K_7\), and write
+\(y_i=\dim\Sel_{29}(A/F)^{\delta^i}\) for \(i=16,20,24\).
+Unconditionally,
+\[
+ n_5+n_3\le 2+y_{16},\qquad
+ n_{13}+n_{11}\le 6+y_{20},\qquad
+ n_{21}+n_{19}\le 10+y_{24}.
+\]
+If \(\mathrm{Sha}(A/F)[29^\infty]\) is finite, put
+\(m=(r_7-r_1)/6\) and \(s=s_7-s_1\). Then
+\[
+ (n_5+n_3-2-m)_++(n_{13}+n_{11}-6-m)_+
+                    +(n_{21}+n_{19}-10-m)_+\le s/2 .
+\]
+\end{corollary}
+
+\begin{proof}
+The exponents \(k+\epsilon(p-1)/2\) choose one character from
+each inverse pair of order greater than two. The element \(-I\)
+fixes \(K_D\) and excludes rational \(p\)-torsion there.
+By inversion on invariants the rational summand of exact order
+\(D\) has dimension \(R_D\). Each primitive character occurs
+\(R_D/\varphi(D)\) times, unchanged on reduction by the integral
+idempotents since \(D\mid p-1\). Restriction identifies the smaller
+\(p\)-primary Shafarevich--Tate groups with invariants by averaging
+locally and globally. Thus \(B_D\) is the length of the part of
+exact order \(D\). Cassels--Tate duality \cite{MorganSmithFinite}
+pairs each character perfectly with its distinct inverse.
+By the Kummer sequence at most \(B_D/2\) dimensions remain across
+the selected characters after subtracting the point multiplicities.
+Apply Theorem~\ref{thm:paired-descent}.
+
+For the specialization use Lemma~\ref{lem:descent-fields} and
+the \(j\)-invariant in the proof of Proposition~\ref{prop:relative-height}.
+The only pole is at 11 of order three. Modulo 29, \(11^2=5\)
+has order 14 since \(5^7=-1\) and \(5\ne-1\). Thus \(k=2,6,10\)
+all satisfy the extra hypothesis and select the three indicated
+characters of order seven.
+\uses{thm:paired-descent,lem:descent-fields,prop:relative-height}
+\imports{rank-pairing}\end{proof}
+
+\subsection{Testing the paired image by involutions}\label{subsec:involutions}
+
+Keep this specialization and put \(Y=\Sel_{29}(A/F)^{\delta^{16}}\).
+How much of \(Y\) can come from the two powers? Let \(P\subset Y\)
+be the intersection with the image of \(H^1(\Q,M_5\oplus M_3)\)
+under Theorem~\ref{thm:paired-descent}. We impose no finite
+conditions on these rational preimages. Put \(b=\dim(Y/P)\).
+If \(\dim Y\le B\), any \(b'\) independent images of actual
+elliptic classes in \(Y/P\) give
+\begin{equation}\label{eq:paired-rejections}
+                   n_5+n_3\le 2+\dim P\le 2+B-b' .
+\end{equation}
+Thus even a subspace of known elliptic classes could improve a bound.
+
+Write \(L_0=\Q(E[29])\) and \(G=\Gal(L_0/\Q)\). Restriction
+identifies \(H^1(K,V\delta^{-2})\) with
+\(H^1(F,A[29])^{\delta^{16}}\) since the two quadratic factors
+cancel and \([F:K]=7\). By Shapiro's lemma we may view \(Y\) inside
+\(H^1(\Q,\mathcal N)\), where \(\mathcal N\) is induced from
+\(V\delta^{-2}\) on the line stabilizer. Its elements are
+\(V\)-valued functions on nonzero \(e\in V\), homogeneous of
+degree four, with
+\[
+                  (g f)(e)=\det(g)^2 g f(g^{-1}e).
+\]
+Indeed at the chosen line the factor is \(\det(g)^2a^{-4}=\delta^{-2}\).
+One choice of vector per line gives thirty coordinates.
+On \(G_{L_0}\) the cocycle is a homomorphism, independent of
+coboundaries. All coordinates are taken in this common frame.
+
+\begin{theorem}[Involution test]\label{thm:involutions}
+\coverage{absent}\uses{thm:paired-descent}
+A class in \(Y\) belongs to \(P\) exactly when its array on
+each element of \(G_{L_0}\) is a pair of homogeneous binary
+quartics. At some set of at most \(\lceil b/12\rceil\) good
+rational primes with residual Frobenius eigenvalues \(1,-1\),
+testing the arrays on the squares of Frobenius suffices.
+One may exclude any prescribed finite set of primes.
+\end{theorem}
+
+\begin{proof}
+\emph{Polynomial arrays.}
+In the variable \(\lambda=\det(e,-)\) the action reads
+\(\det(g)^{-2}g f(\lambda g)\). The two contractions give
+polynomials in \(V\otimes\Sym^4 V\det^{-2}\). Applying \(\lambda\)
+to their values gives \(\lambda(v)^5\) and zero respectively.
+The first component can therefore be recovered by taking the
+gradient of this radial quintic and dividing by five. The second
+is the remaining multiple of \(e\), with cubic coefficient.
+Both maps are injective as maps to arrays, and their dimensions
+\(6+4\) exhaust the polynomial space. Homogeneous interpolation
+on any five directions determines both quartics. The remaining
+directions test agreement.
+
+\emph{The quotient.}
+Pair scalar arrays of degree four with \(\Sym^{24}V\) by summing
+products over all directions \(\lambda\). Since \(4+24=28\)
+the representatives do not matter. Quartics pair to zero.
+On \((t,1)\), \(t\in\F_{29}\), only the term of degree 28 can
+have nonzero sum, and it cancels the value at \((1,0)\).
+Degree-24 evaluation is injective, so the annihilator has
+dimension \(30-25=5\), exactly the quartics. Consequently
+\[
+ \begin{aligned}
+ C=\mathcal N/(M_5\oplus M_3)
+ &\simeq V\otimes(\Sym^{24} V)^\vee\det^{-2}\\
+ &\simeq \Sym^{25}V\det^{-26}\oplus\Sym^{23}V\det^{-25}
+       = C_{26}\oplus C_{24},
+ \end{aligned}
+\]
+with subscripts denoting dimensions. Here \(24!\) is invertible,
+and multiplication in degree 25 has a section by normalized
+polarization and kernel the alternating tensor times degree 23.
+The two summands are absolutely simple by the torus and shear
+argument of Theorem~\ref{thm:paired-descent}. Central \(-I\)
+acts negatively, so \(C\) has no invariants and restriction to
+\(G_{L_0}\) detects \(H^1(\Q,C)\). Exactness in cohomology proves
+the array criterion and uniqueness of the rational preimage.
+
+\emph{Prescribing evaluations.}
+For \(i=26,24\) take a basis of the image of \(Y\) in
+\(H^1(\Q,C_i)\), of size \(b_i\le b\). On \(G_{L_0}\) the
+joint homomorphism surjects onto
+\(C_{26}^{b_{26}}\oplus C_{24}^{b_{24}}\).
+Indeed this module is semisimple. A proper image would be killed
+by a nonzero map to a simple constituent, hence by a nonzero
+linear combination within one type by absolute simplicity.
+Detection on \(G_{L_0}\) contradicts independence.
+
+Fix \(g\in G\) with eigenvalues \(1,-1\). In the finite extension
+cut out by the joint cocycles and the residual action, varying a
+lift of \(g\) translates its values through the whole module.
+Squaring applies \(1+g\), onto the fixed spaces. Half the monomials
+of either odd degree are fixed, even with the determinant twists,
+giving dimensions \(13,12\). Thus we may prescribe independent
+columns for each basis across
+\[
+        \max\{\lceil b_{26}/13\rceil,\lceil b_{24}/12\rceil\}
+\]
+primes. Chebotarev realizes these choices up to simultaneous
+conjugacy at each prime, which preserves the kernels. Together
+the two projections detect \(Y/P\).
+\uses{thm:paired-descent}\end{proof}
+
+At such a prime the thirty lines form two fixed points and
+fourteen two-cycles. Each corresponding place of \(K\) splits in
+\(F\) since the character has order seven. Choose one place above
+each orbit. In degree one apply \(1+g\) to the local Frobenius
+value in its frame. In degree two use the local Frobenius value
+itself and recover the other coordinate by equivariance, since
+Frobenius commutes with its square. This requires elliptic
+localizations with consistent choices of transport between lines.
+
+Under the hypotheses of Theorem~\ref{thm:two-tests}, \(\dim Y\le67\),
+so six involution primes suffice in the existence statement.
+The proof gives no measured rank at any particular primes.

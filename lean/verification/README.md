@@ -1,6 +1,6 @@
 # Claim audit
 
-Of 88 claims, 75 are absent, 11 are fragments, 0 are conditional deductions
+Of 94 claims, 81 are absent, 11 are fragments, 0 are conditional deductions
 and 2 are complete. Of 219 reviewer terminals, 101 are auxiliary results.
 
 The eight statements on elliptic descent, the relative product and
