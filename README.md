@@ -287,7 +287,7 @@ Run `make visual-update` to regenerate them after editing the
   [`sections/`](sections/) and the bibliography in `refs.bib`.
 - [`verification/`](verification/) contains the computational supplement:
   programs, compact witnesses and outputs, and the SHA-256 manifest.
-- `flake.nix` and `flake.lock` specify the build environment.
+- `toolchain/flake.nix` and `toolchain/flake.lock` specify the build environment.
 - `.zenodo.json` contains the deposit metadata.
 
 ## AI assistance

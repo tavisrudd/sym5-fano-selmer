@@ -1,8 +1,8 @@
 export SOURCE_DATE_EPOCH = 1796083200
 export FORCE_SOURCE_DATE = 1
 
-TEXSHELL ?= nix develop .\#manuscript --command
-LATEXMK ?= $(TEXSHELL) latexmk
+TEXSHELL ?= nix develop path:./toolchain\#manuscript --command
+LATEXMK ?= $(TEXSHELL) env SOURCE_DATE_EPOCH=$(SOURCE_DATE_EPOCH) FORCE_SOURCE_DATE=$(FORCE_SOURCE_DATE) TZ=UTC latexmk
 LATEXMK_FLAGS ?= -xelatex -interaction=nonstopmode -halt-on-error
 PYTHON ?= nix shell nixpkgs\#python3 -c python3
 SOURCE := sym5_fano_selmer.tex
@@ -27,7 +27,7 @@ warnings: manuscript
 
 .PHONY: visual visual-update formal formal-audit
 visual visual-update:
-	nix develop --no-write-lock-file .\#manuscript-pdf --command \
+	nix develop --no-write-lock-file path:./toolchain\#manuscript-pdf --command \
 		env SOURCE_DATE_EPOCH=$(SOURCE_DATE_EPOCH) FORCE_SOURCE_DATE=$(FORCE_SOURCE_DATE) TZ=UTC \
 		python3 visual_proof/build.py $(if $(filter visual-update,$@),--update)
 
