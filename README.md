@@ -220,6 +220,15 @@ two exactly when the discrete Selmer group of an order-29 twist
 of conductor 233 vanishes. Either condition would give a basis
 over ℤ₂₉ and zero discrete quotient over ℚ. Both remain open.
 
+**Testing the local condition.** For an elliptic curve with good
+supersingular reduction at a prime p ≥ 5, take an odd symmetric
+power of degree d < p. [Theorem 8.9](https://tavisrudd.github.io/sym5-fano-selmer/sym5_fano_selmer.pdf#page=122)
+recovers the finite condition at any coefficient level by lifting
+in truncated nearby cohomology through exactly (d − 1)/2 extra
+levels. For the fifth power at 29, the five residual local directions
+shrink to four after one lift and to three after two. Only the
+localization of a global class has to lift.
+
 ## Related papers
 
 **Frobenius ratios and geometric classes.** The local construction in Section 7.7

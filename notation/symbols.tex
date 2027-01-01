@@ -2442,7 +2442,13 @@
 \ReaderUse{sec:bounds-29}{sec:questions}{\Cl}
 \ReaderUse{sec:bounds-29}{sec:questions}{\Gal}
 \ReaderUse{sec:bounds-29}{sec:independence}{\F_p}
-\ReaderAlias{sec:bounds-29}{\F_p}{\F_{29},\mathbf F_{29}}
+\ReaderSymbol{sec:bounds-29}{\F_{29}}
+  {Field of 29 elements}
+  {Field}
+  {The field of 29 elements used for the return test on the torsion at 29, also when the prime of reduction varies.}
+  {}
+  {sec:bounds-packing}
+\ReaderAlias{sec:bounds-29}{\F_{29}}{\mathbf F_{29}}
 \ReaderSymbol{sec:bounds-29}{E[29]}
   {Torsion at 29}
   {Group}
@@ -3858,7 +3864,7 @@
   {Set}
   {A finite set of primes of good reduction outside $\Sigma$.}
   {}
-  {subsec:rank-tests}
+  {par:rank-primes}
 \ReaderSymbol{subsec:rank-tests}{q}
   {Auxiliary prime}
   {Prime}
@@ -3949,6 +3955,203 @@
   {A class in $S_2$ whose localization at $p$ lies in the included copy of $F_1$.}
   {}
   {proof-prop:rank-support}
+
+% Local lifting depth
+\ReaderSymbol{subsec:local-precision}{E[p]}
+  {Geometric torsion}
+  {Group}
+  {The geometric points killed by $p$ on the local elliptic curve, with the action of the absolute Galois group of $\Q_p$.}
+  {}
+  {proof-thm:local-precision}
+\ReaderSymbol{subsec:local-precision}{H}
+  {Cohomology}
+  {Functor}
+  {The superscript gives the cohomological degree. The arguments and subscripts specify Galois, étale, coherent or crystalline cohomology.}
+  {}
+  {subsec:local-precision}
+\ReaderUse{subsec:local-precision}{paper-start}{\Sym}
+\ReaderUse{subsec:local-precision}{sec:introduction}{\Z}
+\ReaderUse{subsec:local-precision}{subsec:rank-tests}{Z_i}
+\ReaderSymbol{subsec:local-precision}{p}
+  {Supersingular prime}
+  {Prime}
+  {A prime at least five. In the application $p=29$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{E}
+  {Local elliptic curve}
+  {Curve}
+  {An elliptic curve over $\Q_p$ with good supersingular reduction.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\Q_p}
+  {Local field}
+  {Field}
+  {The field of $p$-adic numbers.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\Z_p}
+  {Local integers}
+  {Ring}
+  {The ring of integers of $\Q_p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{m}
+  {Middle twist}
+  {Integer}
+  {The positive integer with $d=2m-1$. For the fifth power $m=3$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{d}
+  {Odd degree}
+  {Integer}
+  {The exponent of the elliptic power, with $1\le d=2m-1<p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{i}
+  {Coefficient level}
+  {Index}
+  {The positive integer specifying reduction modulo $p^i$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\mathcal X}
+  {Good model of the power}
+  {Scheme}
+  {The product of $d$ copies of the good elliptic model over $\Z_p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{j}
+  {Generic inclusion}
+  {Morphism}
+  {The inclusion of the generic fibre in $\mathcal X$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{Y}
+  {Special fibre}
+  {Scheme}
+  {The reduction of $\mathcal X$ over the residue field.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{e}
+  {Odd symmetric projector}
+  {Idempotent}
+  {Project to the odd part of each factor and apply the signed permutation average. The sign cancels the cohomological permutation sign.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\Lambda_i}
+  {Finite coefficients}
+  {Ring}
+  {The ring $\Z/p^i\Z$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{T_p(E)}
+  {Tate module}
+  {Module}
+  {The inverse limit of the $p$-power torsion of $E$ under multiplication by $p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{T}
+  {Central lattice}
+  {Module}
+  {The symmetric power $\Sym^d T_p(E)(1-m)$ with its indicated Tate twist.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{J_i}
+  {Truncated direct image}
+  {Complex}
+  {The derived direct image of $\Lambda_i(m)$ under $j$, truncated through degree $m$ on sheaves.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{L_i}
+  {Local model group}
+  {Group}
+  {The image of $e$ on degree $2m$ étale cohomology of $\mathcal X$ with coefficients $J_i$. Restriction identifies it with a local Galois subgroup.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{F_i}
+  {Finite local condition}
+  {Subgroup}
+  {The reduction of the classes in $H^1(\Q_p,T)$ whose rational images are Bloch–Kato finite.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{U_m}
+  {Group measuring the excess}
+  {Group}
+  {The direct sum of one cyclic group of order $p^k$ for each $1\le k<m$. Its $p^i$-torsion measures the excess at level $i$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{U_m[p^i]}
+  {Excess at level i}
+  {Group}
+  {The subgroup killed by $p^i$ in $U_m$. Reduction from the following level acts by multiplication by $p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{h}
+  {Nearby cohomology degree}
+  {Index}
+  {The higher direct image degree satisfying $m<h\le d$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\chi}
+  {Cyclotomic character}
+  {Character}
+  {The action on the $p$-th roots of unity, with values in $\F_p^\times$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\zeta_p}
+  {Chosen root}
+  {Root of unity}
+  {A primitive $p$-th root of unity used for tame descent.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\iota}
+  {Closed inclusion}
+  {Morphism}
+  {The inclusion of the special fibre $Y$ in $\mathcal X$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\mathfrak T_i(m)}
+  {Sato twist}
+  {Complex}
+  {The étale Tate twist on the model at level $i$ and weight $m$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{P}
+  {Projected crystalline module}
+  {Module}
+  {The image of $e$ on degree $d$ crystalline cohomology of $Y$ over $\Z_p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{\varphi}
+  {Crystalline Frobenius}
+  {Endomorphism}
+  {Frobenius on crystalline cohomology, with square $-p$ on the elliptic degree-one module.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{x}
+  {First crystalline vector}
+  {Basis vector}
+  {A primitive vector in elliptic crystalline degree one whose Frobenius is divisible by $p$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{y}
+  {Second crystalline vector}
+  {Basis vector}
+  {The quotient $\varphi x/p$, with $\varphi y=-x$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{u_a}
+  {Symmetric monomial}
+  {Basis vector}
+  {The monomial $x^a y^{d-a}$ in $P$.}
+  {}
+  {subsec:local-precision}
+\ReaderSymbol{subsec:local-precision}{B_i}
+  {Model subgroup}
+  {Group}
+  {The projected cohomology of Sato's twist in degree $2m$. Its generic image equals the finite local condition.}
+  {}
+  {subsec:local-precision}
 
 % Stability in cyclic extensions
 \ReaderUse{sec:stability}{paper-start}{E}

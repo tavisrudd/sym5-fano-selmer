@@ -985,6 +985,16 @@
       "statement_digest": "f2eab57f2b7dcb6033a4b21b1531761ea2bf8c356826ea05ffa18c2fb207ac68"
     },
     {
+      "manuscript_label": "thm:local-precision",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Truncated nearby cohomology of an odd elliptic power and the finite subgroup in local Galois cohomology.",
+      "hypotheses": "Good supersingular reduction over Q_p, p at least five, d = 2m−1 positive and below p, with twist m in geometric cohomology.",
+      "conclusion": "Restriction is injective. The quotient by the finite condition at level i is the p^i-torsion in the sum of cyclic groups of orders p through p^(m−1). Exactly m−1 further levels recover the finite condition.",
+      "cautions": "Lifting is local. No global lift or size of the finite Selmer quotient is asserted. The argument is outside Lean.",
+      "statement_digest": "f7bd71b7167afab8da8c214cbb6630523d1a7a6beb9751e3e3e79cfa4841e684"
+    },
+    {
       "manuscript_label": "thm:stability",
       "coverage": "absent",
       "declarations": [],

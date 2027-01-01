@@ -86,6 +86,7 @@ digraph manuscript {
   "thm:gluing-local-ambiguity" [fillcolor="#ffffff", tooltip="absent"];
   "thm:graph-functional" [fillcolor="#ffffff", tooltip="absent"];
   "thm:involutions" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:local-precision" [fillcolor="#ffffff", tooltip="absent"];
   "thm:paired-descent" [fillcolor="#ffffff", tooltip="absent"];
   "thm:quadratic-transfer" [fillcolor="#ffffff", tooltip="absent"];
   "thm:relative-bound" [fillcolor="#ffffff", tooltip="absent"];
@@ -175,6 +176,11 @@ digraph manuscript {
   "odd-cegm" [shape=note, fillcolor="#eeeeee"];
   "odd-ddr" [shape=note, fillcolor="#eeeeee"];
   "odd-powers" [shape=note, fillcolor="#eeeeee"];
+  "odd-precision-bloch-kato" [shape=note, fillcolor="#eeeeee"];
+  "odd-precision-nygaard" [shape=note, fillcolor="#eeeeee"];
+  "odd-precision-sato-duality" [shape=note, fillcolor="#eeeeee"];
+  "odd-precision-sato-regulator" [shape=note, fillcolor="#eeeeee"];
+  "odd-precision-syntomic" [shape=note, fillcolor="#eeeeee"];
   "projector-input" [shape=note, fillcolor="#eeeeee"];
   "rank-comparison" [shape=note, fillcolor="#eeeeee"];
   "rank-pairing" [shape=note, fillcolor="#eeeeee"];
@@ -539,6 +545,11 @@ digraph manuscript {
   "odd-ddr" -> "lem:odd-grades" [style=dotted];
   "odd-powers" -> "prop:odd-orders" [style=dotted];
   "odd-powers" -> "thm:character-bound" [style=dotted];
+  "odd-precision-bloch-kato" -> "thm:local-precision" [style=dotted];
+  "odd-precision-nygaard" -> "thm:local-precision" [style=dotted];
+  "odd-precision-sato-duality" -> "thm:local-precision" [style=dotted];
+  "odd-precision-sato-regulator" -> "thm:local-precision" [style=dotted];
+  "odd-precision-syntomic" -> "thm:local-precision" [style=dotted];
   "projector-input" -> "prop:odd-orders" [style=dotted];
   "projector-input" -> "thm:character-bound" [style=dotted];
   "prop:bounds-euler" -> "prop:bounds-packing" [style=dashed];
@@ -558,6 +569,7 @@ digraph manuscript {
   "prop:cyclic-233" -> "prop:strict-stop" [style=dashed];
   "prop:cyclic-233" -> "thm:elliptic-descent" [style=dashed];
   "prop:cyclic-233" -> "thm:elliptic-descent" [style=solid];
+  "prop:cyclic-233" -> "thm:local-precision" [style=solid];
   "prop:edge-maps" -> "def:fano-cycle" [style=dashed];
   "prop:edge-maps" -> "lem:calibration" [style=solid];
   "prop:edge-maps" -> "lem:fano-cohomology" [style=solid];

@@ -1,0 +1,199 @@
+\subsection{How many local lifts detect the finite condition?}\label{subsec:local-precision}
+
+For \(176\mathrm{c}2\) the condition \(F_i\) at \(29\) has a
+geometric test. Truncate the nearby cohomology of the fifth power
+in degree three. At the first level this admits five local
+directions, of which only three are finite. Requiring a lift
+modulo \(29^2\) removes one extra direction. Requiring a lift
+modulo \(29^3\) removes both. The same two extra digits suffice
+at every level. We explain their origin for odd powers.
+
+Here allow any prime \(p\ge5\) and any elliptic curve \(E/\Q_p\)
+with good supersingular reduction. Put \(d=2m-1<p\), with
+\(m\ge1\). Let \(\mathcal X\) be the \(d\)-fold power over
+\(\Z_p\) of the good model, with generic inclusion \(j\) and
+special fibre \(Y\). Let \(e\) project to the odd part in each
+factor by \((1-[-1]^*)/2\), then apply the signed average over
+permutations. With \(\Lambda_i=\Z/p^i\Z\) put
+\[
+ T=\Sym^d T_p(E)(1-m),\qquad
+ J_i=\tau_{\le m}Rj_*\Lambda_i(m),\qquad
+ L_i=eH^{2m}_{\mathrm{et}}(\mathcal X,J_i).
+\]
+The truncation acts on sheaves before taking cohomology.
+Write \(F_i\) for the reduction in \(H^1(\Q_p,T/p^iT)\)
+of the integral classes finite in the sense of Bloch--Kato.
+
+\begin{theorem}[Local lifting depth]\label{thm:local-precision}
+\coverage{absent}
+\imports{odd-precision-bloch-kato,odd-precision-sato-duality,odd-precision-sato-regulator,odd-precision-nygaard,odd-precision-syntomic}
+\ReaderCites{BlochKatoEtale1986,SatoArithmeticDuality,SatoRegulators,BhattFGauges,BhattMathewSyntomic}
+Restriction embeds \(L_i\) in \(H^1(\Q_p,T/p^iT)\), and
+\[
+ F_i\subset L_i,\qquad
+ L_i/F_i\simeq U_m[p^i],\qquad
+ U_m=\bigoplus_{k=1}^{m-1}\Z/p^k\Z .
+\]
+Under compatible identifications, reduction by one level acts
+on the right by multiplication by \(p\). Thus
+\[
+             F_i=\operatorname{im}(L_{i+m-1}\longrightarrow L_i).
+\]
+For every \(i\ge1\), the least number of extra levels giving
+this equality is \(m-1\).
+\end{theorem}
+
+\begin{proof}
+We first check that restriction loses no classes. Sato's Tate
+twist then singles out a subgroup of \(L_i\). We compute its
+possible quotient on \(Y\) using pairs of crystalline basis
+vectors. Duality will identify the subgroup and show that the
+entire quotient occurs.
+
+\emph{Restriction.}
+On the geometric generic fibre only degree \(d\) survives \(e\).
+Permuting degree-one classes contributes the sign that cancels
+the sign in \(e\). Hence Künneth and the Weil pairing give
+\(T/p^iT\) after the twist by \(m\).
+As in the formal group argument of
+Proposition~\ref{prop:cyclic-233}, the inertia characters on
+\(E[p]\) have exponents \(1,p\) in the fundamental character
+of level two. Indeed every nonzero torsion parameter has valuation
+\(1/(p^2-1)\), and dividing by a fixed \((p^2-1)\)-st root
+of \(p\) separates them on reduction by the formal difference
+law. The exponents for \(T/pT\) are all congruent to
+\(d+2(1-m)=1\) modulo \(p-1\). Invariants vanish. The Weil
+pairing induces perfect Tate self-duality since \(d!\) is a
+unit. Thus local \(H^2\) vanishes too, at every level.
+By Hochschild--Serre the projected generic group in degree
+\(2m\) is \(H^1(\Q_p,T/p^iT)\), free of rank \(2m\) by
+reduction and the local Euler characteristic. The next group
+is zero.
+
+It suffices to show
+\[
+ eH^d_{\mathrm{et}}(\mathcal X,\tau_{>m}Rj_*\Lambda_i(m))=0.
+\]
+Reduction on \(R^m j_*\Lambda_i(m)\) is onto, by symbol
+generation on the special fibre \cite[Theorem~1.4]{BlochKatoEtale1986}
+and vanishing on the open. Hence high truncation preserves
+the coefficient triangles, as one sees on cohomology sheaves.
+It suffices to work modulo \(p\).
+
+Pass to \(\Q_p(\zeta_p)\) and take invariants of its group of
+order \(p-1\). This recovers the original nearby sheaves by
+finite base change, since the reduced special fibre is unchanged.
+In row \(h\), \(m<h\le d\), first take twist \(h\).
+In the unit filtration of
+\cite[Theorem~1.4 and Corollary~1.4.1]{BlochKatoEtale1986}
+the grade zero pieces are logarithmic forms with trivial action.
+The positive grades \(1\le k<p\) are \(\Omega_Y^{h-1}\)
+and the filtration ends at \(p\). Grade \(k\) has character
+\(\chi^k\) for the cyclotomic character \(\chi\), since
+the first symbol entry is \(1+(\zeta_p-1)^k a\) and the
+remaining unit entries can be lifted over the original base.
+Thus twisting back to \(m\) selects exactly \(k=h-m\).
+The only possible terms in total degree \(d\) are therefore
+\[
+                  eH^{d-h}(Y,\Omega_Y^{h-1})=0 .
+\]
+Indeed each odd elliptic factor contributes at least one to
+total Hodge degree, whereas the displayed degree is \(d-1\).
+
+\emph{The closed fibre.}
+For the closed inclusion \(\iota\), Sato's defining triangle
+\cite[Section~4.2]{SatoArithmeticDuality} reads
+\[
+ \mathfrak T_i(m)\longrightarrow J_i\longrightarrow
+ \iota_* W_i\Omega^{m-1}_{Y,\log}[-m]\longrightarrow
+ \mathfrak T_i(m)[1].
+\]
+By \cite[Example~1.3]{BhattMathewSyntomic}, the projected
+groups of the third term in degrees \(2m-1,2m\) are the
+syntomic groups of \(Y\) in degrees \(d-1,d\) with coefficients
+\(\Lambda_i(m-1)\). We compute them by reduction from integral
+coefficients.
+
+Write \(P=eH^d_{\mathrm{crys}}(Y/\Z_p)\), with Frobenius
+\(\varphi\). Crystalline cohomology is free and Hodge--de Rham
+degenerates by elliptic Künneth. Thus the proof of
+\cite[Theorem~3.5.1]{BhattFGauges} identifies the Nygaard
+filtration on cohomology by divisibility under Frobenius.
+Both filtered and unfiltered cohomology after projection are
+concentrated in degree \(d\). By
+\cite[Proposition~4.4.2]{BhattFGauges} the integral syntomic
+complex after projection is therefore
+\[
+ \{v\in P:\varphi v\in p^{m-1}P\}
+   \longrightarrow P,\qquad v\longmapsto v-p^{1-m}\varphi v
+\]
+in degrees \(d,d+1\).
+
+On the elliptic crystalline module, \(\varphi^2=-p\) since
+supersingularity and \(p\ge5\) give trace zero.
+Take a primitive \(x\) with \(\varphi x\in pH^1_{\mathrm{crys}}\),
+which exists since the determinant is \(p\).
+Then \(y=\varphi x/p\) satisfies \(\varphi y=-x\), so
+\(x,y\) are independent modulo \(p\). In the symmetric power
+write \(u_a=x^a y^{d-a}\). Pair \(a\) with \(d-a\) for
+\(0\le a\le m-1\), and put \(k=m-1-a\).
+The source basis on this pair is \(p^k u_a,u_{d-a}\).
+In the target basis \(u_a,u_{d-a}\) the matrix is
+\[
+ \begin{pmatrix}
+ p^k & -(-1)^a p^{k+1}\\
+ -(-1)^{d-a}&1
+ \end{pmatrix}.
+\]
+Its determinant is \(p^k(1+p)\) and it has a unit entry.
+The integral map is injective with cokernel \(U_m\).
+Derived reduction now gives zero and \(U_m[p^i]\) in the two
+degrees in question. Reduction of coefficients acts on these
+kernels by \(p\), by the connecting map for multiplication by
+\(p^i\).
+
+\emph{Identifying the subgroup.}
+Put \(B_i=eH^{2m}_{\mathrm{et}}(\mathcal X,\mathfrak T_i(m))\).
+The triangle and the two vanishings above embed \(B_i\)
+into \(L_i\) and hence into generic cohomology.
+By \cite[Corollary~10.6.1]{SatoArithmeticDuality} the model
+image is its own annihilator in this middle degree.
+Indeed the absolute dimension is \(2m\), and \(e\) is
+self-adjoint since the automorphisms preserve the trace
+and inversion preserves their coefficients in \(e\).
+Thus \(|B_i|=p^{mi}\). By
+\cite[Theorem~10.1.1]{SatoArithmeticDuality}, the projected
+group with support on \(Y\) in degree \(2m+1\) is dual to
+\(B_i\). In localization the generic quotient by \(B_i\)
+already fills this group by order. Since the next generic
+group vanishes, the model group in degree \(2m+1\) is zero.
+The triangle therefore gives the full quotient \(L_i/B_i
+\simeq U_m[p^i]\), compatibly with reduction by the residue
+symbol.
+
+By \cite[Proposition~4.3.1]{SatoArithmeticDuality} the same
+vanishing makes \(B_{i+1}\to B_i\) onto. Lift a basis of
+\(B_1\) compatibly. The lifts span a primitive rank-\(m\)
+sublattice of \(H^1(\Q_p,T)\) by independence modulo \(p\),
+and their reductions account for all \(p^{mi}\) elements
+at every level. Its rational span is the finite space by
+\cite[Theorem~9.1]{SatoRegulators}. Indeed good reduction gives
+one weight and zero monodromy, \(d-p+3\le m\le p-2\), and only
+the first Hochschild--Serre graded piece survives in this
+degree. Hence \(B_i=F_i\). Reduction from \(i+b\) now leaves
+exactly \(p^b U_m[p^{i+b}]\) modulo \(F_i\). This vanishes
+precisely for \(b\ge m-1\).
+\uses{prop:cyclic-233}
+\end{proof}
+
+For the global classes \(z\in Z_i\) of
+Section~\ref{subsec:rank-tests}, return to \(d=5\), \(p=29\).
+By Proposition~\ref{prop:strict-stop} and its proof,
+\[
+ z\in S[p^i]\quad\Longleftrightarrow\quad
+ \operatorname{loc}_{29}(z)\in
+ \operatorname{im}(L_{i+2}\longrightarrow L_i).
+\]
+Only the localization has to lift. Requiring a global Selmer
+lift could discard exactly the finite classes one seeks to
+detect.
