@@ -331,8 +331,35 @@ gives a conjugate of \(f_{45}\) as the second map.
 The required intersection is \(\mathcal E(x,y)^2=16\).
 \uses{prop:edge-maps}\end{proof}
 
+The proof of the next lemma uses Collino's theorem that the first integral
+homology of the Fano surface \(S\) of a smooth complex cubic threefold
+\(X\) is torsion-free~\cite{Collino}. It also follows from two later results. Let
+\(X^{[2]}\) be the Hilbert scheme of two points of \(X\), and let
+\(\mathbf P_X\) be the \(\mathbf P^3\)-bundle over \(X\) of pairs
+\((\ell,x)\) with \(\ell\subset\mathbf P^4\) a line through \(x\in X\).
+The pairs with \(\ell\subset X\) form a \(\mathbf P^1\)-bundle \(P\) over
+\(S\), of codimension three in \(\mathbf P_X\), and the subschemes contained
+in a line of \(X\) form a \(\mathbf P^2\)-bundle \(P_2\) over \(S\), of
+codimension two in \(X^{[2]}\). The blow-up of \(X^{[2]}\) along \(P_2\) is
+isomorphic to the blow-up of \(\mathbf P_X\) along
+\(P\)~\cite[Proposition~2.9]{VoisinCubic}. With integral coefficients, the
+formulas for the cohomology of a blow-up and of a projective bundle give
+\[
+\begin{aligned}
+ &H^k(X^{[2]})\oplus H^{k-2}(S)\oplus H^{k-4}(S)\oplus H^{k-6}(S)\\
+ &\qquad\simeq H^k(\mathbf P_X)\oplus H^{k-2}(S)\oplus H^{k-4}(S)^{\oplus2}
+   \oplus H^{k-6}(S).
+\end{aligned}
+\]
+These groups are finitely generated, so common summands cancel and
+\(H^k(X^{[2]},\Z)\simeq H^k(\mathbf P_X,\Z)\oplus H^{k-4}(S,\Z)\). As
+\(H^*(X,\Z)\) is torsion-free, so is
+\(H^*(X^{[2]},\Z)\)~\cite[Theorem~2.2]{TotaroHilbert}, and hence
+\(H^*(S,\Z)\). The torsion of \(H^2(S,\Z)\) is that of \(H_1(S,\Z)\), so
+\(H_1(S,\Z)\) is torsion-free.
+
 \begin{lemma}[Cohomology of the Fano surface modulo seven]
-\label{lem:fano-cohomology}\coverage{absent}\uses{def:edge-maps}\imports{arith-fano-class,arith-homology,arith-cup-index}
+\label{lem:fano-cohomology}\coverage{absent}\uses{def:edge-maps}\imports{arith-fano-class,arith-homology,arith-cup-index,arith-hilbert-square,arith-hilbert-torsion}
 \begin{enumerate}
 \item \(H^1(\overline S,\kk)\) has the basis
   \(\overline x_0,\dots,\overline x_4,\overline y_0,\dots,\overline y_4\).
@@ -380,8 +407,7 @@ The determinant of \(\mathcal E\) on the span of the \(x_i,y_i\) is
 \(\det\big(\gamma(\delta_{ij}+1)\big)^2=(6\gamma^5)^2\), a unit at
 seven, and \(\mathcal E\) is unimodular on \(H^1(S,\Z_7)\).  So the
 \(x_i,y_i\) form a \(\Z_7\)-basis, which gives (1).  For (2): the group
-\(H_1(S,\Z)\) is torsion-free \cite{Collino}, as recalled in
-\cite[\S3]{BeauvillePi1}, and the image of
+\(H_1(S,\Z)\) is torsion-free, as shown above, and the image of
 \(\bigwedge^2H^1(S,\Z)\) in \(H^2(S,\Z)\) has index two
 \cite[\S3, Proposition~2 and Remark~4]{BeauvillePi1}.  Hence
 \(H^2(S,\Z_7)\) and \(H^3(S,\Z_7)\) are torsion-free,

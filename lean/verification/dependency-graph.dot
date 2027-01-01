@@ -156,6 +156,8 @@ digraph manuscript {
   "arith-hecke-29" [shape=note, fillcolor="#eeeeee"];
   "arith-hecke-fe" [shape=note, fillcolor="#eeeeee"];
   "arith-hecke-growth" [shape=note, fillcolor="#eeeeee"];
+  "arith-hilbert-square" [shape=note, fillcolor="#eeeeee"];
+  "arith-hilbert-torsion" [shape=note, fillcolor="#eeeeee"];
   "arith-homology" [shape=note, fillcolor="#eeeeee"];
   "arith-incidence" [shape=note, fillcolor="#eeeeee"];
   "arith-jannsen-class" [shape=note, fillcolor="#eeeeee"];
@@ -308,6 +310,8 @@ digraph manuscript {
   "arith-hecke-fe" -> "prop:five-family" [style=dotted];
   "arith-hecke-fe" -> "prop:hecke-value" [style=dotted];
   "arith-hecke-growth" -> "prop:hecke-value" [style=dotted];
+  "arith-hilbert-square" -> "lem:fano-cohomology" [style=dotted];
+  "arith-hilbert-torsion" -> "lem:fano-cohomology" [style=dotted];
   "arith-homology" -> "lem:fano-cohomology" [style=dotted];
   "arith-incidence" -> "lem:detector" [style=dotted];
   "arith-incidence" -> "lem:smoothness" [style=dotted];

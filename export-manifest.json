@@ -1,5 +1,5 @@
 {
-  "content_sha256": "150d51dce0c706fc610af42d1896e628d6d4227ced095b0885c6cd971fd9f7c4",
+  "content_sha256": "cb9741ee70e41bfb533145526db18514c50ade066906df0f4619ebee142053c8",
   "excluded_path_count": 5,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,17 +52,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "d3f2dcbe90f9af689b9741d283becc3904a28ae49e30db3c741b7f7e7b30732e",
+      "sha256": "cc270b58b15f812ab97b3db25ccec8eb3539bd94c5668bddd6a7bdf0bbc83e91",
       "source_blob": null
     },
     {
-      "bytes": 22022,
+      "bytes": 22021,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "0aa7ec44d7937e39e218939c9e3111d7acf71ee41647d917dc98734d962627b2",
-      "source_blob": "4ab49c71fda55c2c1379cc4d4e88cc559a5b451e"
+      "sha256": "edde0e99e3da58aa5fbaaed77fcf61fc0b6b7977e2334f9dfe08eb94b7a5a9c1",
+      "source_blob": "a2c7a481f600ea38b971b3bf455c9be0043d43f2"
     },
     {
       "bytes": 1076,
@@ -704,13 +704,13 @@
       "source_blob": "9b00d7978d6020145d44f892d00506c417e216cf"
     },
     {
-      "bytes": 48560,
+      "bytes": 48814,
       "mode": "100644",
       "path": "lean/verification/dependency-graph.dot",
       "rewrites": [],
       "role": "verification",
-      "sha256": "8cbbf6df785a97c84068e2906c0994d32901ef833464f377d8557d26f0538ba0",
-      "source_blob": "870b81736cbe220f279fea07d829d6dae1aa84aa"
+      "sha256": "1a2c57dc3f3d95707ec14073df53d345a75a462f7480f2848fb803fc90d93be5",
+      "source_blob": "6511d0b88c2bef82b572a40645ceb306de8bc779"
     },
     {
       "bytes": 4497,
@@ -749,13 +749,13 @@
       "source_blob": "640ac63878999c6243c71e990dbd8ad1f45062b0"
     },
     {
-      "bytes": 61181,
+      "bytes": 62364,
       "mode": "100644",
       "path": "lean/verification/imported-sources.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "c98c15d039ad0cdf74847228bcf35f73ea1ec80b49414452104dbc2536ce1070",
-      "source_blob": "8f48e0d7f68d973e0413fd8b7f07e4bad95301aa"
+      "sha256": "19ae9d53080f3d6fdb4e39e4349a767152aaf6220d36035af59b0db4e7445a45",
+      "source_blob": "3744f2debf936690c73697eed11232ca317cb967"
     },
     {
       "bytes": 2944,
@@ -830,13 +830,13 @@
       "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
     },
     {
-      "bytes": 14784,
+      "bytes": 15315,
       "mode": "100644",
       "path": "refs.bib",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "3946592ae855f27b1d54d639c5889c94704a36204cc809a5ab40434475737a08",
-      "source_blob": "053f51cc32dc95a280c3fd1e29b0bb42415cb5b5"
+      "sha256": "dbda26a0b85d1492fa19eca091ce3ce432f1ec73c177e8e466ad2b98213d68e5",
+      "source_blob": "94c9316c0dc4c8c5c50419fee8b64d7614b37192"
     },
     {
       "bytes": 2521,
@@ -866,13 +866,13 @@
       "source_blob": "9ce387cfc9e485f25198fd51cf7ee257fa388422"
     },
     {
-      "bytes": 40979,
+      "bytes": 42458,
       "mode": "100644",
       "path": "sections/03-independence.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "0842019b96514a77e734f60c6bc5f78739b802299590564f415b56dc3ef4bd38",
-      "source_blob": "5f45685ce298f11605166480b81656890e717b42"
+      "sha256": "01933ec5cd108663a4627d37f506bc6244bbb04cdd87277c2e72bc89fbe72e7d",
+      "source_blob": "ee4fb703c951e7708456fcd276e18997b2b31466"
     },
     {
       "bytes": 71427,
@@ -1253,22 +1253,22 @@
       "source_blob": "277412fe0b533076b82110bc5b05e533984c5ec3"
     },
     {
-      "bytes": 1138899,
+      "bytes": 1140206,
       "mode": "100644",
       "path": "sym5_fano_selmer.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "7003fc7ba7984913feabe2602645f3fbde32b305b462633fc2aff601250f79e2",
-      "source_blob": "990e2ba2bf5f2711a86c61d92203f356f09e1482"
+      "sha256": "5501e5350942128ebac2c5489df3601eff95c06a44afe43975ead6eb122ce329",
+      "source_blob": "5db691c43b7158904067397347d340925b9fee77"
     },
     {
-      "bytes": 5600,
+      "bytes": 5599,
       "mode": "100644",
       "path": "sym5_fano_selmer.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "64672b55e4cef2fec6013de5d1f9a45ba82dfdbf2c3eeaa247edbd89d4e75fb2",
-      "source_blob": "d389f913e042b5e22785c8ed9ac114630a794a60"
+      "sha256": "b248bbd1bf2f3d73cb2d7511992a21d38181c9b73127656bc1dc096f7a99a219",
+      "source_blob": "49c77ec00c9ab5be1ef8b75b69aaa45f457675e9"
     },
     {
       "bytes": 567,

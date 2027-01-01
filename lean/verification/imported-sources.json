@@ -92,7 +92,7 @@
     },
     "arith-homology": {
       "citation": "Collino",
-      "pinpoint": "Torsion-freeness of H₁ as recalled in BeauvillePi1, §3",
+      "pinpoint": "Torsion-freeness of H₁ of the Fano surface; the manuscript also derives it from VoisinCubic and TotaroHilbert",
       "used": "The first integral homology of the complex Fano surface has no torsion.",
       "conventions": [
         {
@@ -102,10 +102,34 @@
         }
       ]
     },
+    "arith-hilbert-square": {
+      "citation": "VoisinCubic",
+      "pinpoint": "Proposition 2.9",
+      "used": "For a smooth cubic threefold X with Fano surface S, the blow-up of the Hilbert square of X along the plane bundle over S is the blow-up of the bundle of lines through points of X along the universal line over S.",
+      "conventions": [
+        {
+          "aspect": "hypothesis",
+          "requirement": "X is a smooth cubic hypersurface over the complex numbers.",
+          "matched": "Applied to the smooth complex cubic threefold that lifts the reduction. The centres have codimension two and three."
+        }
+      ]
+    },
+    "arith-hilbert-torsion": {
+      "citation": "TotaroHilbert",
+      "pinpoint": "Theorem 2.2",
+      "used": "The integral cohomology of the Hilbert square of X is torsion-free when that of X is.",
+      "conventions": [
+        {
+          "aspect": "hypothesis",
+          "requirement": "X is a complex manifold, compact or the complement of a closed subcomplex in a finite CW complex, with torsion-free integral cohomology.",
+          "matched": "A smooth complex cubic threefold is compact and has torsion-free integral cohomology."
+        }
+      ]
+    },
     "arith-cup-index": {
       "citation": "BeauvillePi1",
-      "pinpoint": "§3, Proposition 2 and Remark 4, and the recollection of Collino’s theorem in §3",
-      "used": "Integral H₁ is torsion-free and the exterior-square image in H² has index two.",
+      "pinpoint": "§3, Proposition 2 and Remark 4",
+      "used": "The exterior-square image in H² has index two.",
       "conventions": [
         {
           "aspect": "prime",
