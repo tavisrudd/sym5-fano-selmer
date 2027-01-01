@@ -1,0 +1,653 @@
+\section{Detecting the second surface at 29}\label{sec:local-B-proof}
+
+We prove Theorem~\ref{thm:local-B}. Work over the unramified
+quadratic extension \(K\) of \(\Q_p\), with \(p=29\), ring of
+integers \(\mathcal O\) and Frobenius \(\sigma\). Choose
+\(r^2=w\) and \(a^2=-3\) with \(r\equiv a\bmod p\).
+Thus \(r-a\) has valuation one. We shall vary the marked
+parameter \(s\) from \(a\) to \(r\).
+
+We first give the divisibility test for a surface mapping to
+an elliptic fifth power. We then compute a first derivative
+at the Fermat member \(s=a\). Finally we transport the two
+periods to \(s=r\). In this last step a coefficient can have
+valuation \(-2\), so a first-order calculation on its own
+would not suffice.
+
+\subsection{Periods of a surface map}\label{subsec:B-periods}
+
+Let \(R/\mathcal O\) be elliptic with special fibre obtained
+from a supersingular curve over \(\F_p\), and let \(f:S\to R^5\)
+be a map from a smooth projective surface over \(\mathcal O\)
+with geometrically connected fibres. Use the signed odd
+projector \(e\) of Section~\ref{subsec:local-precision}. Put
+\[
+ P=eH^5_{\mathrm{dR}}(R^5/\mathcal O)=\Sym^5 H^1_{\mathrm{dR}}(R/\mathcal O).
+\]
+Take a generator \(x\) of the Hodge line and put \(y=\varphi x/p\),
+where \(\varphi\) is crystalline Frobenius. These form a basis
+as in Section~\ref{subsec:local-precision}. Indeed
+\(\varphi^2=-p\) by descent and \(\sigma^2=1\), and the
+supersingular Hodge line is the image of Frobenius modulo \(p\).
+Write \(u_j=x^jy^{5-j}\).
+
+\emph{The extension.}
+Take the fibre of the pullback on cochain complexes
+\[
+ eR\Gamma(R^5)\xrightarrow{f^*}R\Gamma(S).
+\]
+The fibre is the mapping cone shifted by \(-1\). On the
+source only degree five survives. Degree five of the fibre
+therefore fits into the following sequence in rational
+de Rham cohomology, with its filtration and crystalline Frobenius.
+\[
+ 0\longrightarrow H^4_{\mathrm{dR}}(S_K/K)
+ \longrightarrow U\longrightarrow P_K\longrightarrow0 .
+\]
+Here \(P_K=P\otimes_{\mathcal O}K\). Identify the first term
+with \(K\) by trace. Its filtration step is two and its
+Frobenius is \(p^2\sigma\). Write \(\psi:U\to K\) for the
+unique Frobenius retraction. Indeed \(\varphi^2\) acts by
+\(p^4\) on the line and by \(-p^5\) on the quotient.
+There is also a unique filtered lift
+\(h:\mathrm{Fil}^3 P_K\to\mathrm{Fil}^3 U\). Our period is
+\(\lambda=\psi h\).
+
+Write \(c\) for the projected class of \(f_*[S_K]\) in
+\(H^1(K,eH^5_{\mathrm{et}}(R^5_{\overline K},\Z_p)(3))\).
+We need
+\begin{equation}\label{eq:B-test}
+ \lambda(\mathrm{Fil}^3 P)\subset p\mathcal O,\qquad
+ c\bmod p=0\ \Longrightarrow\
+ \lambda(\mathrm{Fil}^3 P)\subset p^2\mathcal O .
+\end{equation}
+
+\emph{Rational comparison.}
+On the étale side this extension represents \(c\) up to the
+boundary sign. Indeed, pullback followed by trace on the
+surface is integration against \(f_*[S_K]\). The source
+after projection has only geometric degree five, so the map
+to \(\Z_p(-2)[-4]\) gives a degree-one extension. Cup product
+identifies its coefficient module with the displayed twist
+by three, since \(e\) is self-adjoint.
+
+To compare the extensions, form the simplicial scheme with
+vertices \(R^5\), nondegenerate edges \(S\) with faces \(f\)
+and \([-1]\circ f\), and only degeneracies above degree one.
+Normalized cochains give the fibre of the difference of the
+two pullbacks. The difference vanishes on \(H^4\), so that
+the top cohomology of the surface injects. Pull the extension
+back to \(eH^5\). On the projected complex inversion acts by
+\(-1\), so the map is \(2f^*\). Divide the resulting extension
+by two. This construction works on both sides of the
+comparison.
+
+Apply \cite[Theorem~3.6 and its skeletal diagram]{NiziolPeriods}
+with skeleton degree one and maximum dimension five.
+First twist by twelve and then undo the twist by compatibility.
+This gives the rational comparison with the usual endpoint
+maps, including Frobenius and filtration. On top cohomology
+the trace normalization follows also by comparing a hyperplane
+square. The integral simplicial theorem in the same paper
+would require \(p-2\ge32\) even at the smallest permitted
+twist.
+
+\emph{The lattice bound.}
+Instead apply Fontaine--Laffaille theory to the untwisted
+integral étale extension. The filtration indices lie in
+\([0,5]\) and \(5\le p-2\). Use
+\cite[Theorem~2.8(1)]{GaoFL} and
+\cite[Propositions~6.18--6.19]{MaulikFL}.
+We use the covariant lattice in filtered cohomology,
+equivalently the contravariant functor on the dual.
+The exact filtered sequence has trace lattice \(\mathcal O\)
+and quotient \(P\) by integral comparison on the elliptic
+curve and tensor compatibility. Exactness on filtered steps
+follows by reduction to the torsion equivalence and inverse
+limit. We do not need to identify the middle lattice with
+the integral de Rham cohomology of the fibre.
+
+Write \(h_l=h(u_l)\) for \(l\ge3\). These are integral
+in this lattice by filtered exactness. For \(0\le j\le2\)
+choose any integral lift \(w_j\) of \(u_j\) in filtration
+step \(j\). Strong divisibility gives trace coefficients
+\(a_j,b_j\in\mathcal O\) with
+\[
+ \frac{\varphi h_{5-j}}{p^{5-j}}=(-1)^j w_j+a_j,\qquad
+ \frac{\varphi w_j}{p^j}=(-1)^{5-j} h_{5-j}+b_j .
+\]
+Apply \(\psi\) and eliminate \(\psi(w_j)\). Since \(\sigma^2=1\),
+\[
+ (1+p)\lambda(u_{5-j})=p(-1)^j b_j+p^{3-j}\sigma(a_j).
+\]
+This gives the first bound in \eqref{eq:B-test}. If \(c\)
+vanishes modulo \(p\), write \(c=pc'\) in integral cohomology.
+The rational extension for \(c'\) is still crystalline by
+scalar change. Apply the first bound to that extension.
+Pullback by \(p\) on the quotient multiplies the period by
+\(p\) by uniqueness of both splittings. This proves the
+second bound.
+
+
+\subsection{The Fermat member and the pencil direction}\label{subsec:B-centre}
+
+We now use the pencil of Section~\ref{subsec:pencil}. Let
+\(\omega\) be a primitive cube root of unity with
+\(a=-(\omega-\omega^2)\). For \(j\in\F_5\) put
+\[
+ L_j=x_\infty+x_j+\omega(x_{j-1}+x_{j+1})
+                    +\omega^2(x_{j-2}+x_{j+2}).
+\]
+The bar on these forms interchanges \(\omega,\omega^2\).
+For the dot product on the augmentation lattice \(W_\Z\),
+\(L_i\cdot\overline L_j=6\delta_{ij}\), so the \(L_j\)
+are integral coordinates at \(29\). Their Gram matrix \(G_0\)
+has diagonal zero and entries \(-3\omega^2,-3\omega\)
+at distances one and two respectively.
+
+The cubic \(\sum_j L_j^3\) is invariant under \(A_5\).
+Indeed the four-group generated by \(q\mapsto-q\) and
+\(q\mapsto1/q\) fixes \(L_0\). Its normalizer permutes
+the three pairs cyclically and preserves \(L_0^3\).
+The five translates thus give the orbit sum.
+On vectors with entries \((1,1,-2)\) at
+\((\infty,0,1)\) and \((\infty,0,2)\) the sum takes
+values \(-18(3-a)\) and \(-18(3+a)\).
+Their ratio is \(1+t/3\) for \(t=6/(a-1)\).
+The two evaluations determine an invariant cubic on \(H\)
+by the two triple orbits and double transitivity.
+This identifies \(X_a\) with the Fermat cubic.
+
+In these coordinates write \(X_i=L_i\) for the five
+linear forms. Vary the Fermat polynomial by the ten
+squarefree cubics \(X_I=\prod_{i\in I}X_i\), \(|I|=3\).
+Together with linear coordinate changes these parameters
+give local coordinates on the space of cubics. Indeed
+the 25 derivatives of the coordinate changes give the
+monomials with a repeated variable, each with coefficient
+three. The inverse function theorem applies over
+\(\mathcal O\) on the formal neighbourhood.
+
+\ReaderScope{par:B-displacement}{The pencil direction}%
+The pencil direction \(q=s-a\) has a unit coefficient
+on every \(X_I\). Up to a common unit its tangent in
+these coordinates is the squarefree part of
+\(\sum_j\overline L_j^3\), by the two evaluations above
+and the formula for \(t\). The change of coordinates
+from the \(L_j\) to their conjugates has matrix
+\(\overline G_0/6\). Each triple coefficient is six
+times a sum of two products of three off-diagonal
+entries. Each product is \(-1/8\) times a cube root
+of unity. The sum of two such roots is a unit.%
+\ReaderScopeEnd
+
+\emph{Extending the star.}
+The displayed formula for the edge map in
+Section~\ref{subsec:edge-maps} has \(t^2+3t+9=0\) at \(s=a\).
+Use the map on the family instead. The Fano surface
+family is smooth near the central fibre. For a line
+on a smooth cubic the normal bundle has degree zero
+and lies in \(\mathcal O(1)^3\), so its first cohomology
+vanishes. The root curve \(R_{s^2}\) is smooth by its
+discriminant. Each coordinate of the based star extends
+over the regular total space of the Fano family.
+Indeed, on the elliptic scheme pulled back to that space
+take the closure of the generic point divisor defining
+the coordinate. It is Cartier by regularity. Its line
+bundle has fibre degree one by constancy of Euler
+characteristic. On each fibre \(h^0=1\) and \(h^1=0\).
+Evaluation of the direct image gives a relative effective
+divisor finite flat of degree one, hence the required section.
+
+
+\emph{A symmetric choice of base cycle.}
+The group \(G=(\mu_3^5/\mu_3)\rtimes\mathfrak S_5\)
+acts on the family of squarefree perturbations, moving
+the parameters as well as the points. Lift a line to
+a section by smoothness and sum the \(G\)-translates
+of that section. This gives a relative zero-cycle \(Z\)
+of degree \(n=81\cdot120\). One can work étale locally,
+taking the fibre product of the translated pointed
+neighbourhoods. In characteristic zero we obtain an
+equivariant map to the relative Albanese \(J\),
+\[
+ b(P')=\operatorname{alb}(n[P']-Z).
+\]
+Along the pencil compose with the homomorphism from
+\(J\) to the root fifth power induced by the star.
+Call the composition \(f\). It extends integrally since
+it is \(n\) times the star translated by the negative
+sum of its values on the sections.
+
+Translation does not change the rational projected
+class. To see this, expand the five degree-one
+pullbacks under addition and integrate over the surface.
+In Galois filtration one the only possible correction
+has one factor pulled back from the translating point
+and four from the surface. The fourfold integral vanishes
+on symmetrizing the elliptic letters, since the pairing
+formula in Section~\ref{sec:independence} is a sum of
+products of alternating elliptic pairings. The formula
+extends from the generic pencil by compatibility of cup
+and trace with specialization. Multiplication by \(n\)
+acts by \(n^5\) on the projected class. This is a unit,
+and the local equalities hold integrally by the absence
+of residual inertia invariants in
+Section~\ref{subsec:local-precision}.
+
+\subsection{Three lifted forms}\label{subsec:B-adjoint}
+
+The complex infinitesimal invariant at the Fermat cubic
+is nonzero by \cite[Theorem~5.2]{Fassina}, using
+\cite[Proposition~5.9(c)]{CNP}. We need a unit at \(29\)
+and must retain it on projection to the symmetric fifth.
+We first compute the relevant determinant of differentials.
+
+Let \(S\) be the Fermat Fano surface. Fix a triple \(I\),
+put \(J'=I^c\), and deform by \(\epsilon X_I\) with
+\(\epsilon^2=0\). The cotangent extension on \(S\) is
+\begin{equation}\label{eq:B-cot}
+ 0\longrightarrow\mathcal O_S\,d\epsilon
+ \longrightarrow\mathcal E\longrightarrow\Omega^1_S
+ \longrightarrow0 .
+\end{equation}
+We shall show that the forms indexed by \(I\) lift and
+that the determinant of their diagonal eigenlifts,
+divided by \(d\epsilon\), is a unit times the complementary
+Plücker coordinate \(p_{J'}\).
+
+\emph{Recovering the lines.}
+Write \(V\) for the five-dimensional coordinate space
+and \(U_2\) for the tautological plane on the Grassmannian.
+The derivative of the cubic normal to a line gives
+\(D:V/U_2\to\Sym^2 U_2^*\) with base point free image.
+The tangent bundle of \(S\) is the kernel of multiplication
+after \(D\otimes U_2^*\), with target \(\Sym^3 U_2^*\).
+Start with the linear syzygies of binary quadrics
+\[
+ U_2^*\otimes\det U_2^*\longrightarrow
+ \Sym^2 U_2^*\otimes U_2^*,\qquad
+ f_1\otimes(u\wedge v)\longmapsto f_1u\otimes v-f_1v\otimes u .
+\]
+Apply the adjugate of \(D\) on the first factor of the
+target. This identifies the source with the tangent
+kernel twisted by \(\det(\Sym^2 U_2^*)\otimes\det(V/U_2)^*\).
+In rank three this follows by inversion. In rank two
+the adjugate factors through the functional annihilating
+the image of \(D\). That binary form is nonsingular,
+since a rank-one functional would give a base point.
+Contraction therefore identifies the syzygies with
+\(\ker D\otimes U_2^*\) up to the determinant twist.
+Simplifying gives
+\[
+ T_S=U_2\otimes\det V,\qquad
+ \Omega^1_S=U_2^*\otimes\det V^* .
+\]
+This argument also works over the dual numbers.
+
+
+\emph{Sections modulo \(29\).}
+All sections of \(U_2^*|_S\) and \(\det U_2^*|_S\)
+come from the ambient space. Here are the details to
+exclude a jump in the residue characteristic. Tensor
+the Koszul resolution of \(S\) by either bundle. The
+two-row weights with respect to \(U_2^*\) in degree
+\(-j\), obtained by tensoring with
+\(\bigwedge^j\Sym^3 U_2\), are
+\[
+\begin{array}{c|l|l}
+ j& U_2^*&\det U_2^*\\ \hline
+ 1&(1,-3),(0,-2)&(1,-2)\\
+ 2&(0,-5),(-1,-4),(-2,-3)&(0,-4),(-2,-2)\\
+ 3&(-2,-6),(-3,-5)&(-2,-5)\\
+ 4&(-5,-6)&(-5,-5).
+\end{array}
+\]
+The binary tensor decompositions use only symmetrizers
+of degree at most six. Append three zeroes and add
+\((4,3,2,1,0)\). Repeated entries give acyclicity.
+Otherwise the inversion counts are three at \(j=2\)
+and six at \(j=4\). Thus cohomology vanishes in degrees
+at most \(j\) for every positive \(j\).
+For this lower bound, take the line bundles on the full
+flag variety given by the dual successive lines. Projection
+to the Grassmannian gives the indicated bundles without
+higher images by the projective bundle formula. An inverted
+adjacent pair \(a_1,a_2\) before the shift with \(a_2>a_1+1\)
+has only \(R^1\) on the corresponding projective line
+bundle. By duality it equals \(R^0\) for
+\(a_2-1,a_1+1\). Divided and symmetric powers agree here
+since all differences are below \(29\). A shifted equality
+gives degree \(-1\) on the line. This proves the vanishing
+and hence the assertion on sections.
+
+In particular the five ambient forms recover the original
+line map to the Grassmannian by evaluation. If
+\eqref{eq:B-cot} split on the special fibre, the first-order
+deformation of \(S\) would be trivial. The five sections
+would then remain a basis on the trivial thickening, so
+the line map would be constant up to a projective change
+of coordinates. After this change the perturbing cubic
+would vanish on every original line. Those lines cover
+the cubic geometrically, since at each point the quadratic
+and cubic conditions on tangent directions in a projective
+plane have a common zero. This would put \(X_I\) in the
+Jacobian ideal, whereas it survives modulo the coordinate
+squares.
+
+\emph{The determinant.}
+For diagonal cube roots \(t_i\) put
+\(\Delta=\prod_i t_i\) and \(t_I=\prod_{i\in I}t_i\).
+Pullback by \((X_i,\epsilon)\mapsto(t_i X_i,t_I^{-1}\epsilon)\)
+acts on the forms by \(\Delta t_i\) and on \(d\epsilon\)
+by \(t_I^{-1}\). In characteristic zero the characters
+on \(H^1(S,\mathcal O_S)\) are the inverses of those on
+the forms by complex comparison. None of them multiplied
+by \(t_I^{-1}\) equals \(\Delta t_i\) for \(i\in I\).
+Equality would require \(I\) and the two single indices
+to partition all five indices. The connecting map in
+\eqref{eq:B-cot} thus kills these forms integrally,
+since \(H^1(S,\mathcal O_S)\) is torsion-free by base
+change on constants. The eigenlifts are unique because
+the kernel has character \(t_I^{-1}\). Their determinant
+divided by \(d\epsilon\) has character \(t_I^2\).
+Among the Plücker coordinates in
+\(\det U_2^*\otimes(\det V^*)^2\) only \(p_{J'}\) has
+this character.
+
+Suppose the determinant vanished modulo \(29\).
+The three forms span the cotangent plane away from
+the lines meeting the coordinate line cut out by
+\(X_i=0\) for \(i\in I\). On this open set the three
+lifts would span a plane mapping isomorphically onto
+the cotangent plane, giving a rational splitting.
+The coordinate line meets the cubic in three distinct
+points. At each the tangent hyperplane cuts out the
+cone over the plane Fermat cubic on \(I\). Thus the
+lines through that point give an elliptic curve \(C\)
+on \(S\). The three curves are disjoint, since the
+coordinate line is not on the cubic. Each has Plücker
+degree three, so \(C^2=-3\) by adjunction.
+
+A pole of order \(l>0\) of the splitting along \(C\)
+would give a nonzero section of \(T_S(lC)|_C\).
+Indeed its leading term relative to any regular local
+splitting is independent of the choice, since differences
+of splittings are tangent fields. But in
+\[
+ 0\longrightarrow T_C(lC)\longrightarrow T_S(lC)|_C
+ \longrightarrow \mathcal O_C((l+1)C)\longrightarrow0
+\]
+both end terms have negative degree. The splitting therefore
+has no poles and extends over codimension two by normality.
+This contradicts nonsplitting. The scalar of \(p_{J'}\)
+is a unit.
+
+
+\subsection{The projected derivative}\label{subsec:B-derivative}
+
+\ReaderScope{par:B-moving-line}{The varying Hodge line}%
+Use horizontal coordinates at \(q=0\) for the Gauss--Manin
+connection \(\nabla\) in characteristic zero. Write the
+varying Hodge generator as \(x(q)=x+d(q)y\) with \(d(0)=0\),
+keeping \(y\) horizontal. Denote the filtered lift at
+parameter \(q\) by \(h_q\). We claim
+\begin{equation}\label{eq:B-alpha}
+ \alpha=\psi_0\bigl(\nabla_{\partial_q}
+               h_q(x(q)^3 y^2)|_{q=0}\bigr)\in\mathcal O^\times .
+\end{equation}%
+\ReaderScopeEnd
+
+\emph{Which part of the connection to compute.}
+Use the map \(b:S\to J\) on the family of squarefree
+perturbations in characteristic zero. Instead of \(e\)
+take the odd part under inversion on \(J\). This removes
+\(H^4(J)\). The analogue \(U_J\) of the extension in
+Section~\ref{subsec:B-periods} has quotient
+\(\bigwedge^5 H^1(J)\). In filtration degree two its
+graded sequence is
+\[
+ 0\longrightarrow H^2(S,\Omega_S^2)
+ \longrightarrow \operatorname{gr}^2 U_J
+ \longrightarrow H^3(J,\Omega_J^2)\longrightarrow0 .
+\]
+This follows on the graded complexes since odd
+\(H^2(J,\Omega_J^2)\) and \(H^3(S,\Omega_S^2)\) vanish.
+The star homomorphism along the pencil induces a horizontal
+map from our extension to this one, identical on the trace
+line, by naturality of Gauss--Manin.
+
+At the centre average over the diagonal subgroup on the
+full Albanese extension before restricting to the signed
+fifth. In the quotient the only invariant wedges of five
+have types \((5,0)\) and \((0,5)\). Indeed the two halves
+of \(H^1(J)\) have characters \(\Delta t_i\) and their
+inverses. For a wedge let \(\epsilon_i\) be the signed
+count at \(i\) and \(l=\sum_i\epsilon_i\). Invariance
+requires \(l+\epsilon_i\equiv0\bmod3\) for every \(i\).
+All five counts coincide and cannot all vanish in odd
+degree. In particular the average on \(\operatorname{gr}^2\)
+has image precisely the trace line.
+
+This average computes the retraction in \eqref{eq:B-alpha}.
+The central star is still an isogeny by the fourfold
+pairing computed below under \emph{The integral factors}.
+Thus the central Albanese has good reduction by isogeny to
+\(R_{-3}^5\), and \(b\) extends by the Néron property.
+Thus we have the same diagram of crystalline extensions.
+The Frobenius retraction on the full extension commutes
+with the diagonal group by uniqueness. The Hodge basis
+\(x,y\) at the centre consists of opposite cubic eigenvectors
+since \(j(R_{-3})=0\) and Frobenius interchanges the
+characters. They correspond to the holomorphic and
+antiholomorphic spaces under complex comparison. The star
+isogeny preserves these types. In the quotient the derivative
+in \eqref{eq:B-alpha} is a multiple of \(x^2 y^3\).
+Consequently its average lands in the trace line even
+before passing to the graded sequence. It belongs to
+\(\mathrm{Fil}^2\) by transversality, and the trace line
+injects into \(\operatorname{gr}^2\). The same averaging
+on \(h_0(u_3),h_0(u_4)\) gives zero, since the trace
+line has zero \(\mathrm{Fil}^3\).
+
+\emph{Evaluating the graded connection.}
+Put \(M=H^0(J,\Omega^1_J)\), \(N=H^1(J,\mathcal O_J)\).
+The graded connection followed by averaging is a
+\(G\)-invariant pairing between the tangent space and
+\(\bigwedge^3 M\otimes\bigwedge^2 N\).
+Write \(m_i\) for the ambient forms and \(n_i\) for a
+dual basis of \(N\) under the polarization, allowing
+a common normalization. For the direction \(X_I\)
+only \(m_I\otimes n_{I^c}\) can contribute, where
+subscripts denote wedges in increasing order.
+Indeed the form must have the weight of \(d\epsilon\).
+For a triple \(A'\) and a pair \(B'\) the equality
+\(\Delta t_{A'}/t_{B'}=t_I^{-1}\) forces
+\(A'=I,\ B'=I^c\), by comparing exponents modulo three.
+Compare \cite[Section~4]{Fassina}.
+
+
+The graded connection is the boundary for absolute
+forms modulo two base differentials, restricted to the
+central fibre. Apply this sequence on both spaces and
+take the fibre of pullback. The three forms on \(J\)
+lift to absolute forms in direction \(I\) by the same
+character argument as for \eqref{eq:B-cot}. Take odd
+eigenlifts, wedge them and cup with \(n_{I^c}\) in
+\(H^2(J,\mathcal O_J)\). This lifts the test class
+on the source. In a \v{C}ech representative of the cone
+use this lifted cocycle and zero in the surface component.
+The differential in the surface component is pullback,
+up to sign. This pullback is a multiple of \(d\epsilon\)
+since \(\Omega_S^3=0\). Dividing by \(d\epsilon\)
+therefore computes the boundary in \(H^2(S,\Omega_S^2)\).
+The pulled-back forms are the eigenlifts of
+Section~\ref{subsec:B-adjoint} by uniqueness. The value
+is the trace of their determinant divided by \(d\epsilon\)
+against the two pulled-back structure sheaf classes.
+
+\emph{The integral factors.}
+In the star basis the two copies of \(W_\Z\) coming
+from \(x,y\) have cross pairing equal to the dot product
+times a unit. Indeed, the characteristic-zero calculation in the proof
+of Lemma~\ref{lem:fano-cohomology} gives \(\gamma^2=4\) by Lemma~\ref{lem:calibration},
+and the elliptic trace of \(xy\) and the multiplier
+\(n\) are units. The fourfold integral with two letters
+of each kind is the exterior square of this cross
+pairing up to sign. These identities persist at the
+centre by specialization. Since the Gram determinant
+is six, the exterior-square pairing is unimodular.
+Thus the pulled-back forms and the classes in
+\(H^1(S,\mathcal O_S)\) each span integrally. A nonzero
+kernel vector after reduction would give zero against
+every other triple, contradicting unimodularity.
+Both modules have rank five, by the cotangent calculation
+and comparison in characteristic zero. On the forms the
+identification with ambient coordinates is scalar by
+\(A_5\)-equivariance and absolute irreducibility. The
+scalar is a unit by the same argument.
+
+Use the \(L_i\) in both copies of the augmentation lattice.
+Normalize \(m_i\) and their cross-duals \(n_i\) by the
+preceding integral identifications. The trace of the
+Plücker coordinate \(p_{I^c}\) against \(n_{I^c}\)
+is a unit by the exterior-square formula. Thus each
+matched test has unit value.
+
+Finally \(x^3y^2\) is represented up to a unit by the
+coefficient of \(T^2\) in the wedge of the five
+\(x_i+T y_i\), where \(x_i,y_i\) are the letters on the
+five factors. Changing both bases to the \(L_i\) costs
+a unit determinant. In the cross-dual basis the coefficient
+of \(m_I\otimes n_{I^c}\) is, up to order sign and a
+common unit, the principal minor \(\det G_0[I^c,I^c]\).
+It is the negative square of a unit. The binomial factor
+ten is invertible. The pencil direction has unit entries
+by Section~\ref{subsec:B-centre}.
+
+There is no cancellation. The transported \(A_5\) acts
+by monomial transformations and is transitive on triples.
+It fixes the pencil direction and the wedge coefficient,
+since its determinant on \(W\) is one. The pairing is
+invariant and the matched character components are
+permuted. Hence their ten contributions, including the
+wedge signs, are equal. This proves \eqref{eq:B-alpha}.
+
+
+\subsection{Transport and descent}\label{subsec:B-transport}
+
+For transport use the geometric de Rham lattice in the
+fibre of \(f^*\). It is an extension of the relative
+\(P\) by the integral trace line. Indeed the surface
+has no degree five and its top degree is \(H^2(\Omega^2)\)
+by Serre trace. The incoming differential vanishes
+generically in characteristic zero and its target is
+torsion-free. In filtration steps \(l\ge3\) the surface
+complex vanishes, so \(h_q\) is integral on the filtered
+lattice by filtered Künneth on the source.
+
+The connection on the fibre is integral by its construction
+from absolute forms. Between the two sections \(0,r-a\)
+crystalline comparison is Taylor transport for this
+connection. Indeed on the divided power envelope of the
+diagonal of the parameter disk the two projections lift
+the same diagram on the diagonal. The crystalline
+Poincaré lemma gives the comparison functorially on
+the map and thus on its fibre. Its linear term is
+Gauss--Manin by the first infinitesimal diagonal
+description. The cocycle identity on the triple diagonal
+then gives the iterated covariant derivatives divided
+by factorials in characteristic zero. At \(q=r-a\) this
+series converges, with terms of order \(j\ge2\) divisible
+by \(p^2\) since \(j-v_p(j!)\ge2\). The comparison
+identifies both Frobenius operators with the one on the
+common special fibre. Horizontal coordinates on the
+elliptic factors are integral at this point and unchanged
+modulo \(p\). Normalizing \(x(q)=x+d y\) costs only inversion
+of a unit, with \(d=d(q)\in p\mathcal O\).
+
+\emph{The possible denominator.}
+In the central geometric lattice put \(h_l=h_0(u_l)\)
+for \(l\ge3\). The vectors
+\[
+ v_j=(-1)^j\varphi(h_{5-j})/p^{5-j}\qquad(0\le j\le2)
+\]
+are integral lifts of \(u_j\). Indeed the functorial
+divided maps on filtered complexes in
+\cite[Definition~3.1 and Remark~4.7]{TVX} apply to
+the diagram of \(f^*\) and hence to its fibre after
+projection. The homotopies following (4.15) there
+identify \(p^l\) times the divided map with Frobenius
+after forgetting filtration, since the Mazur number
+\([l]\) is \(l\) through step five. Concretely one may
+embed \(R^5\) in projective space and \(S\) by the graph
+in a product of projective spaces. The ambient coordinate
+Frobenius lifts commute with projection, so the divided
+maps act on the diagram of filtered divided power complexes.
+
+Let \(D_0\) be the integral retraction killing these six
+lifts \(v_0,v_1,v_2,h_3,h_4,h_5\). Put
+\(L=\psi_0(h_5)\in p\mathcal O\) by \eqref{eq:B-test}.
+As the two mixed central values vanish, the identity
+\(\psi_0\varphi=p^2\sigma\psi_0\) gives
+\begin{equation}\label{eq:B-pole}
+ \psi_0(z)=D_0(z)+L[u_5](z)+p^{-3}\sigma(L)[u_0](z).
+\end{equation}
+Brackets extract coefficients in the quotient.
+The last multiplier can have valuation \(-2\).
+
+Write \(z_l(q)=h_q(x(q)^l y^{5-l})\) in horizontal
+coordinates. The derivative of \(z_5\) at zero lies
+in \(\mathrm{Fil}^4\), so \(D_0\) kills it.
+The derivative of \(z_3\) projects to a multiple of
+\(u_2\), so its value under \(D_0\) is \(\alpha\)
+by \eqref{eq:B-alpha} and \eqref{eq:B-pole}.
+Taylor expansion of the integral part and exact
+evaluation of the other two terms now give
+\[
+ \begin{aligned}
+ \psi_0(z_5(q))&\equiv L&&\pmod{p^2},\\
+ \psi_0(z_3(q))&\equiv q\alpha+(d/p)^3\sigma(L)&&\pmod{p^2}.
+ \end{aligned}
+\]
+Indeed the coefficient of \(u_0\) in the first test is
+\(d^5\), and in the second it is \(d^3\). If both values
+vanish modulo \(p^2\), the first forces \(L\in p^2\mathcal O\).
+The second then forces \(q\alpha\in p^2\mathcal O\),
+contrary to \eqref{eq:B-alpha}. Both inputs belong to
+the integral \(\mathrm{Fil}^3\) even though the horizontal
+\(y\) need not equal \(\varphi x(q)/p\). Thus \eqref{eq:B-test}
+detects the class at the single marking \(r\).
+
+
+\emph{The half-trace.}
+Undo the unit \(n^5\) and take the inversion difference,
+which doubles the class. Compare the two original based
+stars at \(\pm r\) via the permutation \(q'\mapsto2q'\)
+of \(\PP^1(\F_5)\). It commutes with \(\iota\), preserves
+\(\ell_0\) and exchanges the markings by
+Lemma~\ref{lem:marking-swap}. After relabelling, the
+two homomorphisms on the Albanese differ by a rational
+scalar. Indeed they are isogenies intertwining \(A_5\)
+by Proposition~\ref{prop:edge-maps}, the root curve is
+isomorphic to the non-CM curve \(E\), and the commutant
+on \(W\) is scalar. The common nonzero fourfold pairing
+forces the fourth power of this scalar to be one. Thus
+it is \(\pm1\), and equality of the homomorphisms up to
+this scalar holds integrally by torsion-freeness.
+There is no translation at the chosen base line.
+
+On the signed fifth the comparison acts by the determinant,
+as is seen by expanding the wedge. For pushforward the
+inverse has the same sign. If the sign were negative the
+global half-trace would vanish rationally after restriction
+to \(\Q(\sqrt{-11})\), hence over \(\Q\) by transfer.
+This contradicts Theorem~\ref{thm:saturated-29} since
+there are no residual invariants. The projected classes
+therefore coincide. The isomorphism to \(E\) preserves
+the lattices, so the restriction of \(\cl(B)\) to \(K\)
+is nonzero modulo \(29\). Residual inertia invariants vanish, so the local integral
+cohomology is free and reduces injectively modulo \(p\).
+The integral finite condition is saturated by definition.
+The class thus generates a direct summand there. This proves
+Theorem~\ref{thm:local-B}.\hfill\(\square\)

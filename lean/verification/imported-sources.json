@@ -1039,6 +1039,69 @@
           "matched": "The special fibre is smooth over F_p and the weight m−1 complex is W_iΩ^{m−1}_{log}[−(m−1)]."
         }
       ]
+    },
+    "local-B-periods": {
+      "citation": "NiziolPeriods",
+      "pinpoint": "Theorem 3.6 and the skeletal comparison diagram in its proof",
+      "used": "Compare the rational étale extension for the difference of the two graph maps with its filtered crystalline realization, compatibly with both endpoints.",
+      "conventions": [
+        {
+          "aspect": "simplicial range",
+          "requirement": "Use a proper smooth finite simplicial scheme over Witt vectors and a twist b at least 2d+2, where d bounds the dimensions of the terms through the last nondegenerate degree.",
+          "matched": "The split 1-skeleton has the elliptic fifth power in degree zero and the surface as its nondegenerate degree-one term. Both are smooth proper over the unramified base. With d=5 take b=12 and remove the twist by compatibility."
+        },
+        {
+          "aspect": "coefficients",
+          "requirement": "The filtered comparison is rational and uses extension to the de Rham period ring for the filtration.",
+          "matched": "Only the rational extension and its filtration are compared on the simplicial scheme. The integral lattice is obtained from the Galois extension."
+        }
+      ]
+    },
+    "local-B-lattices": {
+      "citation": "GaoFL",
+      "pinpoint": "Theorem 2.8(1)(a)–(b)",
+      "used": "Transport the crystalline extension of lattices to Fontaine–Laffaille modules and detect a splitting after reduction modulo p.",
+      "conventions": [
+        {
+          "aspect": "variance and weights",
+          "requirement": "The crystalline realization is contravariant over an unramified base with weights in [0,r] for r at most p−2.",
+          "matched": "Apply it to the duals of the untwisted cohomological lattices over the unramified quadratic extension at p=29. The filtration indices are 0 through 5, including 2 on the trace line."
+        },
+        {
+          "aspect": "reduction",
+          "requirement": "Exactness and full faithfulness on torsion objects apply to the finite Fontaine–Laffaille modules.",
+          "matched": "Reduction of the free extension gives the modules killed by 29. A section of the reduced cohomological extension corresponds to a filtered section commuting with divided Frobenius."
+        }
+      ]
+    },
+    "local-B-comparison": {
+      "citation": "MaulikFL",
+      "pinpoint": "Propositions 6.18–6.19",
+      "used": "Identify the integral elliptic endpoint with its filtered de Rham lattice and pass to the fifth tensor power and its projected summand.",
+      "conventions": [
+        {
+          "aspect": "integral comparison",
+          "requirement": "The scheme is smooth proper over Witt vectors with p greater than the cohomological degree plus one.",
+          "matched": "The elliptic model has good reduction over the unramified quadratic integers and the comparison is used in degree one at 29."
+        },
+        {
+          "aspect": "tensor range",
+          "requirement": "The factors and their tensor products must stay within a weight interval of width less than p−1.",
+          "matched": "All partial products have weights in [0,5]. The signed permutation projector is integral since 5! is a unit at 29."
+        }
+      ]
+    },
+    "local-B-frobenius": {
+      "citation": "TVX",
+      "pinpoint": "Definition 3.1 and Remark 4.7, especially (4.15)–(4.16)",
+      "used": "Relate the divided maps on the Hodge filtration to crystalline Frobenius in the integral de Rham model.",
+      "conventions": [
+        {
+          "aspect": "divided powers",
+          "requirement": "On a smooth p-adic formal scheme over W(k) the division exponent at step i is the Mazur number [i].",
+          "matched": "Use the formal completion of the elliptic model over the unramified base. For 0≤i≤5 at p=29 the exponent is i, and the undivided map is crystalline Frobenius."
+        }
+      ]
     }
   }
 }

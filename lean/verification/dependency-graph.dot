@@ -86,6 +86,7 @@ digraph manuscript {
   "thm:gluing-local-ambiguity" [fillcolor="#ffffff", tooltip="absent"];
   "thm:graph-functional" [fillcolor="#ffffff", tooltip="absent"];
   "thm:involutions" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:local-B" [fillcolor="#ffffff", tooltip="absent"];
   "thm:local-precision" [fillcolor="#ffffff", tooltip="absent"];
   "thm:paired-descent" [fillcolor="#ffffff", tooltip="absent"];
   "thm:quadratic-transfer" [fillcolor="#ffffff", tooltip="absent"];
@@ -173,6 +174,10 @@ digraph manuscript {
   "cyclic-duality" [shape=note, fillcolor="#eeeeee"];
   "cyclic-finite" [shape=note, fillcolor="#eeeeee"];
   "cyclic-ramification" [shape=note, fillcolor="#eeeeee"];
+  "local-B-comparison" [shape=note, fillcolor="#eeeeee"];
+  "local-B-frobenius" [shape=note, fillcolor="#eeeeee"];
+  "local-B-lattices" [shape=note, fillcolor="#eeeeee"];
+  "local-B-periods" [shape=note, fillcolor="#eeeeee"];
   "odd-cegm" [shape=note, fillcolor="#eeeeee"];
   "odd-ddr" [shape=note, fillcolor="#eeeeee"];
   "odd-powers" [shape=note, fillcolor="#eeeeee"];
@@ -367,6 +372,7 @@ digraph manuscript {
   "def:cycles-AB" -> "prop:reciprocal-pair" [style=solid];
   "def:cycles-AB" -> "thm:fano-class-29" [style=dashed];
   "def:cycles-AB" -> "thm:fano-class-29" [style=solid];
+  "def:cycles-AB" -> "thm:local-B" [style=dashed];
   "def:cycles-AB" -> "thm:selmer-basis" [style=dashed];
   "def:cycles-AB" -> "thm:selmer-basis-5" [style=dashed];
   "def:cycles-AB" -> "thm:selmer-basis-5" [style=solid];
@@ -406,6 +412,7 @@ digraph manuscript {
   "lem:bounds-ratio" -> "thm:selmer-29-bounds" [style=solid];
   "lem:calibration" -> "lem:fano-cohomology" [style=solid];
   "lem:calibration" -> "thm:fano-class-29" [style=solid];
+  "lem:calibration" -> "thm:local-B" [style=dashed];
   "lem:calibration" -> "thm:saturated-29" [style=solid];
   "lem:central-derivative" -> "thm:analytic-order" [style=solid];
   "lem:descent-fields" -> "cor:paired-budget" [style=dashed];
@@ -446,6 +453,7 @@ digraph manuscript {
   "lem:fano-cohomology" -> "lem:arithmetic-diagonal" [style=solid];
   "lem:fano-cohomology" -> "thm:fano-class-29" [style=dashed];
   "lem:fano-cohomology" -> "thm:graph-functional" [style=dashed];
+  "lem:fano-cohomology" -> "thm:local-B" [style=dashed];
   "lem:five-local" -> "prop:five-upper" [style=dashed];
   "lem:five-local" -> "prop:five-upper" [style=solid];
   "lem:five-local" -> "prop:stability-local" [style=dashed];
@@ -459,8 +467,10 @@ digraph manuscript {
   "lem:integrality" -> "cor:delta-zero" [style=solid];
   "lem:integrality" -> "prop:class-number" [style=dashed];
   "lem:integrality" -> "prop:class-number" [style=solid];
+  "lem:marking-swap" -> "thm:local-B" [style=dashed];
   "lem:models" -> "def:cycles-AB" [style=dashed];
   "lem:models" -> "prop:independence" [style=solid];
+  "lem:models" -> "thm:local-B" [style=dashed];
   "lem:odd-functional" -> "lem:test-boundary" [style=dashed];
   "lem:odd-functional" -> "lem:test-boundary" [style=solid];
   "lem:odd-functional" -> "prop:integral-reciprocity" [style=dashed];
@@ -541,6 +551,10 @@ digraph manuscript {
   "lem:vertex-scalar" -> "lem:test-boundary" [style=solid];
   "lem:vertex-scalar" -> "prop:integral-reciprocity" [style=dashed];
   "lem:vertex-scalar" -> "thm:quadratic-transfer" [style=solid];
+  "local-B-comparison" -> "thm:local-B" [style=dotted];
+  "local-B-frobenius" -> "thm:local-B" [style=dotted];
+  "local-B-lattices" -> "thm:local-B" [style=dotted];
+  "local-B-periods" -> "thm:local-B" [style=dotted];
   "odd-cegm" -> "lem:odd-grades" [style=dotted];
   "odd-ddr" -> "lem:odd-grades" [style=dotted];
   "odd-powers" -> "prop:odd-orders" [style=dotted];
@@ -574,6 +588,7 @@ digraph manuscript {
   "prop:edge-maps" -> "lem:calibration" [style=solid];
   "prop:edge-maps" -> "lem:fano-cohomology" [style=solid];
   "prop:edge-maps" -> "thm:graph-functional" [style=dashed];
+  "prop:edge-maps" -> "thm:local-B" [style=dashed];
   "prop:five-class" -> "prop:five-family" [style=solid];
   "prop:five-class" -> "prop:five-upper" [style=dashed];
   "prop:five-class" -> "prop:five-upper" [style=solid];
@@ -726,6 +741,7 @@ digraph manuscript {
   "thm:graph-functional" -> "thm:fano-class-29" [style=dashed];
   "thm:graph-functional" -> "thm:saturated-29" [style=dashed];
   "thm:graph-functional" -> "thm:selmer-basis-5" [style=solid];
+  "thm:local-precision" -> "thm:local-B" [style=dashed];
   "thm:paired-descent" -> "cor:paired-budget" [style=dashed];
   "thm:paired-descent" -> "cor:paired-budget" [style=solid];
   "thm:paired-descent" -> "thm:involutions" [style=dashed];
@@ -735,6 +751,7 @@ digraph manuscript {
   "thm:saturated-29" -> "prop:cyclic-233" [style=dashed];
   "thm:saturated-29" -> "prop:cyclic-233" [style=solid];
   "thm:saturated-29" -> "prop:strict-stop" [style=dashed];
+  "thm:saturated-29" -> "thm:local-B" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=solid];
   "thm:selmer-29-bounds" -> "thm:elliptic-descent" [style=dashed];

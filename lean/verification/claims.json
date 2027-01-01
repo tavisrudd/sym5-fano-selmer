@@ -995,6 +995,16 @@
       "statement_digest": "f7bd71b7167afab8da8c214cbb6630523d1a7a6beb9751e3e3e79cfa4841e684"
     },
     {
+      "manuscript_label": "thm:local-B",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The second Fano cycle B and its local class for T₂₉ = Sym⁵ T₂₉(E)(−2).",
+      "hypotheses": "Take E = 176c2, the marked parameter w = −729/11 and localization at 29.",
+      "conclusion": "The local class of B is nonzero modulo 29 and generates a rank-one direct summand of the integral finite local group.",
+      "cautions": "This does not establish local independence of the two marked classes. The local period argument is outside Lean.",
+      "statement_digest": "bd180dd15f3a9488d9b48136f9a9e0ad09f256ddc49fdae263d82c88f6266105"
+    },
+    {
       "manuscript_label": "thm:stability",
       "coverage": "absent",
       "declarations": [],

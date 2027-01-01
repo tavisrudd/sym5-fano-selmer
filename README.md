@@ -25,6 +25,11 @@ stops growing from level one to level two, two residual local images
 distinguish rank two from rank three. Applying this test to the curve
 remains open. The proofs are computer-assisted.
 
+**At 29 itself (Theorem 8.10).** The second surface gives a primitive
+local class. Its cubic lies one 29-adic digit from a Fermat cubic.
+Appendix B uses two periods to detect the change of the surface in
+that digit. Whether both classes are independent locally remains open.
+
 **Paired descent (§§10–15).** Two adjacent odd powers share a local
 subspace for descent to an elliptic Selmer group. At 29 it has
 codimension two for the fifth and third powers together. They lose at
