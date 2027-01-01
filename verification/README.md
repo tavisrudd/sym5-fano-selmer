@@ -6,6 +6,15 @@ folder accompanies the current manuscript. The DOI 10.5281/zenodo.24802771
 resolves to the latest released version. Each released version has its
 own DOI and version label.
 
+For Appendix C, run from the paper root
+
+    python3 verification/plane29/check.py
+
+The two calculations in plane29/README.md use horizontal transport
+and rational differentiation respectively. They reproduce the local
+period matrices and the two nonsquare discriminants. The graph
+comparison and the boundary conditions enter as mathematical inputs.
+
 For §15, see bounds29/powers/README.md. From the paper root run
 
     make -C verification/bounds29/powers check

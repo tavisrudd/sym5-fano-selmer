@@ -1,0 +1,269 @@
+\subsection{The scalar of the graph connection}\label{subsec:plane-bound}\ReaderPartOf{thm:local-plane}
+\ReaderCites{SaitoMHM}
+
+\ReaderScope{par:plane-smooth}{The smooth family}%
+The quotient of the graph extension has rank six, but its
+connection requires only one new function. We will show that
+this function is a polynomial
+\[
+                 \kappa\in z\Z_{29}[z],\qquad \deg\kappa\le6 .
+\]
+The degree bound comes from the two cusps and the two places
+of potentially good reduction. To obtain it we work over
+the whole parameter curve before returning to the disks at
+\(z=-11,-3\).
+
+\emph{The smooth family.}
+Use the marking cover \(s^2=z\) away from \(0,5,-27,\infty\).
+We check that there are no other singular cubics.
+In Section~\ref{subsec:edge-maps} set
+\(h_0=(s-1)/2\), so \(t=3/h_0\), and put
+\(\rho=h_0^2+h_0=(z-1)/4\). Use the other marking if
+\(h_0=0\), by Lemma~\ref{lem:marking-swap}.
+When \(m=t^2+3t+9=0\) we have the Fermat member of
+Section~\ref{subsec:B-centre} or its conjugate. Otherwise
+the conic \(Q_0\) is smooth and the polynomial
+\[
+ F(T)=P(T,1)/t=T^3+(1-h_0)T^2-(2+h_0)T-1
+\]
+has discriminant \((\rho+7)^2\). The other evaluations we need are
+\[
+ h_0^3F(1/h_0)=F(-1-h_0)=(2h_0+1)(1-\rho),\qquad
+ (1+h_0)^3F(-h_0/(1+h_0))=-(2h_0+1)(1-\rho).
+\]
+The last evaluation is homogeneous at \(h_0=-1\).
+All three are nonzero. Thus the cubic \(P+(3a-tb)x^2=0\)
+is smooth: at \(x=0\) use separability, and elsewhere
+the \(x\)-derivative at a singularity would give \(3a=tb\).
+The first evaluation excludes \(b\ne0\), and at
+\([0:0:1]\) the \(a\)-derivative is nonzero.
+On \(Q_0\) the other two evaluations give the constant and
+leading coefficients of \(f(v)\) up to units. Its roots
+are distinct by the change of variables to \(R_z\), since
+\(m=9(z+3)/(s-1)^2\) and the scale \(k\) is a unit here.
+Hence the cubic cuts the conic transversely in six points.
+
+On the base line the \(a,b\) derivatives force \(y=w=0\)
+since \(m\ne0\). Off the line use the residual conic
+of Section~\ref{subsec:edge-maps}. Away from \(Q_0\) its
+binary block is invertible and smoothness of the cubic
+excludes a singular point. On \(Q_0\) complete a square
+using whichever of \(L_y,L_w\) is a unit. At a singular
+point this square vanishes and the remaining two squares
+have coefficients the cubic and a unit times the conic.
+The fibre derivatives and independence of the two base
+differentials at their common zeros force all the fibre
+coordinates to vanish. This proves smoothness. The same
+check works on the special fibre at \(-11\) in characteristic
+29. At \(-3\) use the Fermat coordinates. Consequently the
+surface of lines is smooth on both disks, and the based
+star extends over them by the degree-one divisor argument
+of Section~\ref{subsec:B-centre}. That argument also extends
+the generic map over the smooth marking curve.
+
+\ReaderScopeEnd
+\ReaderScope{par:plane-bound}{The scalar of the graph connection}%
+\emph{The normalization over the parameter line.}
+Use the extension of Section~\ref{subsec:B-periods} for the
+based star \(f^\flat\) on each sheet. Take their half-sum,
+that is, pull back the direct image along the diagonal on
+the quotient and push out by half the sum of the traces.
+We get a filtered connection
+\[
+ 0\longrightarrow \mathcal O\cdot 1\longrightarrow U
+ \longrightarrow P\longrightarrow0,\qquad
+ P=\Sym^5 H^1_{\mathrm{dR}}(R_z),
+\]
+where \(1\) has Hodge type \((2,2)\). All cohomology here
+is relative to the base. We use the class of the map itself.
+The inversion difference in Definition~\ref{def:cycles-AB}
+doubles the resulting class.
+
+We explain why the auxiliary translation in
+Section~\ref{subsec:B-centre} is harmless even for the
+connection. Compose pullback with the surface trace on
+relative complexes. This leaves the degree-five extension
+unchanged, since trace identifies degree four and neither
+target has degree five. The degree-one summand of an
+elliptic factor is primitive for addition. Indeed multiplication
+by two separates the three degrees by its eigenvalues
+\(1,2,4\), and addition commutes with it. In total degree
+one the two components of pullback are the identity by
+restriction to the axes. These splittings work on complexes
+by the degree projectors and the product formula.
+
+Expand the five pullbacks after translation by a section.
+Each letter from that section factors through the unit
+on the base. By the projection formula we can trace the
+remaining surface letters first. With fewer than four
+such letters this map is zero by degree: a complex
+concentrated in degree below four has no map to the
+trace line in degree four. With four it is a morphism
+of bundles after shifting by four. The pairing formula
+of Section~\ref{sec:independence} kills it on symmetric
+elliptic letters, since each term contains an alternating
+pairing. Thus only the untranslated term remains.
+Multiplication by \(n\) contributes \(n^5\), which we
+divide out for the map of Section~\ref{subsec:B-centre}.
+This argument works rationally with filtered de Rham
+complexes, and on the étale side with the same projectors.
+The equality on a dense open extends over the smooth disks
+by the graph construction and horizontality. At 29 the
+factors \(2,n\) are units. In particular the normalization
+uses the same two sheets even at the Fermat member. The
+comparison of their based stars in Section~\ref{sec:local-B-proof}
+continues there by rigidity of the Albanese homomorphisms.
+
+\emph{A splitting determined by the connection.}
+In the short equation \(Y^2=X^3+A(z)X+B(z)\) of \(R_z\)
+put \(x=dX/Y\), \(\eta=X\,dX/Y\), \(\Delta=4A^3+27B^2\)
+and \(\delta=d/dz\). The connection is
+\[
+ \nabla_\delta x=a x+g\eta,\qquad
+ \nabla_\delta\eta=(Ag/3)x-a\eta,
+\]
+\[
+ a=-\frac{\Delta'}{12\Delta},\quad
+ g=\frac{9BA'-6AB'}{2\Delta}
+   =\frac{-1}{12z(z+27)(z-5)}.
+\]
+Indeed, writing \(I_j=[X^j\,dX/Y^3]\), reduction by
+the differentials of \(X^j/Y\) gives
+\[
+ 2A I_1+3B I_0=x,\qquad (2A^2/3)I_0-3B I_1=\eta .
+\]
+Insert these in the derivatives of \(x,\eta\), using
+\(3I_2=-A I_0\). The pairing of \(x,\eta\) is constant
+and a unit at 29, as the parameter \(-X/Y\) at the origin
+gives leading terms \(2\) and twice the inverse square
+in the two differential coefficients.
+
+Put \(\partial=g^{-1}\delta\), \(D=\nabla_\partial\),
+\(y=Dx\). Here \(y\) is a derivative, distinct in role
+from the Frobenius companion in Section~\ref{subsec:B-periods}.
+Since \(x,y\) have constant pairing, \(Dy=Qx\) for a function
+\(Q\). Write \(u_j=x^jy^{5-j}\). The unique filtered lift
+\(h\) on \(\mathrm{Fil}^3P\) extends uniquely to a splitting
+\(H:P\to U\) whose connection error vanishes on
+\(\mathrm{Fil}^1P\). In fact set \(H_j=H(u_j)\), starting
+with \(H_j=h(u_j)\) for \(j\ge3\), and require
+\[
+ D H_j=jH_{j-1}+(5-j)QH_{j+1}\quad(1\le j\le5),
+ \qquad D H_0=5QH_1+\kappa\cdot1 .
+\]
+Terms of coefficient zero are omitted. The equations at
+\(5,4\) hold by transversality and uniqueness in step three.
+The next three determine \(H_2,H_1,H_0\) by division by
+\(3,2,1\). The last defines \(\kappa\). Equivalently
+\[
+ \nabla_\delta H(v)-H(\nabla_\delta v)=
+                  g\kappa[\eta^5]v\cdot1 ,
+\]
+since \(y=\eta\) modulo the Hodge line. Brackets denote
+the coefficient in the \(x,\eta\) basis. This construction
+is algebraic over \(\Q\) by the half-trace. It is integral
+on both disks by the geometric lattice argument of
+Section~\ref{subsec:B-transport}. Indeed on either disk the
+surface trace identifies top cohomology, the surface complex
+vanishes in filtration step three and the connection preserves
+the integral lattice. Lower lifts use only unit divisions. To change Hodge generator
+to \(\xi x\) for a unit \(\xi\), use \(\xi^{-2}\partial\) to
+keep the pairing constant. The new derivative is
+\(\xi^{-1}y\) modulo \(x\). Uniqueness keeps \(H\) fixed
+and the new error scalar is \(\xi^{-7}\kappa\).
+
+\emph{Why the filtration extends.}
+We need a filtered splitting near each removed point,
+after making monodromy unipotent. Over a complex open
+of the marking curve embed the surface by
+\(\iota:S\hookrightarrow\PP^N\). Put
+\(Z=R_z^5\times\PP^N\times\PP^1\) and let \(D'\) be
+the two disjoint images of
+\((f^\flat,\iota,0)\) and \((-f^\flat,\iota,\infty)\).
+The relative degree-five cohomology of this pair is the
+compactly supported cohomology of the complement.
+Restriction in degree four has diagonal image. Indeed
+the projective factors have only even cohomology, inversion
+acts trivially in even degree, and the hyperplane square
+on the embedded surface has nonzero degree. Also
+\(H^5(D')=0\). Pull the resulting extension back along
+\(eH^5(R_z^5)\to H^5(Z)\) and identify the trace quotient
+by the difference of the two traces. The restriction maps
+on the projected complex are opposite by inversion.
+Their difference gives twice the graph extension.
+
+By Saito's direct image and admissibility theorems
+\cite[Theorems~0.1 and 3.27 and the algebraic remark there]{SaitoMHM},
+compactly supported direct image of the constant Hodge
+complex gives an admissible variation on a smooth open.
+Taking summands, finite étale direct image and pullback
+and pushout of the extensions preserves admissibility.
+Thus after unipotent base change we have the relative
+monodromy filtration and a strict exact sequence of limiting
+Hodge filtrations. In the Deligne extensions the graded
+terms are locally free. Lifting filtered bases at the
+limit therefore gives regular filtered splittings locally.
+
+\emph{The two finite monodromies.}
+At \(z_0=5,-27\) put \(z-z_0=t^e\) with \(e=2,6\)
+respectively. The discriminant orders are \(6,2\).
+The change \(X=t^2 X',\,Y=t^3 Y'\) gives good reduction,
+and \(x=t^{-1}x_0\) for a regular Hodge generator \(x_0\).
+The deck action on the special elliptic differential has
+order \(e\) by this change of coordinates. Thus on the
+fifth symmetric power the eigenvalues are odd powers of
+a primitive \(e\)-th root. None equals the eigenvalue
+one on the trace. Hence the whole extension has finite
+monodromy, and the logarithmic residue vanishes on the cover.
+
+The field \(\partial\) is \(t\) times a unit times \(d/dt\).
+Both \(x\) and \(y\) have at worst a simple pole, and the
+transverse component of \(y\) in a regular Hodge frame
+is divisible by \(t\) by the constant pairing. Also \(Q\)
+is regular since \(D^2 x=Qx\) has at worst a simple pole.
+For a regular filtered splitting its connection error on
+\(\partial\) is divisible by \(t\) by the zero residue.
+It vanishes on \(\mathrm{Fil}^4\) by transversality.
+Thus in any of the six monomials only terms with at least
+two transverse factors contribute. Their worst pole is
+\(t^{-3}t^2=t^{-1}\), cancelled by the factor \(t\).
+The corrections from this splitting to \(H\) are therefore
+regular: the recursion uses only logarithmic derivatives,
+regular \(Q\) and division by constants. The same holds
+for \(\kappa\).
+
+\emph{The cusps.}
+At zero the model has multiplicative reduction. At infinity
+use \(t=1/z\), \(X=t^{-2}X'\), \(Y=t^{-3}Y'\). The scaled
+discriminant has order three and the scaled fourth invariant
+is a unit, so this too is multiplicative. The invariant
+differential generates the extended Hodge line, as seen
+on the nodal cubic by its opposite simple residues on
+the normalization. Use \(x,\partial\) at zero and
+\(t^{-1}x,t^2\partial\) at infinity. The vector fields
+are logarithmic generators. In each frame the differential
+and its derivative belong to the canonical extension and
+form a basis by the pairing. Hence \(Q\), the recursively
+constructed splitting and the error scalar in that frame
+are regular.
+
+The two sheets can interchange at a cusp. The diagonal
+and half-trace leave the quotient \(P\) and the constant
+trace line, so the extension itself has unipotent
+monodromy. The residue on the elliptic pair is nilpotent,
+forcing the local value of \(Q\) to be zero. If the local
+error scalar were nonzero there, six applications of the
+residue to \(H_5\) would give a nonzero multiple of the
+trace generator. But the relative monodromy filtration
+has weights \(0,2,\ldots,10\) on the quotient and weight
+four on the trace. Each residue lowers weights by two,
+so its sixth power is zero. The scalar must vanish at
+both cusps.
+
+Thus \(\kappa\) is regular on the affine line and vanishes
+at zero. At infinity it is \(t^7\kappa\) that vanishes.
+This gives the claimed degree bound. Its Taylor coefficients
+at \(-11\) are integral at 29. Translating by an integer
+preserves integrality in both directions, proving the
+coefficient assertion.
+\ReaderScopeEnd

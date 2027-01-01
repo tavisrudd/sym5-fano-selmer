@@ -10,6 +10,7 @@ digraph manuscript {
   "cor:kummer" [fillcolor="#ffffff", tooltip="absent"];
   "cor:paired-budget" [fillcolor="#ffffff", tooltip="absent"];
   "cor:stability-tower" [fillcolor="#ffffff", tooltip="absent"];
+  "cor:strict-growth" [fillcolor="#ffffff", tooltip="absent"];
   "cor:two-plus-delta" [fillcolor="#fde8c8", tooltip="fragment"];
   "def:cycles-AB" [fillcolor="#ffffff", tooltip="absent"];
   "def:edge-maps" [fillcolor="#ffffff", tooltip="absent"];
@@ -87,6 +88,7 @@ digraph manuscript {
   "thm:graph-functional" [fillcolor="#ffffff", tooltip="absent"];
   "thm:involutions" [fillcolor="#ffffff", tooltip="absent"];
   "thm:local-B" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:local-plane" [fillcolor="#ffffff", tooltip="absent"];
   "thm:local-precision" [fillcolor="#ffffff", tooltip="absent"];
   "thm:paired-descent" [fillcolor="#ffffff", tooltip="absent"];
   "thm:quadratic-transfer" [fillcolor="#ffffff", tooltip="absent"];
@@ -186,6 +188,8 @@ digraph manuscript {
   "odd-precision-sato-duality" [shape=note, fillcolor="#eeeeee"];
   "odd-precision-sato-regulator" [shape=note, fillcolor="#eeeeee"];
   "odd-precision-syntomic" [shape=note, fillcolor="#eeeeee"];
+  "plane-admissibility" [shape=note, fillcolor="#eeeeee"];
+  "plane29" [shape=note, fillcolor="#eeeeee"];
   "projector-input" [shape=note, fillcolor="#eeeeee"];
   "rank-comparison" [shape=note, fillcolor="#eeeeee"];
   "rank-pairing" [shape=note, fillcolor="#eeeeee"];
@@ -373,6 +377,7 @@ digraph manuscript {
   "def:cycles-AB" -> "thm:fano-class-29" [style=dashed];
   "def:cycles-AB" -> "thm:fano-class-29" [style=solid];
   "def:cycles-AB" -> "thm:local-B" [style=dashed];
+  "def:cycles-AB" -> "thm:local-plane" [style=dashed];
   "def:cycles-AB" -> "thm:selmer-basis" [style=dashed];
   "def:cycles-AB" -> "thm:selmer-basis-5" [style=dashed];
   "def:cycles-AB" -> "thm:selmer-basis-5" [style=solid];
@@ -413,6 +418,7 @@ digraph manuscript {
   "lem:calibration" -> "lem:fano-cohomology" [style=solid];
   "lem:calibration" -> "thm:fano-class-29" [style=solid];
   "lem:calibration" -> "thm:local-B" [style=dashed];
+  "lem:calibration" -> "thm:local-plane" [style=dashed];
   "lem:calibration" -> "thm:saturated-29" [style=solid];
   "lem:central-derivative" -> "thm:analytic-order" [style=solid];
   "lem:descent-fields" -> "cor:paired-budget" [style=dashed];
@@ -468,9 +474,11 @@ digraph manuscript {
   "lem:integrality" -> "prop:class-number" [style=dashed];
   "lem:integrality" -> "prop:class-number" [style=solid];
   "lem:marking-swap" -> "thm:local-B" [style=dashed];
+  "lem:marking-swap" -> "thm:local-plane" [style=dashed];
   "lem:models" -> "def:cycles-AB" [style=dashed];
   "lem:models" -> "prop:independence" [style=solid];
   "lem:models" -> "thm:local-B" [style=dashed];
+  "lem:models" -> "thm:local-plane" [style=dashed];
   "lem:odd-functional" -> "lem:test-boundary" [style=dashed];
   "lem:odd-functional" -> "lem:test-boundary" [style=solid];
   "lem:odd-functional" -> "prop:integral-reciprocity" [style=dashed];
@@ -552,9 +560,13 @@ digraph manuscript {
   "lem:vertex-scalar" -> "prop:integral-reciprocity" [style=dashed];
   "lem:vertex-scalar" -> "thm:quadratic-transfer" [style=solid];
   "local-B-comparison" -> "thm:local-B" [style=dotted];
+  "local-B-comparison" -> "thm:local-plane" [style=dotted];
   "local-B-frobenius" -> "thm:local-B" [style=dotted];
+  "local-B-frobenius" -> "thm:local-plane" [style=dotted];
   "local-B-lattices" -> "thm:local-B" [style=dotted];
+  "local-B-lattices" -> "thm:local-plane" [style=dotted];
   "local-B-periods" -> "thm:local-B" [style=dotted];
+  "local-B-periods" -> "thm:local-plane" [style=dotted];
   "odd-cegm" -> "lem:odd-grades" [style=dotted];
   "odd-ddr" -> "lem:odd-grades" [style=dotted];
   "odd-powers" -> "prop:odd-orders" [style=dotted];
@@ -564,6 +576,8 @@ digraph manuscript {
   "odd-precision-sato-duality" -> "thm:local-precision" [style=dotted];
   "odd-precision-sato-regulator" -> "thm:local-precision" [style=dotted];
   "odd-precision-syntomic" -> "thm:local-precision" [style=dotted];
+  "plane-admissibility" -> "thm:local-plane" [style=dotted];
+  "plane29" -> "thm:local-plane" [style=dotted];
   "projector-input" -> "prop:odd-orders" [style=dotted];
   "projector-input" -> "thm:character-bound" [style=dotted];
   "prop:bounds-euler" -> "prop:bounds-packing" [style=dashed];
@@ -589,6 +603,7 @@ digraph manuscript {
   "prop:edge-maps" -> "lem:fano-cohomology" [style=solid];
   "prop:edge-maps" -> "thm:graph-functional" [style=dashed];
   "prop:edge-maps" -> "thm:local-B" [style=dashed];
+  "prop:edge-maps" -> "thm:local-plane" [style=dashed];
   "prop:five-class" -> "prop:five-family" [style=solid];
   "prop:five-class" -> "prop:five-upper" [style=dashed];
   "prop:five-class" -> "prop:five-upper" [style=solid];
@@ -654,6 +669,7 @@ digraph manuscript {
   "prop:stability-local" -> "cor:stability-tower" [style=dashed];
   "prop:stability-local" -> "thm:stability" [style=dashed];
   "prop:stability-local" -> "thm:stability" [style=solid];
+  "prop:strict-stop" -> "cor:strict-growth" [style=dashed];
   "prop:strict-stop" -> "prop:rank-support" [style=dashed];
   "prop:strict-stop" -> "prop:rank-witness" [style=dashed];
   "prop:strict-stop" -> "thm:strict-gluing" [style=dashed];
@@ -741,6 +757,8 @@ digraph manuscript {
   "thm:graph-functional" -> "thm:fano-class-29" [style=dashed];
   "thm:graph-functional" -> "thm:saturated-29" [style=dashed];
   "thm:graph-functional" -> "thm:selmer-basis-5" [style=solid];
+  "thm:local-B" -> "thm:local-plane" [style=dashed];
+  "thm:local-plane" -> "cor:strict-growth" [style=dashed];
   "thm:local-precision" -> "thm:local-B" [style=dashed];
   "thm:paired-descent" -> "cor:paired-budget" [style=dashed];
   "thm:paired-descent" -> "cor:paired-budget" [style=solid];
@@ -752,6 +770,7 @@ digraph manuscript {
   "thm:saturated-29" -> "prop:cyclic-233" [style=solid];
   "thm:saturated-29" -> "prop:strict-stop" [style=dashed];
   "thm:saturated-29" -> "thm:local-B" [style=dashed];
+  "thm:saturated-29" -> "thm:local-plane" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=dashed];
   "thm:saturated-29" -> "thm:selmer-29-bounds" [style=solid];
   "thm:selmer-29-bounds" -> "thm:elliptic-descent" [style=dashed];

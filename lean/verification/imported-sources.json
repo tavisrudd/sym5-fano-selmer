@@ -1100,6 +1100,28 @@
           "aspect": "divided powers",
           "requirement": "On a smooth p-adic formal scheme over W(k) the division exponent at step i is the Mazur number [i].",
           "matched": "Use the formal completion of the elliptic model over the unramified base. For 0≤i≤5 at p=29 the exponent is i, and the undivided map is crystalline Frobenius."
+        },
+        {
+          "aspect": "base field",
+          "requirement": "The absolute construction uses Witt vectors of a perfect residue field.",
+          "matched": "For the relative graph, test the undivided map over Witt vectors of the perfected generic residue field. Divisions descend before differentiation."
+        }
+      ]
+    },
+    "plane-admissibility": {
+      "citation": "SaitoMHM",
+      "pinpoint": "Theorems 0.1 and 3.27 and the algebraic remark following 3.27",
+      "used": "Admissibility of the graph variation, giving relative monodromy and strict limiting Hodge filtrations.",
+      "conventions": [
+        {
+          "aspect": "geometric realization",
+          "requirement": "Use the direct image with proper supports of an algebraic family and restrict to a smooth base stratum.",
+          "matched": "The complement of the two disjoint graphs realizes twice the rational extension after projection and difference of traces."
+        },
+        {
+          "aspect": "boundary",
+          "requirement": "Use the limiting sequence after unipotent base change.",
+          "matched": "The covers have degrees two and six at the additive fibres. At the cusps the diagonal quotient and averaged trace are unipotent."
         }
       ]
     }

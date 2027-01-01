@@ -220,6 +220,13 @@
         "make -C verification/bounds29/powers check direct",
         "make -C verification/bounds29/powers full"
       ]
+    },
+    "plane29": {
+      "role": "Reproduce the two constraints at each sign together with the pure rows, the kernel bases, period rows and anisotropic minors in Appendix C.",
+      "checksum_manifest": "verification/SHA256SUMS",
+      "commands": [
+        "python3 verification/plane29/check.py"
+      ]
     }
   }
 }

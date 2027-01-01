@@ -1,0 +1,101 @@
+\subsection{Two tests for every possible scalar}\label{subsec:plane-tests}\ReaderPartOf{thm:local-plane}
+
+\ReaderScope{par:plane-tests}{Two tests for every possible scalar}%
+We compute in \(\F_{29}\). Write
+\(\kappa=\sum_{j=1}^6 k_jz^j\). We first give the
+recurrence so that the numerical tests below can be reproduced
+with polynomial arithmetic alone.
+
+In the ordered basis \(\eta^5,x\eta^4,\ldots,x^5\) write the
+connection as \(\delta+M\), acting on columns.
+Starting with the row \(G=(g\kappa,0,\ldots,0)\), apply
+\[
+                    G\longmapsto\delta G-GM
+\]
+\(28\) times. The resulting row is \(L\). Indeed the trace
+component of the \(29\)th derivative of a lifted section is
+\(\sum_{i=0}^{28}\delta^{28-i}\circ G_0\circ(\delta+M)^i\),
+where \(G_0\) is the initial row. This is the iterated dual
+derivative since \((-1)^i\binom{28}{i}=1\) in the field.
+For a common denominator \(g^{-d}\), the next numerator is
+\(g^{-1}\) times the derivative of the numerator minus
+\(d(g^{-1})'\) times the numerator, minus its product with
+\(g^{-1}M\). The elliptic calculation uses the two-dimensional
+matrix on columns, with a plus sign in the connection.
+Starting at \(\eta\) and taking \(29\) derivatives at the
+Fermat fibre gives \(\Psi\eta=8x\).
+Since \(g(-3)=26\), equation~\eqref{eq:plane-c-square}
+gives \(c^2=25\).
+
+In the order \(-3,-11\) the two equations
+\eqref{eq:plane-pure} have coefficient matrix
+\[
+ \begin{pmatrix}
+ 23&2&24&4&19&26\\17&5&26&17&1&14
+ \end{pmatrix}
+\]
+on the column \(k=(k_1,\ldots,k_6)^{\mathsf T}\).
+Adjoin the two equations \eqref{eq:plane-fermat-periods}
+computed with \(y_0=c\eta\). In both cases the kernel
+has dimension two. Taking \(u=k_1,\ v=k_2\) gives
+\[
+\begin{array}{c|rrrr}
+ c& k_3&k_4&k_5&k_6\\ \hline
+ 5& u+11v&22u+11v&17u+25v&27u+20v\\
+ -5&7u+7v&4u+23v&27u+28v&8u+23v
+\end{array}
+\]
+The pair \((u,v)\) is nonzero. Otherwise \(L\) would vanish
+and \eqref{eq:plane-period-row} would kill all three divided
+periods at the second mark, contradicting the period calculation
+in Section~\ref{subsec:B-transport}. Indeed the two Taylor
+congruences there would first force the central pure period
+to be divisible by \(p^2\) and then give \(q\alpha\in p^2\mathcal O\),
+although \(\alpha\)
+is a unit and \(q\) has valuation one.
+
+To evaluate the actual marks, substitute the two transported
+companions of Section~\ref{subsec:plane-periods} into
+\eqref{eq:plane-period-row}. For a companion \(m\eta+b x\)
+use \(s=g/m\). The two rows on \(e_3,e_4,e_5\), before the
+unit factors of the maps to \(E^5\), are
+\[
+\begin{array}{c|c|rrr}
+ c& &e_3&e_4&e_5\\ \hline
+ 5&A&6u+10v&25u+27v&9u+19v\\
+  &B&11u+22v&11u+2v&21u+17v\\
+ -5&A&7u+24v&24v&19u+22v\\
+   &B&22u+27v&16u+9v&9u+25v
+\end{array}
+\]
+Use the columns \(e_4\) and \(e_5+e_3\). Their determinants
+in the two cases are
+\[
+              26u^2+11uv+9v^2,\qquad 19u^2+6uv+22v^2 .
+\]
+Their discriminants \(26,17\) are nonsquares in \(\F_{29}\).
+Thus the same two tests succeed for every possible nonzero pair.
+
+The calculation uses six monomials, two fibres and both signs
+of \(c\). An independent check transports the two elliptic
+letters horizontally through order \(28\) in \(t\). Their
+first \(28\) covariant derivatives vanish at the centre.
+Hence \(L\) on each product is minus the coefficient of
+\(t^{28}\) in \(g\kappa\) times its transported \(\eta^5\)
+coefficient, by Wilson's theorem. Both computations are
+included in the supplement.
+
+\emph{Conclusion of the proof of Theorem~\ref{thm:local-plane}.}
+The retraction and the filtered lift in Appendix~\ref{sec:local-B-proof}
+are unique, so their period is additive under sums of extensions
+and functorial for pullback. The test \eqref{eq:B-test}
+therefore applies to integral linear combinations of the
+two classes in the common target. All changes of model, the
+degree-three isogeny and the inversion difference contribute
+only units at \(29\). A dependence modulo \(29\) would give the
+same dependence of the divided period rows after these unit
+rescalings. The nonzero minor excludes it. As in
+Theorem~\ref{thm:local-B}, the integral local group is free
+and the finite condition is saturated. The two classes thus
+span a direct summand.\hfill\(\square\)
+\ReaderScopeEnd

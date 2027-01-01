@@ -5579,3 +5579,695 @@
   {The lift of $x(q)^l y^{5-l}$ in horizontal coordinates. It varies with $q$, is differentiated at zero and is evaluated at $q=r-a$.}
   {}
   {subsec:B-transport}
+
+% Local independence at the coefficient prime.
+\ReaderUse{par:local-plane}{subsec:fano-29}{A}
+\ReaderUse{par:local-plane}{subsec:fano-29}{B}
+\ReaderUse{par:local-plane}{subsec:fano-29}{T_{29}}
+\ReaderUse{par:local-plane}{sec:introduction}{\cl}
+\ReaderUse{par:local-plane}{sec:introduction}{H^1}
+\ReaderUse{par:local-plane}{sec:introduction}{H^1_f}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{p}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{r}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{D}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{S}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{C_i}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{X_i}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{F_i}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{S_i}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{i}
+\ReaderUse{par:local-plane}{subsec:rank-tests}{\Z_p}
+\ReaderUse{par:local-plane}{sec:bounds-29}{\Q_p}
+\ReaderSymbol{par:local-plane}{n_i}
+  {Lift dimension}
+  {Notation}
+  {The dimension of the residual image of level $i$ Selmer classes after multiplication by $p^{i-1}$.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{c_i}
+  {Strict column}
+  {Notation}
+  {The dimension of the image of the strict kernel under multiplication by $p^{i-1}$ at level $i$.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{\Q_{29}}
+  {Coefficient field}
+  {Notation}
+  {The completion of the rationals at 29, where the two cycle classes are compared.}
+  {}
+  {par:local-plane}
+\ReaderUse{par:local-plane}{sec:introduction}{\Z}
+\ReaderSymbol{par:local-plane}{j}
+  {Summation index}
+  {Notation}
+  {The level running from one through the current precision.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{F}
+  {Local finite subgroup}
+  {Notation}
+  {The finite condition at 29 on the discrete coefficient module. This divisible group has corank three.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{U}
+  {Marked divisible subgroup}
+  {Notation}
+  {The image of the two marked towers in the local finite group. Its corank is two.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{U_i}
+  {Marked torsion}
+  {Notation}
+  {The elements of the marked divisible subgroup killed by $p^i$.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{Y_i}
+  {Remaining finite image}
+  {Notation}
+  {The cyclic image of the localized level group in the quotient by the marked subgroup.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{h_i}
+  {Intersection length}
+  {Notation}
+  {The length of the intersection with the finite line after removing the marked plane at level $i$.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{\ell}
+  {Module length}
+  {Notation}
+  {Length over the 29-adic integers. A group of order $29^i$ has length $i$.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{e}
+  {Finite generator}
+  {Notation}
+  {A generator of the finite isotropic line in the hyperbolic quotient.}
+  {}
+  {par:local-plane}
+\ReaderSymbol{par:local-plane}{f}
+  {Opposite generator}
+  {Notation}
+  {In the final paragraph only, the opposite isotropic generator pairing to one with $e$. The subscript in finite cohomology denotes the finite condition.}
+  {}
+  {par:local-plane}
+\ReaderUse{par:plane-smooth}{sec:fano-cycles}{s}
+\ReaderUse{par:plane-smooth}{sec:fano-cycles}{t}
+\ReaderUse{par:plane-smooth}{sec:fano-cycles}{z}
+\ReaderUse{par:plane-smooth}{sec:fano-cycles}{R_z}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{a}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{b}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{x}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{y}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{w}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{L_y}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{L_w}
+\ReaderUse{par:plane-smooth}{subsec:edge-maps}{Q_0}
+\ReaderSymbol{par:plane-smooth}{\Z_{29}}
+  {Coefficient integers}
+  {Notation}
+  {The ring of 29-adic integers in which all six coefficients are integral.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{h_0}
+  {Shifted marking}
+  {Notation}
+  {Half the difference of the marking and one.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{\rho}
+  {Quadratic parameter}
+  {Notation}
+  {The quantity $(z-1)/4$ used in the discriminant of the binary cubic.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{m}
+  {Conic determinant}
+  {Notation}
+  {The determinant $t^2+3t+9$ of the change to the two conic forms.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{F}
+  {Affine cubic}
+  {Notation}
+  {The binary cubic evaluated at the variable and one, divided by the pencil coefficient.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{T}
+  {Cubic argument}
+  {Notation}
+  {The affine coordinate used to test the roots of the binary cubic.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{P}
+  {Binary cubic}
+  {Notation}
+  {The part of the residual cubic independent of the third plane coordinate.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{f}
+  {Branch polynomial}
+  {Notation}
+  {The cubic in the square of the conic parameter in the construction of the edge map.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{v}
+  {Branch variable}
+  {Notation}
+  {The square of the affine conic parameter in the branch polynomial.}
+  {}
+  {par:plane-smooth}
+\ReaderSymbol{par:plane-smooth}{k}
+  {Elliptic scale}
+  {Notation}
+  {The change of scale identifying the elliptic quotient with the root curve.}
+  {}
+  {par:plane-smooth}
+\ReaderUse{par:plane-bound}{sec:local-B-proof}{n}
+\ReaderUse{par:plane-bound}{subsec:B-periods}{h}
+\ReaderUse{par:plane-bound}{sec:fano-cycles}{R_z}
+\ReaderUse{par:plane-bound}{subsec:edge-maps}{f^\flat}
+\ReaderUse{par:plane-bound}{sec:fano-cycles}{\PP}
+\ReaderUse{par:plane-bound}{sec:introduction}{\Q}
+\ReaderUse{par:plane-bound}{sec:introduction}{\Sym}
+\ReaderSymbol{par:plane-bound}{H^5}
+  {Degree-five cohomology}
+  {Notation}
+  {Relative cohomology in degree five of the indicated ambient product or disjoint pair of surfaces.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{H^1_{\mathrm{dR}}}
+  {Relative elliptic cohomology}
+  {Notation}
+  {The first relative de Rham bundle of the elliptic family on the parameter curve.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{eH^5}
+  {Signed odd summand}
+  {Notation}
+  {The projected degree-five cohomology obtained using the odd factors and the signed permutation average.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{x_0}
+  {Regular differential}
+  {Notation}
+  {A generator of the Hodge line on the good model after local base change.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{U}
+  {Averaged graph extension}
+  {Notation}
+  {The bundle obtained by taking the half-trace of the two based stars. Its kernel is the trace line.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{X}
+  {Short abscissa}
+  {Notation}
+  {The horizontal coordinate of the short Weierstrass model of the root curve.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{Y}
+  {Short ordinate}
+  {Notation}
+  {The vertical coordinate of the short Weierstrass model of the root curve.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{A}
+  {Linear coefficient}
+  {Notation}
+  {The coefficient of the linear term of the short Weierstrass cubic.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{B}
+  {Constant coefficient}
+  {Notation}
+  {The constant term of the short Weierstrass cubic.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{\Delta}
+  {Discriminant expression}
+  {Notation}
+  {Four times the cube of the linear coefficient plus twenty-seven times the square of the constant coefficient.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{a}
+  {Diagonal connection entry}
+  {Notation}
+  {Minus one twelfth of the logarithmic derivative of the discriminant expression.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{I_j}
+  {Reduction class}
+  {Notation}
+  {The differential class with numerator $X^j dX$ and denominator the cube of the ordinate.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{j}
+  {Power index}
+  {Notation}
+  {The numerator exponent in the differential reduction or the Hodge exponent in the symmetric fifth.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{\partial}
+  {Scaled derivation}
+  {Notation}
+  {Differentiation with respect to the parameter divided by the transverse connection coefficient.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{D}
+  {Scaled connection}
+  {Notation}
+  {Covariant differentiation along the scaled derivation.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{y}
+  {Derivative companion}
+  {Notation}
+  {The scaled derivative of the invariant differential. Its image modulo the Hodge line equals that of the complementary differential.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{Q}
+  {Second derivative coefficient}
+  {Notation}
+  {The coefficient of the invariant differential in its second scaled derivative.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{u_j}
+  {Derivative monomial}
+  {Notation}
+  {The product of $j$ invariant letters and $5-j$ derivative companions in the fifth symmetric power.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{H_j}
+  {Canonical lift}
+  {Notation}
+  {The image of the derivative monomial of index $j$ under the canonical splitting.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{z_0}
+  {Branch value}
+  {Notation}
+  {The finite parameter at which a good reduction cover is taken.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{Z}
+  {Ambient product}
+  {Notation}
+  {The elliptic fifth power times two projective spaces, used to separate the two graphs.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{D'}
+  {Disjoint graphs}
+  {Notation}
+  {The two embedded copies of the surface at zero and infinity with opposite maps to the elliptic power.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{\iota}
+  {Projective embedding}
+  {Notation}
+  {The embedding of the surface of lines into projective space used in the pair construction.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{N}
+  {Embedding dimension}
+  {Notation}
+  {The dimension of the projective space containing the embedded surface.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{S}
+  {Surface family}
+  {Notation}
+  {The smooth family of surfaces of lines over the marking curve.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{e}
+  {Cover degree}
+  {Notation}
+  {The local ramification index, two at five and six at minus twenty-seven.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{t}
+  {Boundary parameter}
+  {Notation}
+  {A parameter on the good reduction cover at a finite monodromy point, or the inverse pencil parameter at infinity.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{d}
+  {Differential sign}
+  {Notation}
+  {The differential of the elliptic coordinate or of the indicated base parameter.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{v}
+  {Section of the quotient}
+  {Notation}
+  {An argument of the splitting in the formula for its connection discrepancy.}
+  {}
+  {par:plane-bound}
+\ReaderSymbol{par:plane-bound}{\xi}
+  {Frame multiplier}
+  {Notation}
+  {The local unit rescaling the generator of the Hodge line. The discrepancy scalar transforms by its inverse seventh power.}
+  {}
+  {par:plane-bound}
+\ReaderUse{par:plane-periods}{sec:local-B-proof}{\lambda}
+\ReaderUse{par:plane-periods}{sec:local-B-proof}{\varphi}
+\ReaderUse{par:plane-periods}{sec:introduction}{w}
+\ReaderSymbol{par:plane-periods}{R_{(p)}}
+  {Valuation localization}
+  {Notation}
+  {The localization of the disk ring at the prime generated by 29 before passage to the Frobenius limit.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{X}
+  {Short abscissa}
+  {Notation}
+  {The horizontal coordinate of the short equation, also used for the normalized isogeny formula.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{Y}
+  {Short ordinate}
+  {Notation}
+  {The vertical coordinate in the short Weierstrass equation of the root curve.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{R}
+  {Disk ring}
+  {Notation}
+  {The power series ring over the Witt vectors in the centred parameter.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{W}
+  {Witt vectors}
+  {Notation}
+  {The ring of Witt vectors of the indicated perfect field.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{k}
+  {Residue field}
+  {Notation}
+  {The perfect field of the central fibre before adjoining the parameter.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{z_0}
+  {Centre of the disk}
+  {Notation}
+  {The chosen central parameter for the local power series calculation.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{V}
+  {Completed valuation ring}
+  {Notation}
+  {The completion of the direct limit under Frobenius at the prime generated by 29.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{F}
+  {Base Frobenius lift}
+  {Notation}
+  {Witt Frobenius on coefficients with the disk parameter taken to its twenty-ninth power.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{\Phi_i}
+  {Divided Frobenius}
+  {Notation}
+  {Crystalline Frobenius divided by $p^i$ on filtration step $i$ of the indicated geometric lattice.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{i}
+  {Filtration index}
+  {Notation}
+  {The index from zero through five for divided Frobenius and the corresponding symmetric letter.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{j}
+  {Period index}
+  {Notation}
+  {The index from two through five of a normalized connection discrepancy.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{l}
+  {High exponent}
+  {Notation}
+  {An exponent from three through five in the period retraction.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{v}
+  {Filtered section}
+  {Notation}
+  {An input to the splitting is a section of the projected quotient. In the divided Frobenius identity the input is a filtered section of the graph extension.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{a_i}
+  {Trace coefficient}
+  {Notation}
+  {The correction in the trace line when divided Frobenius acts on the lifted basis letter of index $i$.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{\sigma}
+  {Coefficient Frobenius}
+  {Notation}
+  {The Frobenius automorphism of the unramified coefficients or its action on residues.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{d}
+  {Differential sign}
+  {Notation}
+  {The differential of a Weierstrass coordinate or of the pencil parameter.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{\mathbb Z_p}
+  {Coefficient integers}
+  {Notation}
+  {The ring of 29-adic integers containing the Fermat scale.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{x_f}
+  {Fermat differential}
+  {Notation}
+  {The invariant differential at the exact Fermat lift in horizontal coordinates.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{x_w}
+  {Transported differential}
+  {Notation}
+  {The invariant differential at the actual second parameter transported to the Fermat centre.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{r}
+  {Transport correction}
+  {Notation}
+  {The coefficient subtracted in the Hodge direction on moving from the Fermat lift to the second mark.}
+  {}
+  {par:plane-periods}
+\ReaderSymbol{par:plane-periods}{D}
+  {Isogeny scale}
+  {Notation}
+  {The square of the short-model multiplier after normalizing the invariant differential.}
+  {}
+  {par:plane-periods}
+\ReaderUse{par:plane-tests}{subsec:fano-29}{A}
+\ReaderUse{par:plane-tests}{subsec:fano-29}{B}
+\ReaderUse{par:plane-tests}{sec:local-B-proof}{\alpha}
+\ReaderSymbol{par:plane-tests}{\mathcal O}
+  {Unramified integers}
+  {Notation}
+  {The ring of integers of the unramified quadratic coefficient field.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{M}
+  {Connection matrix}
+  {Notation}
+  {The matrix acting on symmetric fifth columns ordered by increasing Hodge exponent.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{G}
+  {Current error row}
+  {Notation}
+  {The row of trace coefficients updated by the dual connection.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{G_0}
+  {Initial error row}
+  {Notation}
+  {The row with first entry the product of the transverse coefficient and the scalar polynomial, and five zero entries.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{d}
+  {Denominator exponent}
+  {Notation}
+  {The exponent of the reciprocal transverse coefficient used to clear fractions.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{k}
+  {Coefficient vector}
+  {Notation}
+  {The column of six coefficients of the error polynomial in ascending degree.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{k_j}
+  {Polynomial coefficient}
+  {Notation}
+  {The coefficient of the parameter to power $j$ in the error polynomial modulo 29.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{j}
+  {Polynomial index}
+  {Notation}
+  {The exponent of the parameter from one through six.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{i}
+  {Derivative index}
+  {Notation}
+  {The index from zero through twenty-eight in the dual connection expansion.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{u}
+  {First free coordinate}
+  {Notation}
+  {The linear coefficient in the kernel of the four constraints.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{v}
+  {Second free coordinate}
+  {Notation}
+  {The quadratic coefficient in the kernel of the four constraints.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{m}
+  {Transverse component}
+  {Notation}
+  {The coefficient of the second-kind differential in the transported companion.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{b}
+  {Hodge component}
+  {Notation}
+  {The coefficient of the invariant differential in the transported companion.}
+  {}
+  {par:plane-tests}
+\ReaderSymbol{par:plane-tests}{q}
+  {Second displacement}
+  {Notation}
+  {The change of marking from the Fermat lift to the second marked point, of valuation one.}
+  {}
+  {par:plane-tests}
+\ReaderUse{par:plane-tests}{sec:introduction}{E^5}
+\ReaderSymbol{par:plane-tests}{\F_{29}}
+  {Residue field}
+  {Notation}
+  {The field of 29 elements in which the connection rows, kernels and discriminants are computed.}
+  {}
+  {par:plane-tests}
+\ReaderUse{sec:plane-proof}{sec:fano-cycles}{z}
+\ReaderSymbol{par:plane-bound}{P}
+  {Projected quotient}
+  {Notation}
+  {The projected fifth cohomology of the elliptic power as a relative bundle, the fifth symmetric power of its first cohomology.}
+  {}
+  {par:plane-bound}
+\ReaderUse{sec:plane-proof}{subsec:rank-tests}{p}
+\ReaderSymbol{sec:plane-proof}{\kappa}
+  {Graph error polynomial}
+  {Notation}
+  {The trace component of the scaled derivative of the lifted fifth power of the derivative companion. It has degree at most six and zero constant term.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{x}
+  {Invariant differential}
+  {Notation}
+  {The differential $dX/Y$ spanning the Hodge line of the root curve.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{\eta}
+  {Complementary differential}
+  {Notation}
+  {The second-kind class $X dX/Y$ complementary to the invariant differential.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{g}
+  {Transverse coefficient}
+  {Notation}
+  {The coefficient of the complementary differential in the parameter derivative of the Hodge generator.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{\delta}
+  {Parameter derivative}
+  {Notation}
+  {Differentiation with respect to the squared marking.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{\nabla}
+  {Gauss–Manin connection}
+  {Notation}
+  {The connection on relative cohomology and the extension. The subscript indicates the direction of differentiation.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{H}
+  {Filtered splitting}
+  {Notation}
+  {The splitting extending the lift in filtration step three whose connection error vanishes on step one.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{t}
+  {Centred parameter}
+  {Notation}
+  {The difference of the pencil parameter and the chosen centre on a smooth disk.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{\Psi}
+  {Curvature operator}
+  {Notation}
+  {The twenty-ninth covariant derivative in the parameter direction modulo 29. The subscript indicates the bundle.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{L}
+  {Trace discrepancy}
+  {Notation}
+  {The trace error of curvature on a lifted letter.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{y_0}
+  {Frobenius companion}
+  {Notation}
+  {Crystalline Frobenius of the Hodge generator divided by 29 at the central lift.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{e_i}
+  {Frobenius monomial}
+  {Notation}
+  {The symmetric product of $i$ invariant letters and $5-i$ Frobenius companions.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{s}
+  {Companion coefficient}
+  {Notation}
+  {The coefficient of the Frobenius companion in the parameter derivative of the invariant differential.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{E_j}
+  {Normalized discrepancy}
+  {Notation}
+  {The trace error on the preceding basis letter divided by the product of the complementary exponent and the Frobenius conjugate of the companion coefficient.}
+  {}
+  {sec:plane-proof}
+\ReaderSymbol{sec:plane-proof}{c}
+  {Fermat scale}
+  {Notation}
+  {The unit relating the Frobenius companion to the second-kind differential at the Fermat lift. Both residual signs enter the calculation.}
+  {}
+  {sec:plane-proof}
+\ReaderAlias{par:local-plane}{n_i}{n_1,n_j}
+\ReaderAlias{par:local-plane}{c_i}{c_{i+1},c_j}
+\ReaderAlias{par:local-plane}{Y_i}{Y_{i-1}}
+\ReaderAlias{par:plane-bound}{I_j}{I_0,I_1,I_2}
+\ReaderAlias{par:plane-bound}{H_j}{H_{j-1},H_{j+1},H_0,H_1,H_2,H_5}
+\ReaderAlias{par:plane-periods}{\Phi_i}{\Phi_{i-1},\Phi_1,\Phi_0}
+\ReaderAlias{par:plane-periods}{a_i}{a_{i-1},a_3,a_2,a_1,a_0,a_{5-l},a_l}
+\ReaderAlias{par:plane-tests}{k_j}{k_1,k_2,k_3,k_4,k_5,k_6}
+\ReaderAlias{sec:plane-proof}{e_i}{e_{j-1},e_3,e_4,e_5,e_{5-i},e_{i-1},e_l}
+\ReaderAlias{sec:plane-proof}{E_j}{E_2,E_3,E_4,E_5}
+\ReaderAlias{sec:plane-proof}{\Psi}{\Psi_P}
+\ReaderAlias{sec:plane-proof}{\nabla}{\nabla_\delta,\nabla_\partial}
+\ReaderAlias{par:plane-bound}{d}{dX,dY,dz,dt}
+\ReaderAlias{par:plane-periods}{d}{dX,dz}

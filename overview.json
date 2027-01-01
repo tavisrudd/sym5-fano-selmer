@@ -3,7 +3,8 @@
   "results": [
     ["thm:selmer-basis", "The two cycle classes form an integral basis."],
     ["prop:independence", "Three reductions detect independence modulo seven."],
-    ["thm:analytic-order", "The second derivative at the center is strictly positive."]
+    ["thm:analytic-order", "The second derivative at the center is strictly positive."],
+    ["thm:local-plane", "The two classes remain independent modulo 29 after localization at 29."]
   ],
   "guides": [{"pdf":"visual_proof/selmer_visual_proof.pdf","text":"Visual guide"}],
   "matters": [

@@ -1,0 +1,87 @@
+\subsection{The marked plane at 29}\label{subsec:local-plane}
+
+\ReaderScope{par:local-plane}{The marked plane at 29}%
+Any residual relation gives the same relation between the
+divided period rows by \eqref{eq:B-test}. The connection gives
+six coefficients subject to four linear constraints.
+Appendix~\ref{sec:local-B-proof} excludes the zero solution.
+In the two free parameters a fixed minor is an anisotropic
+quadratic form for either choice of Frobenius sign.
+
+\begin{theorem}[Local independence at 29]\label{thm:local-plane}
+\coverage{absent}\uses{thm:local-B,thm:saturated-29,lem:models,def:cycles-AB,prop:edge-maps,lem:calibration,lem:marking-swap}
+\imports{local-B-periods,local-B-lattices,local-B-comparison,local-B-frobenius,plane-admissibility}
+\evidence{plane29}\ReaderCites{SaitoMHM,TVX,NiziolPeriods,GaoFL,MaulikFL}
+After localization at \(29\), the reductions of \(\cl(A)\) and
+\(\cl(B)\) are linearly independent in \(H^1(\Q_{29},T_{29}/29T_{29})\).
+They generate a rank-two direct summand of \(H^1_f(\Q_{29},T_{29})\)
+before reduction.
+\end{theorem}
+
+Appendix~\ref{sec:plane-proof} gives the proof, including
+the finite calculation of the two tests. This leaves just one
+finite local direction outside the marked plane. We can therefore
+recover the growth of the Selmer group from the growth of the
+strict kernel and a single parity.
+
+\begin{corollary}[Growth of the strict kernel]\label{cor:strict-growth}
+\coverage{absent}\uses{thm:local-plane,prop:strict-stop}
+In the notation of Proposition~\ref{prop:strict-stop}, for every \(i\ge1\)
+the dimension \(n_i\) is the unique member of
+\(\{2+c_i,3+c_i\}\) congruent to \(r\) modulo two.
+If \(r=2\), the multiplicity of \(\Z/p^i\) in the
+\(29\)-primary Bloch--Kato Shafarevich--Tate group is
+\[
+ 2\left(\left\lceil c_i/2\right\rceil-
+         \left\lceil c_{i+1}/2\right\rceil\right).
+\]
+In that case this group vanishes exactly when \(C_1=0\).
+\end{corollary}
+
+\begin{proof}
+Let \(F=H^1_f(\Q_p,D)\). The two integral classes give a
+divisible subgroup \(U\subset F\) of corank two by
+Theorem~\ref{thm:local-plane}. Write \(U_i=U[p^i]\).
+The local image \(X_i\cap F_i\) of \(S_i\) contains \(U_i\)
+by reduction of the global classes. Its image \(Y_i\) in
+\(F/U\) is cyclic since \(F\) is divisible of corank three.
+Writing \(\ell\) for length over \(\Z_p\), we obtain
+\[
+ \ell S_i=\ell C_i+2i+\ell Y_i,\qquad
+ pY_i\subseteq Y_{i-1}\subseteq Y_i,
+\]
+with the groups at level zero trivial. The last length grows
+by zero or one. The successive differences of \(\ell S_i\)
+and \(\ell C_i\) are \(n_i\) and \(c_i\), by multiplication
+by \(p^{i-1}\). Now apply the parity in
+Proposition~\ref{prop:strict-stop}.
+
+For \(r=2\) we get \(n_i-2=2\lceil c_i/2\rceil\).
+The finite quotient of \(S\) by its divisible part has
+\(n_i-r\) cyclic factors of order at least \(p^i\), by the
+structure theorem used in that proposition. Taking differences
+proves the formula. In particular the quotient is zero exactly
+when \(n_1=2\).
+\end{proof}
+
+One can recover the whole image \(X_i\) from the same data.
+Indeed \(U_i^\perp/U_i\) is a hyperbolic plane over
+\(\Z/p^i\) for the symmetric local pairing of
+Proposition~\ref{prop:strict-stop}. The finite line \(F_i/U_i\)
+is a free summand. Pair a generator with a vector of pairing
+one and subtract half the latter's norm times the generator to
+obtain the opposite isotropic line. Write \(e,f\) for this
+pair of generators, with \(e\) on the finite line. Then
+\[
+ X_i/U_i=p^{i-h_i}\langle e\rangle\oplus p^{h_i}\langle f\rangle,
+ \qquad h_i=\sum_{j=1}^i(n_j-2-c_j).
+\]
+Indeed \(X_i=X_i^\perp\), so its quotient by \(U_i\) has length
+\(i\). Its intersection with the finite line has length
+\(h_i=\ell Y_i\), forcing the second projection to be
+\(p^{h_i}\langle f\rangle\). If \(h_i<i\), lift \(p^{h_i}f\)
+to this quotient. Isotropy forces the first coordinate of
+the lift to be divisible by \(p^{i-h_i}\), so it can be
+removed using the intersection. For \(h_i=i\) the intersection
+is already the entire quotient.
+\ReaderScopeEnd

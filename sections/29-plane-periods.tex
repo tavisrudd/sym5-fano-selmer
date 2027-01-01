@@ -1,0 +1,144 @@
+\subsection{The local period rows}\label{subsec:plane-periods}\ReaderPartOf{thm:local-plane}
+
+\ReaderScope{par:plane-periods}{The local period rows}%
+We now express the three divided periods at a supersingular fibre in
+terms of one connection.  Put \(p=29\), write \(\delta=d/dz\), and use
+\(x=dX/Y\) and \(\eta=X\,dX/Y\) on the short root curve.  In the
+notation of the preceding subsection let \(H\) be the splitting of the
+graph extension whose connection error vanishes on \(\mathrm{Fil}^1\).
+Its remaining error is
+\[
+ \nabla_\delta H(v)-H(\nabla_\delta v)
+   =g\kappa\,[\eta^5]v\cdot1,
+ \qquad g=-\frac1{12z(z+27)(z-5)}.
+\]
+The trace generator is denoted by \(1\).  We work modulo \(p\) on a
+good disk with coordinate \(t=z-z_0\), and put
+\[
+ \Psi=\nabla_\delta^p,\qquad
+ L(v)=\Psi H(v)-H(\Psi_Pv),
+\]
+where \(\Psi_P\) is the corresponding operator on the symmetric fifth.
+The derivative \(\delta^p\) vanishes in characteristic \(p\), so \(L\)
+is linear over the residue field.
+
+Use divided Frobenius on the geometric graph lattice.
+Let \(k\) be the residue field of the unramified quadratic extension.  Let \(R=W(k)[[t]]\), with Frobenius taking
+\(t\) to \(t^p\), and let \(V\) be the \(p\)-adic completion of
+\(\operatorname{colim}_F R_{(p)}\).  Its residue field is
+\(k((t))^{\mathrm{perf}}\), and \(V\) is its Witt ring.  The map
+\(R\to V\) is flat and injective modulo \(p\): Frobenius on \(R\) is
+finite free with basis \(1,t,\ldots,t^{p-1}\), and completion is taken
+after passing to the resulting discrete valuation ring.  Thus divisibility
+in a finite free \(R\)-module can be checked after this base change.
+
+Flat base change carries the truncated relative de Rham complexes and
+their graph fibre to the corresponding complexes over \(V\).  Crystalline pullback identifies the
+undivided Frobenius by compatibility with the base lift.
+The functorial divided Frobenius construction used in Appendix~\ref{sec:local-B-proof}, by
+\cite[Definition~3.1 and Remark~4.7]{TVX}, applied to
+the ambient projective factors and then to the graph fibre, gives maps
+\(\Phi_i=\varphi/p^i\) on filtration step \(i\), for \(0\leq i\leq5\).
+The graph cohomology is free by its trace and quotient sequence.  The
+divisibilities therefore descend to \(R\).  Only after this descent do we
+differentiate: a calculation at the closed point alone would not control
+the derivatives below.
+
+Horizontality and Griffiths transversality give, for a filtered section
+\(v\) of step \(i\geq1\),
+\[
+ \nabla_\delta\Phi_i(v)=t^{p-1}\Phi_{i-1}(\nabla_\delta v).
+\]
+Differentiating \(p-1\) further times and using Wilson's theorem yields
+\begin{equation}\label{eq:plane-divided-connection}
+ \left.\Psi\Phi_i(v)\right|_{t=0}
+ =-\left.\Phi_{i-1}(\nabla_\delta v)\right|_{t=0}\pmod p.
+\end{equation}
+In particular the image of undivided Frobenius is killed by \(\Psi\).
+At a supersingular fibre this image on the symmetric fifth is the line
+of \(x^5\).  A trace correction is killed as well.  Consequently
+\begin{equation}\label{eq:plane-pure}
+ L(x^5)=0.
+\end{equation}
+We use this condition at both the Fermat fibre and the first marked fibre.
+
+At either fibre let \(y_0=\varphi x/p\), normalized so that
+\(\varphi y_0=-x\), and write \(e_i=x^iy_0^{5-i}\).  Let \(s\) be the
+coefficient of \(y_0\) in \(\nabla_\delta x\).  It is a unit by the
+Kodaira--Spencer calculation.  If \(\sigma\) denotes Frobenius on the
+residue field, set
+\[
+ E_j=\frac{L(e_{j-1})}{(6-j)\sigma(s)},\qquad 2\leq j\leq5.
+\]
+The divided periods of Appendix~\ref{sec:local-B-proof} obey
+\begin{equation}\label{eq:plane-period-row}
+ \frac1p\bigl(\lambda(e_3),\lambda(e_4),\lambda(e_5)\bigr)
+ =(\sigma E_2-E_3,-E_4,-E_5)\pmod p.
+\end{equation}
+For \(i\ge3\) the geometric lift of \(e_i\) is integral
+by Section~\ref{subsec:B-transport}. For \(i\le2\) an integral
+filtered lift exists since the surface complex has no degree
+five and the entire trace line lies in step \(i\). Hence
+the recursive lift also lies in that step. Write
+\(\Phi_iH(e_i)=(-1)^{5-i}H(e_{5-i})+a_i1\).
+Equation~\eqref{eq:plane-divided-connection}, together with the defining
+property of \(H\), gives this directly. Indeed the leading
+term of \(\nabla_\delta e_i\) modulo filtration step \(i\)
+is \(i s e_{i-1}\). Subtract the lift of the quotient equality.
+Since \(\Phi_{i-1}\) kills step \(i\) modulo \(p\), we obtain
+\((-1)^{5-i}L(e_{5-i})=-i\sigma(s)a_{i-1}\)
+for \(1\le i\le4\). Thus
+\(E_2=a_3,\ E_3=-a_2,\ E_4=a_1,\ E_5=-a_0\).
+Applying the Frobenius retraction twice gives, for \(3\leq l\leq5\),
+\[
+ (1+p)\lambda(e_l)
+ =p(-1)^{5-l}a_{5-l}+p^{l-2}\sigma(a_l).
+\]
+Division by \(p\) proves \eqref{eq:plane-period-row}.  In the mixed
+entry the term \(\sigma E_2\) is essential.  For the rational half-trace
+all these scalars are fixed by \(\sigma\).
+
+At the Fermat lift \(z=-3\), the central character calculation in
+Appendix~\ref{sec:local-B-proof} gives \(\lambda(e_3)=\lambda(e_4)=0\).  Hence the two
+additional conditions are
+\begin{equation}\label{eq:plane-fermat-periods}
+ E_4=0,\qquad E_3=\sigma E_2.
+\end{equation}
+The opposite cubic character at the Fermat lift gives
+\(y_0=c\eta\) for a unit \(c\in\mathbb Z_p\).  The elliptic version of
+\eqref{eq:plane-divided-connection} gives
+\begin{equation}\label{eq:plane-c-square}
+ \Psi\eta=\frac{g}{c^2}x\quad\pmod p.
+\end{equation}
+Indeed \(\Phi_1x=y_0\), \(\Phi_0\eta=-x/c\), and the coefficient of
+\(\eta\) in \(\nabla_\delta x\) is \(g\).  This equation determines
+\(c^2\) from the elliptic connection, without choosing a square root.
+
+Write \(x_f\) for the differential at the Fermat lift.
+For the actual second parameter \(w=-729/11\), horizontal transport from
+the Fermat lift gives \(x_w=x_f+(w+3)\nabla_\delta x_f\pmod{p^2}\).
+Dividing Frobenius by \(p\) therefore changes the companion to
+\(c\eta-rx\), where
+\[
+ r=\frac{w+3}{p}\frac{g(-3)}c\pmod p.
+\]
+At the first parameter \(z=-11\), pull this basis back through the
+normalized degree-three isogeny and the inverse short-model change.
+After dividing both basis elements by the same unit, the companion is
+\[
+ cD\bigl(3\eta-6(z-5)(z+27)x\bigr)-rx,
+ \qquad D=(-21/11)^2.
+\]
+Indeed the normalized V\'elu abscissa is \(X\) plus its
+two translates minus twice the kernel abscissa \(3(z-5)(z+27)\).
+Translations preserve the de Rham class of a differential of
+the second kind, so the pullback of the complementary class
+is \(3\eta-6(z-5)(z+27)x\). The change of short model in
+Lemma~\ref{lem:models} contributes \(-21/11\) on this
+class and its inverse on the invariant differential.
+The common normalization commutes with Frobenius and changes a fifth
+power by a unit.  Thus \eqref{eq:plane-period-row} applies to both actual
+marks in the same transported basis.  Since \(\lambda\) is divisible by
+\(p\) on \(\mathrm{Fil}^3\), these integral basis changes are valid for
+its reduction after division by \(p\).
+\ReaderScopeEnd

@@ -16,7 +16,8 @@ and seven-primary Bloch–Kato Shafarevich–Tate groups vanish. Two Fano surfac
 give a `Z_7`-basis of the seven-adic integral Selmer lattice and a `Z_5`-basis
 of the five-adic divided-power Selmer lattice. A specialization of one cycle at
 71 supplies the 29-adic class used to prove the central zero by reciprocity.
-Adding the test at 971 gives a saturated rank-two summand at 29. We bound
+Adding the test at 971 gives a saturated rank-two summand at 29.
+The two classes remain independent modulo 29 after localization at 29. We bound
 the dimension of the discrete Selmer group’s 29-torsion by 179 directly
 and by 174 using the Dedekind zero theorem of OpenAI. Packing unit
 logarithms bounds the part of the class number belonging to the faithful
@@ -25,10 +26,12 @@ stops growing from level one to level two, two residual local images
 distinguish rank two from rank three. Applying this test to the curve
 remains open. The proofs are computer-assisted.
 
-**At 29 itself (Theorem 8.10).** The second surface gives a primitive
-local class. Its cubic lies one 29-adic digit from a Fermat cubic.
-Appendix B uses two periods to detect the change of the surface in
-that digit. Whether both classes are independent locally remains open.
+**At 29 itself.** Appendix B detects the second surface one 29-adic digit
+from a Fermat cubic. Appendix C uses the variation of both surfaces to
+find a pair of local periods with nonzero determinant modulo 29 after
+division by 29. If the global rank at 29 is two, the sizes of the strict
+kernels at successive powers of 29 determine every elementary divisor
+of the 29-primary Shafarevich–Tate group. Those sizes remain unknown.
 
 **Paired descent (§§10–15).** Two adjacent odd powers share a local
 subspace for descent to an elliptic Selmer group. At 29 it has

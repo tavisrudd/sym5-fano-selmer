@@ -1001,8 +1001,28 @@
       "objects": "The second Fano cycle B and its local class for T₂₉ = Sym⁵ T₂₉(E)(−2).",
       "hypotheses": "Take E = 176c2, the marked parameter w = −729/11 and localization at 29.",
       "conclusion": "The local class of B is nonzero modulo 29 and generates a rank-one direct summand of the integral finite local group.",
-      "cautions": "This does not establish local independence of the two marked classes. The local period argument is outside Lean.",
+      "cautions": "The primitive line argument and the separate local independence theorem are outside Lean.",
       "statement_digest": "bd180dd15f3a9488d9b48136f9a9e0ad09f256ddc49fdae263d82c88f6266105"
+    },
+    {
+      "manuscript_label": "thm:local-plane",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The two Fano classes in the finite local cohomology of T₂₉ at 29.",
+      "hypotheses": "Use the two marked surfaces of 176c2 with the integral polarization and the residual lattice of the theorem.",
+      "conclusion": "The localized classes are independent modulo 29 and span an integral rank-two direct summand.",
+      "cautions": "The two-fibre period argument is outside Lean. Exact polynomial arithmetic is reproduced separately. There is no global rank upper bound here.",
+      "statement_digest": "b8843b6e965e6127a814d98a83ff4e5b0be755d717e153cc23112d78e7226a7a"
+    },
+    {
+      "manuscript_label": "cor:strict-growth",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Strict kernel and Selmer layers for the discrete quotient at 29.",
+      "hypotheses": "Use the local plane and the parity of the successive Selmer dimensions. The elementary divisor formula further assumes rank two.",
+      "conclusion": "Each layer dimension is determined by the strict increment and the rank parity. At rank two the rounded strict increments determine the finite quotient.",
+      "cautions": "Neither the strict counts nor rank two at 29 are established by this implication. No formal coverage.",
+      "statement_digest": "bc0b1578ec71a968cb12c8e4544b6b8d8372a42ec2b390849fca61ba2d192e0c"
     },
     {
       "manuscript_label": "thm:stability",
